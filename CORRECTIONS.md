@@ -30,6 +30,14 @@ The guide this project follows says that a reference which looks dead is often o
 
 12. **An annex printed after the last § of a file was read as headings.** 64 section files print `## Melléklet …` and the annex below it, in the file of the last section. Each row of that annex was a heading candidate, so definition rows, table cells and the Parts and Chapters of an annexed agreement became keys. The lines after such a heading are now set aside until the next § or cikk line, as the inside of a `melleklet-N.md` file is. 32 provisions went. 7 citations that had landed on a heading inside such an annex now miss: 5 in the 2003. évi CX. törvény (`a melléklet II. része`), 1 in the 2005. évi CVII. törvény and 1 in the 2010. évi XLI. törvény.
 
+## Chapter citations checked on 11 December 2026
+
+The introductory text of Tpvt. § 34/A cites § 24 of Act `2019-CVII`. Point (a) names the former Criminal Code, `1978-IV`, and refers to its chapters XVII and XVIII. The earlier parser switched back to the introductory Act for chapter XVIII. The same change of target occurred at § 6/B(3)(a) of `1996-CXVI`. Both references to chapter XVIII now identify `1978-IV`. They remain unresolved because this snapshot omits the former code. [Tpvt. § 34/A](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/1996/1996-evi-lvii-torveny/34-a-paragrafus.md) · [Act 1996-CXVI, § 6/B](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/1996/1996-evi-cxvi-torveny/6-b-paragrafus.md)
+
+Point (b) of Tpvt. § 34/A names the current Criminal Code, `2012-C`. Its chapter range XXXV–XLIII follows a list. All nine chapter labels have unique keys in that code. The reference from the introductory text continues to resolve to `2019-CVII`, § 24.
+
+The corpus comparison identified three further occurrences of the same construction. At § 34(4)(b)(bb) of `2000-XLII` and § 18/D(2)(b)(ba) of `2004-XXIV`, chapters X and XI both belong to `1978-IV`. The previous target for chapter XI of the first citation was a real chapter of the host Act. At § 10(4)(b)(bb) of `2007-CXVII`, chapters XXVII and XXXV belong to `2012-C`. The reference to chapter XXXV now resolves there.
+
 ## Read by hand, and what they were
 
 The samples below were read in the snapshot. Two of them were also read on the NJT page named. They are not counted as defects in the Acts.
@@ -48,7 +56,7 @@ Nobody is being told of a defect in the live text on the strength of this pass. 
 - A paragraph cited as `(1)` of a section whose snapshot body is empty. Some of those files are repeal notes that the snapshot did not keep. The section key exists (`hit_vacant` when the citation names the section). A citation of `(1)` inside an empty file is `miss_prov`.
 - Points inside an annex, and `N. melléklet` when the filename is not `melleklet-N`.
 - An annex printed after the last § of a section file is not a provision (there is no `melleklet:` node for it), and a Rész or row inside it does not resolve.
-- A chapter number that this generator did not record for the target Act (Tpvt. 34/A. § cites Chapters XVIII and XXXV–XLIII of 2019. évi CVII. törvény; those chapter keys are absent from the generated index).
+- Chapters of an Act absent from the snapshot, including chapters XVII and XVIII of `1978-IV` cited by Tpvt. § 34/A(a).
 - A záró pont of the Fundamental Law is one node. `(2)` of closing point 19 is not a separate provision, so `(2)–(5) bekezdés` inside that point does not resolve.
 - A quoted treaty printed as the body of a section (`hiteles … nyelvű szövege`, `hivatalos fordítás`, or `egyezmény szövege`) has its citations set aside (`quoted` in the summary), on the same idea as lean-canadian-law's quoted-text class. Its internal Cím and Czikk lines are not provisions of the Act.
 

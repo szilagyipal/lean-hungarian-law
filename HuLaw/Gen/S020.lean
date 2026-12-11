@@ -6120,7 +6120,7 @@ def refs_a_2007_CXVII_c2 : Array Ref :=
   { site := "10/(4)/b/ba", targetAct := "2007-CXVII", target := "fejezet:XVIII", actPos := 828, provPos := 1178 },
   { site := "10/(4)/b/ba", targetAct := "1978-IV", target := "act", actPos := 2048, provPos := 0 },
   { site := "10/(4)/b/bb", targetAct := "2012-C", target := "resz:KÜLÖNÖS/fejezet:XXVII A KORRUPCIÓS BŰNCSELEKMÉNYEK", actPos := 1140, provPos := 1966 },
-  { site := "10/(4)/b/bb", targetAct := "2007-CXVII", target := "fejezet:XXXV", actPos := 828, provPos := 1178 },
+  { site := "10/(4)/b/bb", targetAct := "2012-C", target := "resz:KÜLÖNÖS/fejezet:XXXV A VAGYON ELLENI ERŐSZAKOS BŰNCSELEKMÉNYEK", actPos := 1140, provPos := 2576 },
   { site := "10/(4)/b/bb", targetAct := "2007-CXVII", target := "fejezet:XXXVI", actPos := 828, provPos := 1178 },
   { site := "10/(4)/b/bb", targetAct := "2007-CXVII", target := "fejezet:XXXVII", actPos := 828, provPos := 1178 },
   { site := "10/(4)/b/bb", targetAct := "2007-CXVII", target := "fejezet:XXXVIII", actPos := 828, provPos := 1178 },
@@ -6456,7 +6456,6 @@ def faults_a_2007_CXVII_c0 : Array Ref :=
   { site := "10/(4)/b/ba", targetAct := "2007-CXVII", target := "fejezet:XVII", actPos := 828, provPos := 1178 },
   { site := "10/(4)/b/ba", targetAct := "2007-CXVII", target := "fejezet:XVIII", actPos := 828, provPos := 1178 },
   { site := "10/(4)/b/ba", targetAct := "1978-IV", target := "act", actPos := 2048, provPos := 0 },
-  { site := "10/(4)/b/bb", targetAct := "2007-CXVII", target := "fejezet:XXXV", actPos := 828, provPos := 1178 },
   { site := "10/(4)/b/bb", targetAct := "2007-CXVII", target := "fejezet:XXXVI", actPos := 828, provPos := 1178 },
   { site := "10/(4)/b/bb", targetAct := "2007-CXVII", target := "fejezet:XXXVII", actPos := 828, provPos := 1178 },
   { site := "10/(4)/b/bb", targetAct := "2007-CXVII", target := "fejezet:XXXVIII", actPos := 828, provPos := 1178 },
@@ -6499,11 +6498,11 @@ def faults_a_2007_CXVII_c0 : Array Ref :=
   { site := "60/(1)/c", targetAct := "2007-CXVII", target := "257", actPos := 828, provPos := 1178 },
   { site := "62/B", targetAct := "2007-CXVII", target := "258", actPos := 828, provPos := 1178 },
   { site := "62/B", targetAct := "2007-CXVII", target := "259", actPos := 828, provPos := 1178 },
+  { site := "62/B", targetAct := "2007-CXVII", target := "260", actPos := 828, provPos := 1178 },
 ]
 
 def faults_a_2007_CXVII_c1 : Array Ref :=
 #[
-  { site := "62/B", targetAct := "2007-CXVII", target := "260", actPos := 828, provPos := 1178 },
   { site := "62/B", targetAct := "2007-CXVII", target := "261", actPos := 828, provPos := 1178 },
   { site := "62/B", targetAct := "2007-CXVII", target := "258/(1)", actPos := 828, provPos := 1178 },
   { site := "71/(2)", targetAct := "2007-CXVII", target := "71/(6)", actPos := 828, provPos := 1178 },

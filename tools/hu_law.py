@@ -88,6 +88,12 @@ FEJEZET_RE = re.compile(
     r"(?P<body>(?:[IVXLCDM]+|\d+)\.?(?:\s*(?:és|-)\s*(?:a |az )?(?:[IVXLCDM]+|\d+)\.?){0,6})\s*Fejezet\w*",
     re.IGNORECASE,
 )
+# Two nominal list forms in which a later possessive chapter shares an Act.
+HU_WORD = r"[a-záéíóöőúüű]+"
+ACTION_MODIFIER = rf"{HU_WORD}(?:tt|lt|ban|ben|al|el)"
+ACTION_ITEM = rf"(?:{ACTION_MODIFIER}\s+){{0,3}}{HU_WORD}(?:ás|és|vétel)"
+ACT_ACTION_LIST_RE = re.compile(rf"szerinti\s+(?:{ACTION_ITEM},\s*){{2,}}")
+CHAPTER_PARTICIPLE_RE = re.compile(r"\s+(meghatározott|foglalt)\s+")
 ALCIM_RE = re.compile(r"(?<![\d/])(?P<n>\d+(?:/[A-Z])?)\.\s*alcím\w*", re.IGNORECASE)
 CIM_RE = re.compile(
     r"(?<![A-Za-zÁÉÍÓÖŐÚÜŰáéíóöőúüű])(?P<n>[IVXLCDM]+|\d+)\.\s*Cím\w*"
@@ -384,6 +390,30 @@ def last_act_in(window: str, current: str, abbrev: dict[str, str], fallback: str
         return current if fallback is None else fallback
     candidates.sort(key=lambda item: item[0])
     return candidates[-1][1]
+
+
+def listed_chapter_act(text: str, chapter: re.Match[str]) -> str | None:
+    """Recognize a possessive chapter that continues a named Act's nominal list."""
+    participle = CHAPTER_PARTICIPLE_RE.match(text, chapter.end())
+    if not chapter.group().lower().endswith("fejezetében") or not participle:
+        return None
+    names = list(ACT_RE.finditer(text, 0, chapter.start()))
+    if not names:
+        return None
+    named = names[-1]
+    if not named.group().lower().endswith("törvény"):
+        return None
+    between = text[named.end():chapter.start()].strip()
+    if not ACT_ACTION_LIST_RE.fullmatch(between):
+        # Parallel items: both chapters qualify the same noun with the same participle.
+        first = FEJEZET_RE.match(between)
+        if not first or not first.group().lower().endswith("fejezetében"):
+            return None
+        modifier = participle.group(1)
+        item = re.fullmatch(rf"\s+{modifier}\s+(?:{HU_WORD}\s+){{0,3}}({HU_WORD}),", between[first.end():])
+        if not item or not re.match(rf"(?:{HU_WORD}\s+){{0,3}}{item.group(1)}\b", text[participle.end():]):
+            return None
+    return f"{named.group('year')}-{named.group('roman').upper()}"
 
 
 def heading_number(text: str) -> str:
@@ -1109,7 +1139,9 @@ def cite_text(
         keys = [f"fejezet:{token}" for token in expand_heading_tokens(match.group("body"))]
         if keys:
             window = text[max(0, match.start() - 80) : match.start()]
-            target_act = last_act_in(window, current_act, abbrev, inherited)
+            target_act = last_act_in(window, current_act, abbrev, fallback="")
+            if not target_act:
+                target_act = listed_chapter_act(text, match) or inherited or current_act
             add(match.start(), match.end(), target_act, keys)
 
     for match in ALCIM_RE.finditer(text):

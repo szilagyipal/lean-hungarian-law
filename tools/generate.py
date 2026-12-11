@@ -107,6 +107,25 @@ def golden() -> None:
             ["fejezet:VI"],
         ),
     ]
+    # Invented examples. Each point has a parent that names a different Act.
+    host, parent, named = "2099-I", "2098-II", "2097-III"
+    act_name = "a 2097. évi III. törvény"
+    parallel = act_name + " IV. Fejezetében foglalt régi minta, "
+    actions = act_name + " szerinti ellenőrzött mintával végzett mérés, műhelyben végzett adatgyűjtés, "
+    remote = act_name + " alapján végzett előzetes vizsgálat eredményét figyelembe véve "
+    chapter_cases = [
+        (parallel + "V. Fejezetében foglalt új minta", [named, named]),
+        (actions + "VI–VIII. Fejezetében foglalt minta", [named] * 3),
+        (remote + "a bevezető részben megjelölt törvény VI. Fejezetében foglalt minta", [parent]),
+        (actions + "a bevezető részben megjelölt törvény VI. Fejezetében foglalt minta", [parent]),
+        (actions + "VI. Fejezetben foglalt minta", [parent]),
+        (parallel + "V. Fejezetében foglalt új adat", [named, parent]),
+        (parallel + "e törvény V. Fejezetében foglalt új minta", [named, host]),
+        (parallel + "a Ptk. V. Fejezetében foglalt új minta", [named, abbrev["Ptk"]]),
+        (actions + "a 8. § alapján a VI. Fejezetében foglalt minta", [parent]),
+        (actions.rstrip(", ") + ". A VI. Fejezetében foglalt minta", [parent]),
+        (actions.rstrip(", ") + "; a VI. Fejezetében foglalt minta", [parent]),
+    ]
     heading_cases = [
         (
             "Addig is tehát, mig a háború törvényeiről kimeritőbb törvénykönyv lesz alkotható, a magas szerződő Felek helyénvalónak tartják megállapítani ezt.",
@@ -135,6 +154,12 @@ def golden() -> None:
         ("2001. évi XC. törvény módosítása", "aside"),
     ]
     failed = 0
+    for text, expected in chapter_cases:
+        refs = cite_text(normalize(text), host, "9/a", "9", abbrev, False, False, inherited=parent)
+        got = [ref.target_act for ref in refs if ref.target.startswith("fejezet:")]
+        if got != expected:
+            failed += 1
+            print("FAIL chapter owners", text, got, "expected", expected)
     for text, kind in heading_cases:
         got = classify_heading(normalize(text))[0]
         if got != kind:
@@ -209,7 +234,7 @@ def golden() -> None:
             print("  expected", expected)
     if failed:
         raise SystemExit(f"{failed} golden cases failed")
-    print(f"golden ok ({len(cases)} citation cases, {len(heading_cases)} heading cases)")
+    print(f"golden ok ({len(cases)} citation cases, {len(chapter_cases)} chapter cases, {len(heading_cases)} heading cases)")
 
 
 def emit(only: set[str] | None) -> None:

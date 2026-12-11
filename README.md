@@ -31,10 +31,10 @@ Two public pipelines were the models:
 | Acts, including the Fundamental Law | 2,048 |
 | Provisions (sections, articles, paragraphs, points, chapters, annexes as one node) | 433,397 |
 | References the parser kept | 247,186 |
-| Resolved to a provision | 215,466 |
+| Resolved to a provision | 215,475 |
 | of which the provision is vacant or only a repeal placeholder | 11,859 |
-| Named provision is not in that Act | 23,460 |
-| Named Act is not in the snapshot | 6,340 |
+| Named provision is not in that Act | 23,447 |
+| Named Act is not in the snapshot | 6,344 |
 | Structural label that matches more than one provision (set aside) | 35 |
 | Citations inside a quoted treaty text (set aside) | 1,885 |
 
@@ -92,7 +92,7 @@ The code in this repository (the parser, the Lean checker, the docs) is under th
 
 `CORRECTIONS.md` records what was read. The short version: the citations that looked, on the pilot Acts, like holes in the current text were either a repealed Act that the snapshot does not contain (1987. évi XI. törvény, cited from Jat. 34. §; 1949. évi XX. törvény, cited from the Fundamental Law's closing provisions; 1952. évi III. törvény, cited from Pp. 630) or a same-Act citation the first parser had given to the wrong Act (Btk. 83. § (1) cites Btk. 82. § (2), which is there).
 
-No defect in the live wording is reported from this pass. The unresolved file is the list a later reader can sample. A sensible place to start is Tpvt. (1996. évi LVII. törvény) 34/A. §, which cites chapters of 2019. évi CVII. törvény that this index does not contain, and 63. § (8) 10. pont. Those were not confirmed by reading that other Act's chapter list.
+No defect in the live wording is reported from this pass. In Tpvt. (1996. évi LVII. törvény) 34/A. §, point (a) cites two chapters of the former Criminal Code, which is absent from the snapshot. Point (b) cites nine chapters of the current Criminal Code, all of which resolve. The introductory reference to 2019. évi CVII. törvény concerns its 24. §. The unresolved file contains other cases to sample, including the reference to Tpvt. 63. § (8) 10. pont.
 
 The person to read them first is Pál Szilágyi, who this library is for. The Ministry of Justice is the body that can amend an Act, and it should be told only after a person has confirmed that a miss survives the statute as published and that someone would be treated differently because of it. This pass does not make that report.
 
