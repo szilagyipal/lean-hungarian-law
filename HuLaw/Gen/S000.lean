@@ -272,7 +272,8 @@ def refs_a_1913_XLIII_c0 : Array Ref :=
   { site := "preambulum", targetAct := "1913-XLIII", target := "1", actPos := 15, provPos := 2 },
   { site := "preambulum", targetAct := "1913-XLIII", target := "2", actPos := 15, provPos := 16 },
   { site := "preambulum", targetAct := "1913-XLIII", target := "3", actPos := 15, provPos := 20 },
-  { site := "2", targetAct := "1913-XLIII", target := "1", actPos := 15, provPos := 2 },
+  { site := "2", targetAct := "1913-XLIII", target := "1/n:4", actPos := 15, provPos := 7 },
+  { site := "2", targetAct := "1913-XLIII", target := "1/n:10", actPos := 15, provPos := 13 },
   { site := "7", targetAct := "1913-XLIII", target := "3", actPos := 15, provPos := 20 },
 ]
 

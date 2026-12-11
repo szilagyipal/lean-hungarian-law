@@ -55,37 +55,37 @@ def p_2024_VII_c0 (j : Nat) : Option String :=
   if j == 46 then some "alcim:4 Kriptoeszközök piacának felügyelete" else
   if j == 47 then some "11" else
   if j == 48 then some "11/(1)" else
-  if j == 49 then some "11/n:1" else
-  if j == 50 then some "11/n:2" else
-  if j == 51 then some "11/n:3" else
-  if j == 52 then some "11/n:4" else
-  if j == 53 then some "11/n:5" else
-  if j == 54 then some "11/n:6" else
-  if j == 55 then some "11/n:7" else
-  if j == 56 then some "11/n:8" else
-  if j == 57 then some "11/n:9" else
-  if j == 58 then some "11/n:10" else
-  if j == 59 then some "11/n:11" else
-  if j == 60 then some "11/n:12" else
-  if j == 61 then some "11/n:13" else
-  if j == 62 then some "11/n:14" else
-  if j == 63 then some "11/n:15" else
+  if j == 49 then some "11/(1)/n:1" else
+  if j == 50 then some "11/(1)/n:2" else
+  if j == 51 then some "11/(1)/n:3" else
+  if j == 52 then some "11/(1)/n:4" else
+  if j == 53 then some "11/(1)/n:5" else
+  if j == 54 then some "11/(1)/n:6" else
+  if j == 55 then some "11/(1)/n:7" else
+  if j == 56 then some "11/(1)/n:8" else
+  if j == 57 then some "11/(1)/n:9" else
+  if j == 58 then some "11/(1)/n:10" else
+  if j == 59 then some "11/(1)/n:11" else
+  if j == 60 then some "11/(1)/n:12" else
+  if j == 61 then some "11/(1)/n:13" else
+  if j == 62 then some "11/(1)/n:14" else
+  if j == 63 then some "11/(1)/n:15" else
   none
 
 def p_2024_VII_c1 (j : Nat) : Option String :=
-  if j == 0 then some "11/n:16" else
-  if j == 1 then some "11/n:17" else
-  if j == 2 then some "11/n:18" else
-  if j == 3 then some "11/n:19" else
-  if j == 4 then some "11/n:20" else
-  if j == 5 then some "11/n:21" else
-  if j == 6 then some "11/n:22" else
-  if j == 7 then some "11/n:23" else
+  if j == 0 then some "11/(1)/n:16" else
+  if j == 1 then some "11/(1)/n:17" else
+  if j == 2 then some "11/(1)/n:18" else
+  if j == 3 then some "11/(1)/n:19" else
+  if j == 4 then some "11/(1)/n:20" else
+  if j == 5 then some "11/(1)/n:21" else
+  if j == 6 then some "11/(1)/n:22" else
+  if j == 7 then some "11/(1)/n:23" else
   if j == 8 then some "11/a" else
   if j == 9 then some "11/b" else
   if j == 10 then some "11/c" else
-  if j == 11 then some "11/n:24" else
-  if j == 12 then some "11/n:25" else
+  if j == 11 then some "11/(1)/n:24" else
+  if j == 12 then some "11/(1)/n:25" else
   if j == 13 then some "11/(2)" else
   if j == 14 then some "11/(3)" else
   if j == 15 then some "11/(4)" else

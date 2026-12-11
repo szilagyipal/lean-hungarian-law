@@ -53,23 +53,23 @@ def p_1995_XXVIII_c0 (j : Nat) : Option String :=
   if j == 44 then some "7/(3)" else
   if j == 45 then some "8" else
   if j == 46 then some "8/(1)" else
-  if j == 47 then some "8/n:1" else
-  if j == 48 then some "8/n:2" else
-  if j == 49 then some "8/n:3" else
-  if j == 50 then some "8/n:4" else
-  if j == 51 then some "8/n:5" else
-  if j == 52 then some "8/n:6" else
-  if j == 53 then some "8/n:7" else
-  if j == 54 then some "8/n:8" else
-  if j == 55 then some "8/n:9" else
-  if j == 56 then some "8/n:10" else
-  if j == 57 then some "8/n:11" else
-  if j == 58 then some "8/n:12" else
-  if j == 59 then some "8/n:13" else
-  if j == 60 then some "8/n:14" else
-  if j == 61 then some "8/n:15" else
-  if j == 62 then some "8/n:16" else
-  if j == 63 then some "8/n:17" else
+  if j == 47 then some "8/(1)/n:1" else
+  if j == 48 then some "8/(1)/n:2" else
+  if j == 49 then some "8/(1)/n:3" else
+  if j == 50 then some "8/(1)/n:4" else
+  if j == 51 then some "8/(1)/n:5" else
+  if j == 52 then some "8/(1)/n:6" else
+  if j == 53 then some "8/(1)/n:7" else
+  if j == 54 then some "8/(1)/n:8" else
+  if j == 55 then some "8/(1)/n:9" else
+  if j == 56 then some "8/(1)/n:10" else
+  if j == 57 then some "8/(1)/n:11" else
+  if j == 58 then some "8/(1)/n:12" else
+  if j == 59 then some "8/(1)/n:13" else
+  if j == 60 then some "8/(1)/n:14" else
+  if j == 61 then some "8/(1)/n:15" else
+  if j == 62 then some "8/(1)/n:16" else
+  if j == 63 then some "8/(1)/n:17" else
   none
 
 def p_1995_XXVIII_c1 (j : Nat) : Option String :=

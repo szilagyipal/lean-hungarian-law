@@ -723,7 +723,7 @@ def p_2013_LXXXVIII_c10 (j : Nat) : Option String :=
   if j == 44 then some "31/(6)" else
   if j == 45 then some "31/(6)/a" else
   if j == 46 then some "31/(6)/b" else
-  if j == 47 then some "31/n:2023" else
+  if j == 47 then some "31/(6)/n:2023" else
   if j == 48 then some "part:21/fejezet:IV ZÁRÓ RENDELKEZÉSEK/alcim:25 Sarkalatossági záradék" else
   if j == 49 then some "32" else
   if j == 50 then some "32/a" else

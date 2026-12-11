@@ -148,8 +148,8 @@ def p_2012_CXLVII_c2 (j : Nat) : Option String :=
   if j == 5 then some "20/(3)/d" else
   if j == 6 then some "20/(3)/e" else
   if j == 7 then some "20/(3)/f" else
-  if j == 8 then some "20/n:1" else
-  if j == 9 then some "20/n:2" else
+  if j == 8 then some "20/(3)/n:1" else
+  if j == 9 then some "20/(3)/n:2" else
   if j == 10 then some "20/(4)" else
   if j == 11 then some "20/(4)/a" else
   if j == 12 then some "20/(4)/b" else

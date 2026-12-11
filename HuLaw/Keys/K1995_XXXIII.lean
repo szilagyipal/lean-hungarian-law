@@ -1176,16 +1176,16 @@ def p_1995_XXXIII_c17 (j : Nat) : Option String :=
   if j == 28 then some "109/A/(1)" else
   if j == 29 then some "109/A/(2)" else
   if j == 30 then some "109/A/(2)/a" else
-  if j == 31 then some "109/A/n:1" else
-  if j == 32 then some "109/A/n:2" else
-  if j == 33 then some "109/A/n:3" else
-  if j == 34 then some "109/A/n:4" else
-  if j == 35 then some "109/A/n:5" else
-  if j == 36 then some "109/A/n:6" else
-  if j == 37 then some "109/A/n:7" else
-  if j == 38 then some "109/A/n:8" else
+  if j == 31 then some "109/A/(2)/n:1" else
+  if j == 32 then some "109/A/(2)/n:2" else
+  if j == 33 then some "109/A/(2)/n:3" else
+  if j == 34 then some "109/A/(2)/n:4" else
+  if j == 35 then some "109/A/(2)/n:5" else
+  if j == 36 then some "109/A/(2)/n:6" else
+  if j == 37 then some "109/A/(2)/n:7" else
+  if j == 38 then some "109/A/(2)/n:8" else
   if j == 39 then some "109/A/b" else
-  if j == 40 then some "109/A/n:9" else
+  if j == 40 then some "109/A/(2)/n:9" else
   if j == 41 then some "109/A/c" else
   if j == 42 then some "109/A/d" else
   if j == 43 then some "109/A/(3)" else

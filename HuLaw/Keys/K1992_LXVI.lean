@@ -1022,8 +1022,8 @@ def p_1992_LXVI_c15 (j : Nat) : Option String :=
   if j == 8 then some "36/B/(1)/c" else
   if j == 9 then some "36/B/(1)/d" else
   if j == 10 then some "36/B/(2)" else
-  if j == 11 then some "36/B/n:1" else
-  if j == 12 then some "36/B/n:2" else
+  if j == 11 then some "36/B/(2)/n:1" else
+  if j == 12 then some "36/B/(2)/n:2" else
   if j == 13 then some "fejezet:VIII Átmeneti rendelkezések" else
   if j == 14 then some "37" else
   if j == 15 then some "37/(1)" else

@@ -1894,8 +1894,8 @@ def p_2012_CLXXX_c28 (j : Nat) : Option String :=
   if j == 9 then some "resz:4/part:A PRÓBAIDŐ ALATTI MAGATARTÁSI SZABÁLYOK ÉS ALTERNATÍV SZANKCIÓK/alcim:50 Értelmező rendelkezések" else
   if j == 10 then some "132" else
   if j == 11 then some "132/(1)" else
-  if j == 12 then some "132/n:1" else
-  if j == 13 then some "132/n:2" else
+  if j == 12 then some "132/(1)/n:1" else
+  if j == 13 then some "132/(1)/n:2" else
   if j == 14 then some "132/(2)" else
   if j == 15 then some "resz:4/part:A PRÓBAIDŐ ALATTI MAGATARTÁSI SZABÁLYOK ÉS ALTERNATÍV SZANKCIÓK/alcim:50/A A végrehajtás átvétele" else
   if j == 16 then some "133" else
@@ -1988,12 +1988,12 @@ def p_2012_CLXXX_c29 (j : Nat) : Option String :=
   if j == 36 then some "resz:4/part:PÉNZBÜNTETÉS VAGY MÁS PÉNZÜGYI KÖTELEZÉS VÉGREHAJTÁSÁRA IRÁNYULÓ JOGSEGÉLY/alcim:52 Értelmező rendelkezések" else
   if j == 37 then some "137" else
   if j == 38 then some "137/(1)" else
-  if j == 39 then some "137/n:1" else
+  if j == 39 then some "137/(1)/n:1" else
   if j == 40 then some "137/a" else
   if j == 41 then some "137/b" else
   if j == 42 then some "137/c" else
   if j == 43 then some "137/d" else
-  if j == 44 then some "137/n:2" else
+  if j == 44 then some "137/(1)/n:2" else
   if j == 45 then some "137/(2)" else
   if j == 46 then some "resz:4/part:PÉNZBÜNTETÉS VAGY MÁS PÉNZÜGYI KÖTELEZÉS VÉGREHAJTÁSÁRA IRÁNYULÓ JOGSEGÉLY/alcim:52/A A végrehajtás átvétele" else
   if j == 47 then some "138" else

@@ -267,27 +267,27 @@ def p_1991_XI_c3 (j : Nat) : Option String :=
   if j == 57 then some "6/A/(7)" else
   if j == 58 then some "6/B" else
   if j == 59 then some "6/B/(1)" else
-  if j == 60 then some "6/B/n:1" else
-  if j == 61 then some "6/B/n:2" else
-  if j == 62 then some "6/B/n:3" else
-  if j == 63 then some "6/B/n:4" else
+  if j == 60 then some "6/B/(1)/n:1" else
+  if j == 61 then some "6/B/(1)/n:2" else
+  if j == 62 then some "6/B/(1)/n:3" else
+  if j == 63 then some "6/B/(1)/n:4" else
   none
 
 def p_1991_XI_c4 (j : Nat) : Option String :=
-  if j == 0 then some "6/B/n:5" else
-  if j == 1 then some "6/B/n:6" else
-  if j == 2 then some "6/B/n:7" else
-  if j == 3 then some "6/B/n:8" else
-  if j == 4 then some "6/B/n:9" else
-  if j == 5 then some "6/B/n:10" else
-  if j == 6 then some "6/B/n:11" else
-  if j == 7 then some "6/B/n:12" else
-  if j == 8 then some "6/B/n:13" else
-  if j == 9 then some "6/B/n:14" else
-  if j == 10 then some "6/B/n:15" else
-  if j == 11 then some "6/B/n:16" else
-  if j == 12 then some "6/B/n:17" else
-  if j == 13 then some "6/B/n:18" else
+  if j == 0 then some "6/B/(1)/n:5" else
+  if j == 1 then some "6/B/(1)/n:6" else
+  if j == 2 then some "6/B/(1)/n:7" else
+  if j == 3 then some "6/B/(1)/n:8" else
+  if j == 4 then some "6/B/(1)/n:9" else
+  if j == 5 then some "6/B/(1)/n:10" else
+  if j == 6 then some "6/B/(1)/n:11" else
+  if j == 7 then some "6/B/(1)/n:12" else
+  if j == 8 then some "6/B/(1)/n:13" else
+  if j == 9 then some "6/B/(1)/n:14" else
+  if j == 10 then some "6/B/(1)/n:15" else
+  if j == 11 then some "6/B/(1)/n:16" else
+  if j == 12 then some "6/B/(1)/n:17" else
+  if j == 13 then some "6/B/(1)/n:18" else
   if j == 14 then some "6/B/(2)" else
   if j == 15 then some "6/B/(2)/a" else
   if j == 16 then some "6/B/(2)/b" else

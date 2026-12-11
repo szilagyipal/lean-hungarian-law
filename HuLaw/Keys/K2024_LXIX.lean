@@ -46,19 +46,19 @@ def p_2024_LXIX_c0 (j : Nat) : Option String :=
   if j == 37 then some "1/(5)/c" else
   if j == 38 then some "1/(5)/d" else
   if j == 39 then some "1/(6)" else
-  if j == 40 then some "1/n:1" else
-  if j == 41 then some "1/n:2" else
-  if j == 42 then some "1/n:3" else
-  if j == 43 then some "1/n:4" else
-  if j == 44 then some "1/n:5" else
-  if j == 45 then some "1/n:6" else
-  if j == 46 then some "1/n:7" else
-  if j == 47 then some "1/n:8" else
-  if j == 48 then some "1/n:9" else
-  if j == 49 then some "1/n:10" else
-  if j == 50 then some "1/n:11" else
-  if j == 51 then some "1/n:12" else
-  if j == 52 then some "1/n:13" else
+  if j == 40 then some "1/(6)/n:1" else
+  if j == 41 then some "1/(6)/n:2" else
+  if j == 42 then some "1/(6)/n:3" else
+  if j == 43 then some "1/(6)/n:4" else
+  if j == 44 then some "1/(6)/n:5" else
+  if j == 45 then some "1/(6)/n:6" else
+  if j == 46 then some "1/(6)/n:7" else
+  if j == 47 then some "1/(6)/n:8" else
+  if j == 48 then some "1/(6)/n:9" else
+  if j == 49 then some "1/(6)/n:10" else
+  if j == 50 then some "1/(6)/n:11" else
+  if j == 51 then some "1/(6)/n:12" else
+  if j == 52 then some "1/(6)/n:13" else
   if j == 53 then some "1/(7)" else
   if j == 54 then some "1/(8)" else
   if j == 55 then some "1/(8)/a" else
@@ -229,23 +229,23 @@ def p_2024_LXIX_c3 (j : Nat) : Option String :=
   if j == 19 then some "6/(1)" else
   if j == 20 then some "6/(2)" else
   if j == 21 then some "6/(3)" else
-  if j == 22 then some "6/n:1" else
+  if j == 22 then some "6/(3)/n:1" else
   if j == 23 then some "6/a" else
   if j == 24 then some "6/b" else
   if j == 25 then some "6/c" else
   if j == 26 then some "6/d" else
-  if j == 27 then some "6/n:2" else
-  if j == 28 then some "6/n:3" else
-  if j == 29 then some "6/n:4" else
-  if j == 30 then some "6/n:5" else
-  if j == 31 then some "6/n:6" else
-  if j == 32 then some "6/n:7" else
-  if j == 33 then some "6/n:8" else
-  if j == 34 then some "6/n:9" else
-  if j == 35 then some "6/n:10" else
-  if j == 36 then some "6/n:11" else
-  if j == 37 then some "6/n:12" else
-  if j == 38 then some "6/n:13" else
+  if j == 27 then some "6/(3)/n:2" else
+  if j == 28 then some "6/(3)/n:3" else
+  if j == 29 then some "6/(3)/n:4" else
+  if j == 30 then some "6/(3)/n:5" else
+  if j == 31 then some "6/(3)/n:6" else
+  if j == 32 then some "6/(3)/n:7" else
+  if j == 33 then some "6/(3)/n:8" else
+  if j == 34 then some "6/(3)/n:9" else
+  if j == 35 then some "6/(3)/n:10" else
+  if j == 36 then some "6/(3)/n:11" else
+  if j == 37 then some "6/(3)/n:12" else
+  if j == 38 then some "6/(3)/n:13" else
   if j == 39 then some "6/(4)" else
   if j == 40 then some "6/(5)" else
   if j == 41 then some "6/(5)/a" else
@@ -505,29 +505,29 @@ def p_2024_LXIX_c7 (j : Nat) : Option String :=
   if j == 27 then some "fejezet:III A KIBERBIZTONSÁGI FELÜGYELET/alcim:17 A kiberbiztonsági hatóság feladatai" else
   if j == 28 then some "24" else
   if j == 29 then some "24/(1)" else
-  if j == 30 then some "24/n:1" else
-  if j == 31 then some "24/n:2" else
-  if j == 32 then some "24/n:3" else
-  if j == 33 then some "24/n:4" else
-  if j == 34 then some "24/n:5" else
-  if j == 35 then some "24/n:6" else
-  if j == 36 then some "24/n:7" else
-  if j == 37 then some "24/n:8" else
-  if j == 38 then some "24/n:9" else
-  if j == 39 then some "24/n:10" else
-  if j == 40 then some "24/n:11" else
-  if j == 41 then some "24/n:12" else
-  if j == 42 then some "24/n:13" else
-  if j == 43 then some "24/n:14" else
-  if j == 44 then some "24/n:15" else
-  if j == 45 then some "24/n:16" else
-  if j == 46 then some "24/n:17" else
-  if j == 47 then some "24/n:18" else
-  if j == 48 then some "24/n:19" else
-  if j == 49 then some "24/n:20" else
-  if j == 50 then some "24/n:21" else
-  if j == 51 then some "24/n:22" else
-  if j == 52 then some "24/n:23" else
+  if j == 30 then some "24/(1)/n:1" else
+  if j == 31 then some "24/(1)/n:2" else
+  if j == 32 then some "24/(1)/n:3" else
+  if j == 33 then some "24/(1)/n:4" else
+  if j == 34 then some "24/(1)/n:5" else
+  if j == 35 then some "24/(1)/n:6" else
+  if j == 36 then some "24/(1)/n:7" else
+  if j == 37 then some "24/(1)/n:8" else
+  if j == 38 then some "24/(1)/n:9" else
+  if j == 39 then some "24/(1)/n:10" else
+  if j == 40 then some "24/(1)/n:11" else
+  if j == 41 then some "24/(1)/n:12" else
+  if j == 42 then some "24/(1)/n:13" else
+  if j == 43 then some "24/(1)/n:14" else
+  if j == 44 then some "24/(1)/n:15" else
+  if j == 45 then some "24/(1)/n:16" else
+  if j == 46 then some "24/(1)/n:17" else
+  if j == 47 then some "24/(1)/n:18" else
+  if j == 48 then some "24/(1)/n:19" else
+  if j == 49 then some "24/(1)/n:20" else
+  if j == 50 then some "24/(1)/n:21" else
+  if j == 51 then some "24/(1)/n:22" else
+  if j == 52 then some "24/(1)/n:23" else
   if j == 53 then some "24/(2)" else
   if j == 54 then some "24/(3)" else
   if j == 55 then some "24/(4)" else
@@ -571,7 +571,7 @@ def p_2024_LXIX_c8 (j : Nat) : Option String :=
   if j == 26 then some "fejezet:III A KIBERBIZTONSÁGI FELÜGYELET/alcim:20 A hatósági nyilvántartás" else
   if j == 27 then some "28" else
   if j == 28 then some "28/(1)" else
-  if j == 29 then some "28/n:1" else
+  if j == 29 then some "28/(1)/n:1" else
   if j == 30 then some "28/a" else
   if j == 31 then some "28/b" else
   if j == 32 then some "28/c" else
@@ -589,12 +589,12 @@ def p_2024_LXIX_c8 (j : Nat) : Option String :=
   if j == 44 then some "28/o" else
   if j == 45 then some "28/p" else
   if j == 46 then some "28/q" else
-  if j == 47 then some "28/n:2" else
-  if j == 48 then some "28/n:3" else
-  if j == 49 then some "28/n:4" else
-  if j == 50 then some "28/n:5" else
-  if j == 51 then some "28/n:6" else
-  if j == 52 then some "28/n:7" else
+  if j == 47 then some "28/(1)/n:2" else
+  if j == 48 then some "28/(1)/n:3" else
+  if j == 49 then some "28/(1)/n:4" else
+  if j == 50 then some "28/(1)/n:5" else
+  if j == 51 then some "28/(1)/n:6" else
+  if j == 52 then some "28/(1)/n:7" else
   if j == 53 then some "28/(1a)" else
   if j == 54 then some "28/(2)" else
   if j == 55 then some "28/(2a)" else
@@ -836,22 +836,22 @@ def p_2024_LXIX_c12 (j : Nat) : Option String :=
   if j == 23 then some "47/(10)" else
   if j == 24 then some "48" else
   if j == 25 then some "48/(1)" else
-  if j == 26 then some "48/n:1" else
-  if j == 27 then some "48/n:2" else
-  if j == 28 then some "48/n:3" else
-  if j == 29 then some "48/n:4" else
-  if j == 30 then some "48/n:5" else
-  if j == 31 then some "48/n:6" else
-  if j == 32 then some "48/n:7" else
-  if j == 33 then some "48/n:8" else
-  if j == 34 then some "48/n:9" else
-  if j == 35 then some "48/n:10" else
-  if j == 36 then some "48/n:11" else
-  if j == 37 then some "48/n:12" else
-  if j == 38 then some "48/n:13" else
-  if j == 39 then some "48/n:14" else
-  if j == 40 then some "48/n:15" else
-  if j == 41 then some "48/n:16" else
+  if j == 26 then some "48/(1)/n:1" else
+  if j == 27 then some "48/(1)/n:2" else
+  if j == 28 then some "48/(1)/n:3" else
+  if j == 29 then some "48/(1)/n:4" else
+  if j == 30 then some "48/(1)/n:5" else
+  if j == 31 then some "48/(1)/n:6" else
+  if j == 32 then some "48/(1)/n:7" else
+  if j == 33 then some "48/(1)/n:8" else
+  if j == 34 then some "48/(1)/n:9" else
+  if j == 35 then some "48/(1)/n:10" else
+  if j == 36 then some "48/(1)/n:11" else
+  if j == 37 then some "48/(1)/n:12" else
+  if j == 38 then some "48/(1)/n:13" else
+  if j == 39 then some "48/(1)/n:14" else
+  if j == 40 then some "48/(1)/n:15" else
+  if j == 41 then some "48/(1)/n:16" else
   if j == 42 then some "48/(2)" else
   if j == 43 then some "48/(3)" else
   if j == 44 then some "48/(4)" else
@@ -1067,21 +1067,21 @@ def p_2024_LXIX_c15 (j : Nat) : Option String :=
   if j == 53 then some "74/(2)" else
   if j == 54 then some "74/(3)" else
   if j == 55 then some "74/(4)" else
-  if j == 56 then some "74/n:1" else
-  if j == 57 then some "74/n:2" else
-  if j == 58 then some "74/n:3" else
-  if j == 59 then some "74/n:4" else
-  if j == 60 then some "74/n:5" else
-  if j == 61 then some "74/n:6" else
-  if j == 62 then some "74/n:7" else
-  if j == 63 then some "74/n:8" else
+  if j == 56 then some "74/(4)/n:1" else
+  if j == 57 then some "74/(4)/n:2" else
+  if j == 58 then some "74/(4)/n:3" else
+  if j == 59 then some "74/(4)/n:4" else
+  if j == 60 then some "74/(4)/n:5" else
+  if j == 61 then some "74/(4)/n:6" else
+  if j == 62 then some "74/(4)/n:7" else
+  if j == 63 then some "74/(4)/n:8" else
   none
 
 def p_2024_LXIX_c16 (j : Nat) : Option String :=
-  if j == 0 then some "74/n:9" else
-  if j == 1 then some "74/n:10" else
-  if j == 2 then some "74/n:11" else
-  if j == 3 then some "74/n:12" else
+  if j == 0 then some "74/(4)/n:9" else
+  if j == 1 then some "74/(4)/n:10" else
+  if j == 2 then some "74/(4)/n:11" else
+  if j == 3 then some "74/(4)/n:12" else
   if j == 4 then some "74/(5)" else
   if j == 5 then some "74/(6)" else
   if j == 6 then some "74/(6)/a" else
@@ -1213,32 +1213,32 @@ def p_2024_LXIX_c17 (j : Nat) : Option String :=
 
 def p_2024_LXIX_c18 (j : Nat) : Option String :=
   if j == 0 then some "81/(2)" else
-  if j == 1 then some "81/n:1" else
-  if j == 2 then some "81/n:2" else
-  if j == 3 then some "81/n:3" else
-  if j == 4 then some "81/n:4" else
-  if j == 5 then some "81/n:5" else
-  if j == 6 then some "81/n:6" else
-  if j == 7 then some "81/n:7" else
-  if j == 8 then some "81/n:8" else
-  if j == 9 then some "81/n:9" else
-  if j == 10 then some "81/n:10" else
-  if j == 11 then some "81/n:11" else
-  if j == 12 then some "81/n:12" else
-  if j == 13 then some "81/n:13" else
-  if j == 14 then some "81/n:14" else
-  if j == 15 then some "81/n:15" else
-  if j == 16 then some "81/n:16" else
-  if j == 17 then some "81/n:17" else
-  if j == 18 then some "81/n:18" else
-  if j == 19 then some "81/n:19" else
-  if j == 20 then some "81/n:20" else
-  if j == 21 then some "81/n:21" else
-  if j == 22 then some "81/n:22" else
-  if j == 23 then some "81/n:23" else
-  if j == 24 then some "81/n:24" else
-  if j == 25 then some "81/n:25" else
-  if j == 26 then some "81/n:26" else
+  if j == 1 then some "81/(2)/n:1" else
+  if j == 2 then some "81/(2)/n:2" else
+  if j == 3 then some "81/(2)/n:3" else
+  if j == 4 then some "81/(2)/n:4" else
+  if j == 5 then some "81/(2)/n:5" else
+  if j == 6 then some "81/(2)/n:6" else
+  if j == 7 then some "81/(2)/n:7" else
+  if j == 8 then some "81/(2)/n:8" else
+  if j == 9 then some "81/(2)/n:9" else
+  if j == 10 then some "81/(2)/n:10" else
+  if j == 11 then some "81/(2)/n:11" else
+  if j == 12 then some "81/(2)/n:12" else
+  if j == 13 then some "81/(2)/n:13" else
+  if j == 14 then some "81/(2)/n:14" else
+  if j == 15 then some "81/(2)/n:15" else
+  if j == 16 then some "81/(2)/n:16" else
+  if j == 17 then some "81/(2)/n:17" else
+  if j == 18 then some "81/(2)/n:18" else
+  if j == 19 then some "81/(2)/n:19" else
+  if j == 20 then some "81/(2)/n:20" else
+  if j == 21 then some "81/(2)/n:21" else
+  if j == 22 then some "81/(2)/n:22" else
+  if j == 23 then some "81/(2)/n:23" else
+  if j == 24 then some "81/(2)/n:24" else
+  if j == 25 then some "81/(2)/n:25" else
+  if j == 26 then some "81/(2)/n:26" else
   if j == 27 then some "81/(3)" else
   if j == 28 then some "81/(3)/a" else
   if j == 29 then some "81/(3)/b" else

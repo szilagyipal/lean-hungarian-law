@@ -94,8 +94,8 @@ def p_2013_CCXXI_c1 (j : Nat) : Option String :=
   if j == 18 then some "11" else
   if j == 19 then some "11/(1)" else
   if j == 20 then some "11/(1)/a" else
-  if j == 21 then some "11/n:1" else
-  if j == 22 then some "11/n:2" else
+  if j == 21 then some "11/(1)/n:1" else
+  if j == 22 then some "11/(1)/n:2" else
   if j == 23 then some "11/b" else
   if j == 24 then some "11/c" else
   if j == 25 then some "11/d" else

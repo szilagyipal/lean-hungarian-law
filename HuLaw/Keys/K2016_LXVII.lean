@@ -185,12 +185,12 @@ def p_2016_LXVII_c2 (j : Nat) : Option String :=
   if j == 42 then some "fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:80 Az Európai Unió jogának való megfelelés" else
   if j == 43 then some "238" else
   if j == 44 then some "238/(1)" else
-  if j == 45 then some "238/n:1" else
-  if j == 46 then some "238/n:2" else
-  if j == 47 then some "238/n:3" else
-  if j == 48 then some "238/n:4" else
-  if j == 49 then some "238/n:5" else
-  if j == 50 then some "238/n:6" else
+  if j == 45 then some "238/(1)/n:1" else
+  if j == 46 then some "238/(1)/n:2" else
+  if j == 47 then some "238/(1)/n:3" else
+  if j == 48 then some "238/(1)/n:4" else
+  if j == 49 then some "238/(1)/n:5" else
+  if j == 50 then some "238/(1)/n:6" else
   if j == 51 then some "238/(2)" else
   if j == 52 then some "238/(3)" else
   if j == 53 then some "238/(3)/a" else

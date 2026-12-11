@@ -187,14 +187,14 @@ def p_2005_CXXXV_c2 (j : Nat) : Option String :=
   if j == 44 then some "16/(2)/b" else
   if j == 45 then some "16/(2)/c" else
   if j == 46 then some "16/(2)/d" else
-  if j == 47 then some "16/n:1" else
-  if j == 48 then some "16/n:2" else
-  if j == 49 then some "16/n:3" else
-  if j == 50 then some "16/n:4" else
-  if j == 51 then some "16/n:5" else
-  if j == 52 then some "16/n:6" else
-  if j == 53 then some "16/n:7" else
-  if j == 54 then some "16/n:8" else
+  if j == 47 then some "16/(2)/n:1" else
+  if j == 48 then some "16/(2)/n:2" else
+  if j == 49 then some "16/(2)/n:3" else
+  if j == 50 then some "16/(2)/n:4" else
+  if j == 51 then some "16/(2)/n:5" else
+  if j == 52 then some "16/(2)/n:6" else
+  if j == 53 then some "16/(2)/n:7" else
+  if j == 54 then some "16/(2)/n:8" else
   if j == 55 then some "16/(3)" else
   if j == 56 then some "16/(4)" else
   if j == 57 then some "16/(5)" else

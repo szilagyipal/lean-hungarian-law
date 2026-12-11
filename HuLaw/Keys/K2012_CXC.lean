@@ -12,7 +12,7 @@ def p_2012_CXC_c0 (j : Nat) : Option String :=
   if j == 3 then some "1/(1)" else
   if j == 4 then some "1/(1)/a" else
   if j == 5 then some "1/(1)/b" else
-  if j == 6 then some "1/n:2013" else
+  if j == 6 then some "1/(1)/n:2013" else
   if j == 7 then some "1/(1a)" else
   if j == 8 then some "1/(1b)" else
   if j == 9 then some "1/(2)" else

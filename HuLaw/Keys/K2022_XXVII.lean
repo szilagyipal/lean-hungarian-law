@@ -149,30 +149,30 @@ def p_2022_XXVII_c2 (j : Nat) : Option String :=
   if j == 6 then some "resz:1 AZ INTEGRITÁS HATÓSÁG/fejezet:III A HATÓSÁG ELJÁRÁSA/alcim:7/A A Hatóság vagyonnyilatkozati vizsgálati eljárása" else
   if j == 7 then some "19/A" else
   if j == 8 then some "19/A/(1)" else
-  if j == 9 then some "19/A/n:1" else
-  if j == 10 then some "19/A/n:2" else
-  if j == 11 then some "19/A/n:3" else
-  if j == 12 then some "19/A/n:4" else
-  if j == 13 then some "19/A/n:5" else
-  if j == 14 then some "19/A/n:6" else
-  if j == 15 then some "19/A/n:7" else
-  if j == 16 then some "19/A/n:8" else
-  if j == 17 then some "19/A/n:9" else
-  if j == 18 then some "19/A/n:10" else
-  if j == 19 then some "19/A/n:11" else
-  if j == 20 then some "19/A/n:12" else
-  if j == 21 then some "19/A/n:13" else
-  if j == 22 then some "19/A/n:14" else
-  if j == 23 then some "19/A/n:15" else
+  if j == 9 then some "19/A/(1)/n:1" else
+  if j == 10 then some "19/A/(1)/n:2" else
+  if j == 11 then some "19/A/(1)/n:3" else
+  if j == 12 then some "19/A/(1)/n:4" else
+  if j == 13 then some "19/A/(1)/n:5" else
+  if j == 14 then some "19/A/(1)/n:6" else
+  if j == 15 then some "19/A/(1)/n:7" else
+  if j == 16 then some "19/A/(1)/n:8" else
+  if j == 17 then some "19/A/(1)/n:9" else
+  if j == 18 then some "19/A/(1)/n:10" else
+  if j == 19 then some "19/A/(1)/n:11" else
+  if j == 20 then some "19/A/(1)/n:12" else
+  if j == 21 then some "19/A/(1)/n:13" else
+  if j == 22 then some "19/A/(1)/n:14" else
+  if j == 23 then some "19/A/(1)/n:15" else
   if j == 24 then some "19/A/a" else
   if j == 25 then some "19/A/b" else
   if j == 26 then some "19/A/c" else
   if j == 27 then some "19/A/d" else
-  if j == 28 then some "19/A/n:16" else
-  if j == 29 then some "19/A/n:17" else
-  if j == 30 then some "19/A/n:18" else
-  if j == 31 then some "19/A/n:19" else
-  if j == 32 then some "19/A/n:20" else
+  if j == 28 then some "19/A/(1)/n:16" else
+  if j == 29 then some "19/A/(1)/n:17" else
+  if j == 30 then some "19/A/(1)/n:18" else
+  if j == 31 then some "19/A/(1)/n:19" else
+  if j == 32 then some "19/A/(1)/n:20" else
   if j == 33 then some "19/A/(2)" else
   if j == 34 then some "19/A/(2)/a" else
   if j == 35 then some "19/A/(2)/b" else

@@ -11,7 +11,7 @@ def p_2016_XV_c0 (j : Nat) : Option String :=
   if j == 2 then some "fejezet:I ÁLTALÁNOS RENDELKEZÉSEK" else
   if j == 3 then some "1" else
   if j == 4 then some "1/(1)" else
-  if j == 5 then some "1/n:1" else
+  if j == 5 then some "1/(1)/n:1" else
   if j == 6 then some "1/a" else
   if j == 7 then some "1/a/aa" else
   if j == 8 then some "1/a/ab" else
@@ -20,8 +20,8 @@ def p_2016_XV_c0 (j : Nat) : Option String :=
   if j == 11 then some "1/a/ae" else
   if j == 12 then some "1/b" else
   if j == 13 then some "1/c" else
-  if j == 14 then some "1/n:2" else
-  if j == 15 then some "1/n:3" else
+  if j == 14 then some "1/(1)/n:2" else
+  if j == 15 then some "1/(1)/n:3" else
   if j == 16 then some "1/(2)" else
   if j == 17 then some "1/(2)/a" else
   if j == 18 then some "1/(2)/b" else

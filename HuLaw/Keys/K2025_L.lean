@@ -164,11 +164,11 @@ def p_2025_L_c2 (j : Nat) : Option String :=
   if j == 21 then some "36" else
   if j == 22 then some "36/(1)" else
   if j == 23 then some "36/(2)" else
-  if j == 24 then some "36/n:1" else
-  if j == 25 then some "36/n:2" else
+  if j == 24 then some "36/(2)/n:1" else
+  if j == 25 then some "36/(2)/n:2" else
   if j == 26 then some "36/a" else
   if j == 27 then some "36/b" else
-  if j == 28 then some "36/n:3" else
+  if j == 28 then some "36/(2)/n:3" else
   if j == 29 then some "37" else
   if j == 30 then some "37/(1)" else
   if j == 31 then some "37/(1)/a" else
@@ -500,9 +500,9 @@ def p_2025_L_c7 (j : Nat) : Option String :=
   if j == 22 then some "99" else
   if j == 23 then some "100" else
   if j == 24 then some "100/(1)" else
-  if j == 25 then some "100/n:1" else
-  if j == 26 then some "100/n:2" else
-  if j == 27 then some "100/n:3" else
+  if j == 25 then some "100/(1)/n:1" else
+  if j == 26 then some "100/(1)/n:2" else
+  if j == 27 then some "100/(1)/n:3" else
   if j == 28 then some "100/(2)" else
   if j == 29 then some "101" else
   if j == 30 then some "101/(1)" else

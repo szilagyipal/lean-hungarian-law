@@ -354,8 +354,8 @@ def p_1993_CXI_c5 (j : Nat) : Option String :=
   if j == 10 then some "72/(4)/a" else
   if j == 11 then some "72/(4)/b" else
   if j == 12 then some "72/(4)/c" else
-  if j == 13 then some "72/n:1" else
-  if j == 14 then some "72/n:2" else
+  if j == 13 then some "72/(4)/n:1" else
+  if j == 14 then some "72/(4)/n:2" else
   if j == 15 then some "72/(5)" else
   if j == 16 then some "72/(5)/a" else
   if j == 17 then some "72/(5)/b" else

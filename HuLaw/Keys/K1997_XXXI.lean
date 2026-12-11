@@ -1771,8 +1771,8 @@ def p_1997_XXXI_c26 (j : Nat) : Option String :=
   if j == 20 then some "72/(1)/a" else
   if j == 21 then some "72/(1)/a/aa" else
   if j == 22 then some "72/(1)/a/ab" else
-  if j == 23 then some "72/n:1" else
-  if j == 24 then some "72/n:2" else
+  if j == 23 then some "72/(1)/n:1" else
+  if j == 24 then some "72/(1)/n:2" else
   if j == 25 then some "72/b" else
   if j == 26 then some "72/(1a)" else
   if j == 27 then some "72/(2)" else

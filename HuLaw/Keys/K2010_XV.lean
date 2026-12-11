@@ -1515,20 +1515,28 @@ def p_2010_XV_c22 (j : Nat) : Option String :=
   if j == 32 then some "208" else
   if j == 33 then some "209" else
   if j == 34 then some "209/(1)" else
-  if j == 35 then some "209/n:1" else
-  if j == 36 then some "209/n:2" else
-  if j == 37 then some "209/n:3" else
-  if j == 38 then some "209/n:4" else
-  if j == 39 then some "209/n:5" else
-  if j == 40 then some "209/n:6" else
-  if j == 41 then some "209/n:7" else
-  if j == 42 then some "209/n:8" else
-  if j == 43 then some "209/n:9" else
-  if j == 44 then some "209/n:10" else
-  if j == 45 then some "209/n:11" else
-  if j == 46 then some "209/n:12" else
-  if j == 47 then some "209/n:13" else
+  if j == 35 then some "209/(1)/n:1" else
+  if j == 36 then some "209/(1)/n:2" else
+  if j == 37 then some "209/(1)/n:3" else
+  if j == 38 then some "209/(1)/n:4" else
+  if j == 39 then some "209/(1)/n:5" else
+  if j == 40 then some "209/(1)/n:6" else
+  if j == 41 then some "209/(1)/n:7" else
+  if j == 42 then some "209/(1)/n:8" else
+  if j == 43 then some "209/(1)/n:9" else
+  if j == 44 then some "209/(1)/n:10" else
+  if j == 45 then some "209/(1)/n:11" else
+  if j == 46 then some "209/(1)/n:12" else
+  if j == 47 then some "209/(1)/n:13" else
   if j == 48 then some "209/(2)" else
+  if j == 49 then some "209/(2)/n:1" else
+  if j == 50 then some "209/(2)/n:2" else
+  if j == 51 then some "209/(2)/n:3" else
+  if j == 52 then some "209/(2)/n:4" else
+  if j == 53 then some "209/(2)/n:5" else
+  if j == 54 then some "209/(2)/n:6" else
+  if j == 55 then some "209/(2)/n:7" else
+  if j == 56 then some "209/(2)/n:8" else
   none
 
 def p_2010_XV (i : Nat) : Option String :=

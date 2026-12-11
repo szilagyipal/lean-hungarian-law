@@ -88,20 +88,20 @@ def p_1993_III_c1 (j : Nat) : Option String :=
   if j == 12 then some "4/(1)/n/na" else
   if j == 13 then some "4/(1)/n/nb" else
   if j == 14 then some "4/(1a)" else
-  if j == 15 then some "4/n:1" else
-  if j == 16 then some "4/n:2" else
-  if j == 17 then some "4/n:3" else
-  if j == 18 then some "4/n:4" else
-  if j == 19 then some "4/n:5" else
-  if j == 20 then some "4/n:6" else
-  if j == 21 then some "4/n:7" else
-  if j == 22 then some "4/n:8" else
-  if j == 23 then some "4/n:9" else
-  if j == 24 then some "4/n:10" else
-  if j == 25 then some "4/n:11" else
-  if j == 26 then some "4/n:12" else
-  if j == 27 then some "4/n:13" else
-  if j == 28 then some "4/n:14" else
+  if j == 15 then some "4/(1a)/n:1" else
+  if j == 16 then some "4/(1a)/n:2" else
+  if j == 17 then some "4/(1a)/n:3" else
+  if j == 18 then some "4/(1a)/n:4" else
+  if j == 19 then some "4/(1a)/n:5" else
+  if j == 20 then some "4/(1a)/n:6" else
+  if j == 21 then some "4/(1a)/n:7" else
+  if j == 22 then some "4/(1a)/n:8" else
+  if j == 23 then some "4/(1a)/n:9" else
+  if j == 24 then some "4/(1a)/n:10" else
+  if j == 25 then some "4/(1a)/n:11" else
+  if j == 26 then some "4/(1a)/n:12" else
+  if j == 27 then some "4/(1a)/n:13" else
+  if j == 28 then some "4/(1a)/n:14" else
   if j == 29 then some "4/(1b)" else
   if j == 30 then some "4/(1c)" else
   if j == 31 then some "4/(2)" else

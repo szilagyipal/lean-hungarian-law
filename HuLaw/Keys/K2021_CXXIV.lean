@@ -52,18 +52,18 @@ def p_2021_CXXIV_c0 (j : Nat) : Option String :=
   if j == 43 then some "6/(5)" else
   if j == 44 then some "7" else
   if j == 45 then some "7/(1)" else
-  if j == 46 then some "7/n:1" else
-  if j == 47 then some "7/n:2" else
-  if j == 48 then some "7/n:3" else
-  if j == 49 then some "7/n:4" else
-  if j == 50 then some "7/n:5" else
-  if j == 51 then some "7/n:6" else
-  if j == 52 then some "7/n:7" else
-  if j == 53 then some "7/n:8" else
-  if j == 54 then some "7/n:9" else
-  if j == 55 then some "7/n:10" else
-  if j == 56 then some "7/n:11" else
-  if j == 57 then some "7/n:12" else
+  if j == 46 then some "7/(1)/n:1" else
+  if j == 47 then some "7/(1)/n:2" else
+  if j == 48 then some "7/(1)/n:3" else
+  if j == 49 then some "7/(1)/n:4" else
+  if j == 50 then some "7/(1)/n:5" else
+  if j == 51 then some "7/(1)/n:6" else
+  if j == 52 then some "7/(1)/n:7" else
+  if j == 53 then some "7/(1)/n:8" else
+  if j == 54 then some "7/(1)/n:9" else
+  if j == 55 then some "7/(1)/n:10" else
+  if j == 56 then some "7/(1)/n:11" else
+  if j == 57 then some "7/(1)/n:12" else
   if j == 58 then some "7/(2)" else
   if j == 59 then some "7/(3)" else
   if j == 60 then some "7/(4)" else
@@ -260,25 +260,25 @@ def p_2021_CXXIV_c3 (j : Nat) : Option String :=
   if j == 50 then some "fejezet:IV A HATÁROKON ÁTNYÚLÓ EGYESÜLÉS/alcim:10 A határokon átnyúló egyesülés előkészítésének, elfogadásának különös szabályai" else
   if j == 51 then some "30" else
   if j == 52 then some "30/(1)" else
-  if j == 53 then some "30/n:1" else
-  if j == 54 then some "30/n:2" else
-  if j == 55 then some "30/n:3" else
-  if j == 56 then some "30/n:4" else
-  if j == 57 then some "30/n:5" else
-  if j == 58 then some "30/n:6" else
-  if j == 59 then some "30/n:7" else
-  if j == 60 then some "30/n:8" else
-  if j == 61 then some "30/n:9" else
-  if j == 62 then some "30/n:10" else
-  if j == 63 then some "30/n:11" else
+  if j == 53 then some "30/(1)/n:1" else
+  if j == 54 then some "30/(1)/n:2" else
+  if j == 55 then some "30/(1)/n:3" else
+  if j == 56 then some "30/(1)/n:4" else
+  if j == 57 then some "30/(1)/n:5" else
+  if j == 58 then some "30/(1)/n:6" else
+  if j == 59 then some "30/(1)/n:7" else
+  if j == 60 then some "30/(1)/n:8" else
+  if j == 61 then some "30/(1)/n:9" else
+  if j == 62 then some "30/(1)/n:10" else
+  if j == 63 then some "30/(1)/n:11" else
   none
 
 def p_2021_CXXIV_c4 (j : Nat) : Option String :=
-  if j == 0 then some "30/n:12" else
-  if j == 1 then some "30/n:13" else
-  if j == 2 then some "30/n:14" else
-  if j == 3 then some "30/n:15" else
-  if j == 4 then some "30/n:16" else
+  if j == 0 then some "30/(1)/n:12" else
+  if j == 1 then some "30/(1)/n:13" else
+  if j == 2 then some "30/(1)/n:14" else
+  if j == 3 then some "30/(1)/n:15" else
+  if j == 4 then some "30/(1)/n:16" else
   if j == 5 then some "30/(2)" else
   if j == 6 then some "31" else
   if j == 7 then some "31/(1)" else
@@ -320,28 +320,28 @@ def p_2021_CXXIV_c4 (j : Nat) : Option String :=
   if j == 43 then some "fejezet:V A HATÁROKON ÁTNYÚLÓ SZÉTVÁLÁS/alcim:14 A határokon átnyúló szétválás előkészítésének és bejegyzésének különös szabályai" else
   if j == 44 then some "39" else
   if j == 45 then some "39/(1)" else
-  if j == 46 then some "39/n:1" else
-  if j == 47 then some "39/n:2" else
-  if j == 48 then some "39/n:3" else
-  if j == 49 then some "39/n:4" else
-  if j == 50 then some "39/n:5" else
-  if j == 51 then some "39/n:6" else
-  if j == 52 then some "39/n:7" else
-  if j == 53 then some "39/n:8" else
-  if j == 54 then some "39/n:9" else
-  if j == 55 then some "39/n:10" else
-  if j == 56 then some "39/n:11" else
-  if j == 57 then some "39/n:12" else
-  if j == 58 then some "39/n:13" else
-  if j == 59 then some "39/n:14" else
-  if j == 60 then some "39/n:15" else
-  if j == 61 then some "39/n:16" else
-  if j == 62 then some "39/n:17" else
-  if j == 63 then some "39/n:18" else
+  if j == 46 then some "39/(1)/n:1" else
+  if j == 47 then some "39/(1)/n:2" else
+  if j == 48 then some "39/(1)/n:3" else
+  if j == 49 then some "39/(1)/n:4" else
+  if j == 50 then some "39/(1)/n:5" else
+  if j == 51 then some "39/(1)/n:6" else
+  if j == 52 then some "39/(1)/n:7" else
+  if j == 53 then some "39/(1)/n:8" else
+  if j == 54 then some "39/(1)/n:9" else
+  if j == 55 then some "39/(1)/n:10" else
+  if j == 56 then some "39/(1)/n:11" else
+  if j == 57 then some "39/(1)/n:12" else
+  if j == 58 then some "39/(1)/n:13" else
+  if j == 59 then some "39/(1)/n:14" else
+  if j == 60 then some "39/(1)/n:15" else
+  if j == 61 then some "39/(1)/n:16" else
+  if j == 62 then some "39/(1)/n:17" else
+  if j == 63 then some "39/(1)/n:18" else
   none
 
 def p_2021_CXXIV_c5 (j : Nat) : Option String :=
-  if j == 0 then some "39/n:19" else
+  if j == 0 then some "39/(1)/n:19" else
   if j == 1 then some "39/(2)" else
   if j == 2 then some "40" else
   if j == 3 then some "40/(1)" else

@@ -47,8 +47,8 @@ def p_1995_CXXI_c0 (j : Nat) : Option String :=
   if j == 38 then some "7/(1)" else
   if j == 39 then some "7/(2)" else
   if j == 40 then some "7/(2)/a" else
-  if j == 41 then some "7/n:1" else
-  if j == 42 then some "7/n:2" else
+  if j == 41 then some "7/(2)/n:1" else
+  if j == 42 then some "7/(2)/n:2" else
   if j == 43 then some "7/b" else
   if j == 44 then some "7/c" else
   if j == 45 then some "7/d" else

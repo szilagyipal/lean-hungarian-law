@@ -310,7 +310,7 @@ def refs_a_2026_LXXIV_c0 : Array Ref :=
   { site := "9/(2)", targetAct := "2026-LXXIV", target := "7", actPos := 2047, provPos := 32 },
   { site := "10", targetAct := "2007-CXXXVIII", target := "118/(3)/i", actPos := 837, provPos := 1644 },
   { site := "11", targetAct := "2013-CCXXXV", target := "60/(2)/h", actPos := 1254, provPos := 621 },
-  { site := "12", targetAct := "2013-CCXXXVII", target := "161/(2)/h", actPos := 1255, provPos := 2182 },
+  { site := "12", targetAct := "2013-CCXXXVII", target := "161/(2)/h", actPos := 1255, provPos := 2189 },
   { site := "13", targetAct := "2014-XVI", target := "199/(1)/i", actPos := 1272, provPos := 2277 },
   { site := "14", targetAct := "2014-LXXXVIII", target := "138", actPos := 1308, provPos := 1239 },
   { site := "14", targetAct := "2026-LXXIV", target := "14/(10)", actPos := 2047, provPos := 62 },

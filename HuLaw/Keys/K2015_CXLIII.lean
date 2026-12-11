@@ -2451,31 +2451,31 @@ def p_2015_CXLIII_c36 (j : Nat) : Option String :=
   if j == 30 then some "197/G/(2)" else
   if j == 31 then some "198" else
   if j == 32 then some "198/(1)" else
-  if j == 33 then some "198/n:1" else
-  if j == 34 then some "198/n:2" else
-  if j == 35 then some "198/n:3" else
-  if j == 36 then some "198/n:4" else
-  if j == 37 then some "198/n:5" else
-  if j == 38 then some "198/n:6" else
-  if j == 39 then some "198/n:7" else
-  if j == 40 then some "198/n:8" else
-  if j == 41 then some "198/n:9" else
-  if j == 42 then some "198/n:10" else
-  if j == 43 then some "198/n:11" else
-  if j == 44 then some "198/n:12" else
-  if j == 45 then some "198/n:13" else
-  if j == 46 then some "198/n:14" else
-  if j == 47 then some "198/n:15" else
-  if j == 48 then some "198/n:16" else
-  if j == 49 then some "198/n:17" else
-  if j == 50 then some "198/n:18" else
-  if j == 51 then some "198/n:19" else
-  if j == 52 then some "198/n:20" else
-  if j == 53 then some "198/n:21" else
-  if j == 54 then some "198/n:22" else
-  if j == 55 then some "198/n:23" else
-  if j == 56 then some "198/n:24" else
-  if j == 57 then some "198/n:25" else
+  if j == 33 then some "198/(1)/n:1" else
+  if j == 34 then some "198/(1)/n:2" else
+  if j == 35 then some "198/(1)/n:3" else
+  if j == 36 then some "198/(1)/n:4" else
+  if j == 37 then some "198/(1)/n:5" else
+  if j == 38 then some "198/(1)/n:6" else
+  if j == 39 then some "198/(1)/n:7" else
+  if j == 40 then some "198/(1)/n:8" else
+  if j == 41 then some "198/(1)/n:9" else
+  if j == 42 then some "198/(1)/n:10" else
+  if j == 43 then some "198/(1)/n:11" else
+  if j == 44 then some "198/(1)/n:12" else
+  if j == 45 then some "198/(1)/n:13" else
+  if j == 46 then some "198/(1)/n:14" else
+  if j == 47 then some "198/(1)/n:15" else
+  if j == 48 then some "198/(1)/n:16" else
+  if j == 49 then some "198/(1)/n:17" else
+  if j == 50 then some "198/(1)/n:18" else
+  if j == 51 then some "198/(1)/n:19" else
+  if j == 52 then some "198/(1)/n:20" else
+  if j == 53 then some "198/(1)/n:21" else
+  if j == 54 then some "198/(1)/n:22" else
+  if j == 55 then some "198/(1)/n:23" else
+  if j == 56 then some "198/(1)/n:24" else
+  if j == 57 then some "198/(1)/n:25" else
   if j == 58 then some "198/(2)" else
   if j == 59 then some "198/(2)/a" else
   none

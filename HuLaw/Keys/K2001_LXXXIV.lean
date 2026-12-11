@@ -308,8 +308,8 @@ def p_2001_LXXXIV_c4 (j : Nat) : Option String :=
   if j == 31 then some "25/(5)" else
   if j == 32 then some "25/(6)" else
   if j == 33 then some "25/(6)/a" else
-  if j == 34 then some "25/n:1" else
-  if j == 35 then some "25/n:2" else
+  if j == 34 then some "25/(6)/n:1" else
+  if j == 35 then some "25/(6)/n:2" else
   if j == 36 then some "25/b" else
   if j == 37 then some "25/(7)" else
   if j == 38 then some "25/(8)" else

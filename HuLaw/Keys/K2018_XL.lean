@@ -190,7 +190,7 @@ def p_2018_XL_c2 (j : Nat) : Option String :=
   if j == 47 then some "alcim:44 Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés" else
   if j == 48 then some "136" else
   if j == 49 then some "136/(1)" else
-  if j == 50 then some "136/n:5" else
+  if j == 50 then some "136/(1)/n:5" else
   if j == 51 then some "136/(2)" else
   if j == 52 then some "melleklet:1" else
   if j == 53 then some "melleklet:2" else

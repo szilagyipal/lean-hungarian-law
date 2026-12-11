@@ -917,12 +917,15 @@ def refs_a_2010_XXXVIII_c4 : Array Ref :=
   { site := "109/(3)", targetAct := "2010-XXXVIII", target := "109/(2)", actPos := 973, provPos := 722 },
   { site := "109/(4)", targetAct := "2010-XXXVIII", target := "109/(3)", actPos := 973, provPos := 723 },
   { site := "110/(1)", targetAct := "2010-XXXVIII", target := "110/(2)", actPos := 973, provPos := 727 },
-  { site := "110/n:16", targetAct := "2010-XXXVIII", target := "75", actPos := 973, provPos := 480 },
+  { site := "110/(2)/n:16", targetAct := "2010-XXXVIII", target := "75", actPos := 973, provPos := 480 },
   { site := "110/(3)", targetAct := "2010-XXXVIII", target := "110/(2)", actPos := 973, provPos := 727 },
   { site := "110/(3)", targetAct := "2010-XXXVIII", target := "110/(2a)/c", actPos := 973, provPos := 758 },
-  { site := "111/(3)", targetAct := "2010-XXXVIII", target := "110/(2)", actPos := 973, provPos := 727 },
-  { site := "111/(3)", targetAct := "2010-XXXVIII", target := "110/(2)/n:18", actPos := 973, provPos := 864 },
-  { site := "111/(3)", targetAct := "2010-XXXVIII", target := "110/(2)", actPos := 973, provPos := 727 },
+  { site := "111/(3)", targetAct := "2010-XXXVIII", target := "110/(2)/n:19", actPos := 973, provPos := 746 },
+  { site := "111/(3)", targetAct := "2010-XXXVIII", target := "110/(2)/n:20", actPos := 973, provPos := 747 },
+  { site := "111/(3)", targetAct := "2010-XXXVIII", target := "110/(2)/n:24", actPos := 973, provPos := 751 },
+  { site := "111/(3)", targetAct := "2010-XXXVIII", target := "110/(2)/n:18", actPos := 973, provPos := 745 },
+  { site := "111/(3)", targetAct := "2010-XXXVIII", target := "110/(2)/n:21", actPos := 973, provPos := 748 },
+  { site := "111/(3)", targetAct := "2010-XXXVIII", target := "110/(2)/n:23", actPos := 973, provPos := 750 },
   { site := "111/(4)", targetAct := "2010-XXXVIII", target := "110/(2a)", actPos := 973, provPos := 755 },
   { site := "111/(4)", targetAct := "2010-XXXVIII", target := "111/(1)", actPos := 973, provPos := 762 },
   { site := "111/(5)", targetAct := "2010-XXXVIII", target := "111/(3)", actPos := 973, provPos := 767 },
@@ -968,13 +971,13 @@ def refs_a_2010_XXXVIII_c4 : Array Ref :=
   { site := "120/(3)", targetAct := "2010-XXXVIII", target := "13", actPos := 973, provPos := 73 },
   { site := "120/(3)", targetAct := "2010-XXXVIII", target := "14", actPos := 973, provPos := 76 },
   { site := "120/(3)", targetAct := "2010-XXXVIII", target := "15", actPos := 973, provPos := 77 },
-  { site := "120/(3)", targetAct := "2010-XXXVIII", target := "16", actPos := 973, provPos := 80 },
-  { site := "120/(3)", targetAct := "2010-XXXVIII", target := "17", actPos := 973, provPos := 85 },
-  { site := "120/(3)", targetAct := "2010-XXXVIII", target := "18", actPos := 973, provPos := 91 },
 ]
 
 def refs_a_2010_XXXVIII_c5 : Array Ref :=
 #[
+  { site := "120/(3)", targetAct := "2010-XXXVIII", target := "16", actPos := 973, provPos := 80 },
+  { site := "120/(3)", targetAct := "2010-XXXVIII", target := "17", actPos := 973, provPos := 85 },
+  { site := "120/(3)", targetAct := "2010-XXXVIII", target := "18", actPos := 973, provPos := 91 },
   { site := "120/(3)", targetAct := "2010-XXXVIII", target := "18/A", actPos := 973, provPos := 96 },
   { site := "120/(3)", targetAct := "2010-XXXVIII", target := "19", actPos := 973, provPos := 104 },
   { site := "120/(3)", targetAct := "2010-XXXVIII", target := "20", actPos := 973, provPos := 114 },
@@ -1036,13 +1039,13 @@ def refs_a_2010_XXXVIII_c5 : Array Ref :=
   { site := "120/(3)", targetAct := "2010-XXXVIII", target := "70", actPos := 973, provPos := 429 },
   { site := "120/(3)", targetAct := "2010-XXXVIII", target := "71", actPos := 973, provPos := 435 },
   { site := "120/(3)", targetAct := "2010-XXXVIII", target := "72", actPos := 973, provPos := 456 },
-  { site := "120/(3)", targetAct := "2010-XXXVIII", target := "73", actPos := 973, provPos := 463 },
-  { site := "120/(3)", targetAct := "2010-XXXVIII", target := "74", actPos := 973, provPos := 479 },
-  { site := "120/(3)", targetAct := "2010-XXXVIII", target := "75", actPos := 973, provPos := 480 },
 ]
 
 def refs_a_2010_XXXVIII_c6 : Array Ref :=
 #[
+  { site := "120/(3)", targetAct := "2010-XXXVIII", target := "73", actPos := 973, provPos := 463 },
+  { site := "120/(3)", targetAct := "2010-XXXVIII", target := "74", actPos := 973, provPos := 479 },
+  { site := "120/(3)", targetAct := "2010-XXXVIII", target := "75", actPos := 973, provPos := 480 },
   { site := "120/(3)", targetAct := "2010-XXXVIII", target := "76", actPos := 973, provPos := 486 },
   { site := "120/(3)", targetAct := "2010-XXXVIII", target := "77", actPos := 973, provPos := 487 },
   { site := "120/(3)", targetAct := "2010-XXXVIII", target := "78", actPos := 973, provPos := 488 },
@@ -1104,13 +1107,13 @@ def refs_a_2010_XXXVIII_c6 : Array Ref :=
   { site := "120/(3)", targetAct := "2010-XXXVIII", target := "11/(5)", actPos := 973, provPos := 864 },
   { site := "120/(3)", targetAct := "2010-XXXVIII", target := "121", actPos := 973, provPos := 856 },
   { site := "120/(4)", targetAct := "2010-XXXVIII", target := "125", actPos := 973, provPos := 860 },
-  { site := "120/(5)", targetAct := "2010-XXXVIII", target := "11/(4)", actPos := 973, provPos := 864 },
-  { site := "120/(5)", targetAct := "2010-XXXVIII", target := "23/(2)", actPos := 973, provPos := 148 },
-  { site := "120/(6)", targetAct := "2010-XXXVIII", target := "122", actPos := 973, provPos := 857 },
 ]
 
 def refs_a_2010_XXXVIII_c7 : Array Ref :=
 #[
+  { site := "120/(5)", targetAct := "2010-XXXVIII", target := "11/(4)", actPos := 973, provPos := 864 },
+  { site := "120/(5)", targetAct := "2010-XXXVIII", target := "23/(2)", actPos := 973, provPos := 148 },
+  { site := "120/(6)", targetAct := "2010-XXXVIII", target := "122", actPos := 973, provPos := 857 },
   { site := "120/(6)", targetAct := "2010-XXXVIII", target := "123", actPos := 973, provPos := 858 },
   { site := "120/(6)", targetAct := "2010-XXXVIII", target := "124", actPos := 973, provPos := 859 },
   { site := "120/(6)", targetAct := "2010-XXXVIII", target := "125", actPos := 973, provPos := 860 },
@@ -1132,7 +1135,6 @@ def faults_a_2010_XXXVIII_c0 : Array Ref :=
   { site := "83/(6)", targetAct := "2010-XXXVIII", target := "6/(1)/jb", actPos := 973, provPos := 864 },
   { site := "102/B/(2)", targetAct := "2010-XXXVIII", target := "102/B/(2)/c", actPos := 973, provPos := 864 },
   { site := "102/C/(2)", targetAct := "2010-XXXVIII", target := "melleklet:5", actPos := 973, provPos := 864 },
-  { site := "111/(3)", targetAct := "2010-XXXVIII", target := "110/(2)/n:18", actPos := 973, provPos := 864 },
   { site := "120/(3)", targetAct := "2010-XXXVIII", target := "11/(1)", actPos := 973, provPos := 864 },
   { site := "120/(3)", targetAct := "2010-XXXVIII", target := "11/(3)", actPos := 973, provPos := 864 },
   { site := "120/(3)", targetAct := "2010-XXXVIII", target := "11/(5)", actPos := 973, provPos := 864 },
@@ -1555,7 +1557,7 @@ def refs_a_2010_LXXV_c0 : Array Ref :=
   { site := "1/(5)", targetAct := "2012-I", target := "act", actPos := 1102, provPos := 0 },
   { site := "1/(5)", targetAct := "2010-LXXV", target := "1/(1)", actPos := 979, provPos := 2 },
   { site := "2/n:7", targetAct := "2012-I", target := "90/c", actPos := 1102, provPos := 663 },
-  { site := "2/n:8", targetAct := "1999-LXXVI", target := "64/(1)", actPos := 426, provPos := 619 },
+  { site := "2/n:8", targetAct := "1999-LXXVI", target := "64/(1)", actPos := 426, provPos := 622 },
   { site := "3/(1)", targetAct := "2010-LXXV", target := "11", actPos := 979, provPos := 90 },
   { site := "3/(1)", targetAct := "2010-LXXV", target := "11", actPos := 979, provPos := 90 },
   { site := "3/(4)", targetAct := "2011-CXCIX", target := "1/(1)", actPos := 1094, provPos := 5 },
@@ -1821,7 +1823,7 @@ def refs_a_2010_LXXXVII_c1 : Array Ref :=
   { site := "20/B/(6)/a", targetAct := "2010-LXXXVII", target := "20/B/(2)", actPos := 981, provPos := 290 },
   { site := "20/B/(8)", targetAct := "2010-LXXXVII", target := "20/B/(7)", actPos := 981, provPos := 305 },
   { site := "21/(3b)", targetAct := "2010-LXXXVII", target := "21/(3a)", actPos := 981, provPos := 317 },
-  { site := "21/(3c)", targetAct := "2009-XXXVII", target := "melleklet:1", actPos := 918, provPos := 1715 },
+  { site := "21/(3c)", targetAct := "2009-XXXVII", target := "melleklet:1", actPos := 918, provPos := 1724 },
   { site := "21/(3c)", targetAct := "2009-XXXVII", target := "act", actPos := 918, provPos := 0 },
   { site := "21/(6)", targetAct := "2009-XXXVII", target := "8/(4)", actPos := 918, provPos := 140 },
   { site := "21/(6)", targetAct := "2009-XXXVII", target := "8/(5)", actPos := 918, provPos := 141 },
@@ -1939,7 +1941,7 @@ def lookup_a_2010_XC (act : String) : Nat → Option String :=
 
 def refs_a_2010_XC_c0 : Array Ref :=
 #[
-  { site := "2/(1)", targetAct := "2010-XC", target := "1/(2)/n:1", actPos := 982, provPos := 245 },
+  { site := "2/(1)", targetAct := "2010-XC", target := "1/(2)/n:1", actPos := 982, provPos := 6 },
   { site := "2/(1)", targetAct := "2010-XC", target := "3/(1)", actPos := 982, provPos := 21 },
   { site := "2/(2)", targetAct := "2010-XC", target := "3/(1)", actPos := 982, provPos := 21 },
   { site := "3/(1)", targetAct := "2010-XC", target := "3/(2)", actPos := 982, provPos := 24 },
@@ -2144,7 +2146,6 @@ def refs_a_2010_XC : Array Ref :=
 
 def faults_a_2010_XC_c0 : Array Ref :=
 #[
-  { site := "2/(1)", targetAct := "2010-XC", target := "1/(2)/n:1", actPos := 982, provPos := 245 },
   { site := "7", targetAct := "2003-XCII", target := "52/(7)", actPos := 2048, provPos := 0 },
   { site := "7", targetAct := "2010-XC", target := "7/i", actPos := 982, provPos := 245 },
   { site := "132/(4)", targetAct := "2009-CLII", target := "act", actPos := 2048, provPos := 0 },
@@ -2208,11 +2209,11 @@ def faults_a_2010_XC_c0 : Array Ref :=
   { site := "138/(2)", targetAct := "2010-XC", target := "90/(1)", actPos := 982, provPos := 245 },
   { site := "138/(2)", targetAct := "2010-XC", target := "90/(2)", actPos := 982, provPos := 245 },
   { site := "138/(2)", targetAct := "2010-XC", target := "91/(1)", actPos := 982, provPos := 245 },
+  { site := "138/(5)", targetAct := "2010-LII", target := "26/(2)", actPos := 2048, provPos := 0 },
 ]
 
 def faults_a_2010_XC_c1 : Array Ref :=
 #[
-  { site := "138/(5)", targetAct := "2010-LII", target := "26/(2)", actPos := 2048, provPos := 0 },
   { site := "138/(5)", targetAct := "2010-LII", target := "26/(3)", actPos := 2048, provPos := 0 },
   { site := "138/(5)", targetAct := "2010-LII", target := "39/(1)", actPos := 2048, provPos := 0 },
   { site := "138/(5)", targetAct := "2010-LII", target := "39/(2)", actPos := 2048, provPos := 0 },
@@ -2590,7 +2591,7 @@ def lookup_a_2010_CXVII (act : String) : Nat → Option String :=
 
 def refs_a_2010_CXVII_c0 : Array Ref :=
 #[
-  { site := "1/n:15", targetAct := "2012-CLXXXV", target := "2/n:23", actPos := 1166, provPos := 60 },
+  { site := "1/n:15", targetAct := "2012-CLXXXV", target := "2/(1)/n:23", actPos := 1166, provPos := 60 },
   { site := "1/n:17", targetAct := "2007-LXXXVI", target := "3/n:45", actPos := 816, provPos := 72 },
   { site := "1/n:26", targetAct := "2012-CLXXXV", target := "7", actPos := 1166, provPos := 134 },
   { site := "3/(1)", targetAct := "2010-CXVII", target := "2", actPos := 993, provPos := 37 },
@@ -2976,7 +2977,12 @@ def refs_a_2010_CXXII_c3 : Array Ref :=
   { site := "71/(1)", targetAct := "2010-CXXII", target := "77", actPos := 995, provPos := 891 },
   { site := "71/(2)", targetAct := "2010-CXXII", target := "77", actPos := 995, provPos := 891 },
   { site := "71/(3)", targetAct := "2010-CXXII", target := "77", actPos := 995, provPos := 891 },
-  { site := "71/(4)", targetAct := "2010-CXXII", target := "71/(2)", actPos := 995, provPos := 771 },
+  { site := "71/(4)", targetAct := "2010-CXXII", target := "71/(2)/n:1", actPos := 995, provPos := 772 },
+  { site := "71/(4)", targetAct := "2010-CXXII", target := "71/(2)/n:4", actPos := 995, provPos := 775 },
+  { site := "71/(4)", targetAct := "2010-CXXII", target := "71/(2)/n:9", actPos := 995, provPos := 780 },
+  { site := "71/(4)", targetAct := "2010-CXXII", target := "71/(2)/n:10", actPos := 995, provPos := 781 },
+  { site := "71/(4)", targetAct := "2010-CXXII", target := "71/(2)/n:11", actPos := 995, provPos := 782 },
+  { site := "71/(4)", targetAct := "2010-CXXII", target := "71/(2)/n:12", actPos := 995, provPos := 783 },
   { site := "72/(1)/b", targetAct := "2010-CXXII", target := "72/(1)/c", actPos := 995, provPos := 799 },
   { site := "72/(1a)/a", targetAct := "2010-CXXII", target := "52/a", actPos := 995, provPos := 548 },
   { site := "72/(1a)/b", targetAct := "2010-CXXII", target := "52/b", actPos := 995, provPos := 549 },
@@ -3006,15 +3012,15 @@ def refs_a_2010_CXXII_c3 : Array Ref :=
   { site := "75/(4)", targetAct := "2010-CXXII", target := "75/(3)/d", actPos := 995, provPos := 847 },
   { site := "75/(5)", targetAct := "2010-CXXII", target := "75/(2)", actPos := 995, provPos := 840 },
   { site := "75/(5)", targetAct := "2010-CXXII", target := "75/(3)", actPos := 995, provPos := 843 },
+]
+
+def refs_a_2010_CXXII_c4 : Array Ref :=
+#[
   { site := "75/(5)", targetAct := "2010-CXXII", target := "75/(4)", actPos := 995, provPos := 848 },
   { site := "75/(6)", targetAct := "2010-CXXII", target := "75/(3)/b", actPos := 995, provPos := 845 },
   { site := "76/(2)", targetAct := "2010-CXXII", target := "76/(1)", actPos := 995, provPos := 866 },
   { site := "76/(2)/k", targetAct := "1994-XXXIV", target := "1/(2)", actPos := 198, provPos := 5 },
   { site := "76/(3)", targetAct := "2010-CXXII", target := "76/(2)", actPos := 995, provPos := 878 },
-]
-
-def refs_a_2010_CXXII_c4 : Array Ref :=
-#[
   { site := "77/(2)", targetAct := "2010-CXXII", target := "77/(1)", actPos := 995, provPos := 892 },
   { site := "78/(1)/d", targetAct := "2010-CXXII", target := "37/(1)", actPos := 995, provPos := 423 },
   { site := "78/(2)", targetAct := "2010-CXXII", target := "78/(1)", actPos := 995, provPos := 897 },
@@ -3031,11 +3037,12 @@ def refs_a_2010_CXXII_c4 : Array Ref :=
   { site := "81/(1a)", targetAct := "2010-CXXII", target := "81/(1)/b", actPos := 995, provPos := 940 },
   { site := "81/(2)/g", targetAct := "2010-CXXII", target := "81/(1)/a", actPos := 995, provPos := 939 },
   { site := "81/(2)/g", targetAct := "2010-CXXII", target := "81/(1)/b", actPos := 995, provPos := 940 },
-  { site := "81/(2)/i", targetAct := "2013-XXXVII", target := "4/(3)/n:8", actPos := 1190, provPos := 1327 },
-  { site := "81/(2)/i", targetAct := "2013-XXXVII", target := "4/(3)/n:7", actPos := 1190, provPos := 1327 },
+  { site := "81/(2)/i", targetAct := "2013-XXXVII", target := "4/(3)/n:8", actPos := 1190, provPos := 61 },
+  { site := "81/(2)/i", targetAct := "2013-XXXVII", target := "4/(3)/n:7", actPos := 1190, provPos := 60 },
   { site := "81/(2)/i", targetAct := "2010-CXXII", target := "43", actPos := 995, provPos := 477 },
   { site := "81/(2)/j", targetAct := "2010-CXXII", target := "4/(4)/n:6", actPos := 995, provPos := 1157 },
-  { site := "81/(2)/j", targetAct := "2010-CXXII", target := "4/(4)", actPos := 995, provPos := 17 },
+  { site := "81/(2)/j", targetAct := "2010-CXXII", target := "4/(4)/n:4", actPos := 995, provPos := 1157 },
+  { site := "81/(2)/j", targetAct := "2010-CXXII", target := "4/(4)/n:5", actPos := 995, provPos := 1157 },
   { site := "83", targetAct := "2010-CXXII", target := "fejezet:IV TITKOS INFORMÁCIÓGYŰJTÉS", actPos := 995, provPos := 537 },
   { site := "85/(1)", targetAct := "2010-CXXII", target := "85/(2)", actPos := 995, provPos := 968 },
   { site := "85/(1)", targetAct := "2010-CXXII", target := "85/(3)", actPos := 995, provPos := 969 },
@@ -3073,16 +3080,16 @@ def refs_a_2010_CXXII_c4 : Array Ref :=
   { site := "85/(3)", targetAct := "2010-CXXII", target := "16/E", actPos := 995, provPos := 134 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "16/F", actPos := 995, provPos := 135 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "16/G", actPos := 995, provPos := 136 },
+]
+
+def refs_a_2010_CXXII_c5 : Array Ref :=
+#[
   { site := "85/(3)", targetAct := "2010-CXXII", target := "16/H", actPos := 995, provPos := 137 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "16/I", actPos := 995, provPos := 138 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "16/J", actPos := 995, provPos := 139 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "16/K", actPos := 995, provPos := 140 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "16/L", actPos := 995, provPos := 141 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "17", actPos := 995, provPos := 142 },
-]
-
-def refs_a_2010_CXXII_c5 : Array Ref :=
-#[
   { site := "85/(3)", targetAct := "2010-CXXII", target := "17/A", actPos := 995, provPos := 143 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "17/B", actPos := 995, provPos := 144 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "17/C", actPos := 995, provPos := 145 },
@@ -3141,16 +3148,16 @@ def refs_a_2010_CXXII_c5 : Array Ref :=
   { site := "85/(3)", targetAct := "2010-CXXII", target := "31/A", actPos := 995, provPos := 205 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "31/B", actPos := 995, provPos := 206 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "32", actPos := 995, provPos := 207 },
+]
+
+def refs_a_2010_CXXII_c6 : Array Ref :=
+#[
   { site := "85/(3)", targetAct := "2010-CXXII", target := "32/A", actPos := 995, provPos := 208 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "32/B", actPos := 995, provPos := 209 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "32/C", actPos := 995, provPos := 210 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "32/D", actPos := 995, provPos := 211 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "32/E", actPos := 995, provPos := 212 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "32/F", actPos := 995, provPos := 213 },
-]
-
-def refs_a_2010_CXXII_c6 : Array Ref :=
-#[
   { site := "85/(3)", targetAct := "2010-CXXII", target := "32/G", actPos := 995, provPos := 214 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "32/H", actPos := 995, provPos := 215 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "32/I", actPos := 995, provPos := 216 },
@@ -3209,16 +3216,16 @@ def refs_a_2010_CXXII_c6 : Array Ref :=
   { site := "85/(3)", targetAct := "2010-CXXII", target := "34/H", actPos := 995, provPos := 269 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "34/I", actPos := 995, provPos := 270 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "34/J", actPos := 995, provPos := 271 },
+]
+
+def refs_a_2010_CXXII_c7 : Array Ref :=
+#[
   { site := "85/(3)", targetAct := "2010-CXXII", target := "34/K", actPos := 995, provPos := 272 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "34/L", actPos := 995, provPos := 273 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "34/M", actPos := 995, provPos := 274 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "34/N", actPos := 995, provPos := 275 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "34/O", actPos := 995, provPos := 276 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "34/P", actPos := 995, provPos := 277 },
-]
-
-def refs_a_2010_CXXII_c7 : Array Ref :=
-#[
   { site := "85/(3)", targetAct := "2010-CXXII", target := "34/Q", actPos := 995, provPos := 278 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "34/R", actPos := 995, provPos := 279 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "34/S", actPos := 995, provPos := 280 },
@@ -3277,16 +3284,16 @@ def refs_a_2010_CXXII_c7 : Array Ref :=
   { site := "85/(3)", targetAct := "2010-CXXII", target := "53", actPos := 995, provPos := 555 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "53/A", actPos := 995, provPos := 569 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "54", actPos := 995, provPos := 570 },
+]
+
+def refs_a_2010_CXXII_c8 : Array Ref :=
+#[
   { site := "85/(3)", targetAct := "2010-CXXII", target := "55", actPos := 995, provPos := 576 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "56", actPos := 995, provPos := 585 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "57", actPos := 995, provPos := 594 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "58", actPos := 995, provPos := 601 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "59", actPos := 995, provPos := 612 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "60", actPos := 995, provPos := 623 },
-]
-
-def refs_a_2010_CXXII_c8 : Array Ref :=
-#[
   { site := "85/(3)", targetAct := "2010-CXXII", target := "61", actPos := 995, provPos := 629 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "62", actPos := 995, provPos := 637 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "63", actPos := 995, provPos := 640 },
@@ -3345,16 +3352,16 @@ def refs_a_2010_CXXII_c8 : Array Ref :=
   { site := "85/(3)", targetAct := "2010-CXXII", target := "143", actPos := 995, provPos := 1110 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "144", actPos := 995, provPos := 1111 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "145", actPos := 995, provPos := 1112 },
+]
+
+def refs_a_2010_CXXII_c9 : Array Ref :=
+#[
   { site := "85/(3)", targetAct := "2010-CXXII", target := "146", actPos := 995, provPos := 1113 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "147", actPos := 995, provPos := 1114 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "148", actPos := 995, provPos := 1115 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "149", actPos := 995, provPos := 1116 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "150", actPos := 995, provPos := 1117 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "151", actPos := 995, provPos := 1118 },
-]
-
-def refs_a_2010_CXXII_c9 : Array Ref :=
-#[
   { site := "85/(3)", targetAct := "2010-CXXII", target := "152", actPos := 995, provPos := 1119 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "153", actPos := 995, provPos := 1120 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "154", actPos := 995, provPos := 1121 },
@@ -3413,6 +3420,10 @@ def refs_a_2010_CXXII_c9 : Array Ref :=
   { site := "105/c", targetAct := "2010-CXXII", target := "78/(1)/b", actPos := 995, provPos := 899 },
   { site := "105/c", targetAct := "2010-CXXII", target := "78/(1)/c", actPos := 995, provPos := 900 },
   { site := "105/d", targetAct := "2010-CXXII", target := "80", actPos := 995, provPos := 911 },
+]
+
+def refs_a_2010_CXXII_c10 : Array Ref :=
+#[
   { site := "106/b", targetAct := "2010-CXXII", target := "37/C", actPos := 995, provPos := 445 },
   { site := "106/c", targetAct := "2010-CXXII", target := "80/(3)", actPos := 995, provPos := 923 },
 ]
@@ -3421,7 +3432,7 @@ def refs_a_2010_CXXII_g0_0 : Array Ref :=
   refs_a_2010_CXXII_c0 ++ refs_a_2010_CXXII_c1 ++ refs_a_2010_CXXII_c2 ++ refs_a_2010_CXXII_c3 ++ refs_a_2010_CXXII_c4 ++ refs_a_2010_CXXII_c5 ++ refs_a_2010_CXXII_c6 ++ refs_a_2010_CXXII_c7
 
 def refs_a_2010_CXXII_g0_1 : Array Ref :=
-  refs_a_2010_CXXII_c8 ++ refs_a_2010_CXXII_c9
+  refs_a_2010_CXXII_c8 ++ refs_a_2010_CXXII_c9 ++ refs_a_2010_CXXII_c10
 
 def refs_a_2010_CXXII : Array Ref :=
   refs_a_2010_CXXII_g0_0 ++ refs_a_2010_CXXII_g0_1
@@ -3432,9 +3443,9 @@ def faults_a_2010_CXXII_c0 : Array Ref :=
   { site := "78/(4)", targetAct := "2010-CXXII", target := "78/(4)/k", actPos := 995, provPos := 1157 },
   { site := "80/A/(2)", targetAct := "2010-CXXII", target := "128/(1)/f", actPos := 995, provPos := 1157 },
   { site := "80/A/(3)", targetAct := "2010-CXXII", target := "128/(1)/f", actPos := 995, provPos := 1157 },
-  { site := "81/(2)/i", targetAct := "2013-XXXVII", target := "4/(3)/n:8", actPos := 1190, provPos := 1327 },
-  { site := "81/(2)/i", targetAct := "2013-XXXVII", target := "4/(3)/n:7", actPos := 1190, provPos := 1327 },
   { site := "81/(2)/j", targetAct := "2010-CXXII", target := "4/(4)/n:6", actPos := 995, provPos := 1157 },
+  { site := "81/(2)/j", targetAct := "2010-CXXII", target := "4/(4)/n:4", actPos := 995, provPos := 1157 },
+  { site := "81/(2)/j", targetAct := "2010-CXXII", target := "4/(4)/n:5", actPos := 995, provPos := 1157 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "99/a", actPos := 995, provPos := 1157 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "99/b", actPos := 995, provPos := 1157 },
   { site := "85/(3)", targetAct := "2010-CXXII", target := "99/c", actPos := 995, provPos := 1157 },

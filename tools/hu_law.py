@@ -8,6 +8,7 @@ and citation targets. Statutory prose is not written out.
 from __future__ import annotations
 
 import re
+from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -69,6 +70,10 @@ BEK_RE = re.compile(
 )
 NUM_PONT_RE = re.compile(
     r"\s*(?P<a>\d+)\s*(?:-\s*(?P<b>\d+)\s*)?\.\s*pont\w*",
+    re.IGNORECASE,
+)
+NUM_PONT_SEQUENCE_RE = re.compile(
+    r"\s*(?P<body>(?:\d+\.?\s*(?:,|és\b|vagy\b)\s*(?:a |az )?)+\d+)\.\s*pont\w*",
     re.IGNORECASE,
 )
 ALPONT_RE = re.compile(
@@ -144,9 +149,16 @@ CIKK_LINE_RE = re.compile(
 )
 HEADING_RE = re.compile(r"^#{1,6}\s+(?P<body>.+?)\s*$")
 BEK_LINE_RE = re.compile(r"^\((\d+[a-z]?)\)\s*(.*)$", re.IGNORECASE)
+EMBEDDED_ARTICLE_LINE_RE = re.compile(
+    r"(?P<cikk>\d+|[IVXLCDM]+)\.\s*cikk(?:hez)?|article\s+(?P<article>\d+|[IVXLCDM]+)",
+    re.IGNORECASE,
+)
 ALPONT_LINE_RE = re.compile(r"^([a-z]{2})\)\s*(.*)$", re.IGNORECASE)
 PONT_LINE_RE = re.compile(r"^([a-z])\)\s*(.*)$", re.IGNORECASE)
 NUM_LINE_RE = re.compile(r"^(\d+)\.\s+(\S.*)$")
+NUMBERED_HEADING_OR_YEAR_RE = re.compile(
+    r"\d+\.\s+(?:cím$|melléklet\b)|\d{4}\.\s+évi\b", re.IGNORECASE,
+)
 ZARO_LINE_RE = re.compile(r"^(\d+)\.\s*$")
 TITLE_RE = re.compile(r"^\s*\[([^\]]*)\]\s*(.*)$")
 NOTE_RE = re.compile(r"\[[^\]]*\]", re.DOTALL)
@@ -309,7 +321,11 @@ def parse_tail(text: str, index: int) -> tuple[list[str], list[str], list[str], 
     if match:
         beks = expand_bekezdes(match.group("body"))
         index = match.end()
-    match = NUM_PONT_RE.match(text, index)
+    numbers = NUM_PONT_SEQUENCE_RE.match(text, index)
+    if numbers:
+        nums = re.findall(r"\d+", numbers.group("body"))
+        index = numbers.end()
+    match = None if numbers else NUM_PONT_RE.match(text, index)
     if match:
         if match.group("b"):
             start, end = int(match.group("a")), int(match.group("b"))
@@ -818,12 +834,34 @@ def structural_provs(state: dict[str, str], parent_act: str) -> list[Prov]:
     return provs
 
 
-def body_provs(sec: str, lines: list[str], quoted: bool) -> list[Prov]:
+def numbered_point_paragraphs(lines: list[str]) -> set[str]:
+    """Keep unique paragraph labels, unless the body has its own sequence of article headings."""
+    paragraphs: Counter[str] = Counter()
+    first_article: dict[str, int] = {}
+    for line in lines:
+        stripped = line.strip()
+        paragraph = BEK_LINE_RE.match(stripped)
+        if paragraph:
+            paragraphs[paragraph.group(1).lower()] += 1
+            continue
+        article = EMBEDDED_ARTICLE_LINE_RE.fullmatch(stripped)
+        if article:
+            style = article.lastgroup
+            label = article[style]
+            number = int(label) if label.isdecimal() else parse_roman(label)
+            if number is not None and first_article.setdefault(style, number) != number:
+                return set()
+    return {label for label, count in paragraphs.items() if count == 1}
+
+
+def body_provs(sec: str, lines: list[str], quoted: bool) -> tuple[list[Prov], str]:
     intro: list[str] = []
     children: list[tuple[str, str, str, list[str]]] = []
     current: tuple[str, str, str, list[str]] | None = None
     bek = ""
     pont = ""
+    numbered_parent = sec
+    unique_paragraphs = numbered_point_paragraphs(lines) if not quoted and parse_sec_label(sec) is not None else set()
 
     def close_child() -> None:
         nonlocal current
@@ -847,7 +885,9 @@ def body_provs(sec: str, lines: list[str], quoted: bool) -> list[Prov]:
             close_child()
             bek = bek_m.group(1)
             pont = ""
-            current = (f"{sec}/({bek})", "bekezdes", bek, [bek_m.group(2)])
+            paragraph_key = f"{sec}/({bek})"
+            numbered_parent = paragraph_key if bek.lower() in unique_paragraphs else sec
+            current = (paragraph_key, "bekezdes", bek, [bek_m.group(2)])
             continue
         if al_m and pont:
             close_child()
@@ -864,10 +904,12 @@ def body_provs(sec: str, lines: list[str], quoted: bool) -> list[Prov]:
             continue
         if num_m:
             close_child()
+            # Keep the existing section-level keys for letters after a number.
             bek = ""
             pont = ""
             number = num_m.group(1)
-            current = (f"{sec}/n:{number}", "pont", number, [num_m.group(2)])
+            parent = sec if NUMBERED_HEADING_OR_YEAR_RE.match(stripped) else numbered_parent
+            current = (f"{parent}/n:{number}", "pont", number, [num_m.group(2)])
             continue
         if current is not None:
             current[3].append(line)
@@ -1561,16 +1603,25 @@ def classify_ref(ref: RawRef, acts: dict[str, Act], shorts: dict[str, dict[str, 
     if target in keys:
         vacant = keys[target].vacant
         return ("hit_vacant" if vacant else "hit", target)
-    # A heading key is `fejezet:XI` plus an optional short title.
-    # A citation names the number only. Several books may reuse Fejezet I.
-    if structural_head(target).split(":", 1)[0] in {"fejezet", "alcim", "cim", "konyv", "resz", "part", "melleklet"}:
+    section, _, number = target.partition("/n:")
+    if number.isdigit() and section in keys and keys[section].kind == "szakasz":
+        # A short citation can omit the paragraph that contains the numbered point.
+        options = [
+            prov.key for prov in act.provs
+            if prov.kind == "pont" and prov.label == number
+            and keys[prov.parent].kind == "bekezdes" and keys[prov.parent].parent == section
+        ]
+    elif structural_head(target).split(":", 1)[0] in {"fejezet", "alcim", "cim", "konyv", "resz", "part", "melleklet"}:
+        # A heading key is `fejezet:XI` plus an optional short title.
+        # A citation names the number only. Several books may reuse Fejezet I.
         options = structural_hits(act.provs, target)
-        if len(options) == 1:
-            chosen = options[0]
-            return ("hit_vacant" if keys[chosen].vacant else "hit", chosen)
-        if len(options) > 1:
-            return ("ambiguous", target)
+    else:
         return ("miss_prov", target)
+    if len(options) == 1:
+        chosen = options[0]
+        return ("hit_vacant" if keys[chosen].vacant else "hit", chosen)
+    if len(options) > 1:
+        return ("ambiguous", target)
     return ("miss_prov", target)
 
 

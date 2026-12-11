@@ -14,8 +14,8 @@ def p_2023_CIV_c0 (j : Nat) : Option String :=
   if j == 5 then some "1/(2)" else
   if j == 6 then some "2" else
   if j == 7 then some "2/(1)" else
-  if j == 8 then some "2/n:1" else
-  if j == 9 then some "2/n:2" else
+  if j == 8 then some "2/(1)/n:1" else
+  if j == 9 then some "2/(1)/n:2" else
   if j == 10 then some "2/(2)" else
   if j == 11 then some "alcim:2 A közvetítő szolgáltatókra vonatkozó egyes szabályok" else
   if j == 12 then some "3" else

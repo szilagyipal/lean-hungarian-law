@@ -68,7 +68,7 @@ def p_1999_XCIII_c0 (j : Nat) : Option String :=
   if j == 59 then some "10/(1)" else
   if j == 60 then some "10/(1)/a" else
   if j == 61 then some "10/(1)/b" else
-  if j == 62 then some "10/n:1999" else
+  if j == 62 then some "10/(1)/n:1999" else
   if j == 63 then some "10/(2)" else
   none
 

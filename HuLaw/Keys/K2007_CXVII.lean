@@ -754,8 +754,8 @@ def p_2007_CXVII_c11 (j : Nat) : Option String :=
   if j == 8 then some "37/(2)/a" else
   if j == 9 then some "37/(2)/b" else
   if j == 10 then some "37/(2)/c" else
-  if j == 11 then some "37/n:1" else
-  if j == 12 then some "37/n:2" else
+  if j == 11 then some "37/(2)/n:1" else
+  if j == 12 then some "37/(2)/n:2" else
   if j == 13 then some "37/d" else
   if j == 14 then some "37/e" else
   if j == 15 then some "37/f" else

@@ -1567,7 +1567,7 @@ def refs_a_2026_XXXIV_c0 : Array Ref :=
   { site := "16/(4)", targetAct := "2026-XXXIV", target := "14/(2)/b", actPos := 2033, provPos := 79 },
   { site := "16/(4)", targetAct := "2026-XXXIV", target := "14/(2)/c", actPos := 2033, provPos := 80 },
   { site := "16/(4)", targetAct := "2026-XXXIV", target := "14/(2)/d", actPos := 2033, provPos := 81 },
-  { site := "18/(1)", targetAct := "2022-XXVII", target := "19/A/(1)/n:20", actPos := 1828, provPos := 577 },
+  { site := "18/(1)", targetAct := "2022-XXVII", target := "19/A/(1)/n:20", actPos := 1828, provPos := 160 },
   { site := "18/(2)", targetAct := "2026-XXXIV", target := "17/(2)", actPos := 2033, provPos := 119 },
   { site := "18/(2)", targetAct := "2026-XXXIV", target := "18/(1)", actPos := 2033, provPos := 121 },
   { site := "18/(3)", targetAct := "2026-XXXIV", target := "18/(1)", actPos := 2033, provPos := 121 },
@@ -1782,7 +1782,6 @@ def refs_a_2026_XXXIV : Array Ref :=
 
 def faults_a_2026_XXXIV_c0 : Array Ref :=
 #[
-  { site := "18/(1)", targetAct := "2022-XXVII", target := "19/A/(1)/n:20", actPos := 1828, provPos := 577 },
   { site := "63/(3)", targetAct := "2026-XXXIV", target := "alcim:34", actPos := 2033, provPos := 809 },
   { site := "63/(3)", targetAct := "2026-XXXIV", target := "alcim:51", actPos := 2033, provPos := 809 },
   { site := "63/(3)", targetAct := "2026-XXXIV", target := "alcim:72", actPos := 2033, provPos := 809 },
@@ -2209,7 +2208,8 @@ def refs_a_2026_XLIX_c0 : Array Ref :=
   { site := "186/(1)", targetAct := "2026-XLIX", target := "18/g", actPos := 2036, provPos := 298 },
   { site := "186/(1)", targetAct := "AT", target := "cikk:46/(6)", actPos := 1010, provPos := 637 },
   { site := "186/(1)", targetAct := "2026-XLIX", target := "alcim:23 A nemzetbiztonsági szolgálatokról szóló 1995. évi CXXV. törvény módosítása", actPos := 2036, provPos := 36 },
-  { site := "186/(2)", targetAct := "2026-XLIX", target := "30", actPos := 2036, provPos := 47 },
+  { site := "186/(2)", targetAct := "2026-XLIX", target := "30/n:1", actPos := 2036, provPos := 298 },
+  { site := "186/(2)", targetAct := "2026-XLIX", target := "30/n:2", actPos := 2036, provPos := 298 },
   { site := "186/(2)", targetAct := "AT", target := "cikk:23/(1)", actPos := 1010, provPos := 444 },
   { site := "186/(2)", targetAct := "AT", target := "cikk:23/(2)", actPos := 1010, provPos := 445 },
   { site := "186/(2)", targetAct := "AT", target := "cikk:23/(4)", actPos := 1010, provPos := 447 },
@@ -2257,11 +2257,11 @@ def refs_a_2026_XLIX_c0 : Array Ref :=
   { site := "186/(13)", targetAct := "2026-XLIX", target := "128/n:20", actPos := 2036, provPos := 298 },
   { site := "186/(13)", targetAct := "2026-XLIX", target := "128/n:21", actPos := 2036, provPos := 298 },
   { site := "186/(13)", targetAct := "2026-XLIX", target := "128/n:22", actPos := 2036, provPos := 298 },
-  { site := "186/(13)", targetAct := "2026-XLIX", target := "128/n:23", actPos := 2036, provPos := 298 },
 ]
 
 def refs_a_2026_XLIX_c1 : Array Ref :=
 #[
+  { site := "186/(13)", targetAct := "2026-XLIX", target := "128/n:23", actPos := 2036, provPos := 298 },
   { site := "186/(13)", targetAct := "AT", target := "cikk:35/(1)", actPos := 1010, provPos := 559 },
   { site := "186/(14)", targetAct := "2026-XLIX", target := "165/n:2", actPos := 2036, provPos := 298 },
   { site := "186/(14)", targetAct := "AT", target := "cikk:XXXI/(6)", actPos := 1010, provPos := 236 },
@@ -2290,6 +2290,8 @@ def faults_a_2026_XLIX_c0 : Array Ref :=
   { site := "186/(1)", targetAct := "2026-XLIX", target := "18/e", actPos := 2036, provPos := 298 },
   { site := "186/(1)", targetAct := "2026-XLIX", target := "18/f", actPos := 2036, provPos := 298 },
   { site := "186/(1)", targetAct := "2026-XLIX", target := "18/g", actPos := 2036, provPos := 298 },
+  { site := "186/(2)", targetAct := "2026-XLIX", target := "30/n:1", actPos := 2036, provPos := 298 },
+  { site := "186/(2)", targetAct := "2026-XLIX", target := "30/n:2", actPos := 2036, provPos := 298 },
   { site := "186/(4)", targetAct := "2026-XLIX", target := "alcim:81", actPos := 2036, provPos := 298 },
   { site := "186/(5)", targetAct := "2026-XLIX", target := "93/a", actPos := 2036, provPos := 298 },
   { site := "186/(5)", targetAct := "2026-XLIX", target := "93/b", actPos := 2036, provPos := 298 },
@@ -2357,12 +2359,12 @@ def refs_a_2026_LI_c0 : Array Ref :=
 #[
   { site := "preambulum", targetAct := "2003-III", target := "act", actPos := 2048, provPos := 0 },
   { site := "1/(1)/b", targetAct := "2026-LI", target := "1/(1)/a", actPos := 2038, provPos := 5 },
-  { site := "1/n:6", targetAct := "2026-LI", target := "1/(1)/a", actPos := 2038, provPos := 5 },
-  { site := "1/n:6", targetAct := "2026-LI", target := "1/(1)/b", actPos := 2038, provPos := 6 },
-  { site := "1/n:10", targetAct := "1995-LXVI", target := "3/c", actPos := 233, provPos := 17 },
-  { site := "1/n:11", targetAct := "2026-LI", target := "10", actPos := 2038, provPos := 88 },
-  { site := "1/n:13", targetAct := "2026-LI", target := "1/(1)/a", actPos := 2038, provPos := 5 },
-  { site := "1/n:14", targetAct := "1995-CXXV", target := "74/a", actPos := 253, provPos := 1068 },
+  { site := "1/(2)/n:6", targetAct := "2026-LI", target := "1/(1)/a", actPos := 2038, provPos := 5 },
+  { site := "1/(2)/n:6", targetAct := "2026-LI", target := "1/(1)/b", actPos := 2038, provPos := 6 },
+  { site := "1/(2)/n:10", targetAct := "1995-LXVI", target := "3/c", actPos := 233, provPos := 17 },
+  { site := "1/(2)/n:11", targetAct := "2026-LI", target := "10", actPos := 2038, provPos := 88 },
+  { site := "1/(2)/n:13", targetAct := "2026-LI", target := "1/(1)/a", actPos := 2038, provPos := 5 },
+  { site := "1/(2)/n:14", targetAct := "1995-CXXV", target := "74/a", actPos := 253, provPos := 1068 },
   { site := "3/(2)", targetAct := "2026-LI", target := "6/(1)", actPos := 2038, provPos := 47 },
   { site := "4/(1)", targetAct := "2026-LI", target := "1/(1)", actPos := 2038, provPos := 4 },
   { site := "5/f", targetAct := "2026-LI", target := "15", actPos := 2038, provPos := 138 },

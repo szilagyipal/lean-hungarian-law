@@ -11,18 +11,18 @@ def p_2022_XXII_c0 (j : Nat) : Option String :=
   if j == 2 then some "fejezet:I A TERÜLETI KÖZIGAZGATÁS MŰKÖDÉSÉVEL ÖSSZEFÜGGŐ RENDELKEZÉSEK/alcim:1 Értelmező rendelkezések" else
   if j == 3 then some "1" else
   if j == 4 then some "1/(1)" else
-  if j == 5 then some "1/n:1" else
-  if j == 6 then some "1/n:2" else
-  if j == 7 then some "1/n:3" else
+  if j == 5 then some "1/(1)/n:1" else
+  if j == 6 then some "1/(1)/n:2" else
+  if j == 7 then some "1/(1)/n:3" else
   if j == 8 then some "1/a" else
   if j == 9 then some "1/b" else
   if j == 10 then some "1/c" else
   if j == 11 then some "1/d" else
   if j == 12 then some "1/e" else
-  if j == 13 then some "1/n:4" else
-  if j == 14 then some "1/n:5" else
-  if j == 15 then some "1/n:6" else
-  if j == 16 then some "1/n:7" else
+  if j == 13 then some "1/(1)/n:4" else
+  if j == 14 then some "1/(1)/n:5" else
+  if j == 15 then some "1/(1)/n:6" else
+  if j == 16 then some "1/(1)/n:7" else
   if j == 17 then some "1/(2)" else
   if j == 18 then some "1/(2)/a" else
   if j == 19 then some "1/(2)/b" else
@@ -342,24 +342,24 @@ def p_2022_XXII_c4 (j : Nat) : Option String :=
 
 def p_2022_XXII_c5 (j : Nat) : Option String :=
   if j == 0 then some "22/(1)" else
-  if j == 1 then some "22/n:3" else
-  if j == 2 then some "22/n:4" else
-  if j == 3 then some "22/n:5" else
-  if j == 4 then some "22/n:6" else
-  if j == 5 then some "22/n:7" else
-  if j == 6 then some "22/n:8" else
-  if j == 7 then some "22/n:9" else
-  if j == 8 then some "22/n:10" else
-  if j == 9 then some "22/n:11" else
-  if j == 10 then some "22/n:12" else
-  if j == 11 then some "22/n:13" else
-  if j == 12 then some "22/n:14" else
-  if j == 13 then some "22/n:15" else
-  if j == 14 then some "22/n:16" else
-  if j == 15 then some "22/n:17" else
-  if j == 16 then some "22/n:18" else
-  if j == 17 then some "22/n:19" else
-  if j == 18 then some "22/n:20" else
+  if j == 1 then some "22/(1)/n:3" else
+  if j == 2 then some "22/(1)/n:4" else
+  if j == 3 then some "22/(1)/n:5" else
+  if j == 4 then some "22/(1)/n:6" else
+  if j == 5 then some "22/(1)/n:7" else
+  if j == 6 then some "22/(1)/n:8" else
+  if j == 7 then some "22/(1)/n:9" else
+  if j == 8 then some "22/(1)/n:10" else
+  if j == 9 then some "22/(1)/n:11" else
+  if j == 10 then some "22/(1)/n:12" else
+  if j == 11 then some "22/(1)/n:13" else
+  if j == 12 then some "22/(1)/n:14" else
+  if j == 13 then some "22/(1)/n:15" else
+  if j == 14 then some "22/(1)/n:16" else
+  if j == 15 then some "22/(1)/n:17" else
+  if j == 16 then some "22/(1)/n:18" else
+  if j == 17 then some "22/(1)/n:19" else
+  if j == 18 then some "22/(1)/n:20" else
   if j == 19 then some "22/(2)" else
   if j == 20 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:13 Az Európai Unió jogának való megfelelés" else
   if j == 21 then some "23" else

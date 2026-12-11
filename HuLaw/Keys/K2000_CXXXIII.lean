@@ -700,8 +700,8 @@ def p_2000_CXXXIII_c10 (j : Nat) : Option String :=
   if j == 21 then some "19/(5)" else
   if j == 22 then some "19/(26)" else
   if j == 23 then some "19/(27)" else
-  if j == 24 then some "19/n:1" else
-  if j == 25 then some "19/n:2" else
+  if j == 24 then some "19/(27)/n:1" else
+  if j == 25 then some "19/(27)/n:2" else
   if j == 26 then some "19/u" else
   if j == 27 then some "19/(28)" else
   if j == 28 then some "84" else
@@ -872,7 +872,7 @@ def p_2000_CXXXIII_c12 (j : Nat) : Option String :=
   if j == 59 then some "108/(2)/a" else
   if j == 60 then some "108/(2)/b" else
   if j == 61 then some "108/(2)/c" else
-  if j == 62 then some "108/n:2001" else
+  if j == 62 then some "108/(2)/n:2001" else
   if j == 63 then some "108/(3)" else
   none
 

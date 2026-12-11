@@ -662,11 +662,11 @@ def p_1996_CXXIV_c9 (j : Nat) : Option String :=
   if j == 50 then some "91/(9)" else
   if j == 51 then some "92" else
   if j == 52 then some "92/(1)" else
-  if j == 53 then some "92/n:1" else
-  if j == 54 then some "92/n:2" else
-  if j == 55 then some "92/n:3" else
-  if j == 56 then some "92/n:4" else
-  if j == 57 then some "92/n:5" else
+  if j == 53 then some "92/(1)/n:1" else
+  if j == 54 then some "92/(1)/n:2" else
+  if j == 55 then some "92/(1)/n:3" else
+  if j == 56 then some "92/(1)/n:4" else
+  if j == 57 then some "92/(1)/n:5" else
   if j == 58 then some "92/(2)" else
   if j == 59 then some "92/(3)" else
   if j == 60 then some "93" else

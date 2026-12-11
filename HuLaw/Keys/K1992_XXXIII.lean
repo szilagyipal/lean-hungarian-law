@@ -282,10 +282,10 @@ def p_1992_XXXIII_c4 (j : Nat) : Option String :=
   if j == 5 then some "25/(2)" else
   if j == 6 then some "25/(2)/a" else
   if j == 7 then some "25/(2)/b" else
-  if j == 8 then some "25/n:1" else
-  if j == 9 then some "25/n:2" else
-  if j == 10 then some "25/n:3" else
-  if j == 11 then some "25/n:4" else
+  if j == 8 then some "25/(2)/n:1" else
+  if j == 9 then some "25/(2)/n:2" else
+  if j == 10 then some "25/(2)/n:3" else
+  if j == 11 then some "25/(2)/n:4" else
   if j == 12 then some "25/c" else
   if j == 13 then some "25/d" else
   if j == 14 then some "25/e" else

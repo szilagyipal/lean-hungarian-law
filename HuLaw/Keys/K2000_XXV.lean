@@ -12,13 +12,13 @@ def p_2000_XXV_c0 (j : Nat) : Option String :=
   if j == 3 then some "1" else
   if j == 4 then some "1/(1)" else
   if j == 5 then some "1/(2)" else
-  if j == 6 then some "1/n:1" else
-  if j == 7 then some "1/n:2" else
-  if j == 8 then some "1/n:3" else
-  if j == 9 then some "1/n:4" else
-  if j == 10 then some "1/n:5" else
-  if j == 11 then some "1/n:6" else
-  if j == 12 then some "1/n:7" else
+  if j == 6 then some "1/(2)/n:1" else
+  if j == 7 then some "1/(2)/n:2" else
+  if j == 8 then some "1/(2)/n:3" else
+  if j == 9 then some "1/(2)/n:4" else
+  if j == 10 then some "1/(2)/n:5" else
+  if j == 11 then some "1/(2)/n:6" else
+  if j == 12 then some "1/(2)/n:7" else
   if j == 13 then some "1/(3)" else
   if j == 14 then some "2" else
   if j == 15 then some "2/(1)" else
