@@ -391,7 +391,6 @@ def refs_a_1996_CIX_c0 : Array Ref :=
   { site := "7/(7)", targetAct := "1996-CIX", target := "21/(1)", actPos := 292, provPos := 113 },
   { site := "7/(7)", targetAct := "1996-CIX", target := "21/(3)", actPos := 292, provPos := 113 },
   { site := "7/(7)", targetAct := "1996-CIX", target := "21/(5)", actPos := 292, provPos := 113 },
-  { site := "7/(7)", targetAct := "1996-CIX", target := "34/(1)/a", actPos := 292, provPos := 113 },
   { site := "7/(8)", targetAct := "1996-CIX", target := "7/(6)", actPos := 292, provPos := 41 },
   { site := "7/(8)/a", targetAct := "1996-CIX", target := "7/(5)", actPos := 292, provPos := 40 },
   { site := "7/(8)/a", targetAct := "1996-CIX", target := "7/(7)", actPos := 292, provPos := 42 },
@@ -430,11 +429,11 @@ def refs_a_1996_CIX_c0 : Array Ref :=
   { site := "17/(1)/c", targetAct := "1996-CIX", target := "14", actPos := 292, provPos := 78 },
   { site := "17/(1)/c", targetAct := "1996-CIX", target := "15", actPos := 292, provPos := 79 },
   { site := "17/(1)/c", targetAct := "1996-CIX", target := "4/a", actPos := 292, provPos := 16 },
+  { site := "17/(1)/c", targetAct := "1996-CIX", target := "4/b", actPos := 292, provPos := 17 },
 ]
 
 def refs_a_1996_CIX_c1 : Array Ref :=
 #[
-  { site := "17/(1)/c", targetAct := "1996-CIX", target := "4/b", actPos := 292, provPos := 17 },
   { site := "17/(1)/c", targetAct := "1996-CIX", target := "5", actPos := 292, provPos := 19 },
   { site := "17/(1)/d", targetAct := "1996-CIX", target := "4/c", actPos := 292, provPos := 18 },
   { site := "17/(1)/d", targetAct := "1996-CIX", target := "6/(1)", actPos := 292, provPos := 30 },
@@ -468,7 +467,6 @@ def faults_a_1996_CIX_c0 : Array Ref :=
   { site := "7/(7)", targetAct := "1996-CIX", target := "21/(1)", actPos := 292, provPos := 113 },
   { site := "7/(7)", targetAct := "1996-CIX", target := "21/(3)", actPos := 292, provPos := 113 },
   { site := "7/(7)", targetAct := "1996-CIX", target := "21/(5)", actPos := 292, provPos := 113 },
-  { site := "7/(7)", targetAct := "1996-CIX", target := "34/(1)/a", actPos := 292, provPos := 113 },
   { site := "7/(10)", targetAct := "1996-CIX", target := "34/(1)/b", actPos := 292, provPos := 113 },
   { site := "8/(1)", targetAct := "1996-CIX", target := "melleklet:4", actPos := 292, provPos := 113 },
   { site := "8/(2)", targetAct := "1996-CIX", target := "melleklet:5", actPos := 292, provPos := 113 },
@@ -3568,8 +3566,6 @@ def refs_a_1997_X_c0 : Array Ref :=
 #[
   { site := "1/(2)", targetAct := "1991-XXV", target := "6/(1)/g", actPos := 131, provPos := 38 },
   { site := "1/(2)", targetAct := "1997-X", target := "1/(1)", actPos := 303, provPos := 3 },
-  { site := "1/(3)", targetAct := "1997-X", target := "13/B", actPos := 303, provPos := 25 },
-  { site := "1/(3)", targetAct := "1997-X", target := "13/C", actPos := 303, provPos := 25 },
   { site := "1/(3)", targetAct := "1997-X", target := "1/(1)", actPos := 303, provPos := 3 },
   { site := "2/(1)", targetAct := "1997-X", target := "1/(1)", actPos := 303, provPos := 3 },
   { site := "2/(2)", targetAct := "1992-XXXI", target := "act", actPos := 154, provPos := 0 },
@@ -3593,8 +3589,6 @@ def refs_a_1997_X : Array Ref :=
 
 def faults_a_1997_X_c0 : Array Ref :=
 #[
-  { site := "1/(3)", targetAct := "1997-X", target := "13/B", actPos := 303, provPos := 25 },
-  { site := "1/(3)", targetAct := "1997-X", target := "13/C", actPos := 303, provPos := 25 },
   { site := "2/(3)", targetAct := "1997-X", target := "8/(1)", actPos := 303, provPos := 25 },
   { site := "2/(3)", targetAct := "1997-X", target := "8/(3)", actPos := 303, provPos := 25 },
   { site := "2/(3)", targetAct := "1997-X", target := "10", actPos := 303, provPos := 25 },

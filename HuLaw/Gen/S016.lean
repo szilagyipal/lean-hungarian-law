@@ -2096,7 +2096,6 @@ def refs_a_2004_C_c0 : Array Ref :=
   { site := "7/(5)", targetAct := "2004-C", target := "64/B/(1)", actPos := 661, provPos := 211 },
   { site := "7/(7)", targetAct := "1989-XXXVIII", target := "2/(5)", actPos := 2048, provPos := 0 },
   { site := "7/(7)/a", targetAct := "2004-C", target := "7/(3)/c", actPos := 661, provPos := 33 },
-  { site := "7/(8)", targetAct := "2004-C", target := "126/(1)/a", actPos := 661, provPos := 211 },
   { site := "7/(10)", targetAct := "2004-C", target := "64/A/(6)", actPos := 661, provPos := 211 },
   { site := "7/(10)", targetAct := "2004-C", target := "7/(8)", actPos := 661, provPos := 51 },
   { site := "7/(10)", targetAct := "2004-C", target := "7/(9)", actPos := 661, provPos := 52 },
@@ -2144,11 +2143,11 @@ def refs_a_2004_C_c0 : Array Ref :=
   { site := "25/(2)/a", targetAct := "2003-XCV", target := "16/a", actPos := 621, provPos := 76 },
   { site := "25/(2)/a", targetAct := "2003-XCV", target := "16/b", actPos := 621, provPos := 77 },
   { site := "25/(2)/b", targetAct := "2003-XCV", target := "18/(1)", actPos := 621, provPos := 84 },
+  { site := "25/(2)/b", targetAct := "2003-XCV", target := "18/(2)", actPos := 621, provPos := 89 },
 ]
 
 def refs_a_2004_C_c1 : Array Ref :=
 #[
-  { site := "25/(2)/b", targetAct := "2003-XCV", target := "18/(2)", actPos := 621, provPos := 89 },
   { site := "26", targetAct := "2003-CXVI", target := "72/(6)", actPos := 628, provPos := 448 },
   { site := "27", targetAct := "2004-C", target := "melleklet:12", actPos := 661, provPos := 211 },
   { site := "28/(1)", targetAct := "2003-CXVI", target := "5", actPos := 628, provPos := 18 },
@@ -2227,7 +2226,6 @@ def faults_a_2004_C_c0 : Array Ref :=
   { site := "7/(4)", targetAct := "2004-C", target := "64/A/(4)", actPos := 661, provPos := 211 },
   { site := "7/(5)", targetAct := "2004-C", target := "64/B/(1)", actPos := 661, provPos := 211 },
   { site := "7/(7)", targetAct := "1989-XXXVIII", target := "2/(5)", actPos := 2048, provPos := 0 },
-  { site := "7/(8)", targetAct := "2004-C", target := "126/(1)/a", actPos := 661, provPos := 211 },
   { site := "7/(10)", targetAct := "2004-C", target := "64/A/(6)", actPos := 661, provPos := 211 },
   { site := "9", targetAct := "2004-C", target := "58/(7)", actPos := 661, provPos := 211 },
   { site := "10/a", targetAct := "2004-C", target := "melleklet:14", actPos := 661, provPos := 211 },

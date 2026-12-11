@@ -1577,7 +1577,6 @@ def refs_a_2018_XLIX_c2 : Array Ref :=
   { site := "23/B", targetAct := "2025-XCIII", target := "act", actPos := 1994, provPos := 0 },
   { site := "23/C/(1)", targetAct := "2018-XLIX", target := "19/A/(1)", actPos := 1549, provPos := 186 },
   { site := "23/C/(1)/a/aa", targetAct := "2023-C", target := "act", actPos := 1899, provPos := 0 },
-  { site := "23/C/(1)/b", targetAct := "2018-XLIX", target := "1/(1)", actPos := 1549, provPos := 275 },
   { site := "23/C/(2)", targetAct := "2018-XLIX", target := "19/A/(4)", actPos := 1549, provPos := 190 },
   { site := "23/C/(2)", targetAct := "2018-XLIX", target := "19/(2)", actPos := 1549, provPos := 133 },
   { site := "23/C/(2)", targetAct := "2018-XLIX", target := "19/(6)", actPos := 1549, provPos := 166 },
@@ -1589,11 +1588,11 @@ def refs_a_2018_XLIX_c2 : Array Ref :=
   { site := "23/C/(5)", targetAct := "2018-XLIX", target := "23/C/(2)", actPos := 1549, provPos := 254 },
   { site := "23/C/(5)", targetAct := "2018-XLIX", target := "23/C/(3)", actPos := 1549, provPos := 255 },
   { site := "23/C/(6)", targetAct := "2018-XLIX", target := "23/C/(1)", actPos := 1549, provPos := 248 },
+  { site := "23/C/(6)", targetAct := "2018-XLIX", target := "23/C/(2)", actPos := 1549, provPos := 254 },
 ]
 
 def refs_a_2018_XLIX_c3 : Array Ref :=
 #[
-  { site := "23/C/(6)", targetAct := "2018-XLIX", target := "23/C/(2)", actPos := 1549, provPos := 254 },
   { site := "23/C/(6)", targetAct := "2018-XLIX", target := "23/C/(3)", actPos := 1549, provPos := 255 },
   { site := "23/C/(7)", targetAct := "2018-XLIX", target := "19/A/(1)", actPos := 1549, provPos := 186 },
   { site := "24", targetAct := "2018-XLIX", target := "4/C", actPos := 1549, provPos := 39 },
@@ -1615,7 +1614,6 @@ def faults_a_2018_XLIX_c0 : Array Ref :=
   { site := "11", targetAct := "2018-XLIX", target := "11/F/(6)", actPos := 1549, provPos := 275 },
   { site := "11", targetAct := "2018-XLIX", target := "11/F/(7)", actPos := 1549, provPos := 275 },
   { site := "22/(5)", targetAct := "2018-XLIX", target := "22/(7)", actPos := 1549, provPos := 275 },
-  { site := "23/C/(1)/b", targetAct := "2018-XLIX", target := "1/(1)", actPos := 1549, provPos := 275 },
 ]
 
 def faults_a_2018_XLIX : Array Ref :=

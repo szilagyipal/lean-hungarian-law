@@ -154,6 +154,44 @@ DEKRET_RE = re.compile(
     r"\d+/\d{4}(?:/[A-Z]{2})?|\bKorm\.\s*rendelet\w*|\bkormányrendelet\w*|\bminiszteri\s+rendelet\w*|\birányelv\w*|\bEUMSz\b",
     re.IGNORECASE,
 )
+# A decree citation is outside this Act snapshot only when its exact name
+# directly introduces a section group. This does not carry over a decree
+# across a later, separately written § citation.
+KORM_RENDELET_PREFIX_RE = re.compile(
+    r"(?<!\w)Korm\.\s+rendelet\s+(?=\d)",
+    re.IGNORECASE,
+)
+
+# Tokens in a section's list of paragraph, point and subpoint labels. Ordinary
+# words, instrument names, sentence endings and newlines terminate recognition.
+DECREE_LABEL_TOKEN_RE = re.compile(
+    r"[ \t]+|\(\d+[a-z]?\)|[a-z]{1,2}\)|\d+\.?|[-,]|"
+    r"(?:bekezdés(?:e)?|(?:al)?pont(?:ja)?|és|vagy|illetve|valamint|az?)\b",
+    re.IGNORECASE,
+)
+DECREE_QUALIFIER_RE = re.compile(r"\bszerinti\b", re.IGNORECASE)
+DECREE_NEXT_RE = re.compile(r"[ \t]*,[ \t]*(?:(?:az|a)[ \t]+)?", re.IGNORECASE)
+
+
+def coordinated_decree_sections(text: str, direct: dict[int, int]) -> list[tuple[int, int, str]]:
+    """Spans of two or more consecutive § groups each qualified by 'szerinti'."""
+    spans = []
+    for start in direct:
+        group = []
+        section = SEC_RE.match(text, start)
+        while section:
+            index = section.end()
+            while token := DECREE_LABEL_TOKEN_RE.match(text, index):
+                index = token.end()
+            qualifier = DECREE_QUALIFIER_RE.match(text, index)
+            if not qualifier:
+                break
+            group.append((section.start(), qualifier.end(), section["s"]))
+            separator = DECREE_NEXT_RE.match(text, qualifier.end())
+            section = SEC_RE.match(text, separator.end()) if separator else None
+        if len(group) >= 2:
+            spans.extend(group)
+    return spans
 
 
 @dataclass
@@ -995,14 +1033,42 @@ def cite_text(
         return []
     refs: list[RawRef] = []
     occupied: list[tuple[int, int]] = []
+    # Exact start positions let only the three section recognizers below
+    # assign decree ownership, without a text-window propagation rule.
+    decree_prefixes = {
+        match.end(): match.start()
+        for match in KORM_RENDELET_PREFIX_RE.finditer(text)
+    }
+
+    decree_sections = coordinated_decree_sections(text, decree_prefixes)
+    for start, _, _ in decree_sections:
+        # For an implied owner, retain the snippet at this section's own offset.
+        decree_prefixes.setdefault(start, start)
+
+    def listed_section(offset: int) -> str | None:
+        for left, right, sec in decree_sections:
+            if left <= offset < right:
+                return sec
+        return None
 
     def free(start: int, end: int) -> bool:
         return all(end <= left or start >= right for left, right in occupied)
 
-    def add(start: int, end: int, target_act: str, targets: list[str]) -> None:
+    def add(
+        start: int,
+        end: int,
+        target_act: str,
+        targets: list[str],
+        outside_prefix: int | None = None,
+    ) -> None:
         if not free(start, end):
             return
-        raw = snippet(text, start, end)
+        if outside_prefix is not None:
+            # An empty Act key marks a verified external owner. Keep its local citation.
+            target_act = ""
+            raw = snippet(text, outside_prefix, end)
+        else:
+            raw = snippet(text, start, end)
         for target in targets:
             refs.append(RawRef(site=site, target_act=target_act, target=target, raw=raw, quoted=quoted))
         occupied.append((start, end))
@@ -1030,9 +1096,16 @@ def cite_text(
         window = text[max(0, match.start() - 180) : match.start()]
         target_act = last_act_in(window, current_act, abbrev, inherited)
         if expanded:
-            add(match.start(), match.end(), target_act, expanded)
+            add(
+                match.start(), match.end(), target_act, expanded,
+                outside_prefix=decree_prefixes.get(match.start()),
+            )
         else:
-            add(match.start(), match.end(), target_act, [f"range:{match.group('a')}:{match.group('b')}"])
+            add(
+                match.start(), match.end(), target_act,
+                [f"range:{match.group('a')}:{match.group('b')}"],
+                outside_prefix=decree_prefixes.get(match.start()),
+            )
 
     for match in SEC_AND_RE.finditer(text):
         if not free(match.start(), match.end()):
@@ -1043,7 +1116,10 @@ def cite_text(
         window = text[max(0, match.start() - 180) : match.start()]
         target_act = last_act_in(window, current_act, abbrev, inherited)
         tail, end = section_targets(labels[-1], match.end())
-        add(match.start(), end, target_act, labels[:-1] + tail)
+        add(
+            match.start(), end, target_act, labels[:-1] + tail,
+            outside_prefix=decree_prefixes.get(match.start()),
+        )
 
     for match in SEC_RE.finditer(text):
         if not free(match.start(), match.end()):
@@ -1051,7 +1127,10 @@ def cite_text(
         window = text[max(0, match.start() - 180) : match.start()]
         target_act = last_act_in(window, current_act, abbrev, inherited)
         targets, end = section_targets(match.group("s"), match.end())
-        add(match.start(), end, target_act, targets)
+        add(
+            match.start(), end, target_act, targets,
+            outside_prefix=decree_prefixes.get(match.start()),
+        )
 
     for match in E_SEC_RE.finditer(text):
         if not free(match.start(), match.end()):
@@ -1184,16 +1263,18 @@ def cite_text(
     for match in BEK_RE.finditer(text):
         if not free(match.start(), match.start() + 1):
             continue
-        targets, end = section_targets(section, match.start())
+        listed = listed_section(match.start())
+        targets, end = section_targets(listed or section, match.start())
         if end == match.start():
             continue
-        add(match.start(), end, current_act, targets)
+        add(match.start(), end, "" if listed else current_act, targets)
     for match in PONT_RE.finditer(text):
         if not free(match.start(), match.end()):
             continue
         letters = expand_letters(match.group("body"), 1)
-        prefix = f"{section}/({bek})" if bek else section
-        add(match.start(), match.end(), current_act, [f"{prefix}/{letter}" for letter in letters])
+        listed = listed_section(match.start())
+        prefix = listed or (f"{section}/({bek})" if bek else section)
+        add(match.start(), match.end(), "" if listed else current_act, [f"{prefix}/{letter}" for letter in letters])
     return refs
 
 
@@ -1542,6 +1623,8 @@ def alias_target(keys: dict[str, Prov], target: str) -> str:
 def classify_ref(ref: RawRef, acts: dict[str, Act], shorts: dict[str, dict[str, list[str]]]) -> tuple[str, str]:
     if ref.quoted:
         return ("quoted", ref.target)
+    if ref.target_act == "":  # The section group has an identified external owner.
+        return ("outside", ref.target)
     act = acts.get(ref.target_act)
     if act is None:
         if DEKRET_RE.search(ref.raw):

@@ -4076,7 +4076,6 @@ def refs_a_2020_XXXII_c0 : Array Ref :=
   { site := "3/(7)", targetAct := "2020-XXXII", target := "8", actPos := 1677, provPos := 44 },
   { site := "3/(7)", targetAct := "2020-XXXII", target := "2/(8)", actPos := 1677, provPos := 21 },
   { site := "3/(7)", targetAct := "1992-XXXIII", target := "act", actPos := 156, provPos := 0 },
-  { site := "3/(8)", targetAct := "2020-XXXII", target := "167/C/(5)", actPos := 1677, provPos := 110 },
   { site := "3/(9)", targetAct := "2020-XXXII", target := "1/(2)", actPos := 1677, provPos := 8 },
   { site := "3/(9)", targetAct := "2020-XXXII", target := "2/(8)", actPos := 1677, provPos := 21 },
   { site := "4/(1)", targetAct := "2020-XXXII", target := "4/(2)", actPos := 1677, provPos := 39 },
@@ -4102,7 +4101,6 @@ def faults_a_2020_XXXII_c0 : Array Ref :=
   { site := "2/(6)", targetAct := "2020-XXXII", target := "37/(4)", actPos := 1677, provPos := 110 },
   { site := "2/(6)", targetAct := "2020-XXXII", target := "37/(6)", actPos := 1677, provPos := 110 },
   { site := "2/(6)", targetAct := "2020-XXXII", target := "27/(2)", actPos := 1677, provPos := 110 },
-  { site := "3/(8)", targetAct := "2020-XXXII", target := "167/C/(5)", actPos := 1677, provPos := 110 },
 ]
 
 def faults_a_2020_XXXII : Array Ref :=
@@ -4139,7 +4137,6 @@ def refs_a_2020_XXXIV_c0 : Array Ref :=
   { site := "4/(1)", targetAct := "2011-CCIV", target := "act", actPos := 1097, provPos := 0 },
   { site := "4/(2)", targetAct := "2001-LXIV", target := "44/(1)/a", actPos := 548, provPos := 813 },
   { site := "4/(2)", targetAct := "2001-LXIV", target := "44/(4)", actPos := 548, provPos := 813 },
-  { site := "4/(2)", targetAct := "2001-LXIV", target := "25/(5)", actPos := 548, provPos := 813 },
   { site := "4/(2)", targetAct := "2020-XXXIV", target := "melleklet:1", actPos := 1678, provPos := 36 },
   { site := "4/(3)", targetAct := "2020-XXXIV", target := "melleklet:1", actPos := 1678, provPos := 36 },
   { site := "4/(4)", targetAct := "2020-XXXIV", target := "4/(1)", actPos := 1678, provPos := 16 },
@@ -4185,7 +4182,6 @@ def faults_a_2020_XXXIV_c0 : Array Ref :=
   { site := "4/(1)", targetAct := "2011-CXCVI", target := "36/(1)", actPos := 1093, provPos := 448 },
   { site := "4/(2)", targetAct := "2001-LXIV", target := "44/(1)/a", actPos := 548, provPos := 813 },
   { site := "4/(2)", targetAct := "2001-LXIV", target := "44/(4)", actPos := 548, provPos := 813 },
-  { site := "4/(2)", targetAct := "2001-LXIV", target := "25/(5)", actPos := 548, provPos := 813 },
   { site := "5/(2)", targetAct := "2020-XXXIV", target := "5/(7)", actPos := 1678, provPos := 37 },
   { site := "5/(2)", targetAct := "2020-XXXIV", target := "5/(8)", actPos := 1678, provPos := 37 },
 ]

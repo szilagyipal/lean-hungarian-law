@@ -1779,7 +1779,6 @@ def refs_a_2022_V_c0 : Array Ref :=
   { site := "11/(4)/b", targetAct := "1997-CLIV", target := "232/H/(6)", actPos := 351, provPos := 2781 },
   { site := "11/(5)", targetAct := "2022-V", target := "11/(4)", actPos := 1813, provPos := 37 },
   { site := "11/(5)", targetAct := "2022-V", target := "11/(4)", actPos := 1813, provPos := 37 },
-  { site := "11/(6)", targetAct := "2022-V", target := "2/(12)", actPos := 1813, provPos := 245 },
   { site := "11/(6)", targetAct := "1997-CLIV", target := "232/H/(13)", actPos := 351, provPos := 2790 },
   { site := "11/(7)", targetAct := "2022-V", target := "11/(6)", actPos := 1813, provPos := 41 },
   { site := "11/(7)", targetAct := "2022-V", target := "11/(4)", actPos := 1813, provPos := 37 },
@@ -1826,11 +1825,11 @@ def refs_a_2022_V_c0 : Array Ref :=
   { site := "15/C/(1)", targetAct := "2022-V", target := "15/A/(2)", actPos := 1813, provPos := 80 },
   { site := "15/C/(1)", targetAct := "2023-CIII", target := "act", actPos := 1902, provPos := 0 },
   { site := "15/C/(2)", targetAct := "2022-V", target := "15/A/(2)", actPos := 1813, provPos := 80 },
+  { site := "15/C/(3)", targetAct := "2022-V", target := "76/(3)", actPos := 1813, provPos := 245 },
 ]
 
 def refs_a_2022_V_c1 : Array Ref :=
 #[
-  { site := "15/C/(3)", targetAct := "2022-V", target := "76/(3)", actPos := 1813, provPos := 245 },
   { site := "15/C/(3)", targetAct := "2022-V", target := "15/C", actPos := 1813, provPos := 87 },
   { site := "118/(1)", targetAct := "2022-V", target := "118/(2)", actPos := 1813, provPos := 220 },
   { site := "118/(1)", targetAct := "2022-V", target := "118/(3)", actPos := 1813, provPos := 221 },
@@ -1873,7 +1872,6 @@ def refs_a_2022_V : Array Ref :=
 
 def faults_a_2022_V_c0 : Array Ref :=
 #[
-  { site := "11/(6)", targetAct := "2022-V", target := "2/(12)", actPos := 1813, provPos := 245 },
   { site := "11/(9)", targetAct := "2012-CCV", target := "act", actPos := 2048, provPos := 0 },
   { site := "11/(10)", targetAct := "2012-CCV", target := "46/A", actPos := 2048, provPos := 0 },
   { site := "11/(10)", targetAct := "2012-CCV", target := "46/A", actPos := 2048, provPos := 0 },

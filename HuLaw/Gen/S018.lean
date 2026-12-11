@@ -1474,15 +1474,14 @@ def refs_a_2005_CLIII_c11 : Array Ref :=
   { site := "107/(2)", targetAct := "2005-CLIII", target := "30/(1)/f", actPos := 728, provPos := 213 },
   { site := "108/(1)", targetAct := "2005-CLIII", target := "fejezet:40", actPos := 728, provPos := 826 },
   { site := "108/(2)", targetAct := "2005-CLIII", target := "108/(1)", actPos := 728, provPos := 767 },
-  { site := "110/(2)", targetAct := "2005-CLIII", target := "13/B/(1)", actPos := 728, provPos := 826 },
   { site := "113/(3)", targetAct := "2005-CLIII", target := "113/(2)", actPos := 728, provPos := 780 },
   { site := "116", targetAct := "1999-LXXVI", target := "80/(1)/d", actPos := 426, provPos := 724 },
   { site := "116", targetAct := "2005-CLIII", target := "alcim:37", actPos := 728, provPos := 826 },
+  { site := "117/(1)", targetAct := "2015-CXLIII", target := "resz:2 AZ UNIÓS ÉRTÉKHATÁRT ELÉRŐ ÉRTÉKŰ KÖZBESZERZÉSEK SZABÁLYAI/fejezet:VI A KÖZBESZERZÉSI ELJÁRÁS MEGINDÍTÁSA", actPos := 1348, provPos := 594 },
 ]
 
 def refs_a_2005_CLIII_c12 : Array Ref :=
 #[
-  { site := "117/(1)", targetAct := "2015-CXLIII", target := "resz:2 AZ UNIÓS ÉRTÉKHATÁRT ELÉRŐ ÉRTÉKŰ KÖZBESZERZÉSEK SZABÁLYAI/fejezet:VI A KÖZBESZERZÉSI ELJÁRÁS MEGINDÍTÁSA", actPos := 1348, provPos := 594 },
   { site := "117/(1)", targetAct := "2003-CXXIX", target := "act", actPos := 2048, provPos := 0 },
   { site := "117/(1)", targetAct := "2015-CXLIII", target := "act", actPos := 1348, provPos := 0 },
   { site := "117/(2)", targetAct := "2015-CXLIII", target := "resz:2 AZ UNIÓS ÉRTÉKHATÁRT ELÉRŐ ÉRTÉKŰ KÖZBESZERZÉSEK SZABÁLYAI/fejezet:VII A FELEK KÖTÖTTSÉGE NYILATKOZATAIKHOZ A KÖZBESZERZÉSI ELJÁRÁSBAN", actPos := 1348, provPos := 647 },
@@ -1824,7 +1823,6 @@ def faults_a_2005_CLIII_c4 : Array Ref :=
   { site := "107/(1)", targetAct := "1993-LXXX", target := "9/D/(3)", actPos := 2048, provPos := 0 },
   { site := "107/(1)", targetAct := "1993-LXXX", target := "9/E/(1)", actPos := 2048, provPos := 0 },
   { site := "108/(1)", targetAct := "2005-CLIII", target := "fejezet:40", actPos := 728, provPos := 826 },
-  { site := "110/(2)", targetAct := "2005-CLIII", target := "13/B/(1)", actPos := 728, provPos := 826 },
   { site := "116", targetAct := "2005-CLIII", target := "alcim:37", actPos := 728, provPos := 826 },
   { site := "117/(1)", targetAct := "2003-CXXIX", target := "act", actPos := 2048, provPos := 0 },
 ]

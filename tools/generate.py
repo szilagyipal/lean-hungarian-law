@@ -26,6 +26,7 @@ from tools.hu_law import (  # noqa: E402
     cite_text,
     classify_heading,
     classify_ref,
+    explode_ranges,
     load_corpus,
     normalize,
     parse_roman,
@@ -207,9 +208,83 @@ def golden() -> None:
             print("FAIL", text)
             print("  got     ", got)
             print("  expected", expected)
+
+    def synthetic_act(key: str, text: str) -> Act:
+        year, roman = key.split("-", 1)
+        return Act(
+            key=key, year=int(year), roman=roman, title="", edition_date="", edition_njt="",
+            amended_by="", njt_url="", path="", provs=build_provisions(read_units(text, False), key, False),
+        )
+
+    # Provide real index collisions, including an interior key for the suffixed range.
+    host = synthetic_act("2099-I", "23. §\n(1) Alfa\na) Alfa\n24. § Alfa\n25. § Alfa\n"
+                                    "63/A. § Alfa\n63/B. § Alfa\n63/C. § Alfa")
+    other = synthetic_act("2099-II", "2. § Alfa\n24. § Beta")
+    ptk = synthetic_act("2013-V", "24. § Gamma")
+    decree_acts = {act.key: act for act in (host, other, ptk)}
+    decree_cases = [
+        ("Korm. rendelet 23. § (1) bekezdés a) pontja", False, [("outside", "23/(1)/a")]),
+        ("kOrM.\tRENDELET 63/A . §", False, [("outside", "63/A")]),
+        ("Korm. rendelet 23. és 24. §", False, [("outside", "23"), ("outside", "24")]),
+        ("Korm. rendelet 23-25. §", False, [("outside", "23"), ("outside", "24"), ("outside", "25")]),
+        ("Korm. rendelet 63/A-63/C. §", False, [("outside", "63/A"), ("outside", "63/C")]),
+        ("Korm. rendelet 23. §, a 2099. évi II. törvény 2. §", False, [("outside", "23"), (other.key, "2")]),
+        ("Korm. rendelet 23. § és e törvény 24. §", False, [("outside", "23"), (host.key, "24")]),
+        ("A Korm. rendelethez kapcsolódik e törvény 24. §-a", False, [(host.key, "24")]),
+        ("Korm. rendelet 23. §", True, [("quoted", "23")]),
+    ]
+    for text, quoted, expected in decree_cases:
+        host.refs = cite_text(normalize(text), host.key, "1", "1", {}, quoted, False)
+        explode_ranges([host, other])
+        got = []
+        for ref in host.refs:
+            status, key = classify_ref(ref, decree_acts, {})
+            got.append((ref.target_act if status == "hit" else status, key))
+        if got != expected:
+            failed += 1
+            print("FAIL decree", text)
+            print("  got     ", got)
+            print("  expected", expected)
+
+    # Mixed point lists can leave a later paragraph to the bare-paragraph pass.
+    # Its owner and source snippet must still come from the listed decree section.
+    lists = [
+        ("11. § 2-3. pontja szerinti, 12. § (1) bekezdése szerinti, "
+         "13. § (4) bekezdés 2-3. pontja szerinti példa.",
+         ["11/n:2", "11/n:3", "12/(1)", "13/(4)/n:2", "13/(4)/n:3"]),
+        ("11. § (1) bekezdése szerinti, 13. § (4) bekezdés 2-3. pontja, "
+         "4. pont b) alpontja, (5) bekezdés 2-4. pontja és (6) bekezdése szerinti példa.",
+         ["11/(1)", "13/(4)/n:2", "13/(4)/n:3", "13/(5)/n:2", "13/(5)/n:3", "13/(5)/n:4", "13/(6)"]),
+    ]
+    for tail, expected in lists:
+        refs = cite_text(normalize("Korm. rendelet " + tail), host.key, "1", "1", abbrev, False, False)
+        got = [classify_ref(ref, decree_acts, {}) for ref in refs]
+        if got != [("outside", key) for key in expected] or any(
+            "Korm." in ref.raw for ref in refs if not ref.target.startswith("11/")
+        ):
+            failed += 1
+            print("FAIL decree list", tail, got)
+
+    # The second section belongs to the decree only across a complete citation list.
+    stops = [
+        ("alapján dönt a hatóság a kérelem szerinti,", host.key),
+        ("szerinti, a 2099. évi II. törvény", other.key),
+        ("szerinti, Ptk.", ptk.key),
+        ("szerinti.", host.key), ("szerinti;", host.key), (",", host.key),
+    ]
+    for bridge, expected_act in stops:
+        text = f"Korm. rendelet 23. § {bridge} 24. § szerinti példa."
+        refs = cite_text(normalize(text), host.key, "1", "1", abbrev, False, False)
+        got = [(r.target_act, classify_ref(r, decree_acts, {})) for r in refs]
+        if got != [("", ("outside", "23")), (expected_act, ("hit", "24"))]:
+            failed += 1
+            print("FAIL decree list boundary", text, got)
     if failed:
         raise SystemExit(f"{failed} golden cases failed")
-    print(f"golden ok ({len(cases)} citation cases, {len(heading_cases)} heading cases)")
+    print(
+        f"golden ok ({len(cases)} citation cases, {len(heading_cases)} heading cases, "
+        f"{len(decree_cases) + len(lists) + len(stops)} decree cases)"
+    )
 
 
 def emit(only: set[str] | None) -> None:

@@ -2237,7 +2237,6 @@ def refs_a_1998_XC_c13 : Array Ref :=
   { site := "121/(2)/a", targetAct := "1998-XC", target := "40", actPos := 382, provPos := 230 },
   { site := "121/(2)/b", targetAct := "1998-XC", target := "42/(4)", actPos := 382, provPos := 242 },
   { site := "121/(3)/b", targetAct := "1998-XC", target := "121/(3)/a", actPos := 382, provPos := 749 },
-  { site := "121/(4)", targetAct := "1998-XC", target := "5/(3)", actPos := 382, provPos := 17 },
   { site := "122", targetAct := "1996-I", target := "79/(2)", actPos := 2048, provPos := 0 },
   { site := "123", targetAct := "2015-CXLIII", target := "2/(3)", actPos := 1348, provPos := 10 },
   { site := "123/e", targetAct := "2015-CXLIII", target := "42/(3)", actPos := 1348, provPos := 515 },
@@ -2254,11 +2253,11 @@ def refs_a_1998_XC_c13 : Array Ref :=
   { site := "127", targetAct := "1998-XC", target := "114", actPos := 382, provPos := 687 },
   { site := "128/(1)", targetAct := "1998-XC", target := "128/(2)", actPos := 382, provPos := 786 },
   { site := "128/(1)/a", targetAct := "1990-C", target := "9", actPos := 124, provPos := 65 },
+  { site := "128/(1)/b", targetAct := "1992-LXXXV", target := "1", actPos := 2048, provPos := 0 },
 ]
 
 def refs_a_1998_XC_c14 : Array Ref :=
 #[
-  { site := "128/(1)/b", targetAct := "1992-LXXXV", target := "1", actPos := 2048, provPos := 0 },
   { site := "128/(1)/b", targetAct := "1992-LXXXV", target := "2", actPos := 2048, provPos := 0 },
   { site := "128/(1)/b", targetAct := "1992-LXXXV", target := "3", actPos := 2048, provPos := 0 },
   { site := "128/(1)/b", targetAct := "1994-XXX", target := "7", actPos := 2048, provPos := 0 },
@@ -2322,11 +2321,11 @@ def refs_a_1998_XC_c14 : Array Ref :=
   { site := "128/(1)/k", targetAct := "1996-I", target := "11/(1)", actPos := 2048, provPos := 0 },
   { site := "128/(1)/l", targetAct := "1997-CXLVI", target := "49/(2)", actPos := 348, provPos := 384 },
   { site := "128/(1)/l", targetAct := "1997-CXLVI", target := "87/(11)", actPos := 348, provPos := 595 },
+  { site := "128/(1)/m", targetAct := "1996-XLIII", target := "23", actPos := 2048, provPos := 0 },
 ]
 
 def refs_a_1998_XC_c15 : Array Ref :=
 #[
-  { site := "128/(1)/m", targetAct := "1996-XLIII", target := "23", actPos := 2048, provPos := 0 },
   { site := "128/(1)/m", targetAct := "1996-XLIII", target := "24/(1)", actPos := 2048, provPos := 0 },
   { site := "128/(1)/n", targetAct := "1994-XLII", target := "1/(2)", actPos := 200, provPos := 5 },
   { site := "128/(1)/o", targetAct := "1997-LXXXI", target := "62/(5)", actPos := 329, provPos := 385 },

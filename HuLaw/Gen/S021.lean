@@ -1058,7 +1058,6 @@ def refs_a_2007_CLXIX_c8 : Array Ref :=
   { site := "91/(3)", targetAct := "2015-CXLIII", target := "act", actPos := 1348, provPos := 0 },
   { site := "93", targetAct := "2007-CLXIX", target := "12/B/(2)", actPos := 848, provPos := 588 },
   { site := "93", targetAct := "2007-CLXIX", target := "12/B/(2)", actPos := 848, provPos := 588 },
-  { site := "93", targetAct := "2007-CLXIX", target := "1/(3)", actPos := 848, provPos := 588 },
   { site := "94/(2)", targetAct := "2007-CLXIX", target := "94/(1)", actPos := 848, provPos := 559 },
 ]
 
@@ -1244,7 +1243,6 @@ def faults_a_2007_CLXIX_c2 : Array Ref :=
   { site := "91/(1)", targetAct := "2003-CXXIX", target := "act", actPos := 2048, provPos := 0 },
   { site := "93", targetAct := "2007-CLXIX", target := "12/B/(2)", actPos := 848, provPos := 588 },
   { site := "93", targetAct := "2007-CLXIX", target := "12/B/(2)", actPos := 848, provPos := 588 },
-  { site := "93", targetAct := "2007-CLXIX", target := "1/(3)", actPos := 848, provPos := 588 },
 ]
 
 def faults_a_2007_CLXIX : Array Ref :=

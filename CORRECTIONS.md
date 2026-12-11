@@ -30,6 +30,14 @@ The guide this project follows says that a reference which looks dead is often o
 
 12. **An annex printed after the last § of a file was read as headings.** 64 section files print `## Melléklet …` and the annex below it, in the file of the last section. Each row of that annex was a heading candidate, so definition rows, table cells and the Parts and Chapters of an annexed agreement became keys. The lines after such a heading are now set aside until the next § or cikk line, as the inside of a `melleklet-N.md` file is. 32 provisions went. 7 citations that had landed on a heading inside such an annex now miss: 5 in the 2003. évi CX. törvény (`a melléklet II. része`), 1 in the 2005. évi CVII. törvény and 1 in the 2010. évi XLI. törvény.
 
+## Sections cited directly after a government decree
+
+The source for Act `2017-CL`, § 83(1)(a), names Government Decree 179/2023 immediately before a reference to § 23. The generator assigned that section to Act `2021-C`, which also has a § 23. In Act `1991-LXXXII`, § 18 point 32 similarly refers to § 63/A(2) of a government decree. The generator reported a missing provision in the host Act. Neither lookup reflects the instrument cited at the source. [Act 2017-CL, § 83](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/2017/2017-evi-cl-torveny-art/83-paragrafus.md) · [Act 1991-LXXXII, § 18](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/1991/1991-evi-lxxxii-torveny/18-paragrafus.md)
+
+The generator records the section reference immediately following `Korm. rendelet` as outside the Act snapshot. A second form occurs in § 83(1)(a) and (3)(a) of Act `2017-CL` and § 15(a) of Act `2026-LXXIV`. In each provision, the decree introduces § 23. Sections 24 and 25 continue the same list. Each section and its list of paragraph and point labels ends in `szerinti`, with a comma before the next section. Paragraphs (3) and (4) later in the first list, and paragraph (3) in the other two, still belong to § 25 of the decree. [Act 2026-LXXIV, § 15](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/2026/2026-evi-lxxiv-torveny/15-paragrafus.md)
+
+The continuation rule requires consecutive section groups made up of citation labels, each ending in `szerinti`. Other intervening words or a new instrument end the match. The counts for `outside` describe references to instruments beyond this Act index. Checking whether the sections exist in the decree would require its own edition and provision index.
+
 ## Read by hand, and what they were
 
 The samples below were read in the snapshot. Two of them were also read on the NJT page named. They are not counted as defects in the Acts.
