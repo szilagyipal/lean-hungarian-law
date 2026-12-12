@@ -30,6 +30,19 @@ The guide this project follows says that a reference which looks dead is often o
 
 12. **An annex printed after the last § of a file was read as headings.** 64 section files print `## Melléklet …` and the annex below it, in the file of the last section. Each row of that annex was a heading candidate, so definition rows, table cells and the Parts and Chapters of an annexed agreement became keys. The lines after such a heading are now set aside until the next § or cikk line, as the inside of a `melleklet-N.md` file is. 32 provisions went. 7 citations that had landed on a heading inside such an annex now miss: 5 in the 2003. évi CX. törvény (`a melléklet II. része`), 1 in the 2005. évi CVII. törvény and 1 in the 2010. évi XLI. törvény.
 
+## Heading lookup with slashes
+
+Act 2011-CXII, site `52/(1b)`, cites `24/B. alcím`. The unique heading already
+has the label `alcim:24/B` under Chapter IV. Splitting its path at the last
+slash discarded the number and returned only the suffix and title. A slash
+in a short title could also hide an ordinary label.
+
+The lookup now removes the heading's recorded parent path and compares the
+remaining label. Distinct parents can still have the same child label. Such
+matches stay separate so the resolver can report ambiguity. On the pinned
+snapshot, 40 references from 38 sites now resolve to 27 distinct headings.
+The provision keys and the number of references are unchanged.
+
 ## Read by hand, and what they were
 
 The samples below were read in the snapshot. Two of them were also read on the NJT page named. They are not counted as defects in the Acts.

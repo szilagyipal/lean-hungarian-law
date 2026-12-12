@@ -3574,7 +3574,7 @@ def refs_a_2018_CXXI_c0 : Array Ref :=
 #[
   { site := "105", targetAct := "2012-CXX", target := "28/(2)", actPos := 1147, provPos := 324 },
   { site := "152", targetAct := "2018-CXXI", target := "7", actPos := 1589, provPos := 8 },
-  { site := "153", targetAct := "2018-LVII", target := "alcim:6/A", actPos := 1554, provPos := 112 },
+  { site := "153", targetAct := "2018-LVII", target := "alcim:6/A A Kormány pénzügyi kötelezettségvállalása", actPos := 1554, provPos := 89 },
   { site := "153", targetAct := "2018-LVII", target := "act", actPos := 1554, provPos := 0 },
   { site := "10/A", targetAct := "2018-CXXI", target := "2/(4)", actPos := 1589, provPos := 226 },
   { site := "154/(1)", targetAct := "2018-CXXI", target := "154/(2)", actPos := 1589, provPos := 214 },
@@ -3837,7 +3837,6 @@ def refs_a_2018_CXXI : Array Ref :=
 
 def faults_a_2018_CXXI_c0 : Array Ref :=
 #[
-  { site := "153", targetAct := "2018-LVII", target := "alcim:6/A", actPos := 1554, provPos := 112 },
   { site := "10/A", targetAct := "2018-CXXI", target := "2/(4)", actPos := 1589, provPos := 226 },
   { site := "155/(1)", targetAct := "2018-CXXI", target := "46/(6)", actPos := 1589, provPos := 226 },
   { site := "155/(2)", targetAct := "2018-CXXI", target := "46/(6)", actPos := 1589, provPos := 226 },

@@ -147,6 +147,27 @@ def golden() -> None:
     if state.get("konyv") != "1 BEVEZETŐ RENDELKEZÉSEK":
         failed += 1
         print("FAIL title", state)
+    # A slash may occur in a label or a title as well as between levels.
+    headings = build_provisions(
+        read_units(
+            "## I. Fejezet\n## 24/B. Példa\n1. § X.\n"
+            "## II. Fejezet\n## 24/B. Másik\n2. § Y.\n"
+            "## 25. Minta A/B\n3. § Z.\n",
+            False,
+        ),
+        "2099-I",
+        False,
+    )
+    for label, expected in (
+        ("alcim:24/B", ["fejezet:I/alcim:24/B Példa", "fejezet:II/alcim:24/B Másik"]),
+        ("alcim:25", ["fejezet:II/alcim:25 Minta A/B"]),
+        ("alcim:24", []),
+        ("fejezet:II", ["fejezet:II"]),
+    ):
+        got = structural_hits(headings, label)
+        if got != expected:
+            failed += 1
+            print("FAIL heading lookup", label, got, expected)
     units = read_units(
         normalize(
             "5. § Az 1. §-ban emlitett egyezmények szövege a következő:\n"

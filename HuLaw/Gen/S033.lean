@@ -465,7 +465,7 @@ def refs_a_2015_XLII_c0 : Array Ref :=
   { site := "1/(10)", targetAct := "2015-XLII", target := "305", actPos := 1326, provPos := 3638 },
   { site := "1/(10)", targetAct := "2015-XLII", target := "306", actPos := 1326, provPos := 3654 },
   { site := "1/(10)", targetAct := "2015-XLII", target := "307", actPos := 1326, provPos := 3660 },
-  { site := "1/(11)", targetAct := "2015-XLII", target := "alcim:124/A", actPos := 1326, provPos := 4608 },
+  { site := "1/(11)", targetAct := "2015-XLII", target := "resz:73 szolgálatteljesítési időben foglalkoztatás/part:A RENDVÉDELMI SZERVNÉL MŰKÖDŐ EGÉSZSÉGÜGYI SZOLGÁLTATÓNÁL FOGLALKOZTATOTTAKRA/fejezet:XXXI EGYES RENDVÉDELMI SZERVEKRE VONATKOZÓ ELTÉRŐ RENDELKEZÉSEK/alcim:124/A A szerződéses határvadász jogviszonya", actPos := 1326, provPos := 3792 },
   { site := "1/A/(2)", targetAct := "2015-XLII", target := "1/A/(1)", actPos := 1326, provPos := 32 },
   { site := "2/n:22", targetAct := "2015-XLII", target := "resz:73 szolgálatteljesítési időben foglalkoztatás/fejezet:XXVII A RENDVÉDELMI TISZTJELÖLT", actPos := 1326, provPos := 2613 },
   { site := "2/n:24", targetAct := "1994-XXXIV", target := "6/A", actPos := 198, provPos := 154 },
@@ -1956,7 +1956,7 @@ def refs_a_2015_XLII_c22 : Array Ref :=
   { site := "287/C/(11a)", targetAct := "2015-XLII", target := "resz:73 szolgálatteljesítési időben foglalkoztatás/fejezet:XIX KÁRTÉRÍTÉSI FELELŐSSÉG ÉS KÁRTALANÍTÁS", actPos := 1326, provPos := 2246 },
   { site := "287/C/(12)", targetAct := "2015-XLII", target := "287/C", actPos := 1326, provPos := 2685 },
   { site := "287/C/(14)", targetAct := "2015-XLII", target := "287/C/(15)", actPos := 1326, provPos := 2713 },
-  { site := "287/C/(15)/a", targetAct := "2012-I", target := "alcim:24/A", actPos := 1102, provPos := 2104 },
+  { site := "287/C/(15)/a", targetAct := "2012-I", target := "resz:2 A MUNKAVISZONY/fejezet:VII A MUNKAVISZONY LÉTESÍTÉSE/alcim:24/A A munkaviszony létesítésének különös feltételei", actPos := 1102, provPos := 240 },
   { site := "287/C/(15)/a", targetAct := "2012-I", target := "act", actPos := 1102, provPos := 0 },
   { site := "287/C/(15a)", targetAct := "2015-XLII", target := "fejezet:VI A SZOLGÁLATI VISZONY LÉTESÍTÉSE/alcim:29 A kifogástalan életvitel ellenőrzése", actPos := 1326, provPos := 360 },
   { site := "287/C/(16)", targetAct := "2015-XLII", target := "287/C/(15)/a", actPos := 1326, provPos := 2714 },
@@ -3298,7 +3298,7 @@ def refs_a_2015_XLII_c42 : Array Ref :=
   { site := "376/b", targetAct := "2015-XLII", target := "376/(5a)", actPos := 1326, provPos := 4608 },
   { site := "377/(1)", targetAct := "2015-XLII", target := "330/(3)", actPos := 1326, provPos := 4608 },
   { site := "377/(1)", targetAct := "2015-XLII", target := "330/(3)", actPos := 1326, provPos := 4608 },
-  { site := "377/(1)", targetAct := "2015-XLII", target := "alcim:50/A", actPos := 1326, provPos := 4608 },
+  { site := "377/(1)", targetAct := "2015-XLII", target := "fejezet:IX A SZOLGÁLATI VISZONY MEGSZŰNÉSE/alcim:50/A Rendvédelmi egészségkárosodási keresetkiegészítés és rendvédelmi", actPos := 1326, provPos := 870 },
   { site := "377/(2)", targetAct := "2015-XLII", target := "330/(3)", actPos := 1326, provPos := 4608 },
   { site := "378/(1)", targetAct := "2025-LXXI", target := "act", actPos := 2048, provPos := 0 },
   { site := "378/(2)", targetAct := "2015-XLII", target := "285/C", actPos := 1326, provPos := 2647 },
@@ -3375,7 +3375,6 @@ def faults_a_2015_XLII_c0 : Array Ref :=
 #[
   { site := "1/(6)", targetAct := "2015-XLII", target := "342/(4)", actPos := 1326, provPos := 4608 },
   { site := "1/(7)", targetAct := "2015-XLII", target := "290/B", actPos := 1326, provPos := 4608 },
-  { site := "1/(11)", targetAct := "2015-XLII", target := "alcim:124/A", actPos := 1326, provPos := 4608 },
   { site := "69/(1)/e", targetAct := "1994-XXXIV", target := "7/E/(1)/f", actPos := 198, provPos := 1716 },
   { site := "82/G/(3)", targetAct := "2015-XLII", target := "82/G/(4)/c", actPos := 1326, provPos := 4608 },
   { site := "86/(2)/c", targetAct := "1995-CXXV", target := "33/(6)", actPos := 253, provPos := 1220 },
@@ -3403,7 +3402,6 @@ def faults_a_2015_XLII_c0 : Array Ref :=
   { site := "280/(3)", targetAct := "2015-XLII", target := "280/(3)/i", actPos := 1326, provPos := 4608 },
   { site := "280/(3)", targetAct := "2015-XLII", target := "280/(3)/j", actPos := 1326, provPos := 4608 },
   { site := "280/(4)", targetAct := "1996-XLIII", target := "341/D", actPos := 2048, provPos := 0 },
-  { site := "287/C/(15)/a", targetAct := "2012-I", target := "alcim:24/A", actPos := 1102, provPos := 2104 },
   { site := "287/L/(3)/d", targetAct := "1978-IV", target := "fejezet:X", actPos := 2048, provPos := 0 },
   { site := "287/L/(3)/d", targetAct := "1978-IV", target := "fejezet:XV", actPos := 2048, provPos := 0 },
   { site := "287/L/(3)/d", targetAct := "1978-IV", target := "fejezet:XV", actPos := 2048, provPos := 0 },
@@ -3437,12 +3435,12 @@ def faults_a_2015_XLII_c0 : Array Ref :=
   { site := "352/b", targetAct := "1996-XLIII", target := "101", actPos := 2048, provPos := 0 },
   { site := "352/b", targetAct := "2015-XLII", target := "100/A", actPos := 1326, provPos := 4608 },
   { site := "352/b", targetAct := "2015-XLII", target := "100/B", actPos := 1326, provPos := 4608 },
+  { site := "352/b", targetAct := "2015-XLII", target := "103/B", actPos := 1326, provPos := 4608 },
+  { site := "352/b", targetAct := "2015-XLII", target := "104/A", actPos := 1326, provPos := 4608 },
 ]
 
 def faults_a_2015_XLII_c1 : Array Ref :=
 #[
-  { site := "352/b", targetAct := "2015-XLII", target := "103/B", actPos := 1326, provPos := 4608 },
-  { site := "352/b", targetAct := "2015-XLII", target := "104/A", actPos := 1326, provPos := 4608 },
   { site := "352/b", targetAct := "2015-XLII", target := "245/I", actPos := 1326, provPos := 4608 },
   { site := "352/b", targetAct := "2015-XLII", target := "254/(2)/a", actPos := 1326, provPos := 4608 },
   { site := "352/b", targetAct := "2015-XLII", target := "293/(1)", actPos := 1326, provPos := 4608 },
@@ -3499,23 +3497,18 @@ def faults_a_2015_XLII_c1 : Array Ref :=
   { site := "376/b", targetAct := "2015-XLII", target := "376/(5a)", actPos := 1326, provPos := 4608 },
   { site := "377/(1)", targetAct := "2015-XLII", target := "330/(3)", actPos := 1326, provPos := 4608 },
   { site := "377/(1)", targetAct := "2015-XLII", target := "330/(3)", actPos := 1326, provPos := 4608 },
-  { site := "377/(1)", targetAct := "2015-XLII", target := "alcim:50/A", actPos := 1326, provPos := 4608 },
   { site := "377/(2)", targetAct := "2015-XLII", target := "330/(3)", actPos := 1326, provPos := 4608 },
   { site := "378/(1)", targetAct := "2025-LXXI", target := "act", actPos := 2048, provPos := 0 },
   { site := "379/A/(9)/c", targetAct := "2015-XLII", target := "alcim:127", actPos := 1326, provPos := 4608 },
   { site := "379/A/(9)/d", targetAct := "2015-XLII", target := "alcim:127", actPos := 1326, provPos := 4608 },
   { site := "381/a", targetAct := "2026-XLVI", target := "79/A/(4)", actPos := 2035, provPos := 251 },
-]
-
-def faults_a_2015_XLII_c2 : Array Ref :=
-#[
   { site := "381/a", targetAct := "2026-XLVI", target := "79/A/(7)", actPos := 2035, provPos := 251 },
   { site := "381/b", targetAct := "2026-XLVI", target := "288/(16)", actPos := 2035, provPos := 251 },
   { site := "381/b", targetAct := "2026-XLVI", target := "288/(19)", actPos := 2035, provPos := 251 },
 ]
 
 def faults_a_2015_XLII : Array Ref :=
-  faults_a_2015_XLII_c0 ++ faults_a_2015_XLII_c1 ++ faults_a_2015_XLII_c2
+  faults_a_2015_XLII_c0 ++ faults_a_2015_XLII_c1
 theorem a_2015_XLII_refs :
     unresolvedAt lookup_a_2015_XLII refs_a_2015_XLII = faults_a_2015_XLII := by
   native_decide

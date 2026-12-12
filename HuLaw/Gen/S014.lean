@@ -1142,7 +1142,7 @@ def refs_a_2001_CVIII_c4 : Array Ref :=
   { site := "16/H/(1)", targetAct := "2001-CVIII", target := "13/B", actPos := 564, provPos := 212 },
   { site := "16/I/(1)", targetAct := "2001-CVIII", target := "12/C/(2)", actPos := 564, provPos := 166 },
   { site := "16/I/(1)", targetAct := "2001-CVIII", target := "12/C/(3)", actPos := 564, provPos := 167 },
-  { site := "16/I/(1)", targetAct := "2023-CIV", target := "alcim:7/A", actPos := 1903, provPos := 214 },
+  { site := "16/I/(1)", targetAct := "2023-CIV", target := "alcim:7/A A P2B rendelet végrehajtására és felügyeletére vonatkozó szabályok", actPos := 1903, provPos := 175 },
 ]
 
 def refs_a_2001_CVIII_c5 : Array Ref :=
@@ -1246,7 +1246,6 @@ def faults_a_2001_CVIII_c0 : Array Ref :=
   { site := "15/G/d", targetAct := "2001-CVIII", target := "15/b", actPos := 564, provPos := 527 },
   { site := "15/G/d", targetAct := "2001-CVIII", target := "15/c", actPos := 564, provPos := 527 },
   { site := "16/(3)", targetAct := "2001-CVIII", target := "2/i", actPos := 564, provPos := 527 },
-  { site := "16/I/(1)", targetAct := "2023-CIV", target := "alcim:7/A", actPos := 1903, provPos := 214 },
   { site := "16/I/(2)", targetAct := "1996-LVII", target := "12/C/(4)", actPos := 276, provPos := 1589 },
   { site := "16/I/(2)", targetAct := "1996-LVII", target := "12/C/(5)", actPos := 276, provPos := 1589 },
   { site := "17/(1)/a", targetAct := "2001-CVIII", target := "17/(2)/d", actPos := 564, provPos := 527 },

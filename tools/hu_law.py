@@ -1511,7 +1511,9 @@ def structural_hits(provs: list[Prov], target: str) -> list[str]:
     for prov in provs:
         if prov.kind not in {"fejezet", "alcim", "cim", "konyv", "resz", "part", "melleklet"}:
             continue
-        last = prov.key.rsplit("/", 1)[-1]
+        # A slash can be part of the number (24/B) or of the title.
+        # Remove only the recorded parent path, if present.
+        last = prov.key.removeprefix(prov.parent + "/")
         if structural_head(last) in aliases:
             hits.append(prov.key)
     return hits

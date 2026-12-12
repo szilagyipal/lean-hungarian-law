@@ -304,7 +304,7 @@ def refs_a_2017_CXVIII_c1 : Array Ref :=
   { site := "22/K/(5)", targetAct := "2017-CXVIII", target := "22/G/(1)/e", actPos := 1485, provPos := 227 },
   { site := "22/K/(7)", targetAct := "2017-CXVIII", target := "22/K/(6)", actPos := 1485, provPos := 258 },
   { site := "22/L/(1)", targetAct := "2017-CXVIII", target := "22/L", actPos := 1485, provPos := 263 },
-  { site := "22/L/(1)", targetAct := "2017-CXVIII", target := "alcim:7/A", actPos := 1485, provPos := 279 },
+  { site := "22/L/(1)", targetAct := "2017-CXVIII", target := "fejezet:II EGYES BÍRÓSÁGI NEMPERES ELJÁRÁSOK/alcim:7/A A kapcsolattartásra vonatkozó határozat végrehajtása iránti eljárás", actPos := 1485, provPos := 162 },
   { site := "22/L/(1)", targetAct := "2017-CXVIII", target := "22/L/(2)", actPos := 1485, provPos := 265 },
   { site := "22/L/(1)", targetAct := "2017-CXVIII", target := "22/L/(3)", actPos := 1485, provPos := 266 },
   { site := "22/L/(1)", targetAct := "2017-CXVIII", target := "22/L/(4)", actPos := 1485, provPos := 267 },
@@ -322,7 +322,7 @@ def refs_a_2017_CXVIII_c1 : Array Ref :=
   { site := "22/L/(10)", targetAct := "2017-CXVIII", target := "22/L/(3)", actPos := 1485, provPos := 266 },
   { site := "22/L/(10)", targetAct := "2017-CXVIII", target := "22/L/(4)", actPos := 1485, provPos := 267 },
   { site := "22/L/(10)", targetAct := "2017-CXVIII", target := "22/L/(5)", actPos := 1485, provPos := 268 },
-  { site := "25", targetAct := "2017-CXVIII", target := "alcim:7/A", actPos := 1485, provPos := 279 },
+  { site := "25", targetAct := "2017-CXVIII", target := "fejezet:II EGYES BÍRÓSÁGI NEMPERES ELJÁRÁSOK/alcim:7/A A kapcsolattartásra vonatkozó határozat végrehajtása iránti eljárás", actPos := 1485, provPos := 162 },
   { site := "26", targetAct := "2017-CXVIII", target := "22/L", actPos := 1485, provPos := 263 },
 ]
 
@@ -333,8 +333,6 @@ def faults_a_2017_CXVIII_c0 : Array Ref :=
 #[
   { site := "22/D/(2)/c", targetAct := "2017-CXVIII", target := "180/B", actPos := 1485, provPos := 279 },
   { site := "22/F/(1)", targetAct := "2017-CXVIII", target := "22/F/(1)/c", actPos := 1485, provPos := 279 },
-  { site := "22/L/(1)", targetAct := "2017-CXVIII", target := "alcim:7/A", actPos := 1485, provPos := 279 },
-  { site := "25", targetAct := "2017-CXVIII", target := "alcim:7/A", actPos := 1485, provPos := 279 },
 ]
 
 def faults_a_2017_CXVIII : Array Ref :=
@@ -2166,7 +2164,7 @@ def refs_a_2017_CLI_c0 : Array Ref :=
   { site := "51/(2)", targetAct := "2017-CLI", target := "51/(1)", actPos := 1496, provPos := 292 },
   { site := "51/(3)", targetAct := "2017-CLI", target := "51/(1)", actPos := 1496, provPos := 292 },
   { site := "51/(4)", targetAct := "2017-CLI", target := "51/(3)", actPos := 1496, provPos := 294 },
-  { site := "54/(4)", targetAct := "2017-CLI", target := "alcim:34/A", actPos := 1496, provPos := 943 },
+  { site := "54/(4)", targetAct := "2017-CLI", target := "fejezet:IV AZ ADÓIGAZGATÁSI ELJÁRÁS ÁLTALÁNOS SZABÁLYAI/alcim:34/A Elektronikus hírközlő hálózat útján történő meghallgatás", actPos := 1496, provPos := 441 },
   { site := "57/(2)", targetAct := "2017-CLI", target := "60/(1)", actPos := 1496, provPos := 351 },
   { site := "57/(2)", targetAct := "2017-CLI", target := "37", actPos := 1496, provPos := 192 },
   { site := "61/(1)", targetAct := "2017-CLI", target := "45/(1)", actPos := 1496, provPos := 241 },
@@ -2322,7 +2320,6 @@ def faults_a_2017_CLI_c0 : Array Ref :=
 #[
   { site := "36/(4)/e", targetAct := "2017-CLI", target := "195/A/(1)", actPos := 1496, provPos := 943 },
   { site := "42/A", targetAct := "2017-CLI", target := "123/A", actPos := 1496, provPos := 943 },
-  { site := "54/(4)", targetAct := "2017-CLI", target := "alcim:34/A", actPos := 1496, provPos := 943 },
   { site := "80/(1)", targetAct := "2017-CLI", target := "27/c", actPos := 1496, provPos := 943 },
   { site := "87/A/(2)", targetAct := "2017-CLI", target := "87/A/(4a)", actPos := 1496, provPos := 943 },
   { site := "87/A/(3)", targetAct := "2017-CLI", target := "87/A/(4a)", actPos := 1496, provPos := 943 },

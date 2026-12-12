@@ -6210,7 +6210,7 @@ def refs_a_2011_CXCIV_c5 : Array Ref :=
   { site := "53", targetAct := "2011-CXCIV", target := "fejezet:IV A KÖLTSÉGVETÉSI TANÁCS/alcim:6 A Költségvetési Tanács feladatai", actPos := 1091, provPos := 256 },
   { site := "53", targetAct := "2011-CXCIV", target := "fejezet:IV A KÖLTSÉGVETÉSI TANÁCS/alcim:7 A Költségvetési Tanács eljárása az államadósság mértékének vizsgálatában", actPos := 1091, provPos := 288 },
   { site := "53", targetAct := "2011-CXCIV", target := "fejezet:IV A KÖLTSÉGVETÉSI TANÁCS/alcim:8 A Költségvetési Tanács működése", actPos := 1091, provPos := 298 },
-  { site := "53", targetAct := "2011-CXCIV", target := "alcim:8/A", actPos := 1091, provPos := 491 },
+  { site := "53", targetAct := "2011-CXCIV", target := "fejezet:V/alcim:8/A A közterhek", actPos := 1091, provPos := 306 },
   { site := "55", targetAct := "2011-CXCIV", target := "15/(1a)", actPos := 1091, provPos := 207 },
   { site := "55", targetAct := "2011-CXCIV", target := "23/(3)", actPos := 1091, provPos := 269 },
   { site := "55", targetAct := "2011-CXCIV", target := "23/(4)", actPos := 1091, provPos := 273 },
@@ -6251,7 +6251,6 @@ def faults_a_2011_CXCIV_c0 : Array Ref :=
   { site := "52", targetAct := "2022-LXIX", target := "act", actPos := 2048, provPos := 0 },
   { site := "52/B", targetAct := "2013-CXXXIX", target := "23/(1)/a", actPos := 1217, provPos := 2250 },
   { site := "52/C", targetAct := "2011-CXCIV", target := "10/A/c", actPos := 1091, provPos := 491 },
-  { site := "53", targetAct := "2011-CXCIV", target := "alcim:8/A", actPos := 1091, provPos := 491 },
 ]
 
 def faults_a_2011_CXCIV : Array Ref :=
@@ -10753,7 +10752,7 @@ def refs_a_2011_CCIV_c14 : Array Ref :=
   { site := "111/(8)", targetAct := "2011-CCIV", target := "39/(3)", actPos := 1097, provPos := 514 },
   { site := "111/(8)", targetAct := "2011-CCIV", target := "46/(3)", actPos := 1097, provPos := 652 },
   { site := "111/(8)", targetAct := "2011-CCIV", target := "48/D/(2)", actPos := 1097, provPos := 717 },
-  { site := "111/(8)", targetAct := "2011-CCIV", target := "alcim:28/A", actPos := 1097, provPos := 2124 },
+  { site := "111/(8)", targetAct := "2011-CCIV", target := "resz:4 A HALLGATÓ/fejezet:XII A MAGYAR ÁLLAMI (RÉSZ)ÖSZTÖNDÍJAS ÉS AZ ÖNKÖLTSÉGES HALLGATÓ/alcim:28/A A magyar állami (rész)ösztöndíjjal támogatott képzés sajátos feltételei", actPos := 1097, provPos := 692 },
   { site := "111/(8)", targetAct := "2011-CCIV", target := "act", actPos := 1097, provPos := 0 },
   { site := "112/(1)", targetAct := "2011-CCIV", target := "112/(5a)", actPos := 1097, provPos := 1849 },
   { site := "112/(1)", targetAct := "1993-LXXX", target := "act", actPos := 2048, provPos := 0 },
@@ -11166,7 +11165,6 @@ def faults_a_2011_CCIV_c0 : Array Ref :=
   { site := "108/n:4", targetAct := "2011-CCIV", target := "3/n:6", actPos := 1097, provPos := 2124 },
   { site := "109/(2)", targetAct := "2011-CCIV", target := "111/(4)", actPos := 1097, provPos := 2124 },
   { site := "109/(2)", targetAct := "2011-CCIV", target := "111/(5)", actPos := 1097, provPos := 2124 },
-  { site := "111/(8)", targetAct := "2011-CCIV", target := "alcim:28/A", actPos := 1097, provPos := 2124 },
   { site := "112/(1)", targetAct := "1993-LXXX", target := "act", actPos := 2048, provPos := 0 },
   { site := "112/(2)", targetAct := "2005-CXXXIX", target := "act", actPos := 2048, provPos := 0 },
   { site := "114/A/(2)", targetAct := "2012-CCVIII", target := "44/(3a)", actPos := 2048, provPos := 0 },
@@ -11191,11 +11189,11 @@ def faults_a_2011_CCIV_c0 : Array Ref :=
   { site := "115/(4b)", targetAct := "2011-CCIV", target := "157/(2)", actPos := 1097, provPos := 2124 },
   { site := "115/(10)", targetAct := "2017-LXX", target := "act", actPos := 2048, provPos := 0 },
   { site := "115/(24)", targetAct := "2018-XC", target := "act", actPos := 2048, provPos := 0 },
+  { site := "117/(6)", targetAct := "2011-CCIV", target := "resz:C", actPos := 1097, provPos := 2124 },
 ]
 
 def faults_a_2011_CCIV_c1 : Array Ref :=
 #[
-  { site := "117/(6)", targetAct := "2011-CCIV", target := "resz:C", actPos := 1097, provPos := 2124 },
   { site := "117/(6)", targetAct := "2011-CCIV", target := "117/(6)/i", actPos := 1097, provPos := 2124 },
   { site := "117/B/(1)", targetAct := "2011-CCIV", target := "11/A/(1)", actPos := 1097, provPos := 2124 },
   { site := "117/B/(1)", targetAct := "2011-CCIV", target := "alcim:9/A", actPos := 1097, provPos := 2124 },
@@ -26591,8 +26589,8 @@ def refs_a_2012_II_c1 : Array Ref :=
   { site := "29/(1)/l", targetAct := "2012-II", target := "29/(1)/k", actPos := 1103, provPos := 215 },
   { site := "29/(1)/l", targetAct := "2012-II", target := "29/(1)/l", actPos := 1103, provPos := 216 },
   { site := "29/(1)/l", targetAct := "2012-II", target := "29/(1)/k", actPos := 1103, provPos := 215 },
-  { site := "29/(3)/a", targetAct := "2012-II", target := "alcim:132/B", actPos := 1103, provPos := 2470 },
-  { site := "29/(3)/b", targetAct := "2012-II", target := "alcim:136/A", actPos := 1103, provPos := 2470 },
+  { site := "29/(3)/a", targetAct := "2012-II", target := "resz:5 EGYES SZABÁLYSÉRTÉSEK/fejezet:XXIII SZABÁLYSÉRTÉSI ELZÁRÁSSAL IS BÜNTETHETŐ SZABÁLYSÉRTÉSEK/alcim:132/B Korlátozott robbanóanyag-prekurzorral kapcsolatos tevékenység folytatása az", actPos := 1103, provPos := 1885 },
+  { site := "29/(3)/b", targetAct := "2012-II", target := "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:136/A Korlátozott robbanóanyag-prekurzorral kapcsolatos szabálysértés", actPos := 1103, provPos := 1937 },
   { site := "39/(3)", targetAct := "2012-II", target := "39/(2)/g", actPos := 1103, provPos := 276 },
   { site := "39/(3)", targetAct := "2012-II", target := "39/(2)/h", actPos := 1103, provPos := 277 },
   { site := "39/(3)", targetAct := "2012-II", target := "39/(2)/i", actPos := 1103, provPos := 278 },
@@ -27245,8 +27243,6 @@ def faults_a_2012_II_c0 : Array Ref :=
   { site := "27/(2a)/b", targetAct := "2012-II", target := "27/(2a)/c", actPos := 1103, provPos := 2470 },
   { site := "29/(1)/l", targetAct := "2012-II", target := "resz:ÁLTALÁNOS", actPos := 1103, provPos := 2470 },
   { site := "29/(1)/l", targetAct := "2012-II", target := "resz:KÜLÖNÖS", actPos := 1103, provPos := 2470 },
-  { site := "29/(3)/a", targetAct := "2012-II", target := "alcim:132/B", actPos := 1103, provPos := 2470 },
-  { site := "29/(3)/b", targetAct := "2012-II", target := "alcim:136/A", actPos := 1103, provPos := 2470 },
   { site := "98/(5)", targetAct := "2012-II", target := "98/(5)/b", actPos := 1103, provPos := 2470 },
   { site := "99/A/(3)/a", targetAct := "2012-II", target := "99/A/(2a)", actPos := 1103, provPos := 2470 },
   { site := "117/(2)", targetAct := "2012-II", target := "117/(2)/f", actPos := 1103, provPos := 2470 },
@@ -29348,7 +29344,7 @@ def refs_a_2012_XXXVI_c18 : Array Ref :=
   { site := "146/(4)", targetAct := "2012-XXXVI", target := "145/I", actPos := 1118, provPos := 1559 },
   { site := "146/(4)", targetAct := "2012-XXXVI", target := "147/(1)", actPos := 1118, provPos := 1597 },
   { site := "146/(4)", targetAct := "AT", target := "cikk:7/(3)", actPos := 1010, provPos := 301 },
-  { site := "146/(4)", targetAct := "2012-XXXVI", target := "alcim:10/A", actPos := 1118, provPos := 1671 },
+  { site := "146/(4)", targetAct := "2012-XXXVI", target := "resz:1 AZ ORSZÁGGYŰLÉS SZERVEZETE/fejezet:III AZ ORSZÁGGYŰLÉSI BIZOTTSÁGOK/alcim:10/A A bizottságok vizsgálati tevékenysége", actPos := 1118, provPos := 307 },
   { site := "146/(5)", targetAct := "2012-XXXVI", target := "44", actPos := 1118, provPos := 496 },
   { site := "146/(5)", targetAct := "2012-XXXVI", target := "145/(1)", actPos := 1118, provPos := 1513 },
   { site := "146/(5)", targetAct := "2012-XXXVI", target := "145/(3)", actPos := 1118, provPos := 1516 },
@@ -29523,7 +29519,6 @@ def faults_a_2012_XXXVI_c1 : Array Ref :=
   { site := "146/(2)", targetAct := "2012-XXXVI", target := "160/(1)/h", actPos := 1118, provPos := 1671 },
   { site := "146/(2)", targetAct := "2012-XXXVI", target := "alcim:18", actPos := 1118, provPos := 1671 },
   { site := "146/(2)", targetAct := "2012-XXXVI", target := "alcim:18/A", actPos := 1118, provPos := 1671 },
-  { site := "146/(4)", targetAct := "2012-XXXVI", target := "alcim:10/A", actPos := 1118, provPos := 1671 },
   { site := "146/(5)", targetAct := "2012-XXXVI", target := "alcim:19", actPos := 1118, provPos := 1671 },
   { site := "146/(6)/f", targetAct := "2012-XXXVI", target := "158/(32)/b", actPos := 1118, provPos := 1671 },
   { site := "146/(6)/f", targetAct := "2012-XXXVI", target := "158/(32)/c", actPos := 1118, provPos := 1671 },

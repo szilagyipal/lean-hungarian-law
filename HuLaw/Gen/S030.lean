@@ -780,7 +780,7 @@ def refs_a_2013_LXXXVIII_c2 : Array Ref :=
   { site := "14/A/(4)", targetAct := "2013-LXXXVIII", target := "14/A/(2)/a", actPos := 1203, provPos := 323 },
   { site := "14/A/(4)", targetAct := "2013-LXXXVIII", target := "14/A/(2)/b", actPos := 1203, provPos := 324 },
   { site := "14/A/(7)", targetAct := "2013-LXXXVIII", target := "14/A/(6)", actPos := 1203, provPos := 328 },
-  { site := "14/B/(4)", targetAct := "2013-LXXXVIII", target := "alcim:14/A", actPos := 1203, provPos := 742 },
+  { site := "14/B/(4)", targetAct := "2013-LXXXVIII", target := "part:6/alcim:14/A Az érintettek jogai és ezek érvényesítése", actPos := 1203, provPos := 319 },
   { site := "14/F/(1)", targetAct := "2009-XLVII", target := "act", actPos := 919, provPos := 0 },
   { site := "14/F/(1)", targetAct := "2009-XLVII", target := "act", actPos := 919, provPos := 0 },
   { site := "14/F/(2)", targetAct := "2009-XLVII", target := "act", actPos := 919, provPos := 0 },
@@ -1126,7 +1126,6 @@ def faults_a_2013_LXXXVIII_c0 : Array Ref :=
   { site := "8/(2a)", targetAct := "2013-LXXXVIII", target := "8/(2a)/c", actPos := 1203, provPos := 742 },
   { site := "8/(3)/a", targetAct := "2013-LXXXVIII", target := "8/(3)/j", actPos := 1203, provPos := 742 },
   { site := "11/(2)", targetAct := "2013-LXXXVIII", target := "11/(2)/g", actPos := 1203, provPos := 742 },
-  { site := "14/B/(4)", targetAct := "2013-LXXXVIII", target := "alcim:14/A", actPos := 1203, provPos := 742 },
   { site := "25/(3)", targetAct := "2013-LXXXVIII", target := "84/(2)", actPos := 1203, provPos := 742 },
   { site := "26/(1)/a", targetAct := "2017-XC", target := "35/A", actPos := 1469, provPos := 7437 },
   { site := "26/(1)/a", targetAct := "2017-XC", target := "46/B", actPos := 1469, provPos := 7437 },
@@ -1163,11 +1162,11 @@ def faults_a_2013_LXXXVIII_c0 : Array Ref :=
   { site := "28/(1)/a", targetAct := "1997-CLIV", target := "91/C/(2)", actPos := 351, provPos := 3212 },
   { site := "28/(2)/a", targetAct := "2013-LXXXVIII", target := "42/(1)", actPos := 1203, provPos := 742 },
   { site := "28/(3)", targetAct := "2013-LXXXVIII", target := "35/A", actPos := 1203, provPos := 742 },
+  { site := "28/(3)", targetAct := "2013-LXXXVIII", target := "35/B", actPos := 1203, provPos := 742 },
 ]
 
 def faults_a_2013_LXXXVIII_c1 : Array Ref :=
 #[
-  { site := "28/(3)", targetAct := "2013-LXXXVIII", target := "35/B", actPos := 1203, provPos := 742 },
   { site := "28/(3)", targetAct := "2013-LXXXVIII", target := "42/(1)", actPos := 1203, provPos := 742 },
   { site := "28/(3)", targetAct := "2013-LXXXVIII", target := "58/(1)/e", actPos := 1203, provPos := 742 },
   { site := "28/(3)", targetAct := "2013-LXXXVIII", target := "91/C/(1)", actPos := 1203, provPos := 742 },

@@ -10268,7 +10268,7 @@ def refs_a_2007_CXXIX_c0 : Array Ref :=
   { site := "8/A", targetAct := "2007-CXXIX", target := "8/(1)", actPos := 833, provPos := 119 },
   { site := "8/A", targetAct := "2007-CXXIX", target := "8/(3a)", actPos := 833, provPos := 122 },
   { site := "8/C/(2)", targetAct := "2007-CXXIX", target := "8/C/(1)", actPos := 833, provPos := 127 },
-  { site := "9/(1a)", targetAct := "2021-C", target := "alcim:40/E", actPos := 1783, provPos := 771 },
+  { site := "9/(1a)", targetAct := "2021-C", target := "resz:2 A VÁLTOZÁSOK VEZETÉSÉNEK SZABÁLYAI/fejezet:XI A VÁLTOZÁS VEZETÉSÉNEK KÜLÖNÖS SZABÁLYAI/alcim:40/E Zártkerti ingatlan művelés alóli kivonása", actPos := 1783, provPos := 535 },
   { site := "9/(1a)", targetAct := "2021-C", target := "act", actPos := 1783, provPos := 0 },
   { site := "9/(2)", targetAct := "2007-CXXIX", target := "2/n:19", actPos := 833, provPos := 37 },
   { site := "9/(2a)", targetAct := "2007-CXXIX", target := "2/n:28", actPos := 833, provPos := 46 },
@@ -10796,7 +10796,6 @@ def refs_a_2007_CXXIX : Array Ref :=
 
 def faults_a_2007_CXXIX_c0 : Array Ref :=
 #[
-  { site := "9/(1a)", targetAct := "2021-C", target := "alcim:40/E", actPos := 1783, provPos := 771 },
   { site := "17/D/(1)", targetAct := "2017-CLIII", target := "14/(5)", actPos := 1498, provPos := 957 },
   { site := "17/D/(1)", targetAct := "2017-CLIII", target := "14/(6)", actPos := 1498, provPos := 957 },
   { site := "17/D/(1)", targetAct := "2017-CLIII", target := "14/(7)", actPos := 1498, provPos := 957 },

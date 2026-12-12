@@ -2731,7 +2731,7 @@ def refs_a_2023_XC_c7 : Array Ref :=
   { site := "146/(7)", targetAct := "2023-XC", target := "146/(3)", actPos := 1897, provPos := 1461 },
   { site := "146/(7)", targetAct := "2023-XC", target := "146/(2)/e", actPos := 1897, provPos := 1460 },
   { site := "146/(8)", targetAct := "2023-XC", target := "146/(7)", actPos := 1897, provPos := 1470 },
-  { site := "147/(2)", targetAct := "2016-CLVI", target := "alcim:6/B", actPos := 1418, provPos := 233 },
+  { site := "147/(2)", targetAct := "2016-CLVI", target := "part:ADATSZOLGÁLTATÁS/alcim:6/B A szálláshely-szolgáltatást igénybe vevők bejelentkezésével kapcsolatos", actPos := 1418, provPos := 150 },
   { site := "147/(2)", targetAct := "2016-CLVI", target := "act", actPos := 1418, provPos := 0 },
   { site := "147/(3)", targetAct := "2023-XC", target := "147/(2)", actPos := 1897, provPos := 1482 },
   { site := "147/A", targetAct := "2023-XC", target := "147/A/(8)", actPos := 1897, provPos := 3037 },
@@ -3425,7 +3425,6 @@ def faults_a_2023_XC_c1 : Array Ref :=
   { site := "68/(1)", targetAct := "2023-XC", target := "68/(1)/c", actPos := 1897, provPos := 3037 },
   { site := "132/(2)", targetAct := "2023-XC", target := "132/(2)/b", actPos := 1897, provPos := 3037 },
   { site := "132/(9)", targetAct := "2023-XC", target := "132/(9)/f", actPos := 1897, provPos := 3037 },
-  { site := "147/(2)", targetAct := "2016-CLVI", target := "alcim:6/B", actPos := 1418, provPos := 233 },
   { site := "147/A", targetAct := "2023-XC", target := "147/A/(8)", actPos := 1897, provPos := 3037 },
   { site := "150/(1)/b/be", targetAct := "2023-XC", target := "150/(1)/e", actPos := 1897, provPos := 3037 },
   { site := "150/(1)/b/be", targetAct := "2023-XC", target := "150/(1)/f", actPos := 1897, provPos := 3037 },
@@ -3482,11 +3481,11 @@ def faults_a_2023_XC_c1 : Array Ref :=
   { site := "286/(15)", targetAct := "2023-XC", target := "30/(1)/j", actPos := 1897, provPos := 3037 },
   { site := "286/(15)", targetAct := "2023-XC", target := "30/(2)/d", actPos := 1897, provPos := 3037 },
   { site := "286/(15)", targetAct := "2007-II", target := "fejezet:I", actPos := 2048, provPos := 0 },
+  { site := "286/(16)", targetAct := "2007-II", target := "fejezet:IX", actPos := 2048, provPos := 0 },
 ]
 
 def faults_a_2023_XC_c2 : Array Ref :=
 #[
-  { site := "286/(16)", targetAct := "2007-II", target := "fejezet:IX", actPos := 2048, provPos := 0 },
   { site := "286/(16)", targetAct := "2007-II", target := "act", actPos := 2048, provPos := 0 },
   { site := "291/a", targetAct := "2023-XC", target := "350/b", actPos := 1897, provPos := 3037 },
   { site := "291/a", targetAct := "2023-XC", target := "350/d", actPos := 1897, provPos := 3037 },
