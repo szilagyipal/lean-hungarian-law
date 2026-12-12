@@ -42,6 +42,11 @@ SEED_ABBREV = {
     "Kbt": "2015-CXLIII",
 }
 
+# Statutory short names that may introduce a section directly when global
+# abbreviation lookup is inconclusive. See Act 2017-CLIII, § 132.
+SECTION_SHORT_NAMES = {"Avt": "2017-CLIII"}
+DIRECT_SHORT_NAME_RE = re.compile(r"(?<![\w.])([A-ZÁÉÍÓÖŐÚÜŰ]\w*)\.[ \t]+(?=\d)")
+
 ACT_RE = re.compile(
     r"(?<!\d)(?P<year>\d{4})\.\s*évi\s+(?P<roman>[IVXLCDM]+)\.\s*törvény\w*",
     re.IGNORECASE,
@@ -990,11 +995,27 @@ def cite_text(
     is_at: bool,
     bek: str | None = None,
     inherited: str | None = None,
+    section_fallbacks: dict[str, str] | None = None,
 ) -> list[RawRef]:
     if not text.strip():
         return []
     refs: list[RawRef] = []
     occupied: list[tuple[int, int]] = []
+
+    if section_fallbacks is None:
+        section_fallbacks = SECTION_SHORT_NAMES
+    direct_owners = {}
+    if any(name in text for name in section_fallbacks):
+        for match in DIRECT_SHORT_NAME_RE.finditer(text):
+            name = match[1]
+            if name in section_fallbacks and name not in abbrev:
+                direct_owners[match.end()] = section_fallbacks[name]
+
+    def section_owner(start: int) -> str:
+        if start in direct_owners:
+            return direct_owners[start]
+        window = text[max(0, start - 180) : start]
+        return last_act_in(window, current_act, abbrev, inherited)
 
     def free(start: int, end: int) -> bool:
         return all(end <= left or start >= right for left, right in occupied)
@@ -1027,8 +1048,7 @@ def cite_text(
 
     for match in SEC_RANGE_RE.finditer(text):
         expanded = expand_plain_range(match.group("a"), match.group("b"))
-        window = text[max(0, match.start() - 180) : match.start()]
-        target_act = last_act_in(window, current_act, abbrev, inherited)
+        target_act = section_owner(match.start())
         if expanded:
             add(match.start(), match.end(), target_act, expanded)
         else:
@@ -1040,16 +1060,14 @@ def cite_text(
         labels = re.findall(r"(?:\d+:)?\d+(?:/[A-Z])?", match.group("body"))
         if not labels:
             continue
-        window = text[max(0, match.start() - 180) : match.start()]
-        target_act = last_act_in(window, current_act, abbrev, inherited)
+        target_act = section_owner(match.start())
         tail, end = section_targets(labels[-1], match.end())
         add(match.start(), end, target_act, labels[:-1] + tail)
 
     for match in SEC_RE.finditer(text):
         if not free(match.start(), match.end()):
             continue
-        window = text[max(0, match.start() - 180) : match.start()]
-        target_act = last_act_in(window, current_act, abbrev, inherited)
+        target_act = section_owner(match.start())
         targets, end = section_targets(match.group("s"), match.end())
         add(match.start(), end, target_act, targets)
 
@@ -1240,6 +1258,16 @@ def inherited_act(
 
 def cite_act(act: Act, abbrev: dict[str, str]) -> None:
     sections = section_list(act.provs)
+    # A numbered definition in this Act can qualify or contradict an official
+    # short name. In that case leave ownership to ordinary citation resolution.
+    fallbacks = {name: key for name, key in SECTION_SHORT_NAMES.items() if name not in abbrev}
+    for prov in act.provs:
+        if not fallbacks:
+            break
+        if "továbbiakban" in prov.text.lower() and any(name in prov.text for name in fallbacks):
+            for name, target in abbrev_declarations(prov.text, ""):
+                if target and name in fallbacks and target != fallbacks[name]:
+                    del fallbacks[name]
     is_at = act.key == "AT"
     text_of = {prov.key: prov.text for prov in act.provs}
     parent_of = {prov.key: prov.parent for prov in act.provs}
@@ -1259,6 +1287,7 @@ def cite_act(act: Act, abbrev: dict[str, str]) -> None:
             is_at and prov.kind in {"cikk", "bekezdes", "pont", "alpont", "zaro"},
             bek=prov.label if prov.kind == "bekezdes" else _bek_of(prov.key),
             inherited=inherited_act(prov.key, text_of, parent_of, abbrev, act.key),
+            section_fallbacks=fallbacks,
         )
         for ref in found:
             if ref.target.startswith("rel:"):
@@ -1272,8 +1301,7 @@ def cite_act(act: Act, abbrev: dict[str, str]) -> None:
     act.refs = refs
 
 
-def extract_abbrevs(text: str, current_act: str) -> dict[str, str]:
-    found: dict[str, str] = {}
+def abbrev_declarations(text: str, current_act: str):
     for match in ABBR_DEF_RE.finditer(normalize(text)):
         window = match.group("window")
         act_matches = list(ACT_RE.finditer(window))
@@ -1293,8 +1321,11 @@ def extract_abbrevs(text: str, current_act: str) -> dict[str, str]:
                 continue
             if piece.lower() in {"törvény", "rendelet"}:
                 continue
-            found[piece] = target
-    return found
+            yield piece, target
+
+
+def extract_abbrevs(text: str, current_act: str) -> dict[str, str]:
+    return dict(abbrev_declarations(text, current_act))
 
 
 def parse_readme(text: str) -> dict[str, str]:

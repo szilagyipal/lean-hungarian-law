@@ -31,9 +31,9 @@ Two public pipelines were the models:
 | Acts, including the Fundamental Law | 2,048 |
 | Provisions (sections, articles, paragraphs, points, chapters, annexes as one node) | 433,397 |
 | References the parser kept | 247,186 |
-| Resolved to a provision | 215,466 |
+| Resolved to a provision | 215,469 |
 | of which the provision is vacant or only a repeal placeholder | 11,859 |
-| Named provision is not in that Act | 23,460 |
+| Named provision is not in that Act | 23,457 |
 | Named Act is not in the snapshot | 6,340 |
 | Structural label that matches more than one provision (set aside) | 35 |
 | Citations inside a quoted treaty text (set aside) | 1,885 |

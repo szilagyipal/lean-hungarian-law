@@ -23,6 +23,7 @@ from tools.hu_law import (  # noqa: E402
     apply_headings,
     build_provisions,
     cap_text,
+    cite_act,
     cite_text,
     classify_heading,
     classify_ref,
@@ -207,9 +208,37 @@ def golden() -> None:
             print("FAIL", text)
             print("  got     ", got)
             print("  expected", expected)
+
+    # Only the name immediately before a section number supplies this owner.
+    avt_cases = [
+        ("Avt. 29. § (1) bekezdés", {}, [("2017-CLIII", "29/(1)")]),
+        ("Avt. 4–6. §", {}, [("2017-CLIII", str(n)) for n in (4, 5, 6)]),
+        ("Avt. 4. és 6. §", {}, [("2017-CLIII", "4"), ("2017-CLIII", "6")]),
+        ("Rövid név: Avt.", {}, []),
+        ("a kitalált törvény (a továbbiakban: Avt.) 17. §", {}, [("2099-I", "17")]),
+        ("az Avt. szerint alkalmazandó 17. §", {}, [("2099-I", "17")]),
+        ("Mavt. 29. §", {}, [("2099-I", "29")]),
+        ("Avt. 29. §", {"Avt": "2099-II"}, [("2099-II", "29")]),
+    ]
+    for text, names, expected in avt_cases:
+        refs = cite_text(normalize(text), "2099-I", "1", "1", names, False, False)
+        got = [(r.target_act, r.target) for r in refs]
+        if got != expected:
+            failed += 1
+            print("FAIL Avt citation", text, got, expected)
+
+    text = "1. § A 2099. évi II. törvény (a továbbiakban: Avt.).\n2. § Az Avt. 29. §-a."
+    host = Act(key="2099-I", title="", year=2099, roman="I", edition_date="", edition_njt="",
+               amended_by="", njt_url="", path="", provs=build_provisions(read_units(text, False), "2099-I", False))
+    # With a conflict in this Act, the official fallback must remain inactive.
+    cite_act(host, {})
+    local_refs = [r for r in host.refs if r.site == "2" and r.target == "29"]
+    if len(local_refs) != 1 or local_refs[0].target_act == "2017-CLIII":
+        failed += 1
+        print("FAIL local declaration did not suppress the official short name")
     if failed:
         raise SystemExit(f"{failed} golden cases failed")
-    print(f"golden ok ({len(cases)} citation cases, {len(heading_cases)} heading cases)")
+    print(f"golden ok ({len(cases)} citation cases, {len(heading_cases)} heading cases, {len(avt_cases) + 1} Avt cases)")
 
 
 def emit(only: set[str] | None) -> None:
