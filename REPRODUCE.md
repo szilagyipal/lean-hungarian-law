@@ -63,4 +63,6 @@ sh tools/build-sequential.sh
 
 `sh tools/build-sequential.sh` is the check. It builds `HuLaw.Basic`, `HuLaw.Smoke`, every Act in `HuLaw/Keys`, then every file in `HuLaw/Gen`, one Lean process at a time, and finishes with `lake build`. The root `lake build` is Basic and Smoke only. Importing every Act into one process does not fit. Each Act is a function of the provision index, each theorem names only the Acts that theorem cites, and the theorem is `native_decide` (the compiler runs the comparison). Kernel `decide` is the handwritten check in `HuLaw/Smoke.lean`.
 
+The shards share `HuLaw.Index.actKeys`. In addition to the per-Act unresolved lists, each shard proves that the stored Act positions agree with this catalog, including the sentinel for Acts outside the snapshot. A stale position on a resolved reference fails this check even when lookup by Act name still succeeds.
+
 A later `lake build` of the root is fast once those files have been built. Re-checking the citations means running the script again, or `lake build +HuLaw.Gen.S000` (and the other shards) after the keys exist.

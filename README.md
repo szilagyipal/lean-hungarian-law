@@ -40,6 +40,8 @@ Two public pipelines were the models:
 
 Lean checks the 245,266 references that are in scope (resolved, vacant, missing provision, missing Act). Each Act's theorem states the unresolved ones exactly. The build fails if that list disagrees with the index. The 35 ambiguous labels and the 1,885 quoted-treaty citations are counted in `results/summary.json` and are not faults in those theorems.
 
+Each shard also checks every stored Act position against the ordered Act identifiers in `HuLaw/Index.lean`. A reference to an absent Act must use the catalog size as its position and name an Act outside the catalog. This check covers references to missing provisions too. It tests agreement with the generated catalog. The choice of Acts and their order still come from the generator.
+
 The generated theorems use `native_decide`: Lean's compiler runs the comparison, and the kernel accepts the result. Kernel `decide`, which reduces the comparison inside the proof, is what `HuLaw/Smoke.lean` uses. On a long citation list the kernel reduction does not fit in one process, so the statute-book theorems use the compiler.
 
 The shape that is modelled, where the snapshot marks it:
@@ -78,10 +80,10 @@ The code in this repository (the parser, the Lean checker, the docs) is under th
 | Path | Role |
 |---|---|
 | `HuLaw/Basic.lean` | `Ref`, and the check that an index lands on the named provision |
-| `HuLaw/Smoke.lean` | A handwritten example of a hit and a miss |
-| `HuLaw/Index.lean` | A pointer to the proofs. It does not import the statute book |
+| `HuLaw/Smoke.lean` | Handwritten checks of hits, misses and stale Act positions |
+| `HuLaw/Index.lean` | The ordered Act identifiers, without importing the provision modules |
 | `HuLaw/Keys/` | One file per Act: the provision key at each index |
-| `HuLaw/Gen/` | One file per batch of Acts: the citations and the `decide` theorems |
+| `HuLaw/Gen/` | Citations and `native_decide` proofs for each batch of Acts |
 | `tools/hu_law.py`, `tools/generate.py` | Parser and emitter |
 | `results/summary.json` | The counts above |
 | `results/editions.jsonl` | One edition row per Act |

@@ -464,14 +464,13 @@ def write_lean(acts: list[Act], rows: list[dict]) -> None:
                 "".join(parts), encoding="utf-8"
             )
 
-    # Shards do not import this file. One process that imports every Act
-    # does not fit. Each shard imports only the Acts its citations name.
+    # Share the ordered Act identifiers without loading every provision module.
     index = [
         "import HuLaw.Basic\n\n",
-        "/-!\n",
-        "Cross-reference proofs live in `HuLaw/Gen`. Each file imports only\n",
-        "the Acts its citations name, and checks them one Act at a time.\n",
-        "-/\n",
+        "/-! Act identifiers in the order used by Ref.actPos. Generated. -/\n",
+        "namespace HuLaw.Index\n\n",
+        emit_array_def("actKeys", "String", [lean_string(act.key) for act in acts]),
+        "\nend HuLaw.Index\n",
     ]
     (ROOT / "HuLaw" / "Index.lean").write_text("".join(index), encoding="utf-8")
 
@@ -490,7 +489,7 @@ def write_lean(acts: list[Act], rows: list[dict]) -> None:
                 if target in known and target not in seen:
                     seen.add(target)
                     cited.append(target)
-        body = ["import HuLaw.Basic\n"]
+        body = ["import HuLaw.Index\n"]
         for target in cited:
             body.append(f"import HuLaw.Keys.{key_module(target)}\n")
         body.append("\nset_option maxRecDepth 8192\nset_option maxHeartbeats 0\n\n")
@@ -523,6 +522,14 @@ def write_lean(acts: list[Act], rows: list[dict]) -> None:
                 f"    unresolvedAt lookup_{ident} refs_{ident} = faults_{ident} := by\n"
                 f"  native_decide\n\n"
             )
+        # Check the position of every cited Act, including unresolved rows.
+        arrays = [f"refs_{lean_name(row['act'].key)}" for row in chunk]
+        body.append(
+            f"theorem {name}_actPositions :\n"
+            f"    {array_literal(arrays, indent='      ')}.all\n"
+            "      (fun rs => rs.all (actPositionOk HuLaw.Index.actKeys)) = true := by\n"
+            "  native_decide\n\n"
+        )
         body.append("end HuLaw.Gen\n")
         (gen_root / f"{name}.lean").write_text("".join(body), encoding="utf-8")
 

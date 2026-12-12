@@ -58,4 +58,12 @@ def refOkAt (lookup : String → Nat → Option String) (r : Ref) : Bool :=
 def unresolvedAt (lookup : String → Nat → Option String) (rs : Array Ref) : Array Ref :=
   rs.filter fun r => !refOkAt lookup r
 
+/-- Check the stored Act position independently of provision resolution.
+The emitter uses exactly the catalog size for an absent Act. -/
+def actPositionOk (actKeys : Array String) (r : Ref) : Bool :=
+  if r.actPos == actKeys.size then
+    !actKeys.contains r.targetAct
+  else
+    actKeys[r.actPos]? == some r.targetAct
+
 end HuLaw

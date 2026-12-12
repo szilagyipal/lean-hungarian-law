@@ -1,4 +1,4 @@
-import HuLaw.Basic
+import HuLaw.Index
 import HuLaw.Keys.K2026_LV
 import HuLaw.Keys.K2026_LVII
 import HuLaw.Keys.K2026_LVIII
@@ -487,6 +487,20 @@ def faults_a_2026_LXXIV : Array Ref :=
   faults_a_2026_LXXIV_c0 ++ faults_a_2026_LXXIV_c1
 theorem a_2026_LXXIV_refs :
     unresolvedAt lookup_a_2026_LXXIV refs_a_2026_LXXIV = faults_a_2026_LXXIV := by
+  native_decide
+
+theorem S051_actPositions :
+    #[
+      refs_a_2026_LV,
+      refs_a_2026_LVII,
+      refs_a_2026_LVIII,
+      refs_a_2026_LXII,
+      refs_a_2026_LXVI,
+      refs_a_2026_LXVIII,
+      refs_a_2026_LXXIII,
+      refs_a_2026_LXXIV,
+].all
+      (fun rs => rs.all (actPositionOk HuLaw.Index.actKeys)) = true := by
   native_decide
 
 end HuLaw.Gen

@@ -1,4 +1,4 @@
-import HuLaw.Basic
+import HuLaw.Index
 import HuLaw.Keys.K2010_XVII
 import HuLaw.Keys.K2013_V
 import HuLaw.Keys.K2010_XIX
@@ -3746,6 +3746,52 @@ def faults_a_2010_CXXXI : Array Ref :=
   faults_a_2010_CXXXI_c0
 theorem a_2010_CXXXI_refs :
     unresolvedAt lookup_a_2010_CXXXI refs_a_2010_CXXXI = faults_a_2010_CXXXI := by
+  native_decide
+
+theorem S024_actPositions :
+    #[
+      refs_a_2010_XVII,
+      refs_a_2010_XIX,
+      refs_a_2010_XX,
+      refs_a_2010_XXI,
+      refs_a_2010_XXII,
+      refs_a_2010_XXVI,
+      refs_a_2010_XXVIII,
+      refs_a_2010_XXIX,
+      refs_a_2010_XXX,
+      refs_a_2010_XXXI,
+      refs_a_2010_XXXII,
+      refs_a_2010_XXXIII,
+      refs_a_2010_XXXIV,
+      refs_a_2010_XXXVIII,
+      refs_a_2010_XLI,
+      refs_a_2010_XLIII,
+      refs_a_2010_XLV,
+      refs_a_2010_L,
+      refs_a_2010_LIV,
+      refs_a_2010_LXXV,
+      refs_a_2010_LXXVIII,
+      refs_a_2010_LXXXVII,
+      refs_a_2010_XC,
+      refs_a_2010_XCI,
+      refs_a_2010_XCVIII,
+      refs_a_2010_CIV,
+      refs_a_2010_CVI,
+      refs_a_2010_CVII,
+      refs_a_2010_CVIII,
+      refs_a_2010_CIX,
+      refs_a_2010_CX,
+      refs_a_2010_CXI,
+      refs_a_2010_CXII,
+      refs_a_2010_CXVII,
+      refs_a_2010_CXVIII,
+      refs_a_2010_CXXII,
+      refs_a_2010_CXXVIII,
+      refs_a_2010_CXXIX,
+      refs_a_2010_CXXX,
+      refs_a_2010_CXXXI,
+].all
+      (fun rs => rs.all (actPositionOk HuLaw.Index.actKeys)) = true := by
   native_decide
 
 end HuLaw.Gen
