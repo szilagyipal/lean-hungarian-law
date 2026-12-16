@@ -899,12 +899,12 @@ def p_2013_CCXII_c13 (j : Nat) : Option String :=
   if j == 19 then some "100/(3)/b/bc" else
   if j == 20 then some "100/(3)/b/bd" else
   if j == 21 then some "100/(3)/b/be" else
-  if j == 22 then some "100/n:1" else
-  if j == 23 then some "100/n:2" else
-  if j == 24 then some "100/n:3" else
-  if j == 25 then some "100/n:4" else
-  if j == 26 then some "100/n:5" else
-  if j == 27 then some "100/n:6" else
+  if j == 22 then some "100/(3)/n:1" else
+  if j == 23 then some "100/(3)/n:2" else
+  if j == 24 then some "100/(3)/n:3" else
+  if j == 25 then some "100/(3)/n:4" else
+  if j == 26 then some "100/(3)/n:5" else
+  if j == 27 then some "100/(3)/n:6" else
   if j == 28 then some "100/c" else
   if j == 29 then some "100/c/ca" else
   if j == 30 then some "100/c/cb" else

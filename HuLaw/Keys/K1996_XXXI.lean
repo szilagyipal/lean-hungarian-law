@@ -528,31 +528,31 @@ def p_1996_XXXI_c7 (j : Nat) : Option String :=
   if j == 50 then some "47/(1)/k" else
   if j == 51 then some "47/(1)/l" else
   if j == 52 then some "47/(2)" else
-  if j == 53 then some "47/n:1" else
-  if j == 54 then some "47/n:2" else
-  if j == 55 then some "47/n:3" else
-  if j == 56 then some "47/n:4" else
-  if j == 57 then some "47/n:5" else
-  if j == 58 then some "47/n:6" else
-  if j == 59 then some "47/n:9" else
-  if j == 60 then some "47/n:10" else
-  if j == 61 then some "47/n:11" else
-  if j == 62 then some "47/n:12" else
-  if j == 63 then some "47/n:13" else
+  if j == 53 then some "47/(2)/n:1" else
+  if j == 54 then some "47/(2)/n:2" else
+  if j == 55 then some "47/(2)/n:3" else
+  if j == 56 then some "47/(2)/n:4" else
+  if j == 57 then some "47/(2)/n:5" else
+  if j == 58 then some "47/(2)/n:6" else
+  if j == 59 then some "47/(2)/n:9" else
+  if j == 60 then some "47/(2)/n:10" else
+  if j == 61 then some "47/(2)/n:11" else
+  if j == 62 then some "47/(2)/n:12" else
+  if j == 63 then some "47/(2)/n:13" else
   none
 
 def p_1996_XXXI_c8 (j : Nat) : Option String :=
-  if j == 0 then some "47/n:14" else
-  if j == 1 then some "47/n:15" else
-  if j == 2 then some "47/n:16" else
-  if j == 3 then some "47/n:17" else
-  if j == 4 then some "47/n:18" else
-  if j == 5 then some "47/n:19" else
-  if j == 6 then some "47/n:23" else
-  if j == 7 then some "47/n:24" else
-  if j == 8 then some "47/n:25" else
-  if j == 9 then some "47/n:26" else
-  if j == 10 then some "47/n:27" else
+  if j == 0 then some "47/(2)/n:14" else
+  if j == 1 then some "47/(2)/n:15" else
+  if j == 2 then some "47/(2)/n:16" else
+  if j == 3 then some "47/(2)/n:17" else
+  if j == 4 then some "47/(2)/n:18" else
+  if j == 5 then some "47/(2)/n:19" else
+  if j == 6 then some "47/(2)/n:23" else
+  if j == 7 then some "47/(2)/n:24" else
+  if j == 8 then some "47/(2)/n:25" else
+  if j == 9 then some "47/(2)/n:26" else
+  if j == 10 then some "47/(2)/n:27" else
   if j == 11 then some "47/(3)" else
   if j == 12 then some "47/(4)" else
   if j == 13 then some "47/(5)" else

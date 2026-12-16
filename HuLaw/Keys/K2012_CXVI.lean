@@ -52,8 +52,8 @@ def p_2012_CXVI_c0 (j : Nat) : Option String :=
   if j == 43 then some "3/(4)" else
   if j == 44 then some "3/(4)/a" else
   if j == 45 then some "3/(4)/b" else
-  if j == 46 then some "3/n:1" else
-  if j == 47 then some "3/n:2" else
+  if j == 46 then some "3/(4)/n:1" else
+  if j == 47 then some "3/(4)/n:2" else
   if j == 48 then some "3/c" else
   if j == 49 then some "3/d" else
   if j == 50 then some "3/e" else

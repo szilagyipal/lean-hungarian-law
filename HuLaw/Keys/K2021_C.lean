@@ -685,27 +685,27 @@ def p_2021_C_c10 (j : Nat) : Option String :=
   if j == 6 then some "88/(3)" else
   if j == 7 then some "88/(4)" else
   if j == 8 then some "88/(5)" else
-  if j == 9 then some "88/n:1" else
-  if j == 10 then some "88/n:2" else
-  if j == 11 then some "88/n:3" else
-  if j == 12 then some "88/n:4" else
-  if j == 13 then some "88/n:5" else
-  if j == 14 then some "88/n:6" else
-  if j == 15 then some "88/n:7" else
-  if j == 16 then some "88/n:8" else
-  if j == 17 then some "88/n:9" else
-  if j == 18 then some "88/n:10" else
-  if j == 19 then some "88/n:11" else
+  if j == 9 then some "88/(5)/n:1" else
+  if j == 10 then some "88/(5)/n:2" else
+  if j == 11 then some "88/(5)/n:3" else
+  if j == 12 then some "88/(5)/n:4" else
+  if j == 13 then some "88/(5)/n:5" else
+  if j == 14 then some "88/(5)/n:6" else
+  if j == 15 then some "88/(5)/n:7" else
+  if j == 16 then some "88/(5)/n:8" else
+  if j == 17 then some "88/(5)/n:9" else
+  if j == 18 then some "88/(5)/n:10" else
+  if j == 19 then some "88/(5)/n:11" else
   if j == 20 then some "88/a" else
   if j == 21 then some "88/b" else
   if j == 22 then some "88/c" else
   if j == 23 then some "88/d" else
-  if j == 24 then some "88/n:12" else
-  if j == 25 then some "88/n:13" else
-  if j == 26 then some "88/n:14" else
-  if j == 27 then some "88/n:15" else
-  if j == 28 then some "88/n:16" else
-  if j == 29 then some "88/n:17" else
+  if j == 24 then some "88/(5)/n:12" else
+  if j == 25 then some "88/(5)/n:13" else
+  if j == 26 then some "88/(5)/n:14" else
+  if j == 27 then some "88/(5)/n:15" else
+  if j == 28 then some "88/(5)/n:16" else
+  if j == 29 then some "88/(5)/n:17" else
   if j == 30 then some "88/e" else
   if j == 31 then some "88/f" else
   if j == 32 then some "88/g" else
@@ -717,13 +717,13 @@ def p_2021_C_c10 (j : Nat) : Option String :=
   if j == 38 then some "88/m" else
   if j == 39 then some "88/n" else
   if j == 40 then some "88/o" else
-  if j == 41 then some "88/n:18" else
-  if j == 42 then some "88/n:19" else
-  if j == 43 then some "88/n:20" else
-  if j == 44 then some "88/n:21" else
-  if j == 45 then some "88/n:22" else
-  if j == 46 then some "88/n:23" else
-  if j == 47 then some "88/n:24" else
+  if j == 41 then some "88/(5)/n:18" else
+  if j == 42 then some "88/(5)/n:19" else
+  if j == 43 then some "88/(5)/n:20" else
+  if j == 44 then some "88/(5)/n:21" else
+  if j == 45 then some "88/(5)/n:22" else
+  if j == 46 then some "88/(5)/n:23" else
+  if j == 47 then some "88/(5)/n:24" else
   if j == 48 then some "89" else
   if j == 49 then some "89/(1)" else
   if j == 50 then some "89/(2)" else
@@ -743,17 +743,17 @@ def p_2021_C_c10 (j : Nat) : Option String :=
   none
 
 def p_2021_C_c11 (j : Nat) : Option String :=
-  if j == 0 then some "90/n:1" else
-  if j == 1 then some "90/n:2" else
-  if j == 2 then some "90/n:3" else
-  if j == 3 then some "90/n:4" else
-  if j == 4 then some "90/n:5" else
-  if j == 5 then some "90/n:6" else
-  if j == 6 then some "90/n:7" else
-  if j == 7 then some "90/n:8" else
-  if j == 8 then some "90/n:9" else
-  if j == 9 then some "90/n:10" else
-  if j == 10 then some "90/n:11" else
+  if j == 0 then some "90/(5)/n:1" else
+  if j == 1 then some "90/(5)/n:2" else
+  if j == 2 then some "90/(5)/n:3" else
+  if j == 3 then some "90/(5)/n:4" else
+  if j == 4 then some "90/(5)/n:5" else
+  if j == 5 then some "90/(5)/n:6" else
+  if j == 6 then some "90/(5)/n:7" else
+  if j == 7 then some "90/(5)/n:8" else
+  if j == 8 then some "90/(5)/n:9" else
+  if j == 9 then some "90/(5)/n:10" else
+  if j == 10 then some "90/(5)/n:11" else
   if j == 11 then some "90/(6)" else
   if j == 12 then some "90/(7)" else
   if j == 13 then some "90/(8)" else

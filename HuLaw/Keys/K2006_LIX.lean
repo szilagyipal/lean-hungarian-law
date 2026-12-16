@@ -20,8 +20,8 @@ def p_2006_LIX_c0 (j : Nat) : Option String :=
   if j == 11 then some "4/A/(2)" else
   if j == 12 then some "4/A/(3)" else
   if j == 13 then some "4/A/(4)" else
-  if j == 14 then some "4/A/n:1" else
-  if j == 15 then some "4/A/n:2" else
+  if j == 14 then some "4/A/(4)/n:1" else
+  if j == 15 then some "4/A/(4)/n:2" else
   if j == 16 then some "4/A/a" else
   if j == 17 then some "4/A/a/aa" else
   if j == 18 then some "4/A/a/ab" else

@@ -440,15 +440,15 @@ def p_2004_CXV_c6 (j : Nat) : Option String :=
   if j == 29 then some "part:A NYUGDÍJASHÁZI SZÖVETKEZETEKRE ÉS AZ ÜDÜLŐSZÖVETKEZETEKRE VONATKOZÓ ELTÉRŐ/fejezet:XI VEGYES ÉS ZÁRÓ RENDELKEZÉSEK" else
   if j == 30 then some "56" else
   if j == 31 then some "56/(1)" else
-  if j == 32 then some "56/n:1" else
-  if j == 33 then some "56/n:2" else
-  if j == 34 then some "56/n:3" else
-  if j == 35 then some "56/n:4" else
-  if j == 36 then some "56/n:5" else
-  if j == 37 then some "56/n:6" else
-  if j == 38 then some "56/n:7" else
-  if j == 39 then some "56/n:8" else
-  if j == 40 then some "56/n:9" else
+  if j == 32 then some "56/(1)/n:1" else
+  if j == 33 then some "56/(1)/n:2" else
+  if j == 34 then some "56/(1)/n:3" else
+  if j == 35 then some "56/(1)/n:4" else
+  if j == 36 then some "56/(1)/n:5" else
+  if j == 37 then some "56/(1)/n:6" else
+  if j == 38 then some "56/(1)/n:7" else
+  if j == 39 then some "56/(1)/n:8" else
+  if j == 40 then some "56/(1)/n:9" else
   if j == 41 then some "56/(2)" else
   if j == 42 then some "57" else
   if j == 43 then some "57/(1)" else

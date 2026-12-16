@@ -29,16 +29,19 @@ Two public pipelines were the models:
 | | Count |
 |---|---:|
 | Acts, including the Fundamental Law | 2,048 |
-| Provisions (sections, articles, paragraphs, points, chapters, annexes as one node) | 433,397 |
-| References the parser kept | 247,186 |
-| Resolved to a provision | 215,466 |
-| of which the provision is vacant or only a repeal placeholder | 11,859 |
-| Named provision is not in that Act | 23,460 |
-| Named Act is not in the snapshot | 6,340 |
+| Provisions (sections, articles, paragraphs, points, chapters, annexes as one node) | 434,187 |
+| References the parser kept | 247,707 |
+| Resolved to a provision | 216,495 |
+| of which the provision is vacant or only a repeal placeholder | 11,834 |
+| Named provision is not in that Act | 22,632 |
+| Named Act is not in the snapshot | 6,355 |
+| References in section groups of a government decree (outside the Act snapshot) | 305 |
 | Structural label that matches more than one provision (set aside) | 35 |
 | Citations inside a quoted treaty text (set aside) | 1,885 |
 
-Lean checks the 245,266 references that are in scope (resolved, vacant, missing provision, missing Act). Each Act's theorem states the unresolved ones exactly. The build fails if that list disagrees with the index. The 35 ambiguous labels and the 1,885 quoted-treaty citations are counted in `results/summary.json` and are not faults in those theorems.
+Lean checks the 245,482 references that are in scope (resolved, vacant, missing provision, missing Act). Each Act's theorem states the unresolved ones exactly. The build fails if that list disagrees with the index. The summary counts the references in directly named or coordinated decree sections under `outside`, and records 35 ambiguous labels and 1,885 quoted-treaty citations.
+
+Each shard also checks every stored Act position against the ordered Act identifiers in `HuLaw/Index.lean`. A reference to an absent Act must use the catalog size as its position and name an Act outside the catalog. This check covers references to missing provisions too. It tests agreement with the generated catalog. The choice of Acts and their order still come from the generator.
 
 The generated theorems use `native_decide`: Lean's compiler runs the comparison, and the kernel accepts the result. Kernel `decide`, which reduces the comparison inside the proof, is what `HuLaw/Smoke.lean` uses. On a long citation list the kernel reduction does not fit in one process, so the statute-book theorems use the compiler.
 
@@ -78,10 +81,10 @@ The code in this repository (the parser, the Lean checker, the docs) is under th
 | Path | Role |
 |---|---|
 | `HuLaw/Basic.lean` | `Ref`, and the check that an index lands on the named provision |
-| `HuLaw/Smoke.lean` | A handwritten example of a hit and a miss |
-| `HuLaw/Index.lean` | A pointer to the proofs. It does not import the statute book |
+| `HuLaw/Smoke.lean` | Handwritten checks of hits, misses and stale Act positions |
+| `HuLaw/Index.lean` | The ordered Act identifiers, without importing the provision modules |
 | `HuLaw/Keys/` | One file per Act: the provision key at each index |
-| `HuLaw/Gen/` | One file per batch of Acts: the citations and the `decide` theorems |
+| `HuLaw/Gen/` | Citations and `native_decide` proofs for each batch of Acts |
 | `tools/hu_law.py`, `tools/generate.py` | Parser and emitter |
 | `results/summary.json` | The counts above |
 | `results/editions.jsonl` | One edition row per Act |
@@ -92,7 +95,7 @@ The code in this repository (the parser, the Lean checker, the docs) is under th
 
 `CORRECTIONS.md` records what was read. The short version: the citations that looked, on the pilot Acts, like holes in the current text were either a repealed Act that the snapshot does not contain (1987. évi XI. törvény, cited from Jat. 34. §; 1949. évi XX. törvény, cited from the Fundamental Law's closing provisions; 1952. évi III. törvény, cited from Pp. 630) or a same-Act citation the first parser had given to the wrong Act (Btk. 83. § (1) cites Btk. 82. § (2), which is there).
 
-No defect in the live wording is reported from this pass. The unresolved file is the list a later reader can sample. A sensible place to start is Tpvt. (1996. évi LVII. törvény) 34/A. §, which cites chapters of 2019. évi CVII. törvény that this index does not contain, and 63. § (8) 10. pont. Those were not confirmed by reading that other Act's chapter list.
+No defect in the live wording is reported from this pass. The unresolved file is the list a later reader can sample. In the pinned Tpvt. edition, 43/G. § (2) b) cites point 10 of 63. § (8), which now resolves to `63/(8)/n:10`. In Tpvt. § 34/A, point (a) cites two chapters of the former Criminal Code, which is absent from the snapshot, and point (b) cites nine chapters of the current Criminal Code, all of which resolve. The introductory reference to 2019. évi CVII. törvény concerns its 24. §.
 
 The person to read them first is Pál Szilágyi, who this library is for. The Ministry of Justice is the body that can amend an Act, and it should be told only after a person has confirmed that a miss survives the statute as published and that someone would be treated differently because of it. This pass does not make that report.
 

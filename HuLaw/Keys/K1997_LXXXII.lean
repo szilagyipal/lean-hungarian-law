@@ -25,8 +25,8 @@ def p_1997_LXXXII_c0 (j : Nat) : Option String :=
   if j == 16 then some "4/(2)" else
   if j == 17 then some "4/(2)/a" else
   if j == 18 then some "4/(2)/b" else
-  if j == 19 then some "4/n:1" else
-  if j == 20 then some "4/n:2" else
+  if j == 19 then some "4/(2)/n:1" else
+  if j == 20 then some "4/(2)/n:2" else
   if j == 21 then some "4/c" else
   if j == 22 then some "4/d" else
   if j == 23 then some "4/e" else

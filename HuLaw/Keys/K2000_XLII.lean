@@ -562,29 +562,29 @@ def p_2000_XLII_c8 (j : Nat) : Option String :=
   if j == 17 then some "48/B/(2)" else
   if j == 18 then some "48/C" else
   if j == 19 then some "48/C/(1)" else
-  if j == 20 then some "48/C/n:1" else
-  if j == 21 then some "48/C/n:2" else
+  if j == 20 then some "48/C/(1)/n:1" else
+  if j == 21 then some "48/C/(1)/n:2" else
   if j == 22 then some "48/C/a" else
   if j == 23 then some "48/C/b" else
   if j == 24 then some "48/C/c" else
   if j == 25 then some "48/C/d" else
   if j == 26 then some "48/C/e" else
-  if j == 27 then some "48/C/n:3" else
-  if j == 28 then some "48/C/n:4" else
-  if j == 29 then some "48/C/n:5" else
-  if j == 30 then some "48/C/n:6" else
-  if j == 31 then some "48/C/n:7" else
-  if j == 32 then some "48/C/n:8" else
-  if j == 33 then some "48/C/n:9" else
-  if j == 34 then some "48/C/n:10" else
-  if j == 35 then some "48/C/n:11" else
-  if j == 36 then some "48/C/n:12" else
-  if j == 37 then some "48/C/n:13" else
-  if j == 38 then some "48/C/n:14" else
-  if j == 39 then some "48/C/n:15" else
-  if j == 40 then some "48/C/n:16" else
-  if j == 41 then some "48/C/n:17" else
-  if j == 42 then some "48/C/n:18" else
+  if j == 27 then some "48/C/(1)/n:3" else
+  if j == 28 then some "48/C/(1)/n:4" else
+  if j == 29 then some "48/C/(1)/n:5" else
+  if j == 30 then some "48/C/(1)/n:6" else
+  if j == 31 then some "48/C/(1)/n:7" else
+  if j == 32 then some "48/C/(1)/n:8" else
+  if j == 33 then some "48/C/(1)/n:9" else
+  if j == 34 then some "48/C/(1)/n:10" else
+  if j == 35 then some "48/C/(1)/n:11" else
+  if j == 36 then some "48/C/(1)/n:12" else
+  if j == 37 then some "48/C/(1)/n:13" else
+  if j == 38 then some "48/C/(1)/n:14" else
+  if j == 39 then some "48/C/(1)/n:15" else
+  if j == 40 then some "48/C/(1)/n:16" else
+  if j == 41 then some "48/C/(1)/n:17" else
+  if j == 42 then some "48/C/(1)/n:18" else
   if j == 43 then some "48/C/(2)" else
   if j == 44 then some "48/C/(3)" else
   if j == 45 then some "48/C/(4)" else
@@ -971,32 +971,32 @@ def p_2000_XLII_c14 (j : Nat) : Option String :=
   if j == 24 then some "88/(1)/u" else
   if j == 25 then some "88/(1)/v" else
   if j == 26 then some "88/(2)" else
-  if j == 27 then some "88/n:1" else
-  if j == 28 then some "88/n:2" else
-  if j == 29 then some "88/n:3" else
-  if j == 30 then some "88/n:4" else
-  if j == 31 then some "88/n:5" else
-  if j == 32 then some "88/n:6" else
-  if j == 33 then some "88/n:7" else
-  if j == 34 then some "88/n:8" else
-  if j == 35 then some "88/n:9" else
-  if j == 36 then some "88/n:10" else
-  if j == 37 then some "88/n:11" else
-  if j == 38 then some "88/n:12" else
-  if j == 39 then some "88/n:13" else
-  if j == 40 then some "88/n:15" else
-  if j == 41 then some "88/n:16" else
-  if j == 42 then some "88/n:17" else
-  if j == 43 then some "88/n:18" else
-  if j == 44 then some "88/n:19" else
-  if j == 45 then some "88/n:20" else
-  if j == 46 then some "88/n:21" else
-  if j == 47 then some "88/n:22" else
-  if j == 48 then some "88/n:23" else
-  if j == 49 then some "88/n:24" else
-  if j == 50 then some "88/n:25" else
-  if j == 51 then some "88/n:26" else
-  if j == 52 then some "88/n:27" else
+  if j == 27 then some "88/(2)/n:1" else
+  if j == 28 then some "88/(2)/n:2" else
+  if j == 29 then some "88/(2)/n:3" else
+  if j == 30 then some "88/(2)/n:4" else
+  if j == 31 then some "88/(2)/n:5" else
+  if j == 32 then some "88/(2)/n:6" else
+  if j == 33 then some "88/(2)/n:7" else
+  if j == 34 then some "88/(2)/n:8" else
+  if j == 35 then some "88/(2)/n:9" else
+  if j == 36 then some "88/(2)/n:10" else
+  if j == 37 then some "88/(2)/n:11" else
+  if j == 38 then some "88/(2)/n:12" else
+  if j == 39 then some "88/(2)/n:13" else
+  if j == 40 then some "88/(2)/n:15" else
+  if j == 41 then some "88/(2)/n:16" else
+  if j == 42 then some "88/(2)/n:17" else
+  if j == 43 then some "88/(2)/n:18" else
+  if j == 44 then some "88/(2)/n:19" else
+  if j == 45 then some "88/(2)/n:20" else
+  if j == 46 then some "88/(2)/n:21" else
+  if j == 47 then some "88/(2)/n:22" else
+  if j == 48 then some "88/(2)/n:23" else
+  if j == 49 then some "88/(2)/n:24" else
+  if j == 50 then some "88/(2)/n:25" else
+  if j == 51 then some "88/(2)/n:26" else
+  if j == 52 then some "88/(2)/n:27" else
   if j == 53 then some "88/(3)" else
   if j == 54 then some "88/(4)" else
   if j == 55 then some "88/(5)" else

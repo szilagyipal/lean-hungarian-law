@@ -362,16 +362,16 @@ def p_2009_CLV_c5 (j : Nat) : Option String :=
   if j == 18 then some "34/(3)" else
   if j == 19 then some "34/(4)" else
   if j == 20 then some "34/(5)" else
-  if j == 21 then some "34/n:1" else
-  if j == 22 then some "34/n:2" else
-  if j == 23 then some "34/n:3" else
-  if j == 24 then some "34/n:4" else
-  if j == 25 then some "34/n:5" else
-  if j == 26 then some "34/n:6" else
-  if j == 27 then some "34/n:7" else
-  if j == 28 then some "34/n:8" else
-  if j == 29 then some "34/n:9" else
-  if j == 30 then some "34/n:10" else
+  if j == 21 then some "34/(5)/n:1" else
+  if j == 22 then some "34/(5)/n:2" else
+  if j == 23 then some "34/(5)/n:3" else
+  if j == 24 then some "34/(5)/n:4" else
+  if j == 25 then some "34/(5)/n:5" else
+  if j == 26 then some "34/(5)/n:6" else
+  if j == 27 then some "34/(5)/n:7" else
+  if j == 28 then some "34/(5)/n:8" else
+  if j == 29 then some "34/(5)/n:9" else
+  if j == 30 then some "34/(5)/n:10" else
   if j == 31 then some "34/(6)" else
   if j == 32 then some "35" else
   if j == 33 then some "35/(1)" else

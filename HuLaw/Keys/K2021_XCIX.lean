@@ -526,7 +526,7 @@ def p_2021_XCIX_c7 (j : Nat) : Option String :=
   if j == 48 then some "96/(3)/a" else
   if j == 49 then some "96/(3)/b" else
   if j == 50 then some "96/(3)/c" else
-  if j == 51 then some "96/n:2022" else
+  if j == 51 then some "96/(3)/n:2022" else
   if j == 52 then some "96/(4)" else
   if j == 53 then some "96/(5)" else
   if j == 54 then some "97" else

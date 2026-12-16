@@ -45,8 +45,8 @@ def p_2001_XX_c0 (j : Nat) : Option String :=
   if j == 36 then some "3/(2)/b" else
   if j == 37 then some "3/(2)/c" else
   if j == 38 then some "3/(2)/d" else
-  if j == 39 then some "3/n:1" else
-  if j == 40 then some "3/n:2" else
+  if j == 39 then some "3/(2)/n:1" else
+  if j == 40 then some "3/(2)/n:2" else
   if j == 41 then some "3/e" else
   if j == 42 then some "3/f" else
   if j == 43 then some "3/g" else

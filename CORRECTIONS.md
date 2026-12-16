@@ -30,6 +30,51 @@ The guide this project follows says that a reference which looks dead is often o
 
 12. **An annex printed after the last § of a file was read as headings.** 64 section files print `## Melléklet …` and the annex below it, in the file of the last section. Each row of that annex was a heading candidate, so definition rows, table cells and the Parts and Chapters of an annexed agreement became keys. The lines after such a heading are now set aside until the next § or cikk line, as the inside of a `melleklet-N.md` file is. 32 provisions went. 7 citations that had landed on a heading inside such an annex now miss: 5 in the 2003. évi CX. törvény (`a melléklet II. része`), 1 in the 2005. évi CVII. törvény and 1 in the 2010. évi XLI. törvény.
 
+## Numbered points checked on 11 December 2026
+
+The pinned Tpvt. edition has a point 10 in § 63(8). The earlier index placed it at `63/n:10`, so the reference from § 43/G(2)(b) missed it. The same source provision also cites points 1, 9, 10 and 17 together. The parser now emits all four targets and the separate occurrence of point 10 under `63/(8)`. The same-Act references in § 95/N(1) and (2) resolve to points 17 and 18. [Pinned § 43/G](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/1996/1996-evi-lvii-torveny/43-g-paragrafus.md) · [Pinned § 63](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/1996/1996-evi-lvii-torveny/63-paragrafus.md)
+
+A citation can omit the paragraph. In Act `2013-XXXVI`, § 354(1) and (2) both cite point 10 of § 3. There is one such point under § 3(1). The resolver uses an exact section-level key first, then accepts a unique match under a paragraph of the same section. If several paragraphs have the cited point number, the reference is set aside as ambiguous. [Pinned § 354](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/2013/2013-evi-xxxvi-torveny-ve/354-paragrafus.md)
+
+## Chapter citations checked on 11 December 2026
+
+The introductory text of Tpvt. § 34/A cites § 24 of Act `2019-CVII`. Point (a) names the former Criminal Code, `1978-IV`, and refers to its chapters XVII and XVIII. The earlier parser switched back to the introductory Act for chapter XVIII. The same change of target occurred at § 6/B(3)(a) of `1996-CXVI`. Both references to chapter XVIII now identify `1978-IV`. They remain unresolved because this snapshot omits the former code. [Tpvt. § 34/A](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/1996/1996-evi-lvii-torveny/34-a-paragrafus.md) · [Act 1996-CXVI, § 6/B](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/1996/1996-evi-cxvi-torveny/6-b-paragrafus.md)
+
+Point (b) of Tpvt. § 34/A names the current Criminal Code, `2012-C`. Its chapter range XXXV–XLIII follows a list. All nine chapter labels have unique keys in that code. The reference from the introductory text continues to resolve to `2019-CVII`, § 24.
+
+The corpus comparison identified three further occurrences of the same construction. At § 34(4)(b)(bb) of `2000-XLII` and § 18/D(2)(b)(ba) of `2004-XXIV`, chapters X and XI both belong to `1978-IV`. The previous target for chapter XI of the first citation was a real chapter of the host Act. At § 10(4)(b)(bb) of `2007-CXVII`, chapters XXVII and XXXV belong to `2012-C`. The reference to chapter XXXV now resolves there.
+
+## Sections cited directly after a government decree
+
+The source for Act `2017-CL`, § 83(1)(a), names Government Decree 179/2023 immediately before a reference to § 23. The generator assigned that section to Act `2021-C`, which also has a § 23. In Act `1991-LXXXII`, § 18 point 32 similarly refers to § 63/A(2) of a government decree. The generator reported a missing provision in the host Act. Neither lookup reflects the instrument cited at the source. [Act 2017-CL, § 83](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/2017/2017-evi-cl-torveny-art/83-paragrafus.md) · [Act 1991-LXXXII, § 18](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/1991/1991-evi-lxxxii-torveny/18-paragrafus.md)
+
+The generator records the section reference immediately following `Korm. rendelet` as outside the Act snapshot. A second form occurs in § 83(1)(a) and (3)(a) of Act `2017-CL` and § 15(a) of Act `2026-LXXIV`. In each provision, the decree introduces § 23. Sections 24 and 25 continue the same list. Each section and its list of paragraph and point labels ends in `szerinti`, with a comma before the next section. Paragraphs (3) and (4) later in the first list, and paragraph (3) in the other two, still belong to § 25 of the decree. [Act 2026-LXXIV, § 15](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/2026/2026-evi-lxxiv-torveny/15-paragrafus.md)
+
+The continuation rule requires consecutive section groups made up of citation labels, each ending in `szerinti`. Other intervening words or a new instrument end the match. The counts for `outside` describe references to instruments beyond this Act index. Checking whether the sections exist in the decree would require its own edition and provision index.
+
+## Avt. in references to tax enforcement proceedings
+
+Act `2017-CLIII` designates `Avt.` as its short name for use in other legislation in § 132. Act `2017-CL`, § 74/A(1), also defines it immediately after the year and number of the tax enforcement Act. In contrast, Act `2013-XXXVII`, § 27(3), introduces the same short name after the title alone. The parser inferred the host Act for this last declaration and dropped the abbreviation on merging the conflicting targets. [Official short name, § 132](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/2017/2017-evi-cliii-torveny/132-paragrafus.md) · [Numbered declaration, § 74/A](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/2017/2017-evi-cl-torveny-art/74-a-paragrafus.md) · [Title-only declaration, § 27](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/2013/2013-evi-xxxvii-torveny/27-paragrafus.md)
+
+In Act `2017-CL`, both § 76(2) and § 76(2a) refer to § 29(1) of `2017-CLIII`. Each list names point 6 and points 9–21. This branch's citation grammar emits the paragraph-level target for each list. The individual numbered points are present in the source snapshot. [Source provision, § 76](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/2017/2017-evi-cl-torveny-art/76-paragrafus.md) · [Target provision, § 29](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/2017/2017-evi-cliii-torveny/29-paragrafus.md)
+
+Across six source provisions, 29 emitted references now name the tax enforcement Act. Three additional references resolve. Restricting the short name to an immediately following section also preserves four internal references in Act `2007-CXXIX`, § 17/D(1), and avoids adding a citation at the § 132 declaration itself.
+
+Eight references from Act `2018-LXXXII`, § 169(1), now point to the correct Act and remain `miss_prov` in the pinned index. The cited points i–p of § 29(1) were present on 1 January 2019. Act `2019-LXXXI`, § 52, replaced the whole paragraph with a numbered list effective 1 January 2020. A lookup against the later edition cannot establish which current items correspond to those historical labels. [Amending provision, §§ 169(1) and 251(3)](https://njt.jog.gov.hu/jogszabaly/2018-82-00-00.0) · [Avt., January 2019](https://njt.jog.gov.hu/jogszabaly/2017-153-00-00.5) · [Avt., January 2020](https://njt.jog.gov.hu/jogszabaly/2017-153-00-00.8) · [Explanation of the change in numbering](https://njt.jog.gov.hu/jogszabaly/2019-81-K0-00)
+
+## Heading lookup with slashes
+
+Act 2011-CXII, site `52/(1b)`, cites `24/B. alcím`. The unique heading already
+has the label `alcim:24/B` under Chapter IV. Splitting its path at the last
+slash discarded the number and returned only the suffix and title. A slash
+in a short title could also hide an ordinary label.
+
+The lookup now removes the heading's recorded parent path and compares the
+remaining label. Distinct parents can still have the same child label. Such
+matches stay separate so the resolver can report ambiguity. On the pinned
+snapshot, 40 references from 38 sites now resolve to 27 distinct headings.
+The provision keys and the number of references are unchanged.
+
 ## Read by hand, and what they were
 
 The samples below were read in the snapshot. Two of them were also read on the NJT page named. They are not counted as defects in the Acts.
@@ -48,7 +93,7 @@ Nobody is being told of a defect in the live text on the strength of this pass. 
 - A paragraph cited as `(1)` of a section whose snapshot body is empty. Some of those files are repeal notes that the snapshot did not keep. The section key exists (`hit_vacant` when the citation names the section). A citation of `(1)` inside an empty file is `miss_prov`.
 - Points inside an annex, and `N. melléklet` when the filename is not `melleklet-N`.
 - An annex printed after the last § of a section file is not a provision (there is no `melleklet:` node for it), and a Rész or row inside it does not resolve.
-- A chapter number that this generator did not record for the target Act (Tpvt. 34/A. § cites Chapters XVIII and XXXV–XLIII of 2019. évi CVII. törvény; those chapter keys are absent from the generated index).
+- Chapters of an Act absent from the snapshot, including chapters XVII and XVIII of `1978-IV` cited by Tpvt. § 34/A(a).
 - A záró pont of the Fundamental Law is one node. `(2)` of closing point 19 is not a separate provision, so `(2)–(5) bekezdés` inside that point does not resolve.
 - A quoted treaty printed as the body of a section (`hiteles … nyelvű szövege`, `hivatalos fordítás`, or `egyezmény szövege`) has its citations set aside (`quoted` in the summary), on the same idea as lean-canadian-law's quoted-text class. Its internal Cím and Czikk lines are not provisions of the Act.
 

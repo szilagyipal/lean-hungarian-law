@@ -769,7 +769,7 @@ def p_1998_XC_c11 (j : Nat) : Option String :=
   if j == 23 then some "120/(2)/b" else
   if j == 24 then some "120/(2)/c" else
   if j == 25 then some "120/(2)/d" else
-  if j == 26 then some "120/n:1999" else
+  if j == 26 then some "120/(2)/n:1999" else
   if j == 27 then some "120/(3)" else
   if j == 28 then some "120/(4)" else
   if j == 29 then some "120/(5)" else

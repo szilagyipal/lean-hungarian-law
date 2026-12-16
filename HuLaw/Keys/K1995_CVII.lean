@@ -388,11 +388,11 @@ def p_1995_CVII_c5 (j : Nat) : Option String :=
   if j == 44 then some "34/(1)/a" else
   if j == 45 then some "34/(1)/b" else
   if j == 46 then some "34/(1)/c" else
-  if j == 47 then some "34/n:1" else
-  if j == 48 then some "34/n:2" else
-  if j == 49 then some "34/n:3" else
-  if j == 50 then some "34/n:4" else
-  if j == 51 then some "34/n:5" else
+  if j == 47 then some "34/(1)/n:1" else
+  if j == 48 then some "34/(1)/n:2" else
+  if j == 49 then some "34/(1)/n:3" else
+  if j == 50 then some "34/(1)/n:4" else
+  if j == 51 then some "34/(1)/n:5" else
   if j == 52 then some "34/(2)" else
   if j == 53 then some "34/(3)" else
   if j == 54 then some "35" else

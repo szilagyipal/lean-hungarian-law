@@ -1383,24 +1383,24 @@ def p_2013_CCXL_c20 (j : Nat) : Option String :=
   if j == 34 then some "98/(1)/g" else
   if j == 35 then some "98/(2)" else
   if j == 36 then some "98/(3)" else
-  if j == 37 then some "98/n:1" else
-  if j == 38 then some "98/n:2" else
-  if j == 39 then some "98/n:3" else
-  if j == 40 then some "98/n:4" else
-  if j == 41 then some "98/n:5" else
-  if j == 42 then some "98/n:6" else
-  if j == 43 then some "98/n:7" else
-  if j == 44 then some "98/n:8" else
-  if j == 45 then some "98/n:9" else
-  if j == 46 then some "98/n:10" else
-  if j == 47 then some "98/n:11" else
-  if j == 48 then some "98/n:12" else
-  if j == 49 then some "98/n:13" else
-  if j == 50 then some "98/n:14" else
-  if j == 51 then some "98/n:15" else
-  if j == 52 then some "98/n:16" else
-  if j == 53 then some "98/n:17" else
-  if j == 54 then some "98/n:18" else
+  if j == 37 then some "98/(3)/n:1" else
+  if j == 38 then some "98/(3)/n:2" else
+  if j == 39 then some "98/(3)/n:3" else
+  if j == 40 then some "98/(3)/n:4" else
+  if j == 41 then some "98/(3)/n:5" else
+  if j == 42 then some "98/(3)/n:6" else
+  if j == 43 then some "98/(3)/n:7" else
+  if j == 44 then some "98/(3)/n:8" else
+  if j == 45 then some "98/(3)/n:9" else
+  if j == 46 then some "98/(3)/n:10" else
+  if j == 47 then some "98/(3)/n:11" else
+  if j == 48 then some "98/(3)/n:12" else
+  if j == 49 then some "98/(3)/n:13" else
+  if j == 50 then some "98/(3)/n:14" else
+  if j == 51 then some "98/(3)/n:15" else
+  if j == 52 then some "98/(3)/n:16" else
+  if j == 53 then some "98/(3)/n:17" else
+  if j == 54 then some "98/(3)/n:18" else
   if j == 55 then some "98/(4)" else
   if j == 56 then some "98/(5)" else
   if j == 57 then some "98/(6)" else
@@ -4487,7 +4487,7 @@ def p_2013_CCXL_c66 (j : Nat) : Option String :=
   if j == 56 then some "436/(13)" else
   if j == 57 then some "436/(13)/a" else
   if j == 58 then some "436/(13)/b" else
-  if j == 59 then some "436/n:2018" else
+  if j == 59 then some "436/(13)/n:2018" else
   if j == 60 then some "436/(14)" else
   if j == 61 then some "436/(15)" else
   if j == 62 then some "436/(16)" else

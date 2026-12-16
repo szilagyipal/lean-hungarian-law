@@ -187,7 +187,7 @@ def p_1999_LIV_c2 (j : Nat) : Option String :=
   if j == 44 then some "17" else
   if j == 45 then some "18" else
   if j == 46 then some "18/(1)" else
-  if j == 47 then some "18/n:2" else
+  if j == 47 then some "18/(1)/n:2" else
   if j == 48 then some "18/(2)" else
   if j == 49 then some "18/(2)/a" else
   if j == 50 then some "18/(2)/b" else

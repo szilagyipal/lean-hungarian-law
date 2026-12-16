@@ -2178,7 +2178,7 @@ def p_2012_I_c32 (j : Nat) : Option String :=
   if j == 25 then some "298/(2)/b" else
   if j == 26 then some "298/(2)/c" else
   if j == 27 then some "298/(2)/d" else
-  if j == 28 then some "298/n:2013" else
+  if j == 28 then some "298/(2)/n:2013" else
   if j == 29 then some "298/(3)" else
   if j == 30 then some "298/(4)" else
   if j == 31 then some "298/(5)" else

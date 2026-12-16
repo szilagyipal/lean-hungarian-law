@@ -8,6 +8,7 @@ and citation targets. Statutory prose is not written out.
 from __future__ import annotations
 
 import re
+from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -42,6 +43,11 @@ SEED_ABBREV = {
     "Kbt": "2015-CXLIII",
 }
 
+# Statutory short names that may introduce a section directly when global
+# abbreviation lookup is inconclusive. See Act 2017-CLIII, § 132.
+SECTION_SHORT_NAMES = {"Avt": "2017-CLIII"}
+DIRECT_SHORT_NAME_RE = re.compile(r"(?<![\w.])([A-ZÁÉÍÓÖŐÚÜŰ]\w*)\.[ \t]+(?=\d)")
+
 ACT_RE = re.compile(
     r"(?<!\d)(?P<year>\d{4})\.\s*évi\s+(?P<roman>[IVXLCDM]+)\.\s*törvény\w*",
     re.IGNORECASE,
@@ -71,6 +77,10 @@ NUM_PONT_RE = re.compile(
     r"\s*(?P<a>\d+)\s*(?:-\s*(?P<b>\d+)\s*)?\.\s*pont\w*",
     re.IGNORECASE,
 )
+NUM_PONT_SEQUENCE_RE = re.compile(
+    r"\s*(?P<body>(?:\d+\.?\s*(?:,|és\b|vagy\b)\s*(?:a |az )?)+\d+)\.\s*pont\w*",
+    re.IGNORECASE,
+)
 ALPONT_RE = re.compile(
     r"\s*(?P<body>[a-z]{2}\)(?:\s*(?:-|és|vagy|,)\s*[a-z]{2}\))*)\s*(?:alpont|pont)\w*",
     re.IGNORECASE,
@@ -88,6 +98,12 @@ FEJEZET_RE = re.compile(
     r"(?P<body>(?:[IVXLCDM]+|\d+)\.?(?:\s*(?:és|-)\s*(?:a |az )?(?:[IVXLCDM]+|\d+)\.?){0,6})\s*Fejezet\w*",
     re.IGNORECASE,
 )
+# Two nominal list forms in which a later possessive chapter shares an Act.
+HU_WORD = r"[a-záéíóöőúüű]+"
+ACTION_MODIFIER = rf"{HU_WORD}(?:tt|lt|ban|ben|al|el)"
+ACTION_ITEM = rf"(?:{ACTION_MODIFIER}\s+){{0,3}}{HU_WORD}(?:ás|és|vétel)"
+ACT_ACTION_LIST_RE = re.compile(rf"szerinti\s+(?:{ACTION_ITEM},\s*){{2,}}")
+CHAPTER_PARTICIPLE_RE = re.compile(r"\s+(meghatározott|foglalt)\s+")
 ALCIM_RE = re.compile(r"(?<![\d/])(?P<n>\d+(?:/[A-Z])?)\.\s*alcím\w*", re.IGNORECASE)
 CIM_RE = re.compile(
     r"(?<![A-Za-zÁÉÍÓÖŐÚÜŰáéíóöőúüű])(?P<n>[IVXLCDM]+|\d+)\.\s*Cím\w*"
@@ -144,9 +160,16 @@ CIKK_LINE_RE = re.compile(
 )
 HEADING_RE = re.compile(r"^#{1,6}\s+(?P<body>.+?)\s*$")
 BEK_LINE_RE = re.compile(r"^\((\d+[a-z]?)\)\s*(.*)$", re.IGNORECASE)
+EMBEDDED_ARTICLE_LINE_RE = re.compile(
+    r"(?P<cikk>\d+|[IVXLCDM]+)\.\s*cikk(?:hez)?|article\s+(?P<article>\d+|[IVXLCDM]+)",
+    re.IGNORECASE,
+)
 ALPONT_LINE_RE = re.compile(r"^([a-z]{2})\)\s*(.*)$", re.IGNORECASE)
 PONT_LINE_RE = re.compile(r"^([a-z])\)\s*(.*)$", re.IGNORECASE)
 NUM_LINE_RE = re.compile(r"^(\d+)\.\s+(\S.*)$")
+NUMBERED_HEADING_OR_YEAR_RE = re.compile(
+    r"\d+\.\s+(?:cím$|melléklet\b)|\d{4}\.\s+évi\b", re.IGNORECASE,
+)
 ZARO_LINE_RE = re.compile(r"^(\d+)\.\s*$")
 TITLE_RE = re.compile(r"^\s*\[([^\]]*)\]\s*(.*)$")
 NOTE_RE = re.compile(r"\[[^\]]*\]", re.DOTALL)
@@ -154,6 +177,44 @@ DEKRET_RE = re.compile(
     r"\d+/\d{4}(?:/[A-Z]{2})?|\bKorm\.\s*rendelet\w*|\bkormányrendelet\w*|\bminiszteri\s+rendelet\w*|\birányelv\w*|\bEUMSz\b",
     re.IGNORECASE,
 )
+# A decree citation is outside this Act snapshot only when its exact name
+# directly introduces a section group. This does not carry over a decree
+# across a later, separately written § citation.
+KORM_RENDELET_PREFIX_RE = re.compile(
+    r"(?<!\w)Korm\.\s+rendelet\s+(?=\d)",
+    re.IGNORECASE,
+)
+
+# Tokens in a section's list of paragraph, point and subpoint labels. Ordinary
+# words, instrument names, sentence endings and newlines terminate recognition.
+DECREE_LABEL_TOKEN_RE = re.compile(
+    r"[ \t]+|\(\d+[a-z]?\)|[a-z]{1,2}\)|\d+\.?|[-,]|"
+    r"(?:bekezdés(?:e)?|(?:al)?pont(?:ja)?|és|vagy|illetve|valamint|az?)\b",
+    re.IGNORECASE,
+)
+DECREE_QUALIFIER_RE = re.compile(r"\bszerinti\b", re.IGNORECASE)
+DECREE_NEXT_RE = re.compile(r"[ \t]*,[ \t]*(?:(?:az|a)[ \t]+)?", re.IGNORECASE)
+
+
+def coordinated_decree_sections(text: str, direct: dict[int, int]) -> list[tuple[int, int, str]]:
+    """Spans of two or more consecutive § groups each qualified by 'szerinti'."""
+    spans = []
+    for start in direct:
+        group = []
+        section = SEC_RE.match(text, start)
+        while section:
+            index = section.end()
+            while token := DECREE_LABEL_TOKEN_RE.match(text, index):
+                index = token.end()
+            qualifier = DECREE_QUALIFIER_RE.match(text, index)
+            if not qualifier:
+                break
+            group.append((section.start(), qualifier.end(), section["s"]))
+            separator = DECREE_NEXT_RE.match(text, qualifier.end())
+            section = SEC_RE.match(text, separator.end()) if separator else None
+        if len(group) >= 2:
+            spans.extend(group)
+    return spans
 
 
 @dataclass
@@ -309,7 +370,11 @@ def parse_tail(text: str, index: int) -> tuple[list[str], list[str], list[str], 
     if match:
         beks = expand_bekezdes(match.group("body"))
         index = match.end()
-    match = NUM_PONT_RE.match(text, index)
+    numbers = NUM_PONT_SEQUENCE_RE.match(text, index)
+    if numbers:
+        nums = re.findall(r"\d+", numbers.group("body"))
+        index = numbers.end()
+    match = None if numbers else NUM_PONT_RE.match(text, index)
     if match:
         if match.group("b"):
             start, end = int(match.group("a")), int(match.group("b"))
@@ -384,6 +449,30 @@ def last_act_in(window: str, current: str, abbrev: dict[str, str], fallback: str
         return current if fallback is None else fallback
     candidates.sort(key=lambda item: item[0])
     return candidates[-1][1]
+
+
+def listed_chapter_act(text: str, chapter: re.Match[str]) -> str | None:
+    """Recognize a possessive chapter that continues a named Act's nominal list."""
+    participle = CHAPTER_PARTICIPLE_RE.match(text, chapter.end())
+    if not chapter.group().lower().endswith("fejezetében") or not participle:
+        return None
+    names = list(ACT_RE.finditer(text, 0, chapter.start()))
+    if not names:
+        return None
+    named = names[-1]
+    if not named.group().lower().endswith("törvény"):
+        return None
+    between = text[named.end():chapter.start()].strip()
+    if not ACT_ACTION_LIST_RE.fullmatch(between):
+        # Parallel items: both chapters qualify the same noun with the same participle.
+        first = FEJEZET_RE.match(between)
+        if not first or not first.group().lower().endswith("fejezetében"):
+            return None
+        modifier = participle.group(1)
+        item = re.fullmatch(rf"\s+{modifier}\s+(?:{HU_WORD}\s+){{0,3}}({HU_WORD}),", between[first.end():])
+        if not item or not re.match(rf"(?:{HU_WORD}\s+){{0,3}}{item.group(1)}\b", text[participle.end():]):
+            return None
+    return f"{named.group('year')}-{named.group('roman').upper()}"
 
 
 def heading_number(text: str) -> str:
@@ -818,12 +907,34 @@ def structural_provs(state: dict[str, str], parent_act: str) -> list[Prov]:
     return provs
 
 
-def body_provs(sec: str, lines: list[str], quoted: bool) -> list[Prov]:
+def numbered_point_paragraphs(lines: list[str]) -> set[str]:
+    """Keep unique paragraph labels, unless the body has its own sequence of article headings."""
+    paragraphs: Counter[str] = Counter()
+    first_article: dict[str, int] = {}
+    for line in lines:
+        stripped = line.strip()
+        paragraph = BEK_LINE_RE.match(stripped)
+        if paragraph:
+            paragraphs[paragraph.group(1).lower()] += 1
+            continue
+        article = EMBEDDED_ARTICLE_LINE_RE.fullmatch(stripped)
+        if article:
+            style = article.lastgroup
+            label = article[style]
+            number = int(label) if label.isdecimal() else parse_roman(label)
+            if number is not None and first_article.setdefault(style, number) != number:
+                return set()
+    return {label for label, count in paragraphs.items() if count == 1}
+
+
+def body_provs(sec: str, lines: list[str], quoted: bool) -> tuple[list[Prov], str]:
     intro: list[str] = []
     children: list[tuple[str, str, str, list[str]]] = []
     current: tuple[str, str, str, list[str]] | None = None
     bek = ""
     pont = ""
+    numbered_parent = sec
+    unique_paragraphs = numbered_point_paragraphs(lines) if not quoted and parse_sec_label(sec) is not None else set()
 
     def close_child() -> None:
         nonlocal current
@@ -847,7 +958,9 @@ def body_provs(sec: str, lines: list[str], quoted: bool) -> list[Prov]:
             close_child()
             bek = bek_m.group(1)
             pont = ""
-            current = (f"{sec}/({bek})", "bekezdes", bek, [bek_m.group(2)])
+            paragraph_key = f"{sec}/({bek})"
+            numbered_parent = paragraph_key if bek.lower() in unique_paragraphs else sec
+            current = (paragraph_key, "bekezdes", bek, [bek_m.group(2)])
             continue
         if al_m and pont:
             close_child()
@@ -864,10 +977,12 @@ def body_provs(sec: str, lines: list[str], quoted: bool) -> list[Prov]:
             continue
         if num_m:
             close_child()
+            # Keep the existing section-level keys for letters after a number.
             bek = ""
             pont = ""
             number = num_m.group(1)
-            current = (f"{sec}/n:{number}", "pont", number, [num_m.group(2)])
+            parent = sec if NUMBERED_HEADING_OR_YEAR_RE.match(stripped) else numbered_parent
+            current = (f"{parent}/n:{number}", "pont", number, [num_m.group(2)])
             continue
         if current is not None:
             current[3].append(line)
@@ -990,19 +1105,63 @@ def cite_text(
     is_at: bool,
     bek: str | None = None,
     inherited: str | None = None,
+    section_fallbacks: dict[str, str] | None = None,
 ) -> list[RawRef]:
     if not text.strip():
         return []
     refs: list[RawRef] = []
     occupied: list[tuple[int, int]] = []
+    # Exact start positions let only the three section recognizers below
+    # assign decree ownership, without a text-window propagation rule.
+    decree_prefixes = {
+        match.end(): match.start()
+        for match in KORM_RENDELET_PREFIX_RE.finditer(text)
+    }
+
+    decree_sections = coordinated_decree_sections(text, decree_prefixes)
+    for start, _, _ in decree_sections:
+        # For an implied owner, retain the snippet at this section's own offset.
+        decree_prefixes.setdefault(start, start)
+
+    def listed_section(offset: int) -> str | None:
+        for left, right, sec in decree_sections:
+            if left <= offset < right:
+                return sec
+        return None
+
+    if section_fallbacks is None:
+        section_fallbacks = SECTION_SHORT_NAMES
+    direct_owners = {}
+    if any(name in text for name in section_fallbacks):
+        for match in DIRECT_SHORT_NAME_RE.finditer(text):
+            name = match[1]
+            if name in section_fallbacks and name not in abbrev:
+                direct_owners[match.end()] = section_fallbacks[name]
+
+    def section_owner(start: int) -> str:
+        if start in direct_owners:
+            return direct_owners[start]
+        window = text[max(0, start - 180) : start]
+        return last_act_in(window, current_act, abbrev, inherited)
 
     def free(start: int, end: int) -> bool:
         return all(end <= left or start >= right for left, right in occupied)
 
-    def add(start: int, end: int, target_act: str, targets: list[str]) -> None:
+    def add(
+        start: int,
+        end: int,
+        target_act: str,
+        targets: list[str],
+        outside_prefix: int | None = None,
+    ) -> None:
         if not free(start, end):
             return
-        raw = snippet(text, start, end)
+        if outside_prefix is not None:
+            # An empty Act key marks a verified external owner. Keep its local citation.
+            target_act = ""
+            raw = snippet(text, outside_prefix, end)
+        else:
+            raw = snippet(text, start, end)
         for target in targets:
             refs.append(RawRef(site=site, target_act=target_act, target=target, raw=raw, quoted=quoted))
         occupied.append((start, end))
@@ -1027,12 +1186,18 @@ def cite_text(
 
     for match in SEC_RANGE_RE.finditer(text):
         expanded = expand_plain_range(match.group("a"), match.group("b"))
-        window = text[max(0, match.start() - 180) : match.start()]
-        target_act = last_act_in(window, current_act, abbrev, inherited)
+        target_act = section_owner(match.start())
         if expanded:
-            add(match.start(), match.end(), target_act, expanded)
+            add(
+                match.start(), match.end(), target_act, expanded,
+                outside_prefix=decree_prefixes.get(match.start()),
+            )
         else:
-            add(match.start(), match.end(), target_act, [f"range:{match.group('a')}:{match.group('b')}"])
+            add(
+                match.start(), match.end(), target_act,
+                [f"range:{match.group('a')}:{match.group('b')}"],
+                outside_prefix=decree_prefixes.get(match.start()),
+            )
 
     for match in SEC_AND_RE.finditer(text):
         if not free(match.start(), match.end()):
@@ -1040,18 +1205,22 @@ def cite_text(
         labels = re.findall(r"(?:\d+:)?\d+(?:/[A-Z])?", match.group("body"))
         if not labels:
             continue
-        window = text[max(0, match.start() - 180) : match.start()]
-        target_act = last_act_in(window, current_act, abbrev, inherited)
+        target_act = section_owner(match.start())
         tail, end = section_targets(labels[-1], match.end())
-        add(match.start(), end, target_act, labels[:-1] + tail)
+        add(
+            match.start(), end, target_act, labels[:-1] + tail,
+            outside_prefix=decree_prefixes.get(match.start()),
+        )
 
     for match in SEC_RE.finditer(text):
         if not free(match.start(), match.end()):
             continue
-        window = text[max(0, match.start() - 180) : match.start()]
-        target_act = last_act_in(window, current_act, abbrev, inherited)
+        target_act = section_owner(match.start())
         targets, end = section_targets(match.group("s"), match.end())
-        add(match.start(), end, target_act, targets)
+        add(
+            match.start(), end, target_act, targets,
+            outside_prefix=decree_prefixes.get(match.start()),
+        )
 
     for match in E_SEC_RE.finditer(text):
         if not free(match.start(), match.end()):
@@ -1109,7 +1278,9 @@ def cite_text(
         keys = [f"fejezet:{token}" for token in expand_heading_tokens(match.group("body"))]
         if keys:
             window = text[max(0, match.start() - 80) : match.start()]
-            target_act = last_act_in(window, current_act, abbrev, inherited)
+            target_act = last_act_in(window, current_act, abbrev, fallback="")
+            if not target_act:
+                target_act = listed_chapter_act(text, match) or inherited or current_act
             add(match.start(), match.end(), target_act, keys)
 
     for match in ALCIM_RE.finditer(text):
@@ -1184,16 +1355,18 @@ def cite_text(
     for match in BEK_RE.finditer(text):
         if not free(match.start(), match.start() + 1):
             continue
-        targets, end = section_targets(section, match.start())
+        listed = listed_section(match.start())
+        targets, end = section_targets(listed or section, match.start())
         if end == match.start():
             continue
-        add(match.start(), end, current_act, targets)
+        add(match.start(), end, "" if listed else current_act, targets)
     for match in PONT_RE.finditer(text):
         if not free(match.start(), match.end()):
             continue
         letters = expand_letters(match.group("body"), 1)
-        prefix = f"{section}/({bek})" if bek else section
-        add(match.start(), match.end(), current_act, [f"{prefix}/{letter}" for letter in letters])
+        listed = listed_section(match.start())
+        prefix = listed or (f"{section}/({bek})" if bek else section)
+        add(match.start(), match.end(), "" if listed else current_act, [f"{prefix}/{letter}" for letter in letters])
     return refs
 
 
@@ -1240,6 +1413,16 @@ def inherited_act(
 
 def cite_act(act: Act, abbrev: dict[str, str]) -> None:
     sections = section_list(act.provs)
+    # A numbered definition in this Act can qualify or contradict an official
+    # short name. In that case leave ownership to ordinary citation resolution.
+    fallbacks = {name: key for name, key in SECTION_SHORT_NAMES.items() if name not in abbrev}
+    for prov in act.provs:
+        if not fallbacks:
+            break
+        if "továbbiakban" in prov.text.lower() and any(name in prov.text for name in fallbacks):
+            for name, target in abbrev_declarations(prov.text, ""):
+                if target and name in fallbacks and target != fallbacks[name]:
+                    del fallbacks[name]
     is_at = act.key == "AT"
     text_of = {prov.key: prov.text for prov in act.provs}
     parent_of = {prov.key: prov.parent for prov in act.provs}
@@ -1259,6 +1442,7 @@ def cite_act(act: Act, abbrev: dict[str, str]) -> None:
             is_at and prov.kind in {"cikk", "bekezdes", "pont", "alpont", "zaro"},
             bek=prov.label if prov.kind == "bekezdes" else _bek_of(prov.key),
             inherited=inherited_act(prov.key, text_of, parent_of, abbrev, act.key),
+            section_fallbacks=fallbacks,
         )
         for ref in found:
             if ref.target.startswith("rel:"):
@@ -1272,8 +1456,7 @@ def cite_act(act: Act, abbrev: dict[str, str]) -> None:
     act.refs = refs
 
 
-def extract_abbrevs(text: str, current_act: str) -> dict[str, str]:
-    found: dict[str, str] = {}
+def abbrev_declarations(text: str, current_act: str):
     for match in ABBR_DEF_RE.finditer(normalize(text)):
         window = match.group("window")
         act_matches = list(ACT_RE.finditer(window))
@@ -1293,8 +1476,11 @@ def extract_abbrevs(text: str, current_act: str) -> dict[str, str]:
                 continue
             if piece.lower() in {"törvény", "rendelet"}:
                 continue
-            found[piece] = target
-    return found
+            yield piece, target
+
+
+def extract_abbrevs(text: str, current_act: str) -> dict[str, str]:
+    return dict(abbrev_declarations(text, current_act))
 
 
 def parse_readme(text: str) -> dict[str, str]:
@@ -1511,7 +1697,9 @@ def structural_hits(provs: list[Prov], target: str) -> list[str]:
     for prov in provs:
         if prov.kind not in {"fejezet", "alcim", "cim", "konyv", "resz", "part", "melleklet"}:
             continue
-        last = prov.key.rsplit("/", 1)[-1]
+        # A slash can be part of the number (24/B) or of the title.
+        # Remove only the recorded parent path, if present.
+        last = prov.key.removeprefix(prov.parent + "/")
         if structural_head(last) in aliases:
             hits.append(prov.key)
     return hits
@@ -1542,6 +1730,8 @@ def alias_target(keys: dict[str, Prov], target: str) -> str:
 def classify_ref(ref: RawRef, acts: dict[str, Act], shorts: dict[str, dict[str, list[str]]]) -> tuple[str, str]:
     if ref.quoted:
         return ("quoted", ref.target)
+    if ref.target_act == "":  # The section group has an identified external owner.
+        return ("outside", ref.target)
     act = acts.get(ref.target_act)
     if act is None:
         if DEKRET_RE.search(ref.raw):
@@ -1561,16 +1751,25 @@ def classify_ref(ref: RawRef, acts: dict[str, Act], shorts: dict[str, dict[str, 
     if target in keys:
         vacant = keys[target].vacant
         return ("hit_vacant" if vacant else "hit", target)
-    # A heading key is `fejezet:XI` plus an optional short title.
-    # A citation names the number only. Several books may reuse Fejezet I.
-    if structural_head(target).split(":", 1)[0] in {"fejezet", "alcim", "cim", "konyv", "resz", "part", "melleklet"}:
+    section, _, number = target.partition("/n:")
+    if number.isdigit() and section in keys and keys[section].kind == "szakasz":
+        # A short citation can omit the paragraph that contains the numbered point.
+        options = [
+            prov.key for prov in act.provs
+            if prov.kind == "pont" and prov.label == number
+            and keys[prov.parent].kind == "bekezdes" and keys[prov.parent].parent == section
+        ]
+    elif structural_head(target).split(":", 1)[0] in {"fejezet", "alcim", "cim", "konyv", "resz", "part", "melleklet"}:
+        # A heading key is `fejezet:XI` plus an optional short title.
+        # A citation names the number only. Several books may reuse Fejezet I.
         options = structural_hits(act.provs, target)
-        if len(options) == 1:
-            chosen = options[0]
-            return ("hit_vacant" if keys[chosen].vacant else "hit", chosen)
-        if len(options) > 1:
-            return ("ambiguous", target)
+    else:
         return ("miss_prov", target)
+    if len(options) == 1:
+        chosen = options[0]
+        return ("hit_vacant" if keys[chosen].vacant else "hit", chosen)
+    if len(options) > 1:
+        return ("ambiguous", target)
     return ("miss_prov", target)
 
 

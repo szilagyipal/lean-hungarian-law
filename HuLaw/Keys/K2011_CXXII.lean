@@ -20,13 +20,13 @@ def p_2011_CXXII_c0 (j : Nat) : Option String :=
   if j == 11 then some "2/(1)/d" else
   if j == 12 then some "2/(1)/e" else
   if j == 13 then some "2/(1)/f" else
-  if j == 14 then some "2/n:1" else
-  if j == 15 then some "2/n:2" else
-  if j == 16 then some "2/n:3" else
-  if j == 17 then some "2/n:4" else
-  if j == 18 then some "2/n:5" else
-  if j == 19 then some "2/n:6" else
-  if j == 20 then some "2/n:7" else
+  if j == 14 then some "2/(1)/n:1" else
+  if j == 15 then some "2/(1)/n:2" else
+  if j == 16 then some "2/(1)/n:3" else
+  if j == 17 then some "2/(1)/n:4" else
+  if j == 18 then some "2/(1)/n:5" else
+  if j == 19 then some "2/(1)/n:6" else
+  if j == 20 then some "2/(1)/n:7" else
   if j == 21 then some "2/g" else
   if j == 22 then some "2/(2)" else
   if j == 23 then some "2/(2)/a" else

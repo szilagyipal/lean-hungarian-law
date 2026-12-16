@@ -107,8 +107,8 @@ def p_1996_CIX_c1 (j : Nat) : Option String :=
   if j == 31 then some "18/(1)" else
   if j == 32 then some "18/(2)" else
   if j == 33 then some "18/(2)/a" else
-  if j == 34 then some "18/n:1" else
-  if j == 35 then some "18/n:2" else
+  if j == 34 then some "18/(2)/n:1" else
+  if j == 35 then some "18/(2)/n:2" else
   if j == 36 then some "18/b" else
   if j == 37 then some "18/c" else
   if j == 38 then some "19" else

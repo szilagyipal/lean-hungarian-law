@@ -3513,22 +3513,22 @@ def p_2012_C_c52 (j : Nat) : Option String :=
   if j == 20 then some "resz:KÜLÖNÖS/part:ZÁRÓ RÉSZ" else
   if j == 21 then some "459" else
   if j == 22 then some "459/(1)" else
-  if j == 23 then some "459/n:1" else
-  if j == 24 then some "459/n:2" else
-  if j == 25 then some "459/n:3" else
-  if j == 26 then some "459/n:4" else
-  if j == 27 then some "459/n:5" else
+  if j == 23 then some "459/(1)/n:1" else
+  if j == 24 then some "459/(1)/n:2" else
+  if j == 25 then some "459/(1)/n:3" else
+  if j == 26 then some "459/(1)/n:4" else
+  if j == 27 then some "459/(1)/n:5" else
   if j == 28 then some "459/a" else
   if j == 29 then some "459/b" else
   if j == 30 then some "459/c" else
   if j == 31 then some "459/d" else
-  if j == 32 then some "459/n:6" else
-  if j == 33 then some "459/n:7" else
-  if j == 34 then some "459/n:8" else
-  if j == 35 then some "459/n:9" else
-  if j == 36 then some "459/n:10" else
+  if j == 32 then some "459/(1)/n:6" else
+  if j == 33 then some "459/(1)/n:7" else
+  if j == 34 then some "459/(1)/n:8" else
+  if j == 35 then some "459/(1)/n:9" else
+  if j == 36 then some "459/(1)/n:10" else
   if j == 37 then some "459/e" else
-  if j == 38 then some "459/n:11" else
+  if j == 38 then some "459/(1)/n:11" else
   if j == 39 then some "459/f" else
   if j == 40 then some "459/g" else
   if j == 41 then some "459/h" else
@@ -3536,7 +3536,7 @@ def p_2012_C_c52 (j : Nat) : Option String :=
   if j == 43 then some "459/j" else
   if j == 44 then some "459/k" else
   if j == 45 then some "459/l" else
-  if j == 46 then some "459/n:12" else
+  if j == 46 then some "459/(1)/n:12" else
   if j == 47 then some "459/m" else
   if j == 48 then some "459/n" else
   if j == 49 then some "459/o" else
@@ -3549,37 +3549,37 @@ def p_2012_C_c52 (j : Nat) : Option String :=
   if j == 56 then some "459/v" else
   if j == 57 then some "459/w" else
   if j == 58 then some "459/x" else
-  if j == 59 then some "459/n:13" else
-  if j == 60 then some "459/n:14" else
-  if j == 61 then some "459/n:15" else
-  if j == 62 then some "459/n:16" else
-  if j == 63 then some "459/n:17" else
+  if j == 59 then some "459/(1)/n:13" else
+  if j == 60 then some "459/(1)/n:14" else
+  if j == 61 then some "459/(1)/n:15" else
+  if j == 62 then some "459/(1)/n:16" else
+  if j == 63 then some "459/(1)/n:17" else
   none
 
 def p_2012_C_c53 (j : Nat) : Option String :=
-  if j == 0 then some "459/n:19" else
-  if j == 1 then some "459/n:20" else
-  if j == 2 then some "459/n:21" else
-  if j == 3 then some "459/n:22" else
-  if j == 4 then some "459/n:23" else
+  if j == 0 then some "459/(1)/n:19" else
+  if j == 1 then some "459/(1)/n:20" else
+  if j == 2 then some "459/(1)/n:21" else
+  if j == 3 then some "459/(1)/n:22" else
+  if j == 4 then some "459/(1)/n:23" else
   if j == 5 then some "459/c/ca" else
   if j == 6 then some "459/c/cb" else
   if j == 7 then some "459/c/cc" else
   if j == 8 then some "459/c/cd" else
-  if j == 9 then some "459/n:24" else
-  if j == 10 then some "459/n:25" else
-  if j == 11 then some "459/n:26" else
-  if j == 12 then some "459/n:27" else
-  if j == 13 then some "459/n:28" else
-  if j == 14 then some "459/n:29" else
-  if j == 15 then some "459/n:30" else
-  if j == 16 then some "459/n:31" else
-  if j == 17 then some "459/n:32" else
-  if j == 18 then some "459/n:34" else
-  if j == 19 then some "459/n:35" else
-  if j == 20 then some "459/n:36" else
-  if j == 21 then some "459/n:37" else
-  if j == 22 then some "459/n:38" else
+  if j == 9 then some "459/(1)/n:24" else
+  if j == 10 then some "459/(1)/n:25" else
+  if j == 11 then some "459/(1)/n:26" else
+  if j == 12 then some "459/(1)/n:27" else
+  if j == 13 then some "459/(1)/n:28" else
+  if j == 14 then some "459/(1)/n:29" else
+  if j == 15 then some "459/(1)/n:30" else
+  if j == 16 then some "459/(1)/n:31" else
+  if j == 17 then some "459/(1)/n:32" else
+  if j == 18 then some "459/(1)/n:34" else
+  if j == 19 then some "459/(1)/n:35" else
+  if j == 20 then some "459/(1)/n:36" else
+  if j == 21 then some "459/(1)/n:37" else
+  if j == 22 then some "459/(1)/n:38" else
   if j == 23 then some "459/(1a)" else
   if j == 24 then some "459/(2)" else
   if j == 25 then some "459/(3)" else
@@ -3683,13 +3683,18 @@ def p_2012_C_c54 (j : Nat) : Option String :=
   if j == 56 then some "464" else
   if j == 57 then some "465" else
   if j == 58 then some "465/(1)" else
-  if j == 59 then some "465/n:1" else
-  if j == 60 then some "465/n:2" else
-  if j == 61 then some "465/n:3" else
+  if j == 59 then some "465/(1)/n:1" else
+  if j == 60 then some "465/(1)/n:2" else
+  if j == 61 then some "465/(1)/n:3" else
   if j == 62 then some "465/(2)" else
+  if j == 63 then some "465/(2)/n:1" else
+  none
+
+def p_2012_C_c55 (j : Nat) : Option String :=
+  if j == 0 then some "465/(2)/n:2" else
   none
 
 def p_2012_C (i : Nat) : Option String :=
-  if i < 1728 then if i < 832 then if i < 384 then if i < 192 then if i < 64 then p_2012_C_c0 i else if i < 128 then p_2012_C_c1 (i - 64) else p_2012_C_c2 (i - 128) else if i < 256 then p_2012_C_c3 (i - 192) else if i < 320 then p_2012_C_c4 (i - 256) else p_2012_C_c5 (i - 320) else if i < 576 then if i < 448 then p_2012_C_c6 (i - 384) else if i < 512 then p_2012_C_c7 (i - 448) else p_2012_C_c8 (i - 512) else if i < 704 then if i < 640 then p_2012_C_c9 (i - 576) else p_2012_C_c10 (i - 640) else if i < 768 then p_2012_C_c11 (i - 704) else p_2012_C_c12 (i - 768) else if i < 1280 then if i < 1024 then if i < 896 then p_2012_C_c13 (i - 832) else if i < 960 then p_2012_C_c14 (i - 896) else p_2012_C_c15 (i - 960) else if i < 1152 then if i < 1088 then p_2012_C_c16 (i - 1024) else p_2012_C_c17 (i - 1088) else if i < 1216 then p_2012_C_c18 (i - 1152) else p_2012_C_c19 (i - 1216) else if i < 1472 then if i < 1344 then p_2012_C_c20 (i - 1280) else if i < 1408 then p_2012_C_c21 (i - 1344) else p_2012_C_c22 (i - 1408) else if i < 1600 then if i < 1536 then p_2012_C_c23 (i - 1472) else p_2012_C_c24 (i - 1536) else if i < 1664 then p_2012_C_c25 (i - 1600) else p_2012_C_c26 (i - 1664) else if i < 2624 then if i < 2176 then if i < 1920 then if i < 1792 then p_2012_C_c27 (i - 1728) else if i < 1856 then p_2012_C_c28 (i - 1792) else p_2012_C_c29 (i - 1856) else if i < 2048 then if i < 1984 then p_2012_C_c30 (i - 1920) else p_2012_C_c31 (i - 1984) else if i < 2112 then p_2012_C_c32 (i - 2048) else p_2012_C_c33 (i - 2112) else if i < 2368 then if i < 2240 then p_2012_C_c34 (i - 2176) else if i < 2304 then p_2012_C_c35 (i - 2240) else p_2012_C_c36 (i - 2304) else if i < 2496 then if i < 2432 then p_2012_C_c37 (i - 2368) else p_2012_C_c38 (i - 2432) else if i < 2560 then p_2012_C_c39 (i - 2496) else p_2012_C_c40 (i - 2560) else if i < 3072 then if i < 2816 then if i < 2688 then p_2012_C_c41 (i - 2624) else if i < 2752 then p_2012_C_c42 (i - 2688) else p_2012_C_c43 (i - 2752) else if i < 2944 then if i < 2880 then p_2012_C_c44 (i - 2816) else p_2012_C_c45 (i - 2880) else if i < 3008 then p_2012_C_c46 (i - 2944) else p_2012_C_c47 (i - 3008) else if i < 3264 then if i < 3136 then p_2012_C_c48 (i - 3072) else if i < 3200 then p_2012_C_c49 (i - 3136) else p_2012_C_c50 (i - 3200) else if i < 3392 then if i < 3328 then p_2012_C_c51 (i - 3264) else p_2012_C_c52 (i - 3328) else if i < 3456 then p_2012_C_c53 (i - 3392) else p_2012_C_c54 (i - 3456)
+  if i < 1792 then if i < 896 then if i < 448 then if i < 192 then if i < 64 then p_2012_C_c0 i else if i < 128 then p_2012_C_c1 (i - 64) else p_2012_C_c2 (i - 128) else if i < 320 then if i < 256 then p_2012_C_c3 (i - 192) else p_2012_C_c4 (i - 256) else if i < 384 then p_2012_C_c5 (i - 320) else p_2012_C_c6 (i - 384) else if i < 640 then if i < 512 then p_2012_C_c7 (i - 448) else if i < 576 then p_2012_C_c8 (i - 512) else p_2012_C_c9 (i - 576) else if i < 768 then if i < 704 then p_2012_C_c10 (i - 640) else p_2012_C_c11 (i - 704) else if i < 832 then p_2012_C_c12 (i - 768) else p_2012_C_c13 (i - 832) else if i < 1344 then if i < 1088 then if i < 960 then p_2012_C_c14 (i - 896) else if i < 1024 then p_2012_C_c15 (i - 960) else p_2012_C_c16 (i - 1024) else if i < 1216 then if i < 1152 then p_2012_C_c17 (i - 1088) else p_2012_C_c18 (i - 1152) else if i < 1280 then p_2012_C_c19 (i - 1216) else p_2012_C_c20 (i - 1280) else if i < 1536 then if i < 1408 then p_2012_C_c21 (i - 1344) else if i < 1472 then p_2012_C_c22 (i - 1408) else p_2012_C_c23 (i - 1472) else if i < 1664 then if i < 1600 then p_2012_C_c24 (i - 1536) else p_2012_C_c25 (i - 1600) else if i < 1728 then p_2012_C_c26 (i - 1664) else p_2012_C_c27 (i - 1728) else if i < 2688 then if i < 2240 then if i < 1984 then if i < 1856 then p_2012_C_c28 (i - 1792) else if i < 1920 then p_2012_C_c29 (i - 1856) else p_2012_C_c30 (i - 1920) else if i < 2112 then if i < 2048 then p_2012_C_c31 (i - 1984) else p_2012_C_c32 (i - 2048) else if i < 2176 then p_2012_C_c33 (i - 2112) else p_2012_C_c34 (i - 2176) else if i < 2432 then if i < 2304 then p_2012_C_c35 (i - 2240) else if i < 2368 then p_2012_C_c36 (i - 2304) else p_2012_C_c37 (i - 2368) else if i < 2560 then if i < 2496 then p_2012_C_c38 (i - 2432) else p_2012_C_c39 (i - 2496) else if i < 2624 then p_2012_C_c40 (i - 2560) else p_2012_C_c41 (i - 2624) else if i < 3136 then if i < 2880 then if i < 2752 then p_2012_C_c42 (i - 2688) else if i < 2816 then p_2012_C_c43 (i - 2752) else p_2012_C_c44 (i - 2816) else if i < 3008 then if i < 2944 then p_2012_C_c45 (i - 2880) else p_2012_C_c46 (i - 2944) else if i < 3072 then p_2012_C_c47 (i - 3008) else p_2012_C_c48 (i - 3072) else if i < 3328 then if i < 3200 then p_2012_C_c49 (i - 3136) else if i < 3264 then p_2012_C_c50 (i - 3200) else p_2012_C_c51 (i - 3264) else if i < 3456 then if i < 3392 then p_2012_C_c52 (i - 3328) else p_2012_C_c53 (i - 3392) else if i < 3520 then p_2012_C_c54 (i - 3456) else p_2012_C_c55 (i - 3520)
 
 end HuLaw.Keys

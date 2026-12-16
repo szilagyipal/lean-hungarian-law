@@ -107,7 +107,7 @@ def p_2001_LXXV_c1 (j : Nat) : Option String :=
   if j == 31 then some "19/(1)/a" else
   if j == 32 then some "19/(1)/b" else
   if j == 33 then some "19/(1)/c" else
-  if j == 34 then some "19/n:2001" else
+  if j == 34 then some "19/(1)/n:2001" else
   if j == 35 then some "19/(2)" else
   if j == 36 then some "20" else
   if j == 37 then some "20/a" else

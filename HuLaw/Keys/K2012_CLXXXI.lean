@@ -416,7 +416,7 @@ def p_2012_CLXXXI_c6 (j : Nat) : Option String :=
   if j == 5 then some "44/(3)" else
   if j == 6 then some "45" else
   if j == 7 then some "45/(1)" else
-  if j == 8 then some "45/n:4" else
+  if j == 8 then some "45/(1)/n:4" else
   if j == 9 then some "45/(2)" else
   if j == 10 then some "45/(2)/a" else
   if j == 11 then some "45/(2)/b" else

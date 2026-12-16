@@ -32,8 +32,8 @@ def p_2023_CVIII_c0 (j : Nat) : Option String :=
   if j == 23 then some "1/(4)/e" else
   if j == 24 then some "1/(4a)" else
   if j == 25 then some "1/(5)" else
-  if j == 26 then some "1/n:2" else
-  if j == 27 then some "1/n:3" else
+  if j == 26 then some "1/(5)/n:2" else
+  if j == 27 then some "1/(5)/n:3" else
   if j == 28 then some "1/(6)" else
   if j == 29 then some "fejezet:I ÁLTALÁNOS RENDELKEZÉSEK/alcim:2 Alapelvek" else
   if j == 30 then some "2" else
@@ -43,9 +43,9 @@ def p_2023_CVIII_c0 (j : Nat) : Option String :=
   if j == 34 then some "3" else
   if j == 35 then some "3/(1)" else
   if j == 36 then some "3/(2)" else
-  if j == 37 then some "3/n:1" else
-  if j == 38 then some "3/n:2" else
-  if j == 39 then some "3/n:3" else
+  if j == 37 then some "3/(2)/n:1" else
+  if j == 38 then some "3/(2)/n:2" else
+  if j == 39 then some "3/(2)/n:3" else
   if j == 40 then some "4" else
   if j == 41 then some "5" else
   if j == 42 then some "6" else
@@ -368,254 +368,265 @@ def p_2023_CVIII_c5 (j : Nat) : Option String :=
   if j == 24 then some "41" else
   if j == 25 then some "41/(1)" else
   if j == 26 then some "41/(2)" else
-  if j == 27 then some "41/n:1" else
-  if j == 28 then some "41/n:2" else
-  if j == 29 then some "41/n:3" else
-  if j == 30 then some "41/n:4" else
-  if j == 31 then some "41/n:5" else
+  if j == 27 then some "41/(2)/n:1" else
+  if j == 28 then some "41/(2)/n:2" else
+  if j == 29 then some "41/(2)/n:3" else
+  if j == 30 then some "41/(2)/n:4" else
+  if j == 31 then some "41/(2)/n:5" else
   if j == 32 then some "41/a" else
   if j == 33 then some "41/b" else
   if j == 34 then some "41/c" else
   if j == 35 then some "41/d" else
-  if j == 36 then some "41/n:6" else
-  if j == 37 then some "41/n:7" else
-  if j == 38 then some "41/n:8" else
-  if j == 39 then some "41/n:9" else
-  if j == 40 then some "41/n:10" else
-  if j == 41 then some "41/n:11" else
+  if j == 36 then some "41/(2)/n:6" else
+  if j == 37 then some "41/(2)/n:7" else
+  if j == 38 then some "41/(2)/n:8" else
+  if j == 39 then some "41/(2)/n:9" else
+  if j == 40 then some "41/(2)/n:10" else
+  if j == 41 then some "41/(2)/n:11" else
   if j == 42 then some "41/(2a)" else
   if j == 43 then some "41/(2b)" else
   if j == 44 then some "41/(3)" else
-  if j == 45 then some "41/(4)" else
-  if j == 46 then some "41/(5)" else
-  if j == 47 then some "41/(6)" else
-  if j == 48 then some "41/(6a)" else
-  if j == 49 then some "41/(7)" else
-  if j == 50 then some "41/(7)/a" else
-  if j == 51 then some "41/(7)/b" else
-  if j == 52 then some "41/(8)" else
-  if j == 53 then some "part:15/alcim:19 ESG szoftverek nyilvántartása" else
-  if j == 54 then some "42" else
-  if j == 55 then some "42/(1)" else
-  if j == 56 then some "42/(1)/a" else
-  if j == 57 then some "42/(1)/b" else
-  if j == 58 then some "42/(1)/c" else
-  if j == 59 then some "42/(1)/d" else
-  if j == 60 then some "42/(1)/e" else
-  if j == 61 then some "42/(1)/f" else
-  if j == 62 then some "42/(1)/g" else
-  if j == 63 then some "42/(1a)" else
+  if j == 45 then some "41/(3)/n:1" else
+  if j == 46 then some "41/(3)/n:2" else
+  if j == 47 then some "41/(3)/n:3" else
+  if j == 48 then some "41/(3)/n:4" else
+  if j == 49 then some "41/(3)/n:5" else
+  if j == 50 then some "41/(3)/n:6" else
+  if j == 51 then some "41/(3)/n:7" else
+  if j == 52 then some "41/(3)/n:8" else
+  if j == 53 then some "41/(3)/n:9" else
+  if j == 54 then some "41/(3)/n:10" else
+  if j == 55 then some "41/(3)/n:11" else
+  if j == 56 then some "41/(4)" else
+  if j == 57 then some "41/(5)" else
+  if j == 58 then some "41/(6)" else
+  if j == 59 then some "41/(6a)" else
+  if j == 60 then some "41/(7)" else
+  if j == 61 then some "41/(7)/a" else
+  if j == 62 then some "41/(7)/b" else
+  if j == 63 then some "41/(8)" else
   none
 
 def p_2023_CVIII_c6 (j : Nat) : Option String :=
-  if j == 0 then some "42/(2)" else
-  if j == 1 then some "42/(3)" else
-  if j == 2 then some "part:15/alcim:20 ESG minősítők nyilvántartása" else
-  if j == 3 then some "43" else
-  if j == 4 then some "43/(1)" else
-  if j == 5 then some "43/(1a)" else
-  if j == 6 then some "43/(1a)/a" else
-  if j == 7 then some "43/(1a)/b" else
-  if j == 8 then some "43/(1a)/c" else
-  if j == 9 then some "43/(1a)/d" else
-  if j == 10 then some "43/(2)" else
-  if j == 11 then some "43/n:1" else
-  if j == 12 then some "43/n:2" else
-  if j == 13 then some "43/n:3" else
-  if j == 14 then some "43/n:4" else
-  if j == 15 then some "43/n:5" else
-  if j == 16 then some "43/n:6" else
-  if j == 17 then some "43/n:7" else
-  if j == 18 then some "43/n:8" else
-  if j == 19 then some "43/n:9" else
-  if j == 20 then some "43/n:10" else
-  if j == 21 then some "43/(2a)" else
-  if j == 22 then some "43/(3)" else
-  if j == 23 then some "43/(4)" else
-  if j == 24 then some "43/(5)" else
-  if j == 25 then some "43/A" else
-  if j == 26 then some "43/A/(1)" else
-  if j == 27 then some "43/A/(2)" else
-  if j == 28 then some "43/B" else
-  if j == 29 then some "43/B/(1)" else
-  if j == 30 then some "43/B/(2)" else
-  if j == 31 then some "43/B/(3)" else
-  if j == 32 then some "43/B/(4)" else
-  if j == 33 then some "43/B/(5)" else
-  if j == 34 then some "43/B/(5)/a" else
-  if j == 35 then some "43/B/(5)/b" else
-  if j == 36 then some "43/B/(5)/c" else
-  if j == 37 then some "43/B/(6)" else
-  if j == 38 then some "part:15/fejezet:IX HATÓSÁGI ELLENŐRZÉS ÉS HATÓSÁGI ELJÁRÁS" else
-  if j == 39 then some "44" else
-  if j == 40 then some "44/(1)" else
-  if j == 41 then some "44/(2)" else
-  if j == 42 then some "44/(2)/a" else
-  if j == 43 then some "44/(2)/b" else
-  if j == 44 then some "44/(2)/c" else
-  if j == 45 then some "44/(3)" else
-  if j == 46 then some "45" else
-  if j == 47 then some "45/a" else
-  if j == 48 then some "45/b" else
-  if j == 49 then some "45/A" else
-  if j == 50 then some "45/A/(1)" else
-  if j == 51 then some "45/A/(2)" else
-  if j == 52 then some "45/A/(2)/a" else
-  if j == 53 then some "45/A/(2)/b" else
-  if j == 54 then some "45/A/(2)/c" else
-  if j == 55 then some "45/A/(3)" else
-  if j == 56 then some "45/A/(4)" else
-  if j == 57 then some "45/A/(4)/a" else
-  if j == 58 then some "45/A/(4)/b" else
-  if j == 59 then some "45/A/(5)" else
-  if j == 60 then some "45/A/(6)" else
-  if j == 61 then some "46" else
-  if j == 62 then some "46/(1)" else
-  if j == 63 then some "46/(2)" else
+  if j == 0 then some "part:15/alcim:19 ESG szoftverek nyilvántartása" else
+  if j == 1 then some "42" else
+  if j == 2 then some "42/(1)" else
+  if j == 3 then some "42/(1)/a" else
+  if j == 4 then some "42/(1)/b" else
+  if j == 5 then some "42/(1)/c" else
+  if j == 6 then some "42/(1)/d" else
+  if j == 7 then some "42/(1)/e" else
+  if j == 8 then some "42/(1)/f" else
+  if j == 9 then some "42/(1)/g" else
+  if j == 10 then some "42/(1a)" else
+  if j == 11 then some "42/(2)" else
+  if j == 12 then some "42/(3)" else
+  if j == 13 then some "part:15/alcim:20 ESG minősítők nyilvántartása" else
+  if j == 14 then some "43" else
+  if j == 15 then some "43/(1)" else
+  if j == 16 then some "43/(1a)" else
+  if j == 17 then some "43/(1a)/a" else
+  if j == 18 then some "43/(1a)/b" else
+  if j == 19 then some "43/(1a)/c" else
+  if j == 20 then some "43/(1a)/d" else
+  if j == 21 then some "43/(2)" else
+  if j == 22 then some "43/(2)/n:1" else
+  if j == 23 then some "43/(2)/n:2" else
+  if j == 24 then some "43/(2)/n:3" else
+  if j == 25 then some "43/(2)/n:4" else
+  if j == 26 then some "43/(2)/n:5" else
+  if j == 27 then some "43/(2)/n:6" else
+  if j == 28 then some "43/(2)/n:7" else
+  if j == 29 then some "43/(2)/n:8" else
+  if j == 30 then some "43/(2)/n:9" else
+  if j == 31 then some "43/(2)/n:10" else
+  if j == 32 then some "43/(2a)" else
+  if j == 33 then some "43/(3)" else
+  if j == 34 then some "43/(4)" else
+  if j == 35 then some "43/(5)" else
+  if j == 36 then some "43/A" else
+  if j == 37 then some "43/A/(1)" else
+  if j == 38 then some "43/A/(2)" else
+  if j == 39 then some "43/B" else
+  if j == 40 then some "43/B/(1)" else
+  if j == 41 then some "43/B/(2)" else
+  if j == 42 then some "43/B/(3)" else
+  if j == 43 then some "43/B/(4)" else
+  if j == 44 then some "43/B/(5)" else
+  if j == 45 then some "43/B/(5)/a" else
+  if j == 46 then some "43/B/(5)/b" else
+  if j == 47 then some "43/B/(5)/c" else
+  if j == 48 then some "43/B/(6)" else
+  if j == 49 then some "part:15/fejezet:IX HATÓSÁGI ELLENŐRZÉS ÉS HATÓSÁGI ELJÁRÁS" else
+  if j == 50 then some "44" else
+  if j == 51 then some "44/(1)" else
+  if j == 52 then some "44/(2)" else
+  if j == 53 then some "44/(2)/a" else
+  if j == 54 then some "44/(2)/b" else
+  if j == 55 then some "44/(2)/c" else
+  if j == 56 then some "44/(3)" else
+  if j == 57 then some "45" else
+  if j == 58 then some "45/a" else
+  if j == 59 then some "45/b" else
+  if j == 60 then some "45/A" else
+  if j == 61 then some "45/A/(1)" else
+  if j == 62 then some "45/A/(2)" else
+  if j == 63 then some "45/A/(2)/a" else
   none
 
 def p_2023_CVIII_c7 (j : Nat) : Option String :=
-  if j == 0 then some "47" else
-  if j == 1 then some "part:15/fejezet:X AZ ESG TANÚSÍTVÁNY ALKALMAZÁSA A KÖZBESZERZÉSI SZABÁLYOK KERETÉBEN" else
-  if j == 2 then some "48" else
-  if j == 3 then some "part:15/fejezet:XI ESG MENEDZSMENTPLATFORM" else
-  if j == 4 then some "49" else
-  if j == 5 then some "49/(1)" else
-  if j == 6 then some "49/(2)" else
-  if j == 7 then some "49/(3)" else
-  if j == 8 then some "49/(4)" else
-  if j == 9 then some "part:15/fejezet:XII HITELESÍTETT TÁMOGATÁSMENEDZSMENT KÖZPONT" else
-  if j == 10 then some "50" else
-  if j == 11 then some "50/(1)" else
-  if j == 12 then some "50/(1)/a" else
-  if j == 13 then some "50/(1)/b" else
-  if j == 14 then some "50/(1)/c" else
-  if j == 15 then some "50/(1)/d" else
-  if j == 16 then some "50/(2)" else
-  if j == 17 then some "50/(2)/a" else
-  if j == 18 then some "50/(2)/b" else
-  if j == 19 then some "50/(2)/c" else
-  if j == 20 then some "50/(2)/d" else
-  if j == 21 then some "50/(3)" else
-  if j == 22 then some "part:15/fejezet:XIII AZ EURÓPAI ÉRTÉKPAPÍR-PIACI HATÓSÁGGAL VALÓ KAPCSOLATTARTÁS" else
-  if j == 23 then some "51" else
-  if j == 24 then some "part:15/fejezet:XIV ZÁRÓ RENDELKEZÉSEK" else
-  if j == 25 then some "part:15/fejezet:XIV ZÁRÓ RENDELKEZÉSEK/alcim:21 Felhatalmazó rendelkezések" else
-  if j == 26 then some "52" else
-  if j == 27 then some "52/(1)" else
-  if j == 28 then some "52/(1)/a" else
-  if j == 29 then some "52/(1)/b" else
-  if j == 30 then some "52/(1)/c" else
-  if j == 31 then some "52/(1)/d" else
-  if j == 32 then some "52/(1)/e" else
-  if j == 33 then some "52/(1)/f" else
-  if j == 34 then some "52/(2)" else
-  if j == 35 then some "52/(2)/a" else
-  if j == 36 then some "52/(2)/b" else
-  if j == 37 then some "52/(2)/c" else
-  if j == 38 then some "52/(2)/d" else
-  if j == 39 then some "52/(2)/e" else
-  if j == 40 then some "52/(3)" else
-  if j == 41 then some "52/(4)" else
-  if j == 42 then some "52/(5)" else
-  if j == 43 then some "52/(5)/a" else
-  if j == 44 then some "52/(5)/b" else
-  if j == 45 then some "52/(5)/c" else
-  if j == 46 then some "52/(5)/d" else
-  if j == 47 then some "52/(5)/e" else
-  if j == 48 then some "52/(5)/f" else
-  if j == 49 then some "52/(5)/g" else
-  if j == 50 then some "52/(5)/h" else
-  if j == 51 then some "52/(6)" else
-  if j == 52 then some "52/(7)" else
-  if j == 53 then some "part:15/fejezet:XIV ZÁRÓ RENDELKEZÉSEK/alcim:22 Hatályba léptető rendelkezések" else
-  if j == 54 then some "53" else
-  if j == 55 then some "53/(1)" else
-  if j == 56 then some "53/(2)" else
-  if j == 57 then some "53/(3)" else
-  if j == 58 then some "53/(4)" else
-  if j == 59 then some "53/(5)" else
-  if j == 60 then some "part:15/fejezet:XIV ZÁRÓ RENDELKEZÉSEK/alcim:23 Átmeneti rendelkezések" else
-  if j == 61 then some "54" else
-  if j == 62 then some "54/(1)" else
-  if j == 63 then some "54/(1)/a" else
+  if j == 0 then some "45/A/(2)/b" else
+  if j == 1 then some "45/A/(2)/c" else
+  if j == 2 then some "45/A/(3)" else
+  if j == 3 then some "45/A/(4)" else
+  if j == 4 then some "45/A/(4)/a" else
+  if j == 5 then some "45/A/(4)/b" else
+  if j == 6 then some "45/A/(5)" else
+  if j == 7 then some "45/A/(6)" else
+  if j == 8 then some "46" else
+  if j == 9 then some "46/(1)" else
+  if j == 10 then some "46/(2)" else
+  if j == 11 then some "47" else
+  if j == 12 then some "part:15/fejezet:X AZ ESG TANÚSÍTVÁNY ALKALMAZÁSA A KÖZBESZERZÉSI SZABÁLYOK KERETÉBEN" else
+  if j == 13 then some "48" else
+  if j == 14 then some "part:15/fejezet:XI ESG MENEDZSMENTPLATFORM" else
+  if j == 15 then some "49" else
+  if j == 16 then some "49/(1)" else
+  if j == 17 then some "49/(2)" else
+  if j == 18 then some "49/(3)" else
+  if j == 19 then some "49/(4)" else
+  if j == 20 then some "part:15/fejezet:XII HITELESÍTETT TÁMOGATÁSMENEDZSMENT KÖZPONT" else
+  if j == 21 then some "50" else
+  if j == 22 then some "50/(1)" else
+  if j == 23 then some "50/(1)/a" else
+  if j == 24 then some "50/(1)/b" else
+  if j == 25 then some "50/(1)/c" else
+  if j == 26 then some "50/(1)/d" else
+  if j == 27 then some "50/(2)" else
+  if j == 28 then some "50/(2)/a" else
+  if j == 29 then some "50/(2)/b" else
+  if j == 30 then some "50/(2)/c" else
+  if j == 31 then some "50/(2)/d" else
+  if j == 32 then some "50/(3)" else
+  if j == 33 then some "part:15/fejezet:XIII AZ EURÓPAI ÉRTÉKPAPÍR-PIACI HATÓSÁGGAL VALÓ KAPCSOLATTARTÁS" else
+  if j == 34 then some "51" else
+  if j == 35 then some "part:15/fejezet:XIV ZÁRÓ RENDELKEZÉSEK" else
+  if j == 36 then some "part:15/fejezet:XIV ZÁRÓ RENDELKEZÉSEK/alcim:21 Felhatalmazó rendelkezések" else
+  if j == 37 then some "52" else
+  if j == 38 then some "52/(1)" else
+  if j == 39 then some "52/(1)/a" else
+  if j == 40 then some "52/(1)/b" else
+  if j == 41 then some "52/(1)/c" else
+  if j == 42 then some "52/(1)/d" else
+  if j == 43 then some "52/(1)/e" else
+  if j == 44 then some "52/(1)/f" else
+  if j == 45 then some "52/(2)" else
+  if j == 46 then some "52/(2)/a" else
+  if j == 47 then some "52/(2)/b" else
+  if j == 48 then some "52/(2)/c" else
+  if j == 49 then some "52/(2)/d" else
+  if j == 50 then some "52/(2)/e" else
+  if j == 51 then some "52/(3)" else
+  if j == 52 then some "52/(4)" else
+  if j == 53 then some "52/(5)" else
+  if j == 54 then some "52/(5)/a" else
+  if j == 55 then some "52/(5)/b" else
+  if j == 56 then some "52/(5)/c" else
+  if j == 57 then some "52/(5)/d" else
+  if j == 58 then some "52/(5)/e" else
+  if j == 59 then some "52/(5)/f" else
+  if j == 60 then some "52/(5)/g" else
+  if j == 61 then some "52/(5)/h" else
+  if j == 62 then some "52/(6)" else
+  if j == 63 then some "52/(7)" else
   none
 
 def p_2023_CVIII_c8 (j : Nat) : Option String :=
-  if j == 0 then some "54/(1)/b" else
-  if j == 1 then some "54/(1)/c" else
-  if j == 2 then some "54/(2)" else
-  if j == 3 then some "54/(3)" else
-  if j == 4 then some "54/(4)" else
-  if j == 5 then some "54/(4)/a" else
-  if j == 6 then some "54/(4)/a/aa" else
-  if j == 7 then some "54/(4)/a/ab" else
-  if j == 8 then some "54/(4)/b" else
-  if j == 9 then some "54/(5)" else
-  if j == 10 then some "54/(6)" else
-  if j == 11 then some "54/(7)" else
-  if j == 12 then some "54/(7)/a" else
-  if j == 13 then some "54/(7)/b" else
-  if j == 14 then some "part:15/fejezet:XIV ZÁRÓ RENDELKEZÉSEK/alcim:24 Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés" else
-  if j == 15 then some "55" else
-  if j == 16 then some "part:15/fejezet:XIV ZÁRÓ RENDELKEZÉSEK/alcim:25 Az Európai Unió jogának való megfelelés" else
-  if j == 17 then some "56" else
-  if j == 18 then some "56/(1)" else
-  if j == 19 then some "56/(2)" else
-  if j == 20 then some "56/(3)" else
-  if j == 21 then some "part:15/fejezet:XIV ZÁRÓ RENDELKEZÉSEK/alcim:26 Módosító rendelkezések" else
-  if j == 22 then some "57" else
-  if j == 23 then some "58" else
-  if j == 24 then some "59" else
-  if j == 25 then some "60" else
-  if j == 26 then some "61" else
-  if j == 27 then some "62" else
-  if j == 28 then some "63" else
-  if j == 29 then some "64" else
-  if j == 30 then some "65" else
-  if j == 31 then some "66" else
-  if j == 32 then some "67" else
-  if j == 33 then some "68" else
-  if j == 34 then some "69" else
-  if j == 35 then some "70" else
-  if j == 36 then some "71" else
-  if j == 37 then some "72" else
-  if j == 38 then some "73" else
-  if j == 39 then some "74" else
-  if j == 40 then some "75" else
-  if j == 41 then some "76" else
-  if j == 42 then some "77" else
-  if j == 43 then some "78" else
-  if j == 44 then some "79" else
-  if j == 45 then some "80" else
-  if j == 46 then some "81" else
-  if j == 47 then some "82" else
-  if j == 48 then some "83" else
-  if j == 49 then some "84" else
-  if j == 50 then some "85" else
-  if j == 51 then some "86" else
-  if j == 52 then some "87" else
-  if j == 53 then some "88" else
-  if j == 54 then some "89" else
-  if j == 55 then some "90" else
-  if j == 56 then some "91" else
-  if j == 57 then some "92" else
-  if j == 58 then some "93" else
-  if j == 59 then some "94" else
-  if j == 60 then some "95" else
-  if j == 61 then some "96" else
-  if j == 62 then some "97" else
-  if j == 63 then some "98" else
+  if j == 0 then some "part:15/fejezet:XIV ZÁRÓ RENDELKEZÉSEK/alcim:22 Hatályba léptető rendelkezések" else
+  if j == 1 then some "53" else
+  if j == 2 then some "53/(1)" else
+  if j == 3 then some "53/(2)" else
+  if j == 4 then some "53/(3)" else
+  if j == 5 then some "53/(4)" else
+  if j == 6 then some "53/(5)" else
+  if j == 7 then some "part:15/fejezet:XIV ZÁRÓ RENDELKEZÉSEK/alcim:23 Átmeneti rendelkezések" else
+  if j == 8 then some "54" else
+  if j == 9 then some "54/(1)" else
+  if j == 10 then some "54/(1)/a" else
+  if j == 11 then some "54/(1)/b" else
+  if j == 12 then some "54/(1)/c" else
+  if j == 13 then some "54/(2)" else
+  if j == 14 then some "54/(3)" else
+  if j == 15 then some "54/(4)" else
+  if j == 16 then some "54/(4)/a" else
+  if j == 17 then some "54/(4)/a/aa" else
+  if j == 18 then some "54/(4)/a/ab" else
+  if j == 19 then some "54/(4)/b" else
+  if j == 20 then some "54/(5)" else
+  if j == 21 then some "54/(6)" else
+  if j == 22 then some "54/(7)" else
+  if j == 23 then some "54/(7)/a" else
+  if j == 24 then some "54/(7)/b" else
+  if j == 25 then some "part:15/fejezet:XIV ZÁRÓ RENDELKEZÉSEK/alcim:24 Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés" else
+  if j == 26 then some "55" else
+  if j == 27 then some "part:15/fejezet:XIV ZÁRÓ RENDELKEZÉSEK/alcim:25 Az Európai Unió jogának való megfelelés" else
+  if j == 28 then some "56" else
+  if j == 29 then some "56/(1)" else
+  if j == 30 then some "56/(2)" else
+  if j == 31 then some "56/(3)" else
+  if j == 32 then some "part:15/fejezet:XIV ZÁRÓ RENDELKEZÉSEK/alcim:26 Módosító rendelkezések" else
+  if j == 33 then some "57" else
+  if j == 34 then some "58" else
+  if j == 35 then some "59" else
+  if j == 36 then some "60" else
+  if j == 37 then some "61" else
+  if j == 38 then some "62" else
+  if j == 39 then some "63" else
+  if j == 40 then some "64" else
+  if j == 41 then some "65" else
+  if j == 42 then some "66" else
+  if j == 43 then some "67" else
+  if j == 44 then some "68" else
+  if j == 45 then some "69" else
+  if j == 46 then some "70" else
+  if j == 47 then some "71" else
+  if j == 48 then some "72" else
+  if j == 49 then some "73" else
+  if j == 50 then some "74" else
+  if j == 51 then some "75" else
+  if j == 52 then some "76" else
+  if j == 53 then some "77" else
+  if j == 54 then some "78" else
+  if j == 55 then some "79" else
+  if j == 56 then some "80" else
+  if j == 57 then some "81" else
+  if j == 58 then some "82" else
+  if j == 59 then some "83" else
+  if j == 60 then some "84" else
+  if j == 61 then some "85" else
+  if j == 62 then some "86" else
+  if j == 63 then some "87" else
   none
 
 def p_2023_CVIII_c9 (j : Nat) : Option String :=
-  if j == 0 then some "99" else
-  if j == 1 then some "100" else
-  if j == 2 then some "101" else
-  if j == 3 then some "102" else
-  if j == 4 then some "103" else
-  if j == 5 then some "melleklet:1" else
-  if j == 6 then some "melleklet:2" else
+  if j == 0 then some "88" else
+  if j == 1 then some "89" else
+  if j == 2 then some "90" else
+  if j == 3 then some "91" else
+  if j == 4 then some "92" else
+  if j == 5 then some "93" else
+  if j == 6 then some "94" else
+  if j == 7 then some "95" else
+  if j == 8 then some "96" else
+  if j == 9 then some "97" else
+  if j == 10 then some "98" else
+  if j == 11 then some "99" else
+  if j == 12 then some "100" else
+  if j == 13 then some "101" else
+  if j == 14 then some "102" else
+  if j == 15 then some "103" else
+  if j == 16 then some "melleklet:1" else
+  if j == 17 then some "melleklet:2" else
   none
 
 def p_2023_CVIII (i : Nat) : Option String :=

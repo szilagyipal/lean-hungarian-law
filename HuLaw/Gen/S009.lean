@@ -1,4 +1,4 @@
-import HuLaw.Basic
+import HuLaw.Index
 import HuLaw.Keys.K1998_XX
 import HuLaw.Keys.K2023_C
 import HuLaw.Keys.K1998_XXVI
@@ -2035,7 +2035,7 @@ def refs_a_1998_XC_c10 : Array Ref :=
   { site := "100/(4)", targetAct := "1998-XC", target := "100/(6)", actPos := 382, provPos := 803 },
   { site := "100/(4)", targetAct := "1998-XC", target := "100/(6)", actPos := 382, provPos := 803 },
   { site := "100/(4)", targetAct := "1998-XC", target := "100/(7)", actPos := 382, provPos := 803 },
-  { site := "101", targetAct := "1995-CXVII", target := "81/A", actPos := 250, provPos := 1791 },
+  { site := "101", targetAct := "1995-CXVII", target := "81/A", actPos := 250, provPos := 1793 },
   { site := "102/(1)", targetAct := "1996-XLIII", target := "63/(2)", actPos := 2048, provPos := 0 },
   { site := "102/(2)", targetAct := "1998-XC", target := "99/(3)", actPos := 382, provPos := 803 },
   { site := "102/(3)", targetAct := "1998-XC", target := "101/(4)", actPos := 382, provPos := 803 },
@@ -2237,7 +2237,6 @@ def refs_a_1998_XC_c13 : Array Ref :=
   { site := "121/(2)/a", targetAct := "1998-XC", target := "40", actPos := 382, provPos := 230 },
   { site := "121/(2)/b", targetAct := "1998-XC", target := "42/(4)", actPos := 382, provPos := 242 },
   { site := "121/(3)/b", targetAct := "1998-XC", target := "121/(3)/a", actPos := 382, provPos := 749 },
-  { site := "121/(4)", targetAct := "1998-XC", target := "5/(3)", actPos := 382, provPos := 17 },
   { site := "122", targetAct := "1996-I", target := "79/(2)", actPos := 2048, provPos := 0 },
   { site := "123", targetAct := "2015-CXLIII", target := "2/(3)", actPos := 1348, provPos := 10 },
   { site := "123/e", targetAct := "2015-CXLIII", target := "42/(3)", actPos := 1348, provPos := 515 },
@@ -2254,11 +2253,11 @@ def refs_a_1998_XC_c13 : Array Ref :=
   { site := "127", targetAct := "1998-XC", target := "114", actPos := 382, provPos := 687 },
   { site := "128/(1)", targetAct := "1998-XC", target := "128/(2)", actPos := 382, provPos := 786 },
   { site := "128/(1)/a", targetAct := "1990-C", target := "9", actPos := 124, provPos := 65 },
+  { site := "128/(1)/b", targetAct := "1992-LXXXV", target := "1", actPos := 2048, provPos := 0 },
 ]
 
 def refs_a_1998_XC_c14 : Array Ref :=
 #[
-  { site := "128/(1)/b", targetAct := "1992-LXXXV", target := "1", actPos := 2048, provPos := 0 },
   { site := "128/(1)/b", targetAct := "1992-LXXXV", target := "2", actPos := 2048, provPos := 0 },
   { site := "128/(1)/b", targetAct := "1992-LXXXV", target := "3", actPos := 2048, provPos := 0 },
   { site := "128/(1)/b", targetAct := "1994-XXX", target := "7", actPos := 2048, provPos := 0 },
@@ -2322,11 +2321,11 @@ def refs_a_1998_XC_c14 : Array Ref :=
   { site := "128/(1)/k", targetAct := "1996-I", target := "11/(1)", actPos := 2048, provPos := 0 },
   { site := "128/(1)/l", targetAct := "1997-CXLVI", target := "49/(2)", actPos := 348, provPos := 384 },
   { site := "128/(1)/l", targetAct := "1997-CXLVI", target := "87/(11)", actPos := 348, provPos := 595 },
+  { site := "128/(1)/m", targetAct := "1996-XLIII", target := "23", actPos := 2048, provPos := 0 },
 ]
 
 def refs_a_1998_XC_c15 : Array Ref :=
 #[
-  { site := "128/(1)/m", targetAct := "1996-XLIII", target := "23", actPos := 2048, provPos := 0 },
   { site := "128/(1)/m", targetAct := "1996-XLIII", target := "24/(1)", actPos := 2048, provPos := 0 },
   { site := "128/(1)/n", targetAct := "1994-XLII", target := "1/(2)", actPos := 200, provPos := 5 },
   { site := "128/(1)/o", targetAct := "1997-LXXXI", target := "62/(5)", actPos := 329, provPos := 385 },
@@ -2918,10 +2917,10 @@ def refs_a_1998_XCI_c1 : Array Ref :=
 #[
   { site := "26/(1)", targetAct := "1998-XCI", target := "26/(1)", actPos := 383, provPos := 96 },
   { site := "26/(2)", targetAct := "1992-LXXXIV", target := "4/(3)", actPos := 166, provPos := 28 },
-  { site := "26/n:3", targetAct := "1997-LXXXII", target := "23/(1)/d", actPos := 330, provPos := 208 },
-  { site := "26/n:3", targetAct := "1997-LXXXII", target := "123/(2)", actPos := 330, provPos := 1304 },
+  { site := "26/(2)/n:3", targetAct := "1997-LXXXII", target := "23/(1)/d", actPos := 330, provPos := 208 },
+  { site := "26/(2)/n:3", targetAct := "1997-LXXXII", target := "123/(2)", actPos := 330, provPos := 1304 },
   { site := "26/i", targetAct := "1998-XCI", target := "10/(1)", actPos := 383, provPos := 53 },
-  { site := "5/n:5", targetAct := "1998-XCI", target := "7", actPos := 383, provPos := 43 },
+  { site := "5/(3)/n:5", targetAct := "1998-XCI", target := "7", actPos := 383, provPos := 43 },
   { site := "5/j", targetAct := "1998-XCI", target := "10/(1)", actPos := 383, provPos := 53 },
   { site := "28", targetAct := "1992-LXXXIV", target := "6/(3)", actPos := 166, provPos := 76 },
   { site := "29", targetAct := "1992-LXXXIV", target := "10", actPos := 166, provPos := 85 },
@@ -3544,6 +3543,52 @@ def refs_a_1999_XVII : Array Ref := #[]
 def faults_a_1999_XVII : Array Ref := #[]
 theorem a_1999_XVII_refs :
     unresolvedAt lookup_a_1999_XVII refs_a_1999_XVII = faults_a_1999_XVII := by
+  native_decide
+
+theorem S009_actPositions :
+    #[
+      refs_a_1998_XV,
+      refs_a_1998_XVI,
+      refs_a_1998_XX,
+      refs_a_1998_XXVI,
+      refs_a_1998_XXVII,
+      refs_a_1998_XXVIII,
+      refs_a_1998_XXXIX,
+      refs_a_1998_XLII,
+      refs_a_1998_XLIII,
+      refs_a_1998_XLIV,
+      refs_a_1998_XLVI,
+      refs_a_1998_XLVII,
+      refs_a_1998_XLVIII,
+      refs_a_1998_XLIX,
+      refs_a_1998_L,
+      refs_a_1998_LI,
+      refs_a_1998_LIII,
+      refs_a_1998_LIV,
+      refs_a_1998_LV,
+      refs_a_1998_LXX,
+      refs_a_1998_LXXV,
+      refs_a_1998_LXXXIV,
+      refs_a_1998_XC,
+      refs_a_1998_XCI,
+      refs_a_1999_I,
+      refs_a_1999_II,
+      refs_a_1999_IV,
+      refs_a_1999_V,
+      refs_a_1999_VI,
+      refs_a_1999_VII,
+      refs_a_1999_VIII,
+      refs_a_1999_IX,
+      refs_a_1999_X,
+      refs_a_1999_XI,
+      refs_a_1999_XII,
+      refs_a_1999_XIII,
+      refs_a_1999_XIV,
+      refs_a_1999_XV,
+      refs_a_1999_XVI,
+      refs_a_1999_XVII,
+].all
+      (fun rs => rs.all (actPositionOk HuLaw.Index.actKeys)) = true := by
   native_decide
 
 end HuLaw.Gen
