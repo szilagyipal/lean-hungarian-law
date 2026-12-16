@@ -2818,7 +2818,6 @@ def refs_a_1990_XXVI_c0 : Array Ref :=
   { site := "2/a", targetAct := "1942-XIV", target := "26", actPos := 2048, provPos := 0 },
   { site := "2/a", targetAct := "1948-XLVIII", target := "48", actPos := 2048, provPos := 0 },
   { site := "2/a", targetAct := "1990-XXVI", target := "2", actPos := 118, provPos := 6 },
-  { site := "2/a", targetAct := "1990-XXVI", target := "1", actPos := 118, provPos := 2 },
   { site := "2/a", targetAct := "1990-XXVI", target := "fejezet:II", actPos := 118, provPos := 20 },
   { site := "2/a", targetAct := "1990-XXVI", target := "fejezet:IV", actPos := 118, provPos := 20 },
   { site := "2/a", targetAct := "1990-XXVI", target := "fejezet:VI", actPos := 118, provPos := 20 },

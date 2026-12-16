@@ -5883,7 +5883,6 @@ def refs_a_1997_CXLVI_c10 : Array Ref :=
   { site := "88/(1)/d", targetAct := "1993-LXXIX", target := "120/(2)/c", actPos := 2048, provPos := 0 },
   { site := "88/(1)/f", targetAct := "1996-I", target := "59/(1)/d", actPos := 2048, provPos := 0 },
   { site := "88/(1)/f", targetAct := "1996-I", target := "149/(2)", actPos := 2048, provPos := 0 },
-  { site := "88/(1)/g", targetAct := "1997-CXLVI", target := "64", actPos := 348, provPos := 442 },
   { site := "88/(2)", targetAct := "1997-CXLVI", target := "70/(1)", actPos := 348, provPos := 655 },
   { site := "88/(2)", targetAct := "1997-CXLVI", target := "20", actPos := 348, provPos := 146 },
   { site := "88/(3)", targetAct := "1997-CXLVI", target := "77", actPos := 348, provPos := 567 },

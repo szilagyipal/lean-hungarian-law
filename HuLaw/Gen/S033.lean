@@ -4364,7 +4364,6 @@ def refs_a_2015_LXXV_c0 : Array Ref :=
   { site := "1/(1)", targetAct := "2012-CLII", target := "30/(1)", actPos := 2048, provPos := 0 },
   { site := "1/(1)", targetAct := "2012-CLII", target := "30/(2)", actPos := 2048, provPos := 0 },
   { site := "1/(2)", targetAct := "2001-LXIV", target := "44/(1)/d", actPos := 548, provPos := 813 },
-  { site := "1/(2)", targetAct := "2001-LXIV", target := "25/(5)", actPos := 548, provPos := 813 },
   { site := "1/(2)", targetAct := "2015-LXXV", target := "1/(1)", actPos := 1334, provPos := 2 },
   { site := "1/(3)", targetAct := "2015-LXXV", target := "1/(1)", actPos := 1334, provPos := 2 },
   { site := "2/(1)", targetAct := "1997-CXL", target := "act", actPos := 345, provPos := 0 },
@@ -4403,7 +4402,6 @@ def faults_a_2015_LXXV_c0 : Array Ref :=
   { site := "1/(1)", targetAct := "2012-CLII", target := "30/(1)", actPos := 2048, provPos := 0 },
   { site := "1/(1)", targetAct := "2012-CLII", target := "30/(2)", actPos := 2048, provPos := 0 },
   { site := "1/(2)", targetAct := "2001-LXIV", target := "44/(1)/d", actPos := 548, provPos := 813 },
-  { site := "1/(2)", targetAct := "2001-LXIV", target := "25/(5)", actPos := 548, provPos := 813 },
 ]
 
 def faults_a_2015_LXXV : Array Ref :=
