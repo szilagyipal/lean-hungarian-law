@@ -41,14 +41,14 @@ def p_2009_CLIX_c0 (j : Nat) : Option String :=
   if j == 32 then some "6/n:4" else
   if j == 33 then some "6/n:5" else
   if j == 34 then some "6/(1)" else
-  if j == 35 then some "6/(1)/b" else
-  if j == 36 then some "6/(1)/c" else
-  if j == 37 then some "6/(2)" else
-  if j == 38 then some "6/(3)" else
-  if j == 39 then some "6/(4)" else
-  if j == 40 then some "6/(5)" else
-  if j == 41 then some "6/n:6" else
-  if j == 42 then some "6/(1)/a" else
+  if j == 35 then some "6/(1)/a" else
+  if j == 36 then some "6/(1)/b" else
+  if j == 37 then some "6/(1)/c" else
+  if j == 38 then some "6/(2)" else
+  if j == 39 then some "6/(3)" else
+  if j == 40 then some "6/(4)" else
+  if j == 41 then some "6/(5)" else
+  if j == 42 then some "6/n:6" else
   if j == 43 then some "6/(1)/d" else
   if j == 44 then some "6/n:7" else
   if j == 45 then some "6/n:8" else

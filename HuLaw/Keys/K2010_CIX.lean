@@ -51,23 +51,23 @@ def p_2010_CIX_c0 (j : Nat) : Option String :=
   if j == 42 then some "2/n:27" else
   if j == 43 then some "2/n:28" else
   if j == 44 then some "2/n:29" else
-  if j == 45 then some "2/(1)/b" else
-  if j == 46 then some "2/(1)/c" else
-  if j == 47 then some "2/n:30" else
-  if j == 48 then some "2/(2)/d" else
-  if j == 49 then some "2/(2)/e" else
-  if j == 50 then some "2/(2)/f" else
-  if j == 51 then some "2/n:31" else
-  if j == 52 then some "2/e" else
-  if j == 53 then some "2/f" else
-  if j == 54 then some "2/n:32" else
-  if j == 55 then some "2/n:33" else
-  if j == 56 then some "2/n:34" else
-  if j == 57 then some "2/n:35" else
-  if j == 58 then some "2/n:36" else
-  if j == 59 then some "2/n:37" else
-  if j == 60 then some "2/n:38" else
-  if j == 61 then some "2/(1)/a" else
+  if j == 45 then some "2/(1)/a" else
+  if j == 46 then some "2/(1)/b" else
+  if j == 47 then some "2/(1)/c" else
+  if j == 48 then some "2/n:30" else
+  if j == 49 then some "2/(2)/d" else
+  if j == 50 then some "2/(2)/e" else
+  if j == 51 then some "2/(2)/f" else
+  if j == 52 then some "2/n:31" else
+  if j == 53 then some "2/e" else
+  if j == 54 then some "2/f" else
+  if j == 55 then some "2/n:32" else
+  if j == 56 then some "2/n:33" else
+  if j == 57 then some "2/n:34" else
+  if j == 58 then some "2/n:35" else
+  if j == 59 then some "2/n:36" else
+  if j == 60 then some "2/n:37" else
+  if j == 61 then some "2/n:38" else
   if j == 62 then some "2/n:39" else
   if j == 63 then some "2/n:40" else
   none

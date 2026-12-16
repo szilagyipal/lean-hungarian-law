@@ -361,6 +361,37 @@ def golden() -> None:
         if got != expected:
             failed += 1
             print("FAIL numbered point scope", got, "expected", expected)
+    # A paragraph can open and start its first lettered point on the same line.
+    inline = build_provisions(
+        read_units(
+            "7. § Kitalált rendelkezés.\n"
+            "(1) a) Első példa.\n"
+            "b) Második példa.\n"
+            "(2) a) Harmadik példa.\n"
+            "aa) Alpont példa.\n"
+            "(3) Bevezető szöveg a) nélkül.\n",
+            False,
+        ),
+        "2099-I",
+        False,
+    )
+    inline_tree = {
+        prov.key: (prov.kind, prov.parent)
+        for prov in inline
+        if prov.kind in {"bekezdes", "pont", "alpont"}
+    }
+    expected_inline_tree = {
+        "7/(1)": ("bekezdes", "7"),
+        "7/(1)/a": ("pont", "7/(1)"),
+        "7/(1)/b": ("pont", "7/(1)"),
+        "7/(2)": ("bekezdes", "7"),
+        "7/(2)/a": ("pont", "7/(2)"),
+        "7/(2)/a/aa": ("alpont", "7/(2)/a"),
+        "7/(3)": ("bekezdes", "7"),
+    }
+    if inline_tree != expected_inline_tree:
+        failed += 1
+        print("FAIL inline first point", inline_tree, "expected", expected_inline_tree)
     numbered_act = Act(
         key="2099-I", title="", year=2099, roman="I", edition_date="", edition_njt="",
         amended_by="", njt_url="", path="", provs=numbered,
@@ -380,6 +411,15 @@ def golden() -> None:
         if got != [expected]:
             failed += 1
             print("FAIL numbered point resolution", text, got, "expected", expected)
+    inline_act = Act(
+        key="2099-I", title="", year=2099, roman="I", edition_date="", edition_njt="",
+        amended_by="", njt_url="", path="", provs=inline,
+    )
+    refs = cite_text("a 7. § (1) bekezdés a) pontja", "2099-I", "9", "9", {}, False, False)
+    got = [classify_ref(ref, {"2099-I": inline_act}, {}) for ref in refs]
+    if got != [("hit", "7/(1)/a")]:
+        failed += 1
+        print("FAIL inline first point resolution", got)
     hits = structural_hits(titled, "fejezet:XI")
     if hits != ["fejezet:XI A FIATALKORÚAKRA VONATKOZÓ RENDELKEZÉSEK"]:
         failed += 1
@@ -503,7 +543,7 @@ def golden() -> None:
         f"{len(numbering_cases)} numbering cases, {len(chapter_cases)} chapter cases, "
         f"{len(heading_cases)} heading cases, "
         f"{len(decree_cases) + len(lists) + len(stops)} decree cases, "
-        f"{len(avt_cases) + 1} Avt cases)"
+        f"{len(avt_cases) + 1} Avt cases, {len(expected_inline_tree)} inline point cases)"
     )
 
 
