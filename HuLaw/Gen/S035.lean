@@ -2347,7 +2347,7 @@ def refs_a_2016_CLVI_c1 : Array Ref :=
   { site := "9/I/(1)/a", targetAct := "2016-CLVI", target := "9/B/(1)", actPos := 1418, provPos := 95 },
   { site := "9/I/(1)/b", targetAct := "2016-CLVI", target := "9/H/(1)", actPos := 1418, provPos := 152 },
   { site := "9/I/(2)", targetAct := "2016-CLVI", target := "9/I/(1)", actPos := 1418, provPos := 164 },
-  { site := "9/I/(3)", targetAct := "2016-CLVI", target := "alcim:6/B", actPos := 1418, provPos := 233 },
+  { site := "9/I/(3)", targetAct := "2016-CLVI", target := "part:ADATSZOLGÁLTATÁS/alcim:6/B A szálláshely-szolgáltatást igénybe vevők bejelentkezésével kapcsolatos", actPos := 1418, provPos := 150 },
   { site := "9/K/(2)", targetAct := "2016-CLVI", target := "9/K/(1)", actPos := 1418, provPos := 173 },
   { site := "9/K/(3)", targetAct := "2016-CLVI", target := "9/K/(1)", actPos := 1418, provPos := 173 },
   { site := "9/M/(1)", targetAct := "2016-CLVI", target := "9/M/(2)", actPos := 1418, provPos := 182 },
@@ -2383,13 +2383,7 @@ def refs_a_2016_CLVI_c1 : Array Ref :=
 def refs_a_2016_CLVI : Array Ref :=
   refs_a_2016_CLVI_c0 ++ refs_a_2016_CLVI_c1
 
-def faults_a_2016_CLVI_c0 : Array Ref :=
-#[
-  { site := "9/I/(3)", targetAct := "2016-CLVI", target := "alcim:6/B", actPos := 1418, provPos := 233 },
-]
-
-def faults_a_2016_CLVI : Array Ref :=
-  faults_a_2016_CLVI_c0
+def faults_a_2016_CLVI : Array Ref := #[]
 theorem a_2016_CLVI_refs :
     unresolvedAt lookup_a_2016_CLVI refs_a_2016_CLVI = faults_a_2016_CLVI := by
   native_decide

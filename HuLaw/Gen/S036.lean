@@ -1007,8 +1007,8 @@ def refs_a_2017_LII_c0 : Array Ref :=
 #[
   { site := "1", targetAct := "1994-LIII", target := "act", actPos := 204, provPos := 0 },
   { site := "1", targetAct := "2017-CLIII", target := "act", actPos := 1498, provPos := 0 },
-  { site := "1/A/a", targetAct := "2017-LII", target := "alcim:7/C", actPos := 1455, provPos := 320 },
-  { site := "1/A/b", targetAct := "2017-LII", target := "alcim:7/C", actPos := 1455, provPos := 320 },
+  { site := "1/A/a", targetAct := "2017-LII", target := "alcim:7/C A korlátozó intézkedések végrehajtásának különös szabályai", actPos := 1455, provPos := 234 },
+  { site := "1/A/b", targetAct := "2017-LII", target := "alcim:7/C A korlátozó intézkedések végrehajtásának különös szabályai", actPos := 1455, provPos := 234 },
   { site := "3/(2)", targetAct := "2017-LII", target := "3/(3)", actPos := 1455, provPos := 29 },
   { site := "4/(1)", targetAct := "2017-LII", target := "16/(1)", actPos := 1455, provPos := 155 },
   { site := "4/(2)", targetAct := "2017-LII", target := "4/(1)", actPos := 1455, provPos := 35 },
@@ -1154,8 +1154,6 @@ def refs_a_2017_LII : Array Ref :=
 
 def faults_a_2017_LII_c0 : Array Ref :=
 #[
-  { site := "1/A/a", targetAct := "2017-LII", target := "alcim:7/C", actPos := 1455, provPos := 320 },
-  { site := "1/A/b", targetAct := "2017-LII", target := "alcim:7/C", actPos := 1455, provPos := 320 },
   { site := "7", targetAct := "2017-LII", target := "85/(1)/b", actPos := 1455, provPos := 320 },
   { site := "7", targetAct := "2017-LII", target := "85/(2)", actPos := 1455, provPos := 320 },
 ]

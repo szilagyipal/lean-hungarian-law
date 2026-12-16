@@ -62,6 +62,19 @@ Across six source provisions, 29 emitted references now name the tax enforcement
 
 Eight references from Act `2018-LXXXII`, § 169(1), now point to the correct Act and remain `miss_prov` in the pinned index. The cited points i–p of § 29(1) were present on 1 January 2019. Act `2019-LXXXI`, § 52, replaced the whole paragraph with a numbered list effective 1 January 2020. A lookup against the later edition cannot establish which current items correspond to those historical labels. [Amending provision, §§ 169(1) and 251(3)](https://njt.jog.gov.hu/jogszabaly/2018-82-00-00.0) · [Avt., January 2019](https://njt.jog.gov.hu/jogszabaly/2017-153-00-00.5) · [Avt., January 2020](https://njt.jog.gov.hu/jogszabaly/2017-153-00-00.8) · [Explanation of the change in numbering](https://njt.jog.gov.hu/jogszabaly/2019-81-K0-00)
 
+## Heading lookup with slashes
+
+Act 2011-CXII, site `52/(1b)`, cites `24/B. alcím`. The unique heading already
+has the label `alcim:24/B` under Chapter IV. Splitting its path at the last
+slash discarded the number and returned only the suffix and title. A slash
+in a short title could also hide an ordinary label.
+
+The lookup now removes the heading's recorded parent path and compares the
+remaining label. Distinct parents can still have the same child label. Such
+matches stay separate so the resolver can report ambiguity. On the pinned
+snapshot, 40 references from 38 sites now resolve to 27 distinct headings.
+The provision keys and the number of references are unchanged.
+
 ## Read by hand, and what they were
 
 The samples below were read in the snapshot. Two of them were also read on the NJT page named. They are not counted as defects in the Acts.
