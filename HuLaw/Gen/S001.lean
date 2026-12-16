@@ -988,7 +988,7 @@ def refs_a_1936_XXVIII_c0 : Array Ref :=
 #[
   { site := "2", targetAct := "1936-XXVIII", target := "1", actPos := 77, provPos := 1 },
   { site := "cikk:1/b", targetAct := "1936-XXVIII", target := "cikk:1/(2)", actPos := 77, provPos := 5 },
-  { site := "cikk:1/(6)", targetAct := "1936-XXVIII", target := "cikk:1/(2)/b", actPos := 77, provPos := 40 },
+  { site := "cikk:1/(6)", targetAct := "1936-XXVIII", target := "cikk:1/(2)/b", actPos := 77, provPos := 41 },
   { site := "cikk:1/n:33", targetAct := "1936-XXVIII", target := "cikk:1/(3)", actPos := 77, provPos := 6 },
   { site := "3", targetAct := "1936-XXVIII", target := "2", actPos := 77, provPos := 2 },
   { site := "3", targetAct := "1936-XXVIII", target := "2", actPos := 77, provPos := 2 },

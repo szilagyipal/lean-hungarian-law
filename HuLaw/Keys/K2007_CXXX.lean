@@ -743,22 +743,25 @@ def p_2007_CXXX_c10 (j : Nat) : Option String :=
   none
 
 def p_2007_CXXX_c11 (j : Nat) : Option String :=
-  if j == 0 then some "cikk:25/(1)/b" else
-  if j == 1 then some "cikk:25/(1)/c" else
-  if j == 2 then some "cikk:25/(2)" else
-  if j == 3 then some "cikk:25/(3)" else
-  if j == 4 then some "cikk:25/(3)/b" else
-  if j == 5 then some "cikk:25/(3)/c" else
-  if j == 6 then some "cikk:25/(3)/d" else
-  if j == 7 then some "cikk:25/(1)/d" else
-  if j == 8 then some "cikk:25/(1)/e" else
-  if j == 9 then some "cikk:25/(2)/b" else
-  if j == 10 then some "cikk:25/(2)/c" else
-  if j == 11 then some "3" else
-  if j == 12 then some "3/(1)" else
-  if j == 13 then some "3/(2)" else
-  if j == 14 then some "3/(3)" else
-  if j == 15 then some "3/(4)" else
+  if j == 0 then some "cikk:25/(1)/a" else
+  if j == 1 then some "cikk:25/(1)/b" else
+  if j == 2 then some "cikk:25/(1)/c" else
+  if j == 3 then some "cikk:25/(2)" else
+  if j == 4 then some "cikk:25/(3)" else
+  if j == 5 then some "cikk:25/(3)/a" else
+  if j == 6 then some "cikk:25/(3)/b" else
+  if j == 7 then some "cikk:25/(3)/c" else
+  if j == 8 then some "cikk:25/(3)/d" else
+  if j == 9 then some "cikk:25/(1)/d" else
+  if j == 10 then some "cikk:25/(1)/e" else
+  if j == 11 then some "cikk:25/(2)/a" else
+  if j == 12 then some "cikk:25/(2)/b" else
+  if j == 13 then some "cikk:25/(2)/c" else
+  if j == 14 then some "3" else
+  if j == 15 then some "3/(1)" else
+  if j == 16 then some "3/(2)" else
+  if j == 17 then some "3/(3)" else
+  if j == 18 then some "3/(4)" else
   none
 
 def p_2007_CXXX (i : Nat) : Option String :=

@@ -960,7 +960,17 @@ def body_provs(sec: str, lines: list[str], quoted: bool) -> tuple[list[Prov], st
             pont = ""
             paragraph_key = f"{sec}/({bek})"
             numbered_parent = paragraph_key if bek.lower() in unique_paragraphs else sec
-            current = (paragraph_key, "bekezdes", bek, [bek_m.group(2)])
+            rest = bek_m.group(2)
+            inline = PONT_LINE_RE.match(rest)
+            if inline:
+                # `(1) a) ...` opens the paragraph and its first lettered point.
+                current = (paragraph_key, "bekezdes", bek, [""])
+                close_child()
+                pont = inline.group(1).lower()
+                key = f"{paragraph_key}/{pont}"
+                current = (key, "pont", pont, [inline.group(2)])
+            else:
+                current = (paragraph_key, "bekezdes", bek, [rest])
             continue
         if al_m and pont:
             close_child()

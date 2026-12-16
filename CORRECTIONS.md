@@ -75,6 +75,23 @@ matches stay separate so the resolver can report ambiguity. On the pinned
 snapshot, 40 references from 38 sites now resolve to 27 distinct headings.
 The provision keys and the number of references are unchanged.
 
+## A point on the same line as its paragraph
+
+A paragraph line can carry its first lettered point directly after the paragraph
+number, as in `(1) a)`. The parser previously kept the whole remainder as the
+paragraph text, so the point key was absent and later points or subpoints could
+be attached to the wrong parent. It now creates the paragraph and its first
+point from that line. For example, in Act `1999-LXXXII`, site `2/(8)/b` cites
+`a) pontban`; the target is now `2/(8)/a`. All six previously unresolved rows
+in that Act resolve after the change.
+
+On the pinned snapshot, this adds 50 point keys. References the parser kept rise
+from 247,707 to 247,741, resolved references from 216,495 to 216,525, and
+missing-provision rows fall from 22,632 to 22,617. Citations inside quoted
+treaty text rise from 1,885 to 1,904 as the point text is classified with its
+new node. `tools/generate.py golden` covers the inline form, its nested
+subpoint, and resolution to the new point key.
+
 ## Read by hand, and what they were
 
 The samples below were read in the snapshot. Two of them were also read on the NJT page named. They are not counted as defects in the Acts.
