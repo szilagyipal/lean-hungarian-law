@@ -30,4 +30,25 @@ theorem hit_count :
     (refs.filter fun r => refOk actKeys lookup r).size = 2 := by
   decide
 
+theorem positions_include_missing_provisions :
+    refs.all (actPositionOk actKeys) = true := by
+  decide
+
+-- A lookup by name can still succeed when the stored Act position is stale.
+private def stale : Ref := { refs[0]'(by decide) with actPos := 1 }
+
+theorem wrong_act_position :
+    refOkAt (fun act i => (lookup act)[i]?) stale = true ∧
+    actPositionOk actKeys stale = false := by
+  decide
+
+private def missing : Ref :=
+  { site := "3", targetAct := "2099-X", target := "4", actPos := 2, provPos := 0 }
+
+theorem missing_act_sentinel :
+    actPositionOk actKeys missing = true ∧
+    actPositionOk actKeys { missing with actPos := 3 } = false ∧
+    actPositionOk actKeys { missing with targetAct := "AT" } = false := by
+  decide
+
 end HuLaw.Smoke
