@@ -3178,11 +3178,11 @@ def faults_a_2021_XCIX_c0 : Array Ref :=
   { site := "104/(5)/a", targetAct := "2021-XCIX", target := "7/B/(1)", actPos := 1782, provPos := 983 },
   { site := "104/(5)/b", targetAct := "2021-XCIX", target := "7/C/(2)", actPos := 1782, provPos := 983 },
   { site := "104/A/(1)", targetAct := "2021-XC", target := "7/A/(3)", actPos := 2048, provPos := 0 },
+  { site := "104/A/(1)", targetAct := "2020-XC", target := "act", actPos := 2048, provPos := 0 },
 ]
 
 def faults_a_2021_XCIX_c1 : Array Ref :=
 #[
-  { site := "104/A/(1)", targetAct := "2020-XC", target := "act", actPos := 2048, provPos := 0 },
   { site := "104/A/(1)", targetAct := "2021-XC", target := "act", actPos := 2048, provPos := 0 },
   { site := "111/(1)/b", targetAct := "2021-XCIX", target := "6/(1)/e", actPos := 1782, provPos := 983 },
   { site := "136/(1)", targetAct := "2012-CCV", target := "237/J/(1)/a", actPos := 2048, provPos := 0 },

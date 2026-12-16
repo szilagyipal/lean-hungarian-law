@@ -896,7 +896,7 @@ def refs_a_2021_CXL_c4 : Array Ref :=
   { site := "113/b", targetAct := "2021-CXL", target := "resz:2 A HONVÉDSÉG/fejezet:XIII GYAKORLATOK ÉS KIKÉPZÉSEK", actPos := 1805, provPos := 965 },
   { site := "113/b", targetAct := "2021-CXL", target := "resz:3 KATONAI VÁLSÁGKEZELÉS/fejezet:XV HONVÉDELMI VÁLSÁGHELYZET", actPos := 1805, provPos := 1002 },
   { site := "113/b", targetAct := "2021-CXL", target := "resz:3 KATONAI VÁLSÁGKEZELÉS/fejezet:XVI A VÁRATLAN TÁMADÁS ELHÁRÍTÁSA", actPos := 1805, provPos := 1020 },
-  { site := "113/b", targetAct := "2021-CXL", target := "alcim:11/A", actPos := 1805, provPos := 1110 },
+  { site := "113/b", targetAct := "2021-CXL", target := "resz:1 A HONVÉDELEM ALAPJAI/fejezet:II A HONVÉDELEM IRÁNYÍTÁSA/alcim:11/A A Honvéd Vezérkar főnökének normatív utasítása", actPos := 1805, provPos := 250 },
   { site := "113/c", targetAct := "AT", target := "cikk:XXXI/(3)", actPos := 1010, provPos := 233 },
   { site := "113/c", targetAct := "AT", target := "cikk:XXXI/(4)", actPos := 1010, provPos := 234 },
   { site := "113/c", targetAct := "AT", target := "cikk:XXXI/(5)", actPos := 1010, provPos := 235 },
@@ -966,7 +966,6 @@ def faults_a_2021_CXL_c0 : Array Ref :=
   { site := "69/A/a", targetAct := "2021-CXL", target := "5/n:18", actPos := 1805, provPos := 1110 },
   { site := "107/(2)/c", targetAct := "2021-CXL", target := "107/(7)", actPos := 1805, provPos := 1110 },
   { site := "113/a", targetAct := "2021-CXL", target := "113/(5)", actPos := 1805, provPos := 1110 },
-  { site := "113/b", targetAct := "2021-CXL", target := "alcim:11/A", actPos := 1805, provPos := 1110 },
   { site := "113/e", targetAct := "2021-CXL", target := "118/b", actPos := 1805, provPos := 1110 },
   { site := "113/e", targetAct := "2021-CXL", target := "113/(3)", actPos := 1805, provPos := 1110 },
   { site := "113/e", targetAct := "2021-CXL", target := "113/(5)", actPos := 1805, provPos := 1110 },
@@ -3252,7 +3251,7 @@ def refs_a_2022_XXII_c0 : Array Ref :=
   { site := "1/c", targetAct := "2007-LXXXVI", target := "act", actPos := 816, provPos := 0 },
   { site := "1/d", targetAct := "2008-XL", target := "act", actPos := 868, provPos := 0 },
   { site := "1/e", targetAct := "2011-CCIX", target := "act", actPos := 1099, provPos := 0 },
-  { site := "1/(2)", targetAct := "2022-XXII", target := "alcim:9/A", actPos := 1825, provPos := 653 },
+  { site := "1/(2)", targetAct := "2022-XXII", target := "fejezet:I A TERÜLETI KÖZIGAZGATÁS MŰKÖDÉSÉVEL ÖSSZEFÜGGŐ RENDELKEZÉSEK/alcim:9/A Kötelező csatlakozás az adatváltozás-kezelési szolgáltatáshoz", actPos := 1825, provPos := 229 },
   { site := "1/(2)/a", targetAct := "2003-C", target := "act", actPos := 623, provPos := 0 },
   { site := "1/(2)/b", targetAct := "2005-XVIII", target := "act", actPos := 683, provPos := 0 },
   { site := "1/(2)/c", targetAct := "2007-LXXXVI", target := "act", actPos := 816, provPos := 0 },
@@ -3518,7 +3517,6 @@ def refs_a_2022_XXII : Array Ref :=
 def faults_a_2022_XXII_c0 : Array Ref :=
 #[
   { site := "1/b", targetAct := "2005-XVIII", target := "3/r", actPos := 683, provPos := 622 },
-  { site := "1/(2)", targetAct := "2022-XXII", target := "alcim:9/A", actPos := 1825, provPos := 653 },
   { site := "13/(13)", targetAct := "2022-XXII", target := "38/(1)/a", actPos := 1825, provPos := 653 },
   { site := "15/(3)", targetAct := "2022-XXII", target := "15/(3)/b", actPos := 1825, provPos := 653 },
   { site := "15/(8)", targetAct := "1992-LXVI", target := "1/(1)/n:3", actPos := 163, provPos := 1098 },
@@ -4551,7 +4549,7 @@ def refs_a_2022_XXVII_c1 : Array Ref :=
   { site := "19/B/(2)", targetAct := "2022-XXVII", target := "19/A/(1)/n:10", actPos := 1828, provPos := 146 },
   { site := "19/B/(2)", targetAct := "2022-XXVII", target := "19/A/(1)/n:11", actPos := 1828, provPos := 147 },
   { site := "19/B/(2)", targetAct := "2022-XXVII", target := "19/A/(1)/n:12", actPos := 1828, provPos := 148 },
-  { site := "19/B/(4)", targetAct := "2022-XXVII", target := "alcim:7/A", actPos := 1828, provPos := 577 },
+  { site := "19/B/(4)", targetAct := "2022-XXVII", target := "resz:1 AZ INTEGRITÁS HATÓSÁG/fejezet:III A HATÓSÁG ELJÁRÁSA/alcim:7/A A Hatóság vagyonnyilatkozati vizsgálati eljárása", actPos := 1828, provPos := 134 },
   { site := "19/B/(6)", targetAct := "2017-CXXV", target := "10/(1)", actPos := 1487, provPos := 79 },
   { site := "19/B/(6)", targetAct := "2022-XXVII", target := "19/B/(4)", actPos := 1828, provPos := 181 },
   { site := "19/B/(7)", targetAct := "2022-XXVII", target := "19/B", actPos := 1828, provPos := 177 },
@@ -4728,7 +4726,6 @@ def refs_a_2022_XXVII : Array Ref :=
 def faults_a_2022_XXVII_c0 : Array Ref :=
 #[
   { site := "19/A/(9)", targetAct := "2022-XXVII", target := "19/A/(9)/b", actPos := 1828, provPos := 577 },
-  { site := "19/B/(4)", targetAct := "2022-XXVII", target := "alcim:7/A", actPos := 1828, provPos := 577 },
   { site := "24/(2)", targetAct := "2022-XXVII", target := "24/(2)/b", actPos := 1828, provPos := 577 },
   { site := "69/(2)", targetAct := "2022-XXVII", target := "92/c", actPos := 1828, provPos := 577 },
   { site := "69/(4)", targetAct := "2022-XXVII", target := "92/b", actPos := 1828, provPos := 577 },

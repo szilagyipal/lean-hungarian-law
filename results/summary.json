@@ -9,19 +9,20 @@
   "provisions": 434187,
   "references": 247707,
   "byStatus": {
-    "miss_prov": 22957,
-    "hit": 204644,
-    "miss_act": 6352,
+    "miss_prov": 22632,
+    "hit": 204661,
+    "miss_act": 6355,
     "quoted": 1885,
     "hit_vacant": 11834,
+    "outside": 305,
     "ambiguous": 35
   },
-  "resolved": 216478,
+  "resolved": 216495,
   "resolvedVacant": 11834,
-  "unresolvedProvision": 22957,
-  "unresolvedAct": 6352,
+  "unresolvedProvision": 22632,
+  "unresolvedAct": 6355,
   "ambiguous": 35,
   "quoted": 1885,
   "abbreviations": 290,
-  "inLean": 245787
+  "inLean": 245482
 }
