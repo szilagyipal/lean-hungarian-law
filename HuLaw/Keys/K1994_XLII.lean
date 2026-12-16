@@ -18,11 +18,11 @@ def p_1994_XLII_c0 (j : Nat) : Option String :=
   if j == 9 then some "1/(4)" else
   if j == 10 then some "1/(5)" else
   if j == 11 then some "1/(5a)" else
-  if j == 12 then some "1/n:1" else
-  if j == 13 then some "1/n:2" else
-  if j == 14 then some "1/n:3" else
-  if j == 15 then some "1/n:4" else
-  if j == 16 then some "1/n:5" else
+  if j == 12 then some "1/(5a)/n:1" else
+  if j == 13 then some "1/(5a)/n:2" else
+  if j == 14 then some "1/(5a)/n:3" else
+  if j == 15 then some "1/(5a)/n:4" else
+  if j == 16 then some "1/(5a)/n:5" else
   if j == 17 then some "1/(6)" else
   if j == 18 then some "1/(7)" else
   if j == 19 then some "1/(8)" else

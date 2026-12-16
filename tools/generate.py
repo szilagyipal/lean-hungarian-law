@@ -106,6 +106,55 @@ def golden() -> None:
             "a VI. Fejezetben",
             ["fejezet:VI"],
         ),
+        (
+            "2099-I",
+            "6",
+            None,
+            "az 5. § (2) bekezdés 3. pontjának példája",
+            ["5/(2)/n:3"],
+        ),
+        (
+            "2099-I",
+            "6",
+            None,
+            "az 5. § (2) bekezdés 1., 3. és 6. pontjának példája",
+            ["5/(2)/n:1", "5/(2)/n:3", "5/(2)/n:6"],
+        ),
+        (
+            "2099-I",
+            "6",
+            None,
+            "az 5. § (2) bekezdés 1, 3 vagy az 5. pontjának példája",
+            ["5/(2)/n:1", "5/(2)/n:3", "5/(2)/n:5"],
+        ),
+        (
+            "2099-I",
+            "6",
+            None,
+            "Az 5. § (2) bekezdése 1,5 pontot ír elő.",
+            ["5/(2)"],
+        ),
+        (
+            "2099-I",
+            "6",
+            None,
+            "Az 5. § (2) bekezdése 1 és 3 pont közötti értéket ír elő.",
+            ["5/(2)"],
+        ),
+        (
+            "2099-I",
+            "6",
+            None,
+            "Az 5. § (2) bekezdése 1 vagy 2 pontot ír elő.",
+            ["5/(2)"],
+        ),
+        (
+            "2099-I",
+            "6",
+            None,
+            "az 5. § 1-3. pontjának példája",
+            ["5/n:1", "5/n:2", "5/n:3"],
+        ),
     ]
     heading_cases = [
         (
@@ -190,6 +239,99 @@ def golden() -> None:
     if [prov.key for prov in annexed] != ["act", "9"]:
         failed += 1
         print("FAIL annex rows became provisions", [prov.key for prov in annexed])
+    numbered = build_provisions(
+        read_units(
+            "5. § Kitalált rendelkezés.\n"
+            "(1) Az első próbalista elemei\n"
+            "a) Betűs példa a számok előtt.\n"
+            "1. Első példa.\n"
+            "a) Betűs példa két szám között.\n"
+            "aa) További példa.\n"
+            "2. Második példa.\n"
+            "(2) A második próbalista elemei\n"
+            "a) Új bekezdés betűs példája.\n"
+            "1. Másik első példa.\n"
+            "3. Harmadik példa.\n"
+            "6. § Bekezdés nélküli kitalált lista.\n"
+            "1. Új példa.\n"
+            "(1) Kitalált bekezdés.\n"
+            "1. Belső példa.\n"
+            "5/A. § (1a) Kitalált lista.\n"
+            "3. [Megjegyzés]\n"
+            "20. Másik példa.\n"
+            "6. CÍM\n"
+            "PRÓBACÍM\n"
+            "2099. évi I. törvény\n"
+            "14. melléklet a kitalált törvényhez\n"
+            "8. Cím a példa kedvéért.\n",
+            False,
+        ),
+        "2099-I",
+        False,
+    )
+    point_parents = {prov.key: prov.parent for prov in numbered if prov.kind in {"pont", "alpont"}}
+    expected_parents = {
+        "5/(1)/a": "5/(1)",
+        "5/(1)/n:1": "5/(1)",
+        "5/a": "5",
+        "5/a/aa": "5/a",
+        "5/(1)/n:2": "5/(1)",
+        "5/(2)/a": "5/(2)",
+        "5/(2)/n:1": "5/(2)",
+        "5/(2)/n:3": "5/(2)",
+        "6/n:1": "6",
+        "6/(1)/n:1": "6/(1)",
+        "5/A/(1a)/n:3": "5/A/(1a)",
+        "5/A/(1a)/n:20": "5/A/(1a)",
+        "5/A/n:6": "5/A",
+        "5/A/n:2099": "5/A",
+        "5/A/n:14": "5/A",
+        "5/A/(1a)/n:8": "5/A/(1a)",
+    }
+    if point_parents != expected_parents:
+        failed += 1
+        print("FAIL point parents", point_parents)
+    numbering_cases = [
+        (
+            "7. § (1) Próba.\n9. Első példa.\n(4) Próba.\n9. Másik példa.\n(4) Ismétlés.\n9. Utolsó példa.",
+            ["7/(1)/n:9", "7/n:9"],
+        ),
+        ("7. § A kitalált egyezmény hivatalos fordítása.\n(1) Próba.\n9. Példa.", ["7/n:9"]),
+        ("7. § (1) Próba.\nArticle 1\nARTICLE 2\n9. Példa.", ["7/n:9"]),
+        ("7. § (1) Próba.\n1. Cikk\n2. Cikk\n9. Példa.", ["7/n:9"]),
+        ("7. § (1) Próba.\nI. Cikk\nII. Cikk\n9. Példa.", ["7/n:9"]),
+        ("7. § (1) Próba.\nI. Cikk\n1. Cikk\n9. Példa.", ["7/(1)/n:9"]),
+        ("7. § (1) Próba.\n1. Cikkhez\n2. Cikkhez\n9. Példa.", ["7/n:9"]),
+        ("7. § (1) Próba.\n1. Cikk\nArticle 1\n1. Cikk\n9. Példa.", ["7/(1)/n:9"]),
+        ("7. § (1) Próba.\n1. Cikk\nArticle 2\n9. Példa.", ["7/(1)/n:9"]),
+        ("7. § (1) Próba.\nArticle 1\nArticle 2 applies here.\n9. Példa.", ["7/(1)/n:9"]),
+        ("A) cikk (1) Próba.\n9. Példa.", ["cikk:A)/n:9"]),
+    ]
+    for text, expected in numbering_cases:
+        provs = build_provisions(read_units(text, False), "2099-I", False)
+        got = [prov.key for prov in provs if prov.kind == "pont" and prov.label == "9"]
+        if got != expected:
+            failed += 1
+            print("FAIL numbered point scope", got, "expected", expected)
+    numbered_act = Act(
+        key="2099-I", title="", year=2099, roman="I", edition_date="", edition_njt="",
+        amended_by="", njt_url="", path="", provs=numbered,
+    )
+    resolution_cases = [
+        ("2099-I", "5. § 3. pontja", ("hit", "5/(2)/n:3")),
+        ("2099-I", "5. § 1. pontja", ("ambiguous", "5/n:1")),
+        ("2099-I", "6. § 1. pontja", ("hit", "6/n:1")),
+        ("2099-I", "5. § (1) bekezdés 3. pontja", ("miss_prov", "5/(1)/n:3")),
+        ("2099-I", "5. § 20. pontja", ("miss_prov", "5/n:20")),
+        ("2099-I", "5/A. § 2. pontja", ("miss_prov", "5/A/n:2")),
+        ("2099-II", "Mintatv. 5/A. § 3. pontja", ("hit_vacant", "5/A/(1a)/n:3")),
+    ]
+    for host, text, expected in resolution_cases:
+        refs = cite_text(text, host, "9", "9", {"Mintatv": numbered_act.key}, False, False)
+        got = [classify_ref(ref, {numbered_act.key: numbered_act}, {}) for ref in refs]
+        if got != [expected]:
+            failed += 1
+            print("FAIL numbered point resolution", text, got, "expected", expected)
     hits = structural_hits(titled, "fejezet:XI")
     if hits != ["fejezet:XI A FIATALKORÚAKRA VONATKOZÓ RENDELKEZÉSEK"]:
         failed += 1
@@ -209,7 +351,10 @@ def golden() -> None:
             print("  expected", expected)
     if failed:
         raise SystemExit(f"{failed} golden cases failed")
-    print(f"golden ok ({len(cases)} citation cases, {len(heading_cases)} heading cases)")
+    print(
+        f"golden ok ({len(cases)} citation cases, {len(resolution_cases)} resolution cases, "
+        f"{len(numbering_cases)} numbering cases, {len(heading_cases)} heading cases)"
+    )
 
 
 def emit(only: set[str] | None) -> None:

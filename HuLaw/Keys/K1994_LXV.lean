@@ -59,10 +59,10 @@ def p_1994_LXV_c0 (j : Nat) : Option String :=
   if j == 50 then some "18" else
   if j == 51 then some "19" else
   if j == 52 then some "19/(1)" else
-  if j == 53 then some "19/n:1" else
-  if j == 54 then some "19/n:2" else
-  if j == 55 then some "19/n:3" else
-  if j == 56 then some "19/n:4" else
+  if j == 53 then some "19/(1)/n:1" else
+  if j == 54 then some "19/(1)/n:2" else
+  if j == 55 then some "19/(1)/n:3" else
+  if j == 56 then some "19/(1)/n:4" else
   if j == 57 then some "19/(2)" else
   if j == 58 then some "19/(3)" else
   if j == 59 then some "19/(4)" else

@@ -1280,15 +1280,15 @@ def p_2011_CXCIX_c18 (j : Nat) : Option String :=
 
 def p_2011_CXCIX_c19 (j : Nat) : Option String :=
   if j == 0 then some "134/(1)" else
-  if j == 1 then some "134/n:2" else
-  if j == 2 then some "134/n:3" else
-  if j == 3 then some "134/n:4" else
-  if j == 4 then some "134/n:9" else
-  if j == 5 then some "134/n:10" else
-  if j == 6 then some "134/n:11" else
-  if j == 7 then some "134/n:12" else
-  if j == 8 then some "134/n:13" else
-  if j == 9 then some "134/n:16" else
+  if j == 1 then some "134/(1)/n:2" else
+  if j == 2 then some "134/(1)/n:3" else
+  if j == 3 then some "134/(1)/n:4" else
+  if j == 4 then some "134/(1)/n:9" else
+  if j == 5 then some "134/(1)/n:10" else
+  if j == 6 then some "134/(1)/n:11" else
+  if j == 7 then some "134/(1)/n:12" else
+  if j == 8 then some "134/(1)/n:13" else
+  if j == 9 then some "134/(1)/n:16" else
   if j == 10 then some "134/(2)" else
   if j == 11 then some "134/(3)" else
   if j == 12 then some "134/(4)" else
@@ -2197,33 +2197,33 @@ def p_2011_CXCIX_c32 (j : Nat) : Option String :=
   if j == 44 then some "resz:5 A közigazgatási szervnél foglalkoztatott munkavállaló/part:ZÁRÓ ÉS VEGYES RENDELKEZÉSEK" else
   if j == 45 then some "259" else
   if j == 46 then some "259/(1)" else
-  if j == 47 then some "259/n:1" else
+  if j == 47 then some "259/(1)/n:1" else
   if j == 48 then some "259/a" else
   if j == 49 then some "259/b" else
   if j == 50 then some "259/c" else
   if j == 51 then some "259/d" else
   if j == 52 then some "259/e" else
   if j == 53 then some "259/f" else
-  if j == 54 then some "259/n:2" else
-  if j == 55 then some "259/n:3" else
-  if j == 56 then some "259/n:4" else
-  if j == 57 then some "259/n:5" else
-  if j == 58 then some "259/n:6" else
+  if j == 54 then some "259/(1)/n:2" else
+  if j == 55 then some "259/(1)/n:3" else
+  if j == 56 then some "259/(1)/n:4" else
+  if j == 57 then some "259/(1)/n:5" else
+  if j == 58 then some "259/(1)/n:6" else
   if j == 59 then some "259/g" else
-  if j == 60 then some "259/n:7" else
-  if j == 61 then some "259/n:8" else
-  if j == 62 then some "259/n:10" else
-  if j == 63 then some "259/n:11" else
+  if j == 60 then some "259/(1)/n:7" else
+  if j == 61 then some "259/(1)/n:8" else
+  if j == 62 then some "259/(1)/n:10" else
+  if j == 63 then some "259/(1)/n:11" else
   none
 
 def p_2011_CXCIX_c33 (j : Nat) : Option String :=
-  if j == 0 then some "259/n:12" else
-  if j == 1 then some "259/n:13" else
-  if j == 2 then some "259/n:14" else
-  if j == 3 then some "259/n:16" else
-  if j == 4 then some "259/n:17" else
-  if j == 5 then some "259/n:19" else
-  if j == 6 then some "259/n:20" else
+  if j == 0 then some "259/(1)/n:12" else
+  if j == 1 then some "259/(1)/n:13" else
+  if j == 2 then some "259/(1)/n:14" else
+  if j == 3 then some "259/(1)/n:16" else
+  if j == 4 then some "259/(1)/n:17" else
+  if j == 5 then some "259/(1)/n:19" else
+  if j == 6 then some "259/(1)/n:20" else
   if j == 7 then some "259/(2)" else
   if j == 8 then some "259/(3)" else
   if j == 9 then some "259/(3)/a" else

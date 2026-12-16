@@ -30,6 +30,12 @@ The guide this project follows says that a reference which looks dead is often o
 
 12. **An annex printed after the last § of a file was read as headings.** 64 section files print `## Melléklet …` and the annex below it, in the file of the last section. Each row of that annex was a heading candidate, so definition rows, table cells and the Parts and Chapters of an annexed agreement became keys. The lines after such a heading are now set aside until the next § or cikk line, as the inside of a `melleklet-N.md` file is. 32 provisions went. 7 citations that had landed on a heading inside such an annex now miss: 5 in the 2003. évi CX. törvény (`a melléklet II. része`), 1 in the 2005. évi CVII. törvény and 1 in the 2010. évi XLI. törvény.
 
+## Numbered points checked on 11 December 2026
+
+The pinned Tpvt. edition has a point 10 in § 63(8). The earlier index placed it at `63/n:10`, so the reference from § 43/G(2)(b) missed it. The same source provision also cites points 1, 9, 10 and 17 together. The parser now emits all four targets and the separate occurrence of point 10 under `63/(8)`. The same-Act references in § 95/N(1) and (2) resolve to points 17 and 18. [Pinned § 43/G](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/1996/1996-evi-lvii-torveny/43-g-paragrafus.md) · [Pinned § 63](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/1996/1996-evi-lvii-torveny/63-paragrafus.md)
+
+A citation can omit the paragraph. In Act `2013-XXXVI`, § 354(1) and (2) both cite point 10 of § 3. There is one such point under § 3(1). The resolver uses an exact section-level key first, then accepts a unique match under a paragraph of the same section. If several paragraphs have the cited point number, the reference is set aside as ambiguous. [Pinned § 354](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/2013/2013-evi-xxxvi-torveny-ve/354-paragrafus.md)
+
 ## Read by hand, and what they were
 
 The samples below were read in the snapshot. Two of them were also read on the NJT page named. They are not counted as defects in the Acts.

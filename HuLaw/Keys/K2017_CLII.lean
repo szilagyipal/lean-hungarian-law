@@ -1140,17 +1140,17 @@ def p_2017_CLII_c16 (j : Nat) : Option String :=
   if j == 59 then some "137" else
   if j == 60 then some "137/(1)" else
   if j == 61 then some "137/(2)" else
-  if j == 62 then some "137/n:1" else
-  if j == 63 then some "137/n:2" else
+  if j == 62 then some "137/(2)/n:1" else
+  if j == 63 then some "137/(2)/n:2" else
   none
 
 def p_2017_CLII_c17 (j : Nat) : Option String :=
-  if j == 0 then some "137/n:3" else
-  if j == 1 then some "137/n:4" else
-  if j == 2 then some "137/n:5" else
-  if j == 3 then some "137/n:6" else
-  if j == 4 then some "137/n:7" else
-  if j == 5 then some "137/n:8" else
+  if j == 0 then some "137/(2)/n:3" else
+  if j == 1 then some "137/(2)/n:4" else
+  if j == 2 then some "137/(2)/n:5" else
+  if j == 3 then some "137/(2)/n:6" else
+  if j == 4 then some "137/(2)/n:7" else
+  if j == 5 then some "137/(2)/n:8" else
   if j == 6 then some "resz:2 AZ EURÓPAI UNIÓ VÁMJOGÁNAK VÉGREHAJTÁSA/fejezet:XV VALUTAÁTSZÁMÍTÁS ÉS HATÁRIDŐK" else
   if j == 7 then some "resz:2 AZ EURÓPAI UNIÓ VÁMJOGÁNAK VÉGREHAJTÁSA/fejezet:XV VALUTAÁTSZÁMÍTÁS ÉS HATÁRIDŐK/alcim:29 A Vámkódex 53. cikkéhez" else
   if j == 8 then some "138" else
@@ -1173,11 +1173,11 @@ def p_2017_CLII_c17 (j : Nat) : Option String :=
   if j == 25 then some "141/(2)" else
   if j == 26 then some "141/(3)" else
   if j == 27 then some "141/(4)" else
-  if j == 28 then some "141/n:1" else
+  if j == 28 then some "141/(4)/n:1" else
   if j == 29 then some "141/a" else
   if j == 30 then some "141/b" else
   if j == 31 then some "141/c" else
-  if j == 32 then some "141/n:2" else
+  if j == 32 then some "141/(4)/n:2" else
   if j == 33 then some "141/(5)" else
   if j == 34 then some "141/(5)/a" else
   if j == 35 then some "141/(5)/b" else
@@ -1773,27 +1773,27 @@ def p_2017_CLII_c26 (j : Nat) : Option String :=
   if j == 22 then some "212/e" else
   if j == 23 then some "213" else
   if j == 24 then some "213/(1)" else
-  if j == 25 then some "213/n:1" else
-  if j == 26 then some "213/n:2" else
-  if j == 27 then some "213/n:3" else
-  if j == 28 then some "213/n:4" else
-  if j == 29 then some "213/n:5" else
-  if j == 30 then some "213/n:6" else
-  if j == 31 then some "213/n:7" else
-  if j == 32 then some "213/n:8" else
-  if j == 33 then some "213/n:9" else
-  if j == 34 then some "213/n:10" else
-  if j == 35 then some "213/n:11" else
-  if j == 36 then some "213/n:12" else
-  if j == 37 then some "213/n:13" else
-  if j == 38 then some "213/n:14" else
-  if j == 39 then some "213/n:15" else
-  if j == 40 then some "213/n:16" else
-  if j == 41 then some "213/n:17" else
-  if j == 42 then some "213/n:18" else
-  if j == 43 then some "213/n:19" else
-  if j == 44 then some "213/n:20" else
-  if j == 45 then some "213/n:21" else
+  if j == 25 then some "213/(1)/n:1" else
+  if j == 26 then some "213/(1)/n:2" else
+  if j == 27 then some "213/(1)/n:3" else
+  if j == 28 then some "213/(1)/n:4" else
+  if j == 29 then some "213/(1)/n:5" else
+  if j == 30 then some "213/(1)/n:6" else
+  if j == 31 then some "213/(1)/n:7" else
+  if j == 32 then some "213/(1)/n:8" else
+  if j == 33 then some "213/(1)/n:9" else
+  if j == 34 then some "213/(1)/n:10" else
+  if j == 35 then some "213/(1)/n:11" else
+  if j == 36 then some "213/(1)/n:12" else
+  if j == 37 then some "213/(1)/n:13" else
+  if j == 38 then some "213/(1)/n:14" else
+  if j == 39 then some "213/(1)/n:15" else
+  if j == 40 then some "213/(1)/n:16" else
+  if j == 41 then some "213/(1)/n:17" else
+  if j == 42 then some "213/(1)/n:18" else
+  if j == 43 then some "213/(1)/n:19" else
+  if j == 44 then some "213/(1)/n:20" else
+  if j == 45 then some "213/(1)/n:21" else
   if j == 46 then some "213/(2)" else
   if j == 47 then some "213/(2)/a" else
   if j == 48 then some "213/(2)/b" else
@@ -1838,15 +1838,15 @@ def p_2017_CLII_c27 (j : Nat) : Option String :=
   if j == 20 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/fejezet:XXXVIII/alcim:91 Az Európai Unió jogának való megfelelés" else
   if j == 21 then some "216" else
   if j == 22 then some "216/(1)" else
-  if j == 23 then some "216/n:1" else
-  if j == 24 then some "216/n:2" else
-  if j == 25 then some "216/n:3" else
-  if j == 26 then some "216/n:4" else
-  if j == 27 then some "216/n:5" else
-  if j == 28 then some "216/n:6" else
-  if j == 29 then some "216/n:7" else
-  if j == 30 then some "216/n:8" else
-  if j == 31 then some "216/n:9" else
+  if j == 23 then some "216/(1)/n:1" else
+  if j == 24 then some "216/(1)/n:2" else
+  if j == 25 then some "216/(1)/n:3" else
+  if j == 26 then some "216/(1)/n:4" else
+  if j == 27 then some "216/(1)/n:5" else
+  if j == 28 then some "216/(1)/n:6" else
+  if j == 29 then some "216/(1)/n:7" else
+  if j == 30 then some "216/(1)/n:8" else
+  if j == 31 then some "216/(1)/n:9" else
   if j == 32 then some "216/(2)" else
   if j == 33 then some "216/(2)/a" else
   if j == 34 then some "216/(2)/b" else

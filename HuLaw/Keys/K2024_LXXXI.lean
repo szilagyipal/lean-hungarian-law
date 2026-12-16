@@ -117,13 +117,16 @@ def p_2024_LXXXI_c1 (j : Nat) : Option String :=
   if j == 41 then some "88" else
   if j == 42 then some "89" else
   if j == 43 then some "89/(1)" else
-  if j == 44 then some "89/n:1" else
-  if j == 45 then some "89/n:2" else
-  if j == 46 then some "89/n:3" else
+  if j == 44 then some "89/(1)/n:1" else
+  if j == 45 then some "89/(1)/n:2" else
+  if j == 46 then some "89/(1)/n:3" else
   if j == 47 then some "89/(2)" else
-  if j == 48 then some "89/n:4" else
-  if j == 49 then some "89/n:5" else
-  if j == 50 then some "melleklet:1" else
+  if j == 48 then some "89/(2)/n:1" else
+  if j == 49 then some "89/(2)/n:2" else
+  if j == 50 then some "89/(2)/n:3" else
+  if j == 51 then some "89/(2)/n:4" else
+  if j == 52 then some "89/(2)/n:5" else
+  if j == 53 then some "melleklet:1" else
   none
 
 def p_2024_LXXXI (i : Nat) : Option String :=

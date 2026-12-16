@@ -788,23 +788,23 @@ def p_2001_LXIV_c11 (j : Nat) : Option String :=
   if j == 42 then some "92/K" else
   if j == 43 then some "93" else
   if j == 44 then some "93/(1)" else
-  if j == 45 then some "93/n:1" else
-  if j == 46 then some "93/n:2" else
-  if j == 47 then some "93/n:3" else
-  if j == 48 then some "93/n:4" else
-  if j == 49 then some "93/n:5" else
-  if j == 50 then some "93/n:6" else
-  if j == 51 then some "93/n:7" else
-  if j == 52 then some "93/n:8" else
-  if j == 53 then some "93/n:9" else
-  if j == 54 then some "93/n:10" else
-  if j == 55 then some "93/n:11" else
-  if j == 56 then some "93/n:12" else
-  if j == 57 then some "93/n:13" else
-  if j == 58 then some "93/n:14" else
-  if j == 59 then some "93/n:24" else
-  if j == 60 then some "93/n:25" else
-  if j == 61 then some "93/n:26" else
+  if j == 45 then some "93/(1)/n:1" else
+  if j == 46 then some "93/(1)/n:2" else
+  if j == 47 then some "93/(1)/n:3" else
+  if j == 48 then some "93/(1)/n:4" else
+  if j == 49 then some "93/(1)/n:5" else
+  if j == 50 then some "93/(1)/n:6" else
+  if j == 51 then some "93/(1)/n:7" else
+  if j == 52 then some "93/(1)/n:8" else
+  if j == 53 then some "93/(1)/n:9" else
+  if j == 54 then some "93/(1)/n:10" else
+  if j == 55 then some "93/(1)/n:11" else
+  if j == 56 then some "93/(1)/n:12" else
+  if j == 57 then some "93/(1)/n:13" else
+  if j == 58 then some "93/(1)/n:14" else
+  if j == 59 then some "93/(1)/n:24" else
+  if j == 60 then some "93/(1)/n:25" else
+  if j == 61 then some "93/(1)/n:26" else
   if j == 62 then some "93/(1a)" else
   if j == 63 then some "93/(2)" else
   none

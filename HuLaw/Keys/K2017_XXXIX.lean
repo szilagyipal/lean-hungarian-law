@@ -64,16 +64,16 @@ def p_2017_XXXIX_c0 (j : Nat) : Option String :=
   if j == 55 then some "89/(1)" else
   if j == 56 then some "89/(2)" else
   if j == 57 then some "89/(3)" else
-  if j == 58 then some "89/n:1" else
-  if j == 59 then some "89/n:2" else
-  if j == 60 then some "89/n:3" else
-  if j == 61 then some "89/n:4" else
-  if j == 62 then some "89/n:5" else
-  if j == 63 then some "89/n:6" else
+  if j == 58 then some "89/(3)/n:1" else
+  if j == 59 then some "89/(3)/n:2" else
+  if j == 60 then some "89/(3)/n:3" else
+  if j == 61 then some "89/(3)/n:4" else
+  if j == 62 then some "89/(3)/n:5" else
+  if j == 63 then some "89/(3)/n:6" else
   none
 
 def p_2017_XXXIX_c1 (j : Nat) : Option String :=
-  if j == 0 then some "89/n:7" else
+  if j == 0 then some "89/(3)/n:7" else
   if j == 1 then some "part:### 6-20. §" else
   if j == 2 then some "part:### 24-33. §" else
   if j == 3 then some "part:### 38-49. §" else

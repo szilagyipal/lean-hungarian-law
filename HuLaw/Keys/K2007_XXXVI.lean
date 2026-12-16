@@ -31,8 +31,8 @@ def p_2007_XXXVI_c0 (j : Nat) : Option String :=
   if j == 22 then some "3/(4)/c" else
   if j == 23 then some "3/(4)/d" else
   if j == 24 then some "3/(5)" else
-  if j == 25 then some "3/n:1" else
-  if j == 26 then some "3/n:2" else
+  if j == 25 then some "3/(5)/n:1" else
+  if j == 26 then some "3/(5)/n:2" else
   if j == 27 then some "3/A" else
   if j == 28 then some "fejezet:II ÁLTALÁNOS ELJÁRÁSI ÉS KÖLTSÉGVISELÉSI SZABÁLYOK" else
   if j == 29 then some "4" else

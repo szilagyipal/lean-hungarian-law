@@ -309,23 +309,23 @@ def p_2016_CLV_c4 (j : Nat) : Option String :=
   if j == 32 then some "28/(6)" else
   if j == 33 then some "28/(7)" else
   if j == 34 then some "28/(8)" else
-  if j == 35 then some "28/n:1" else
-  if j == 36 then some "28/n:2" else
-  if j == 37 then some "28/n:3" else
-  if j == 38 then some "28/n:4" else
-  if j == 39 then some "28/n:5" else
-  if j == 40 then some "28/n:6" else
-  if j == 41 then some "28/n:7" else
-  if j == 42 then some "28/n:8" else
-  if j == 43 then some "28/n:9" else
-  if j == 44 then some "28/n:10" else
-  if j == 45 then some "28/n:11" else
-  if j == 46 then some "28/n:12" else
-  if j == 47 then some "28/n:13" else
-  if j == 48 then some "28/n:14" else
-  if j == 49 then some "28/n:15" else
-  if j == 50 then some "28/n:16" else
-  if j == 51 then some "28/n:17" else
+  if j == 35 then some "28/(8)/n:1" else
+  if j == 36 then some "28/(8)/n:2" else
+  if j == 37 then some "28/(8)/n:3" else
+  if j == 38 then some "28/(8)/n:4" else
+  if j == 39 then some "28/(8)/n:5" else
+  if j == 40 then some "28/(8)/n:6" else
+  if j == 41 then some "28/(8)/n:7" else
+  if j == 42 then some "28/(8)/n:8" else
+  if j == 43 then some "28/(8)/n:9" else
+  if j == 44 then some "28/(8)/n:10" else
+  if j == 45 then some "28/(8)/n:11" else
+  if j == 46 then some "28/(8)/n:12" else
+  if j == 47 then some "28/(8)/n:13" else
+  if j == 48 then some "28/(8)/n:14" else
+  if j == 49 then some "28/(8)/n:15" else
+  if j == 50 then some "28/(8)/n:16" else
+  if j == 51 then some "28/(8)/n:17" else
   if j == 52 then some "28/(9)" else
   if j == 53 then some "28/(9)/a" else
   if j == 54 then some "28/(9)/b" else

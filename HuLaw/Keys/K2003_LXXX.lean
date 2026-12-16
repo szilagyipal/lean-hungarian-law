@@ -33,8 +33,8 @@ def p_2003_LXXX_c0 (j : Nat) : Option String :=
   if j == 24 then some "3/(3)" else
   if j == 25 then some "3/(3)/a" else
   if j == 26 then some "3/(3)/b" else
-  if j == 27 then some "3/n:1" else
-  if j == 28 then some "3/n:2" else
+  if j == 27 then some "3/(3)/n:1" else
+  if j == 28 then some "3/(3)/n:2" else
   if j == 29 then some "3/c" else
   if j == 30 then some "3/d" else
   if j == 31 then some "3/e" else
@@ -410,8 +410,8 @@ def p_2003_LXXX_c5 (j : Nat) : Option String :=
 def p_2003_LXXX_c6 (j : Nat) : Option String :=
   if j == 0 then some "65/(1)/c" else
   if j == 1 then some "65/(1)/d" else
-  if j == 2 then some "65/n:1" else
-  if j == 3 then some "65/n:2" else
+  if j == 2 then some "65/(1)/n:1" else
+  if j == 3 then some "65/(1)/n:2" else
   if j == 4 then some "65/e" else
   if j == 5 then some "65/f" else
   if j == 6 then some "65/g" else

@@ -18,22 +18,22 @@ def p_2026_LI_c0 (j : Nat) : Option String :=
   if j == 9 then some "1/(1)/e" else
   if j == 10 then some "1/(1)/f" else
   if j == 11 then some "1/(2)" else
-  if j == 12 then some "1/n:1" else
-  if j == 13 then some "1/n:2" else
+  if j == 12 then some "1/(2)/n:1" else
+  if j == 13 then some "1/(2)/n:2" else
   if j == 14 then some "1/a" else
   if j == 15 then some "1/b" else
-  if j == 16 then some "1/n:3" else
-  if j == 17 then some "1/n:4" else
-  if j == 18 then some "1/n:5" else
-  if j == 19 then some "1/n:6" else
-  if j == 20 then some "1/n:7" else
-  if j == 21 then some "1/n:8" else
-  if j == 22 then some "1/n:9" else
-  if j == 23 then some "1/n:10" else
-  if j == 24 then some "1/n:11" else
-  if j == 25 then some "1/n:12" else
-  if j == 26 then some "1/n:13" else
-  if j == 27 then some "1/n:14" else
+  if j == 16 then some "1/(2)/n:3" else
+  if j == 17 then some "1/(2)/n:4" else
+  if j == 18 then some "1/(2)/n:5" else
+  if j == 19 then some "1/(2)/n:6" else
+  if j == 20 then some "1/(2)/n:7" else
+  if j == 21 then some "1/(2)/n:8" else
+  if j == 22 then some "1/(2)/n:9" else
+  if j == 23 then some "1/(2)/n:10" else
+  if j == 24 then some "1/(2)/n:11" else
+  if j == 25 then some "1/(2)/n:12" else
+  if j == 26 then some "1/(2)/n:13" else
+  if j == 27 then some "1/(2)/n:14" else
   if j == 28 then some "1/(3)" else
   if j == 29 then some "alcim:2 Az Állambiztonsági Szolgálatok Történeti Levéltára tevékenysége, jogállása" else
   if j == 30 then some "2" else

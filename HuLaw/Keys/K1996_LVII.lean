@@ -751,24 +751,24 @@ def p_1996_LVII_c11 (j : Nat) : Option String :=
   if j == 5 then some "63/(6)" else
   if j == 6 then some "63/(7)" else
   if j == 7 then some "63/(8)" else
-  if j == 8 then some "63/n:1" else
-  if j == 9 then some "63/n:2" else
-  if j == 10 then some "63/n:3" else
-  if j == 11 then some "63/n:4" else
-  if j == 12 then some "63/n:5" else
-  if j == 13 then some "63/n:6" else
-  if j == 14 then some "63/n:7" else
-  if j == 15 then some "63/n:8" else
-  if j == 16 then some "63/n:9" else
-  if j == 17 then some "63/n:10" else
-  if j == 18 then some "63/n:11" else
-  if j == 19 then some "63/n:12" else
-  if j == 20 then some "63/n:13" else
-  if j == 21 then some "63/n:14" else
-  if j == 22 then some "63/n:15" else
-  if j == 23 then some "63/n:16" else
-  if j == 24 then some "63/n:17" else
-  if j == 25 then some "63/n:18" else
+  if j == 8 then some "63/(8)/n:1" else
+  if j == 9 then some "63/(8)/n:2" else
+  if j == 10 then some "63/(8)/n:3" else
+  if j == 11 then some "63/(8)/n:4" else
+  if j == 12 then some "63/(8)/n:5" else
+  if j == 13 then some "63/(8)/n:6" else
+  if j == 14 then some "63/(8)/n:7" else
+  if j == 15 then some "63/(8)/n:8" else
+  if j == 16 then some "63/(8)/n:9" else
+  if j == 17 then some "63/(8)/n:10" else
+  if j == 18 then some "63/(8)/n:11" else
+  if j == 19 then some "63/(8)/n:12" else
+  if j == 20 then some "63/(8)/n:13" else
+  if j == 21 then some "63/(8)/n:14" else
+  if j == 22 then some "63/(8)/n:15" else
+  if j == 23 then some "63/(8)/n:16" else
+  if j == 24 then some "63/(8)/n:17" else
+  if j == 25 then some "63/(8)/n:18" else
   if j == 26 then some "63/(9)" else
   if j == 27 then some "63/(9)/a" else
   if j == 28 then some "63/(9)/b" else

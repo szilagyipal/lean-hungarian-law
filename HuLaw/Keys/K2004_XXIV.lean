@@ -225,14 +225,14 @@ def p_2004_XXIV_c3 (j : Nat) : Option String :=
   if j == 15 then some "5/(2)/a" else
   if j == 16 then some "5/(2)/a/aa" else
   if j == 17 then some "5/(2)/a/ab" else
-  if j == 18 then some "5/n:1" else
-  if j == 19 then some "5/n:2" else
-  if j == 20 then some "5/n:3" else
-  if j == 21 then some "5/n:4" else
-  if j == 22 then some "5/n:5" else
-  if j == 23 then some "5/n:6" else
-  if j == 24 then some "5/n:7" else
-  if j == 25 then some "5/n:8" else
+  if j == 18 then some "5/(2)/n:1" else
+  if j == 19 then some "5/(2)/n:2" else
+  if j == 20 then some "5/(2)/n:3" else
+  if j == 21 then some "5/(2)/n:4" else
+  if j == 22 then some "5/(2)/n:5" else
+  if j == 23 then some "5/(2)/n:6" else
+  if j == 24 then some "5/(2)/n:7" else
+  if j == 25 then some "5/(2)/n:8" else
   if j == 26 then some "5/b" else
   if j == 27 then some "5/b/ba" else
   if j == 28 then some "5/b/bb" else

@@ -385,7 +385,7 @@ def p_1999_XLIII_c5 (j : Nat) : Option String :=
   if j == 41 then some "44/B/(2)" else
   if j == 42 then some "44/B/(2)/a" else
   if j == 43 then some "44/B/(2)/b" else
-  if j == 44 then some "44/B/n:2016" else
+  if j == 44 then some "44/B/(2)/n:2016" else
   if j == 45 then some "45" else
   none
 
