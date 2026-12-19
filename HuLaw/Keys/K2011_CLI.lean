@@ -241,24 +241,24 @@ def p_2011_CLI_c3 (j : Nat) : Option String :=
   if j == 31 then some "33/(1)" else
   if j == 32 then some "33/(2)" else
   if j == 33 then some "33/(3)" else
-  if j == 34 then some "part:11/A" else
+  if j == 34 then some "fejezet:II AZ ALKOTMÁNYBÍRÓSÁG FELADAT- ÉS HATÁSKÖRÉBE TARTOZÓ ELJÁRÁSOK ÉS/alcim:11/A" else
   if j == 35 then some "33/A" else
-  if j == 36 then some "part:11/A/alcim:12 Alaptörvény-ellenesen működő képviselő-testület feloszlatásával összefüggő" else
+  if j == 36 then some "fejezet:II AZ ALKOTMÁNYBÍRÓSÁG FELADAT- ÉS HATÁSKÖRÉBE TARTOZÓ ELJÁRÁSOK ÉS/alcim:12 Alaptörvény-ellenesen működő képviselő-testület feloszlatásával összefüggő" else
   if j == 37 then some "34" else
-  if j == 38 then some "part:11/A/alcim:12/A A jogi személyiséggel rendelkező vallási közösség alaptörvény-ellenes" else
+  if j == 38 then some "fejezet:II AZ ALKOTMÁNYBÍRÓSÁG FELADAT- ÉS HATÁSKÖRÉBE TARTOZÓ ELJÁRÁSOK ÉS/alcim:12/A A jogi személyiséggel rendelkező vallási közösség alaptörvény-ellenes" else
   if j == 39 then some "34/A" else
   if j == 40 then some "34/A/a" else
   if j == 41 then some "34/A/b" else
-  if j == 42 then some "part:11/A/alcim:13 A köztársasági elnök tisztségtől való megfosztása" else
+  if j == 42 then some "fejezet:II AZ ALKOTMÁNYBÍRÓSÁG FELADAT- ÉS HATÁSKÖRÉBE TARTOZÓ ELJÁRÁSOK ÉS/alcim:13 A köztársasági elnök tisztségtől való megfosztása" else
   if j == 43 then some "35" else
   if j == 44 then some "35/(1)" else
   if j == 45 then some "35/(2)" else
   if j == 46 then some "35/(3)" else
   if j == 47 then some "35/(4)" else
   if j == 48 then some "35/(5)" else
-  if j == 49 then some "part:13/A" else
+  if j == 49 then some "fejezet:II AZ ALKOTMÁNYBÍRÓSÁG FELADAT- ÉS HATÁSKÖRÉBE TARTOZÓ ELJÁRÁSOK ÉS/alcim:13/A" else
   if j == 50 then some "35/A" else
-  if j == 51 then some "part:13/A/alcim:14 A hatásköri összeütközés feloldása" else
+  if j == 51 then some "fejezet:II AZ ALKOTMÁNYBÍRÓSÁG FELADAT- ÉS HATÁSKÖRÉBE TARTOZÓ ELJÁRÁSOK ÉS/alcim:14 A hatásköri összeütközés feloldása" else
   if j == 52 then some "36" else
   if j == 53 then some "36/(1)" else
   if j == 54 then some "36/(2)" else
@@ -280,13 +280,13 @@ def p_2011_CLI_c4 (j : Nat) : Option String :=
   if j == 3 then some "37" else
   if j == 4 then some "37/(1)" else
   if j == 5 then some "37/(2)" else
-  if j == 6 then some "part:13/A/alcim:16 Az Alaptörvény értelmezése" else
+  if j == 6 then some "fejezet:II AZ ALKOTMÁNYBÍRÓSÁG FELADAT- ÉS HATÁSKÖRÉBE TARTOZÓ ELJÁRÁSOK ÉS/alcim:16 Az Alaptörvény értelmezése" else
   if j == 7 then some "38" else
   if j == 8 then some "38/(1)" else
   if j == 9 then some "38/(2)" else
-  if j == 10 then some "part:16/A" else
+  if j == 10 then some "fejezet:II AZ ALKOTMÁNYBÍRÓSÁG FELADAT- ÉS HATÁSKÖRÉBE TARTOZÓ ELJÁRÁSOK ÉS/alcim:16/A" else
   if j == 11 then some "38/A" else
-  if j == 12 then some "part:16/A/alcim:17 Az Alkotmánybíróság határozatainak jogkövetkezményei" else
+  if j == 12 then some "fejezet:II AZ ALKOTMÁNYBÍRÓSÁG FELADAT- ÉS HATÁSKÖRÉBE TARTOZÓ ELJÁRÁSOK ÉS/alcim:17 Az Alkotmánybíróság határozatainak jogkövetkezményei" else
   if j == 13 then some "39" else
   if j == 14 then some "39/(1)" else
   if j == 15 then some "39/(2)" else
@@ -330,8 +330,8 @@ def p_2011_CLI_c4 (j : Nat) : Option String :=
   if j == 53 then some "46/(2)/b" else
   if j == 54 then some "46/(2)/c" else
   if j == 55 then some "46/(3)" else
-  if j == 56 then some "part:16/A/fejezet:III AZ ALKOTMÁNYBÍRÓSÁG MŰKÖDÉSI RENDJE ÉS ELJÁRÁSI SZABÁLYOK" else
-  if j == 57 then some "part:16/A/fejezet:III AZ ALKOTMÁNYBÍRÓSÁG MŰKÖDÉSI RENDJE ÉS ELJÁRÁSI SZABÁLYOK/alcim:18 Az Alkotmánybíróság döntéshozatali szervei" else
+  if j == 56 then some "fejezet:III AZ ALKOTMÁNYBÍRÓSÁG MŰKÖDÉSI RENDJE ÉS ELJÁRÁSI SZABÁLYOK" else
+  if j == 57 then some "fejezet:III AZ ALKOTMÁNYBÍRÓSÁG MŰKÖDÉSI RENDJE ÉS ELJÁRÁSI SZABÁLYOK/alcim:18 Az Alkotmánybíróság döntéshozatali szervei" else
   if j == 58 then some "47" else
   if j == 59 then some "47/(1)" else
   if j == 60 then some "47/(2)" else
@@ -377,7 +377,7 @@ def p_2011_CLI_c5 (j : Nat) : Option String :=
   if j == 33 then some "50/(2)/e" else
   if j == 34 then some "50/(2)/f" else
   if j == 35 then some "50/(3)" else
-  if j == 36 then some "part:16/A/fejezet:III AZ ALKOTMÁNYBÍRÓSÁG MŰKÖDÉSI RENDJE ÉS ELJÁRÁSI SZABÁLYOK/alcim:19 Az eljárás megindítása" else
+  if j == 36 then some "fejezet:III AZ ALKOTMÁNYBÍRÓSÁG MŰKÖDÉSI RENDJE ÉS ELJÁRÁSI SZABÁLYOK/alcim:19 Az eljárás megindítása" else
   if j == 37 then some "51" else
   if j == 38 then some "51/(1)" else
   if j == 39 then some "51/(2)" else
@@ -416,7 +416,7 @@ def p_2011_CLI_c6 (j : Nat) : Option String :=
   if j == 5 then some "54/(2)" else
   if j == 6 then some "54/(3)" else
   if j == 7 then some "54/(4)" else
-  if j == 8 then some "part:16/A/fejezet:III AZ ALKOTMÁNYBÍRÓSÁG MŰKÖDÉSI RENDJE ÉS ELJÁRÁSI SZABÁLYOK/alcim:20 Az eljárás előkészítése és az indítványok befogadhatóságának előzetes vizsgálata" else
+  if j == 8 then some "fejezet:III AZ ALKOTMÁNYBÍRÓSÁG MŰKÖDÉSI RENDJE ÉS ELJÁRÁSI SZABÁLYOK/alcim:20 Az eljárás előkészítése és az indítványok befogadhatóságának előzetes vizsgálata" else
   if j == 9 then some "55" else
   if j == 10 then some "55/(1)" else
   if j == 11 then some "55/(2)" else
@@ -434,7 +434,7 @@ def p_2011_CLI_c6 (j : Nat) : Option String :=
   if j == 23 then some "56/(2)" else
   if j == 24 then some "56/(3)" else
   if j == 25 then some "56/(4)" else
-  if j == 26 then some "part:16/A/fejezet:III AZ ALKOTMÁNYBÍRÓSÁG MŰKÖDÉSI RENDJE ÉS ELJÁRÁSI SZABÁLYOK/alcim:21 Általános eljárási szabályok" else
+  if j == 26 then some "fejezet:III AZ ALKOTMÁNYBÍRÓSÁG MŰKÖDÉSI RENDJE ÉS ELJÁRÁSI SZABÁLYOK/alcim:21 Általános eljárási szabályok" else
   if j == 27 then some "57" else
   if j == 28 then some "57/(1)" else
   if j == 29 then some "57/(1a)" else
@@ -476,7 +476,7 @@ def p_2011_CLI_c6 (j : Nat) : Option String :=
 
 def p_2011_CLI_c7 (j : Nat) : Option String :=
   if j == 0 then some "62/(5)" else
-  if j == 1 then some "part:16/A/fejezet:III AZ ALKOTMÁNYBÍRÓSÁG MŰKÖDÉSI RENDJE ÉS ELJÁRÁSI SZABÁLYOK/alcim:22 Az Alkotmánybíróság döntései" else
+  if j == 1 then some "fejezet:III AZ ALKOTMÁNYBÍRÓSÁG MŰKÖDÉSI RENDJE ÉS ELJÁRÁSI SZABÁLYOK/alcim:22 Az Alkotmánybíróság döntései" else
   if j == 2 then some "63" else
   if j == 3 then some "63/(1)" else
   if j == 4 then some "63/(2)" else
@@ -495,13 +495,13 @@ def p_2011_CLI_c7 (j : Nat) : Option String :=
   if j == 17 then some "66/(2)" else
   if j == 18 then some "66/(3)" else
   if j == 19 then some "66/(4)" else
-  if j == 20 then some "part:16/A/fejezet:III AZ ALKOTMÁNYBÍRÓSÁG MŰKÖDÉSI RENDJE ÉS ELJÁRÁSI SZABÁLYOK/alcim:23 Egyéb rendelkezések" else
+  if j == 20 then some "fejezet:III AZ ALKOTMÁNYBÍRÓSÁG MŰKÖDÉSI RENDJE ÉS ELJÁRÁSI SZABÁLYOK/alcim:23 Egyéb rendelkezések" else
   if j == 21 then some "67" else
   if j == 22 then some "68" else
   if j == 23 then some "68/A" else
   if j == 24 then some "68/A/a" else
   if j == 25 then some "68/A/b" else
-  if j == 26 then some "part:16/A/fejezet:IV ZÁRÓ RENDELKEZÉSEK" else
+  if j == 26 then some "fejezet:IV ZÁRÓ RENDELKEZÉSEK" else
   if j == 27 then some "69" else
   if j == 28 then some "69/(1)" else
   if j == 29 then some "69/(2)" else

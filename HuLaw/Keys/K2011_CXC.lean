@@ -247,9 +247,9 @@ def p_2011_CXC_c3 (j : Nat) : Option String :=
   if j == 37 then some "12/(4)" else
   if j == 38 then some "12/(5)" else
   if j == 39 then some "12/(6)" else
-  if j == 40 then some "part:11" else
+  if j == 40 then some "alcim:11" else
   if j == 41 then some "13" else
-  if j == 42 then some "part:11/alcim:11/A Szakiskola" else
+  if j == 42 then some "alcim:11/A Szakiskola" else
   if j == 43 then some "13/A" else
   if j == 44 then some "13/A/(1)" else
   if j == 45 then some "13/A/(2)" else
@@ -262,7 +262,7 @@ def p_2011_CXC_c3 (j : Nat) : Option String :=
   if j == 52 then some "13/A/(4)" else
   if j == 53 then some "13/A/(5)" else
   if j == 54 then some "13/A/(6)" else
-  if j == 55 then some "part:11/alcim:11/B Készségfejlesztő iskola" else
+  if j == 55 then some "alcim:11/B Készségfejlesztő iskola" else
   if j == 56 then some "13/B" else
   if j == 57 then some "13/B/(1)" else
   if j == 58 then some "13/B/(2)" else
@@ -270,12 +270,12 @@ def p_2011_CXC_c3 (j : Nat) : Option String :=
   if j == 60 then some "13/B/(2)/b" else
   if j == 61 then some "13/B/(3)" else
   if j == 62 then some "13/B/(4)" else
-  if j == 63 then some "part:12" else
+  if j == 63 then some "alcim:12" else
   none
 
 def p_2011_CXC_c4 (j : Nat) : Option String :=
   if j == 0 then some "14" else
-  if j == 1 then some "part:12/alcim:13 A gyógypedagógiai, konduktív pedagógiai nevelési-oktatási intézmény" else
+  if j == 1 then some "alcim:13 A gyógypedagógiai, konduktív pedagógiai nevelési-oktatási intézmény" else
   if j == 2 then some "15" else
   if j == 3 then some "15/(1)" else
   if j == 4 then some "15/(2)" else
@@ -288,22 +288,22 @@ def p_2011_CXC_c4 (j : Nat) : Option String :=
   if j == 11 then some "15/(5)" else
   if j == 12 then some "15/(5)/a" else
   if j == 13 then some "15/(5)/b" else
-  if j == 14 then some "part:12/alcim:13/A Az utazó gyógypedagógusi, utazó konduktori hálózat" else
+  if j == 14 then some "alcim:13/A Az utazó gyógypedagógusi, utazó konduktori hálózat" else
   if j == 15 then some "15/A" else
   if j == 16 then some "15/A/(1)" else
   if j == 17 then some "15/A/(1a)" else
   if j == 18 then some "15/A/(2)" else
   if j == 19 then some "15/A/(3)" else
-  if j == 20 then some "part:12/alcim:14 Az alapfokú művészeti iskola" else
+  if j == 20 then some "alcim:14 Az alapfokú művészeti iskola" else
   if j == 21 then some "16" else
   if j == 22 then some "16/(1)" else
   if j == 23 then some "16/(2)" else
   if j == 24 then some "16/(3)" else
-  if j == 25 then some "part:12/alcim:14/A A kiegészítő nemzetiségi nyelvoktató iskola, a kiegészítő nemzetiségi óvoda" else
+  if j == 25 then some "alcim:14/A A kiegészítő nemzetiségi nyelvoktató iskola, a kiegészítő nemzetiségi óvoda" else
   if j == 26 then some "16/A" else
   if j == 27 then some "16/A/(1)" else
   if j == 28 then some "16/A/(2)" else
-  if j == 29 then some "part:12/alcim:15 A kollégium" else
+  if j == 29 then some "alcim:15 A kollégium" else
   if j == 30 then some "17" else
   if j == 31 then some "17/(1)" else
   if j == 32 then some "17/(1)/a" else
@@ -312,7 +312,7 @@ def p_2011_CXC_c4 (j : Nat) : Option String :=
   if j == 35 then some "17/(3)" else
   if j == 36 then some "17/(4)" else
   if j == 37 then some "17/(5)" else
-  if j == 38 then some "part:12/alcim:16 A pedagógiai szakszolgálat" else
+  if j == 38 then some "alcim:16 A pedagógiai szakszolgálat" else
   if j == 39 then some "18" else
   if j == 40 then some "18/(1)" else
   if j == 41 then some "18/(2)" else
@@ -326,7 +326,7 @@ def p_2011_CXC_c4 (j : Nat) : Option String :=
   if j == 49 then some "18/(2)/h" else
   if j == 50 then some "18/(2)/i" else
   if j == 51 then some "18/(3)" else
-  if j == 52 then some "part:12/alcim:17 A pedagógiai-szakmai szolgáltatások" else
+  if j == 52 then some "alcim:17 A pedagógiai-szakmai szolgáltatások" else
   if j == 53 then some "19" else
   if j == 54 then some "19/(1)" else
   if j == 55 then some "19/(2)" else
@@ -346,7 +346,7 @@ def p_2011_CXC_c5 (j : Nat) : Option String :=
   if j == 2 then some "19/(5)" else
   if j == 3 then some "19/(5a)" else
   if j == 4 then some "19/(6)" else
-  if j == 5 then some "part:12/alcim:18 A többcélú köznevelési intézmény" else
+  if j == 5 then some "alcim:18 A többcélú köznevelési intézmény" else
   if j == 6 then some "20" else
   if j == 7 then some "20/(1)" else
   if j == 8 then some "20/(1)/a" else
@@ -369,7 +369,7 @@ def p_2011_CXC_c5 (j : Nat) : Option String :=
   if j == 25 then some "20/(10)" else
   if j == 26 then some "20/(11)" else
   if j == 27 then some "20/(12)" else
-  if j == 28 then some "part:12/alcim:19 A köznevelési intézmények alapítása, megszüntetése" else
+  if j == 28 then some "alcim:19 A köznevelési intézmények alapítása, megszüntetése" else
   if j == 29 then some "21" else
   if j == 30 then some "21/(1)" else
   if j == 31 then some "21/(2)" else
@@ -465,7 +465,7 @@ def p_2011_CXC_c6 (j : Nat) : Option String :=
   if j == 54 then some "23/(10)" else
   if j == 55 then some "23/(11)" else
   if j == 56 then some "23/(12)" else
-  if j == 57 then some "part:12/alcim:20 A köznevelési intézmény működésének rendje" else
+  if j == 57 then some "alcim:20 A köznevelési intézmény működésének rendje" else
   if j == 58 then some "24" else
   if j == 59 then some "24/(1)" else
   if j == 60 then some "24/(2)" else
@@ -497,7 +497,7 @@ def p_2011_CXC_c7 (j : Nat) : Option String :=
   if j == 19 then some "25/(6)" else
   if j == 20 then some "25/(7)" else
   if j == 21 then some "25/(8)" else
-  if j == 22 then some "part:12/alcim:21 A pedagógiai program" else
+  if j == 22 then some "alcim:21 A pedagógiai program" else
   if j == 23 then some "26" else
   if j == 24 then some "26/(1)" else
   if j == 25 then some "26/(2)" else
@@ -632,7 +632,7 @@ def p_2011_CXC_c9 (j : Nat) : Option String :=
   if j == 20 then some "36/(1)/h" else
   if j == 21 then some "36/(2)" else
   if j == 22 then some "36/(3)" else
-  if j == 23 then some "part:12/alcim:25 A köznevelés rendszerében hozott döntésekkel kapcsolatos szabályok" else
+  if j == 23 then some "alcim:25 A köznevelés rendszerében hozott döntésekkel kapcsolatos szabályok" else
   if j == 24 then some "37" else
   if j == 25 then some "37/(1)" else
   if j == 26 then some "37/(2)" else
@@ -671,7 +671,7 @@ def p_2011_CXC_c9 (j : Nat) : Option String :=
   if j == 59 then some "40/(3)/a/ac" else
   if j == 60 then some "40/(3)/b" else
   if j == 61 then some "40/(4)" else
-  if j == 62 then some "part:12/alcim:26 A köznevelési intézményekben nyilvántartott és kezelt személyes és különleges" else
+  if j == 62 then some "alcim:26 A köznevelési intézményekben nyilvántartott és kezelt személyes és különleges" else
   if j == 63 then some "41" else
   none
 
@@ -743,7 +743,7 @@ def p_2011_CXC_c10 (j : Nat) : Option String :=
   none
 
 def p_2011_CXC_c11 (j : Nat) : Option String :=
-  if j == 0 then some "part:12/alcim:26/A A tanulói edzettség mérésével kapcsolatosan kezelt adatok" else
+  if j == 0 then some "alcim:26/A A tanulói edzettség mérésével kapcsolatosan kezelt adatok" else
   if j == 1 then some "44/B" else
   if j == 2 then some "44/B/(1)" else
   if j == 3 then some "44/B/(2)" else
@@ -759,7 +759,7 @@ def p_2011_CXC_c11 (j : Nat) : Option String :=
   if j == 13 then some "44/B/(4)" else
   if j == 14 then some "44/B/(5)" else
   if j == 15 then some "44/C" else
-  if j == 16 then some "part:12/alcim:27 A gyermekek, a tanulók kötelességei és jogai, a tankötelezettség" else
+  if j == 16 then some "alcim:27 A gyermekek, a tanulók kötelességei és jogai, a tankötelezettség" else
   if j == 17 then some "45" else
   if j == 18 then some "45/(1)" else
   if j == 19 then some "45/(2)" else
@@ -878,7 +878,7 @@ def p_2011_CXC_c12 (j : Nat) : Option String :=
 
 def p_2011_CXC_c13 (j : Nat) : Option String :=
   if j == 0 then some "47/(11)" else
-  if j == 1 then some "part:12/alcim:29 A tanulók közösségei, a diákönkormányzat" else
+  if j == 1 then some "alcim:29 A tanulók közösségei, a diákönkormányzat" else
   if j == 2 then some "48" else
   if j == 3 then some "48/(1)" else
   if j == 4 then some "48/(2)" else
@@ -968,7 +968,7 @@ def p_2011_CXC_c14 (j : Nat) : Option String :=
   if j == 21 then some "53/(9)" else
   if j == 22 then some "53/(10)" else
   if j == 23 then some "53/(11)" else
-  if j == 24 then some "part:12/alcim:31 A tanuló kötelességének teljesítése" else
+  if j == 24 then some "alcim:31 A tanuló kötelességének teljesítése" else
   if j == 25 then some "54" else
   if j == 26 then some "54/(1)" else
   if j == 27 then some "54/(2)" else
@@ -1042,7 +1042,7 @@ def p_2011_CXC_c15 (j : Nat) : Option String :=
   if j == 28 then some "59/(3a)" else
   if j == 29 then some "59/(4)" else
   if j == 30 then some "59/A" else
-  if j == 31 then some "part:12/alcim:33 A felnőttoktatásra vonatkozó külön rendelkezések" else
+  if j == 31 then some "alcim:33 A felnőttoktatásra vonatkozó külön rendelkezések" else
   if j == 32 then some "60" else
   if j == 33 then some "60/(1)" else
   if j == 34 then some "60/(2)" else
@@ -1062,7 +1062,7 @@ def p_2011_CXC_c15 (j : Nat) : Option String :=
   if j == 48 then some "60/(9)/c" else
   if j == 49 then some "60/(9)/d" else
   if j == 50 then some "60/(10)" else
-  if j == 51 then some "part:12/alcim:34 Pedagógusok , nevelő-oktató munkát segítő munkakörben foglalkoztatottak és" else
+  if j == 51 then some "alcim:34 Pedagógusok , nevelő-oktató munkát segítő munkakörben foglalkoztatottak és" else
   if j == 52 then some "61" else
   if j == 53 then some "61/(1)" else
   if j == 54 then some "61/(2)" else
@@ -1084,7 +1084,7 @@ def p_2011_CXC_c16 (j : Nat) : Option String :=
   if j == 3 then some "61/(7)" else
   if j == 4 then some "61/(8)" else
   if j == 5 then some "61/(9)" else
-  if j == 6 then some "part:12/alcim:35 A pedagógus kötelességei és jogai" else
+  if j == 6 then some "alcim:35 A pedagógus kötelességei és jogai" else
   if j == 7 then some "62" else
   if j == 8 then some "62/(1)" else
   if j == 9 then some "62/(1a)" else
@@ -1133,7 +1133,7 @@ def p_2011_CXC_c16 (j : Nat) : Option String :=
   if j == 52 then some "63/(3e)" else
   if j == 53 then some "63/(4)" else
   if j == 54 then some "63/(5)" else
-  if j == 55 then some "part:35/A" else
+  if j == 55 then some "alcim:35/A" else
   if j == 56 then some "63/A" else
   if j == 57 then some "63/B" else
   if j == 58 then some "63/C" else
@@ -1149,7 +1149,7 @@ def p_2011_CXC_c17 (j : Nat) : Option String :=
   if j == 1 then some "63/J" else
   if j == 2 then some "63/K" else
   if j == 3 then some "63/L" else
-  if j == 4 then some "part:35/A/alcim:36 A pedagógusok előmeneteli rendszere" else
+  if j == 4 then some "alcim:36 A pedagógusok előmeneteli rendszere" else
   if j == 5 then some "64" else
   if j == 6 then some "65" else
   if j == 7 then some "65/(1)" else
@@ -1174,12 +1174,12 @@ def p_2011_CXC_c17 (j : Nat) : Option String :=
   if j == 26 then some "65/(11)" else
   if j == 27 then some "65/(12)" else
   if j == 28 then some "65/(13)" else
-  if j == 29 then some "part:37" else
+  if j == 29 then some "alcim:37" else
   if j == 30 then some "66" else
   if j == 31 then some "66/A" else
-  if j == 32 then some "part:38" else
+  if j == 32 then some "alcim:38" else
   if j == 33 then some "67" else
-  if j == 34 then some "part:38/alcim:39 A köznevelési intézmény vezetője" else
+  if j == 34 then some "alcim:39 A köznevelési intézmény vezetője" else
   if j == 35 then some "68" else
   if j == 36 then some "69" else
   if j == 37 then some "69/(1)" else
@@ -1205,7 +1205,7 @@ def p_2011_CXC_c17 (j : Nat) : Option String :=
   if j == 57 then some "69/(4)" else
   if j == 58 then some "69/(5)" else
   if j == 59 then some "69/(6)" else
-  if j == 60 then some "part:38/alcim:40 A nevelőtestület" else
+  if j == 60 then some "alcim:40 A nevelőtestület" else
   if j == 61 then some "70" else
   if j == 62 then some "70/(1)" else
   if j == 63 then some "70/(2)" else
@@ -1229,14 +1229,14 @@ def p_2011_CXC_c18 (j : Nat) : Option String :=
   if j == 14 then some "70/(4)/b" else
   if j == 15 then some "70/(5)" else
   if j == 16 then some "70/(6)" else
-  if j == 17 then some "part:38/alcim:41 A szakmai munkaközösség" else
+  if j == 17 then some "alcim:41 A szakmai munkaközösség" else
   if j == 18 then some "71" else
   if j == 19 then some "71/(1)" else
   if j == 20 then some "71/(2)" else
   if j == 21 then some "71/(3)" else
   if j == 22 then some "71/(4)" else
   if j == 23 then some "71/(5)" else
-  if j == 24 then some "part:38/alcim:42 A szülő kötelességei és jogai" else
+  if j == 24 then some "alcim:42 A szülő kötelességei és jogai" else
   if j == 25 then some "72" else
   if j == 26 then some "72/(1)" else
   if j == 27 then some "72/(1)/a" else
@@ -1265,7 +1265,7 @@ def p_2011_CXC_c18 (j : Nat) : Option String :=
   if j == 50 then some "72/(5)/e" else
   if j == 51 then some "72/(5)/f" else
   if j == 52 then some "72/(5)/g" else
-  if j == 53 then some "part:38/alcim:43 A szülői szervezet, az iskolaszék, az intézményi tanács" else
+  if j == 53 then some "alcim:43 A szülői szervezet, az iskolaszék, az intézményi tanács" else
   if j == 54 then some "73" else
   if j == 55 then some "73/(1)" else
   if j == 56 then some "73/(2)" else
@@ -1293,7 +1293,7 @@ def p_2011_CXC_c19 (j : Nat) : Option String :=
   if j == 11 then some "73/(6)" else
   if j == 12 then some "73/(7)" else
   if j == 13 then some "73/(8)" else
-  if j == 14 then some "part:38/alcim:44 A köznevelés közfeladatai, a feladatellátásra kötelezettek" else
+  if j == 14 then some "alcim:44 A köznevelés közfeladatai, a feladatellátásra kötelezettek" else
   if j == 15 then some "74" else
   if j == 16 then some "74/(1)" else
   if j == 17 then some "74/(2)" else
@@ -1413,7 +1413,7 @@ def p_2011_CXC_c20 (j : Nat) : Option String :=
   none
 
 def p_2011_CXC_c21 (j : Nat) : Option String :=
-  if j == 0 then some "part:38/alcim:47 Az országos köznevelési szakértői és vizsgaelnöki névjegyzék" else
+  if j == 0 then some "alcim:47 Az országos köznevelési szakértői és vizsgaelnöki névjegyzék" else
   if j == 1 then some "82" else
   if j == 2 then some "82/(1)" else
   if j == 3 then some "82/(1)/a" else
@@ -1441,7 +1441,7 @@ def p_2011_CXC_c21 (j : Nat) : Option String :=
   if j == 25 then some "82/(10)" else
   if j == 26 then some "82/(11)" else
   if j == 27 then some "82/(12)" else
-  if j == 28 then some "part:38/alcim:48 A fenntartó kötelezettségei és jogai" else
+  if j == 28 then some "alcim:48 A fenntartó kötelezettségei és jogai" else
   if j == 29 then some "83" else
   if j == 30 then some "83/(1)" else
   if j == 31 then some "83/(2)" else
@@ -1542,7 +1542,7 @@ def p_2011_CXC_c22 (j : Nat) : Option String :=
   if j == 59 then some "85/(3)" else
   if j == 60 then some "85/(4)" else
   if j == 61 then some "85/A" else
-  if j == 62 then some "part:38/alcim:49 A köznevelési intézmény ellenőrzése" else
+  if j == 62 then some "alcim:49 A köznevelési intézmény ellenőrzése" else
   if j == 63 then some "86" else
   none
 
@@ -1566,7 +1566,7 @@ def p_2011_CXC_c23 (j : Nat) : Option String :=
   if j == 16 then some "87/(5)" else
   if j == 17 then some "87/(6)" else
   if j == 18 then some "87/(7)" else
-  if j == 19 then some "part:38/alcim:50 A köznevelési rendszer finanszírozása" else
+  if j == 19 then some "alcim:50 A köznevelési rendszer finanszírozása" else
   if j == 20 then some "88" else
   if j == 21 then some "88/(1)" else
   if j == 22 then some "88/(2)" else
@@ -1608,7 +1608,7 @@ def p_2011_CXC_c23 (j : Nat) : Option String :=
   if j == 58 then some "89/B/(5)" else
   if j == 59 then some "89/B/(6)" else
   if j == 60 then some "89/C" else
-  if j == 61 then some "part:38/alcim:51 Nemzetközi vonatkozású rendelkezések" else
+  if j == 61 then some "alcim:51 Nemzetközi vonatkozású rendelkezések" else
   if j == 62 then some "90" else
   if j == 63 then some "90/(1)" else
   none
@@ -1656,7 +1656,7 @@ def p_2011_CXC_c24 (j : Nat) : Option String :=
   if j == 39 then some "92/(9)" else
   if j == 40 then some "92/(10)" else
   if j == 41 then some "93" else
-  if j == 42 then some "part:38/alcim:51/A A tankönyvellátás" else
+  if j == 42 then some "alcim:51/A A tankönyvellátás" else
   if j == 43 then some "93/A" else
   if j == 44 then some "93/A/(1)" else
   if j == 45 then some "93/A/(1)/a" else
@@ -1726,7 +1726,7 @@ def p_2011_CXC_c25 (j : Nat) : Option String :=
   if j == 42 then some "93/F/(3)" else
   if j == 43 then some "93/F/(4)" else
   if j == 44 then some "93/F/(5)" else
-  if j == 45 then some "part:38/alcim:52 Felhatalmazó rendelkezések" else
+  if j == 45 then some "alcim:52 Felhatalmazó rendelkezések" else
   if j == 46 then some "94" else
   if j == 47 then some "94/(1)" else
   if j == 48 then some "94/(1)/a" else
@@ -1809,7 +1809,7 @@ def p_2011_CXC_c26 (j : Nat) : Option String :=
   if j == 58 then some "94/(4h)" else
   if j == 59 then some "94/(4i)" else
   if j == 60 then some "94/(5)" else
-  if j == 61 then some "part:38/alcim:53 Hatályba léptető rendelkezések" else
+  if j == 61 then some "alcim:53 Hatályba léptető rendelkezések" else
   if j == 62 then some "95" else
   if j == 63 then some "95/(1)" else
   none
@@ -1825,7 +1825,7 @@ def p_2011_CXC_c27 (j : Nat) : Option String :=
   if j == 7 then some "95/(7)" else
   if j == 8 then some "95/(8)" else
   if j == 9 then some "95/(9)" else
-  if j == 10 then some "part:38/alcim:54 Átmeneti rendelkezések" else
+  if j == 10 then some "alcim:54 Átmeneti rendelkezések" else
   if j == 11 then some "96" else
   if j == 12 then some "96/(1)" else
   if j == 13 then some "96/(2)" else
@@ -1924,7 +1924,7 @@ def p_2011_CXC_c28 (j : Nat) : Option String :=
   if j == 39 then some "99/M/(2)" else
   if j == 40 then some "99/N" else
   if j == 41 then some "99/O" else
-  if j == 42 then some "part:38/alcim:55 Az Európai Unió jogának való megfelelés" else
+  if j == 42 then some "alcim:55 Az Európai Unió jogának való megfelelés" else
   if j == 43 then some "100" else
   if j == 44 then some "100/a" else
   if j == 45 then some "100/b" else

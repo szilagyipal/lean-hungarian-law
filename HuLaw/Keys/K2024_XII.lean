@@ -333,27 +333,27 @@ def p_2024_XII_c4 (j : Nat) : Option String :=
   if j == 56 then some "200" else
   if j == 57 then some "201" else
   if j == 58 then some "202" else
-  if j == 59 then some "part:111" else
+  if j == 59 then some "alcim:111" else
   if j == 60 then some "203" else
-  if j == 61 then some "part:111/alcim:112 A pedagógusok új életpályájáról szóló 2023. évi LII. törvény módosítása" else
+  if j == 61 then some "alcim:112 A pedagógusok új életpályájáról szóló 2023. évi LII. törvény módosítása" else
   if j == 62 then some "204" else
   if j == 63 then some "205" else
   none
 
 def p_2024_XII_c5 (j : Nat) : Option String :=
   if j == 0 then some "206" else
-  if j == 1 then some "part:111/alcim:113 A légitársaságok hozzájárulásáról és egyes adótörvények módosításáról szóló" else
+  if j == 1 then some "alcim:113 A légitársaságok hozzájárulásáról és egyes adótörvények módosításáról szóló" else
   if j == 2 then some "207" else
-  if j == 3 then some "part:111/alcim:114 Az állam működésének további egyszerűsítésével összefüggő rendelkezésekről" else
+  if j == 3 then some "alcim:114 Az állam működésének további egyszerűsítésével összefüggő rendelkezésekről" else
   if j == 4 then some "208" else
   if j == 5 then some "209" else
-  if j == 6 then some "part:111/alcim:115 A magyar építészetről szóló 2023. évi C. törvény módosítása" else
+  if j == 6 then some "alcim:115 A magyar építészetről szóló 2023. évi C. törvény módosítása" else
   if j == 7 then some "210" else
-  if j == 8 then some "part:111/alcim:116 A nemzeti adatvagyon hasznosításának rendszeréről és az egyes" else
+  if j == 8 then some "alcim:116 A nemzeti adatvagyon hasznosításának rendszeréről és az egyes" else
   if j == 9 then some "211" else
   if j == 10 then some "212" else
   if j == 11 then some "213" else
-  if j == 12 then some "part:111/alcim:117 A digitális államról és a digitális szolgáltatások nyújtásának egyes" else
+  if j == 12 then some "alcim:117 A digitális államról és a digitális szolgáltatások nyújtásának egyes" else
   if j == 13 then some "214" else
   if j == 14 then some "215" else
   if j == 15 then some "216" else
@@ -391,13 +391,13 @@ def p_2024_XII_c5 (j : Nat) : Option String :=
   if j == 47 then some "246" else
   if j == 48 then some "247" else
   if j == 49 then some "248" else
-  if j == 50 then some "part:111/alcim:118 Az internetes közvetítő szolgáltatások egyes szabályairól szóló 2023. évi" else
+  if j == 50 then some "alcim:118 Az internetes közvetítő szolgáltatások egyes szabályairól szóló 2023. évi" else
   if j == 51 then some "249" else
   if j == 52 then some "250" else
   if j == 53 then some "251" else
   if j == 54 then some "252" else
   if j == 55 then some "253" else
-  if j == 56 then some "part:111/alcim:119 Záró rendelkezések" else
+  if j == 56 then some "alcim:119 Záró rendelkezések" else
   if j == 57 then some "254" else
   if j == 58 then some "254/(1)" else
   if j == 59 then some "254/(2)" else

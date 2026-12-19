@@ -92,9 +92,9 @@ def p_2011_CXXVIII_c1 (j : Nat) : Option String :=
   if j == 16 then some "6/(3)" else
   if j == 17 then some "6/(3)/a" else
   if j == 18 then some "6/(3)/b" else
-  if j == 19 then some "part:5" else
+  if j == 19 then some "fejezet:II A KATASZTRÓFÁK ELLENI VÉDEKEZÉS IRÁNYÍTÁSA/alcim:5" else
   if j == 20 then some "7" else
-  if j == 21 then some "part:5/alcim:6 A katasztrófák elleni védekezésért felelős miniszter feladatai" else
+  if j == 21 then some "fejezet:II A KATASZTRÓFÁK ELLENI VÉDEKEZÉS IRÁNYÍTÁSA/alcim:6 A katasztrófák elleni védekezésért felelős miniszter feladatai" else
   if j == 22 then some "8" else
   if j == 23 then some "8/(1)" else
   if j == 24 then some "8/(2)" else
@@ -109,7 +109,7 @@ def p_2011_CXXVIII_c1 (j : Nat) : Option String :=
   if j == 33 then some "8/(2)/i" else
   if j == 34 then some "8/(2)/j" else
   if j == 35 then some "8/(2)/k" else
-  if j == 36 then some "part:5/alcim:7 A központi államigazgatási szerv vezetőjének feladatai" else
+  if j == 36 then some "fejezet:II A KATASZTRÓFÁK ELLENI VÉDEKEZÉS IRÁNYÍTÁSA/alcim:7 A központi államigazgatási szerv vezetőjének feladatai" else
   if j == 37 then some "9" else
   if j == 38 then some "9/a" else
   if j == 39 then some "9/b" else
@@ -117,18 +117,18 @@ def p_2011_CXXVIII_c1 (j : Nat) : Option String :=
   if j == 41 then some "9/d" else
   if j == 42 then some "9/e" else
   if j == 43 then some "9/f" else
-  if j == 44 then some "part:8" else
+  if j == 44 then some "fejezet:II A KATASZTRÓFÁK ELLENI VÉDEKEZÉS IRÁNYÍTÁSA/alcim:8" else
   if j == 45 then some "10" else
   if j == 46 then some "11" else
-  if j == 47 then some "part:9" else
+  if j == 47 then some "fejezet:II A KATASZTRÓFÁK ELLENI VÉDEKEZÉS IRÁNYÍTÁSA/alcim:9" else
   if j == 48 then some "12" else
   if j == 49 then some "13" else
-  if j == 50 then some "part:10" else
+  if j == 50 then some "fejezet:II A KATASZTRÓFÁK ELLENI VÉDEKEZÉS IRÁNYÍTÁSA/alcim:10" else
   if j == 51 then some "14" else
-  if j == 52 then some "part:11" else
+  if j == 52 then some "fejezet:II A KATASZTRÓFÁK ELLENI VÉDEKEZÉS IRÁNYÍTÁSA/alcim:11" else
   if j == 53 then some "15" else
   if j == 54 then some "16" else
-  if j == 55 then some "part:11/alcim:12 A gazdálkodó szervezet vezetőjének feladatai" else
+  if j == 55 then some "fejezet:II A KATASZTRÓFÁK ELLENI VÉDEKEZÉS IRÁNYÍTÁSA/alcim:12 A gazdálkodó szervezet vezetőjének feladatai" else
   if j == 56 then some "17" else
   if j == 57 then some "17/a" else
   if j == 58 then some "17/b" else
@@ -136,7 +136,7 @@ def p_2011_CXXVIII_c1 (j : Nat) : Option String :=
   if j == 60 then some "17/d" else
   if j == 61 then some "17/e" else
   if j == 62 then some "17/f" else
-  if j == 63 then some "part:11/alcim:13 A katasztrófák elleni védekezésben közreműködő önkéntes szervezetek feladatai" else
+  if j == 63 then some "fejezet:II A KATASZTRÓFÁK ELLENI VÉDEKEZÉS IRÁNYÍTÁSA/alcim:13 A katasztrófák elleni védekezésben közreműködő önkéntes szervezetek feladatai" else
   none
 
 def p_2011_CXXVIII_c2 (j : Nat) : Option String :=
@@ -168,9 +168,9 @@ def p_2011_CXXVIII_c2 (j : Nat) : Option String :=
   if j == 25 then some "18/A/(10)" else
   if j == 26 then some "18/A/(11)" else
   if j == 27 then some "18/A/(12)" else
-  if j == 28 then some "part:14" else
+  if j == 28 then some "fejezet:II A KATASZTRÓFÁK ELLENI VÉDEKEZÉS IRÁNYÍTÁSA/alcim:14" else
   if j == 29 then some "19" else
-  if j == 30 then some "part:14/alcim:15 Általános jelzési kötelezettség" else
+  if j == 30 then some "fejezet:II A KATASZTRÓFÁK ELLENI VÉDEKEZÉS IRÁNYÍTÁSA/alcim:15 Általános jelzési kötelezettség" else
   if j == 31 then some "20" else
   if j == 32 then some "21" else
   if j == 33 then some "21/(1)" else
@@ -179,8 +179,8 @@ def p_2011_CXXVIII_c2 (j : Nat) : Option String :=
   if j == 36 then some "21/(4)" else
   if j == 37 then some "21/(5)" else
   if j == 38 then some "21/(6)" else
-  if j == 39 then some "part:14/fejezet:III" else
-  if j == 40 then some "part:14/fejezet:III/alcim:16 Hivatásos katasztrófavédelmi szervek" else
+  if j == 39 then some "fejezet:III" else
+  if j == 40 then some "fejezet:III/alcim:16 Hivatásos katasztrófavédelmi szervek" else
   if j == 41 then some "22" else
   if j == 42 then some "22/(1)" else
   if j == 43 then some "22/(1)/a" else
@@ -188,7 +188,7 @@ def p_2011_CXXVIII_c2 (j : Nat) : Option String :=
   if j == 45 then some "22/(1)/c" else
   if j == 46 then some "22/(2)" else
   if j == 47 then some "22/(3)" else
-  if j == 48 then some "part:14/fejezet:III/alcim:17 A hivatásos katasztrófavédelmi szerv központi szerve" else
+  if j == 48 then some "fejezet:III/alcim:17 A hivatásos katasztrófavédelmi szerv központi szerve" else
   if j == 49 then some "23" else
   if j == 50 then some "23/(1)" else
   if j == 51 then some "23/(2)" else
@@ -219,7 +219,7 @@ def p_2011_CXXVIII_c3 (j : Nat) : Option String :=
   if j == 9 then some "23/(5)/l" else
   if j == 10 then some "23/(5)/m" else
   if j == 11 then some "23/(6)" else
-  if j == 12 then some "part:14/fejezet:III/alcim:18 A hivatásos katasztrófavédelmi szerv területi szervei" else
+  if j == 12 then some "fejezet:III/alcim:18 A hivatásos katasztrófavédelmi szerv területi szervei" else
   if j == 13 then some "24" else
   if j == 14 then some "24/(1)" else
   if j == 15 then some "24/(2)" else
@@ -259,7 +259,7 @@ def p_2011_CXXVIII_c3 (j : Nat) : Option String :=
   if j == 49 then some "24/E/(1)" else
   if j == 50 then some "24/E/(2)" else
   if j == 51 then some "24/E/(3)" else
-  if j == 52 then some "part:14/fejezet:IV VESZÉLYES ANYAGOKKAL KAPCSOLATOS SÚLYOS BALESETEK ELLENI VÉDEKEZÉS" else
+  if j == 52 then some "fejezet:IV VESZÉLYES ANYAGOKKAL KAPCSOLATOS SÚLYOS BALESETEK ELLENI VÉDEKEZÉS" else
   if j == 53 then some "25" else
   if j == 54 then some "25/(1)" else
   if j == 55 then some "25/(1a)" else
@@ -366,30 +366,30 @@ def p_2011_CXXVIII_c5 (j : Nat) : Option String :=
   if j == 22 then some "42/(2)/c" else
   if j == 23 then some "42/(2)/d" else
   if j == 24 then some "42/A" else
-  if j == 25 then some "part:14/fejezet:V A KITERJEDT KÁRESEMÉNY" else
-  if j == 26 then some "part:14/fejezet:V A KITERJEDT KÁRESEMÉNY/alcim:19 A kiterjedt káresemény" else
+  if j == 25 then some "fejezet:V A KITERJEDT KÁRESEMÉNY" else
+  if j == 26 then some "fejezet:V A KITERJEDT KÁRESEMÉNY/alcim:19 A kiterjedt káresemény" else
   if j == 27 then some "43" else
   if j == 28 then some "43/(1)" else
   if j == 29 then some "43/(2)" else
   if j == 30 then some "43/(3)" else
   if j == 31 then some "43/(4)" else
-  if j == 32 then some "part:20" else
+  if j == 32 then some "fejezet:V A KITERJEDT KÁRESEMÉNY/alcim:20" else
   if j == 33 then some "44" else
-  if j == 34 then some "part:21" else
+  if j == 34 then some "fejezet:V A KITERJEDT KÁRESEMÉNY/alcim:21" else
   if j == 35 then some "45" else
-  if j == 36 then some "part:22" else
+  if j == 36 then some "fejezet:V A KITERJEDT KÁRESEMÉNY/alcim:22" else
   if j == 37 then some "46" else
-  if j == 38 then some "part:23" else
+  if j == 38 then some "fejezet:V A KITERJEDT KÁRESEMÉNY/alcim:23" else
   if j == 39 then some "47" else
   if j == 40 then some "48" else
-  if j == 41 then some "part:24" else
+  if j == 41 then some "fejezet:V A KITERJEDT KÁRESEMÉNY/alcim:24" else
   if j == 42 then some "49" else
   if j == 43 then some "50" else
   if j == 44 then some "51" else
-  if j == 45 then some "part:24/A" else
+  if j == 45 then some "fejezet:V A KITERJEDT KÁRESEMÉNY/alcim:24/A" else
   if j == 46 then some "51/A" else
-  if j == 47 then some "part:24/A/fejezet:VI A POLGÁRI VÉDELMI SZERVEZETEK MŰKÖDÉSE, A GAZDASÁGI ÉS ANYAGI SZOLGÁLTATÁS" else
-  if j == 48 then some "part:24/A/fejezet:VI A POLGÁRI VÉDELMI SZERVEZETEK MŰKÖDÉSE, A GAZDASÁGI ÉS ANYAGI SZOLGÁLTATÁS/alcim:25 A polgári védelem katasztrófavédelemmel kapcsolatos feladatai" else
+  if j == 47 then some "fejezet:VI A POLGÁRI VÉDELMI SZERVEZETEK MŰKÖDÉSE, A GAZDASÁGI ÉS ANYAGI SZOLGÁLTATÁS" else
+  if j == 48 then some "fejezet:VI A POLGÁRI VÉDELMI SZERVEZETEK MŰKÖDÉSE, A GAZDASÁGI ÉS ANYAGI SZOLGÁLTATÁS/alcim:25 A polgári védelem katasztrófavédelemmel kapcsolatos feladatai" else
   if j == 49 then some "52" else
   if j == 50 then some "52/a" else
   if j == 51 then some "52/b" else
@@ -404,7 +404,7 @@ def p_2011_CXXVIII_c5 (j : Nat) : Option String :=
   if j == 60 then some "52/k" else
   if j == 61 then some "52/l" else
   if j == 62 then some "52/A" else
-  if j == 63 then some "part:26" else
+  if j == 63 then some "fejezet:VI A POLGÁRI VÉDELMI SZERVEZETEK MŰKÖDÉSE, A GAZDASÁGI ÉS ANYAGI SZOLGÁLTATÁS/alcim:26" else
   none
 
 def p_2011_CXXVIII_c6 (j : Nat) : Option String :=
@@ -414,9 +414,9 @@ def p_2011_CXXVIII_c6 (j : Nat) : Option String :=
   if j == 3 then some "56" else
   if j == 4 then some "57" else
   if j == 5 then some "58" else
-  if j == 6 then some "part:27" else
+  if j == 6 then some "fejezet:VI A POLGÁRI VÉDELMI SZERVEZETEK MŰKÖDÉSE, A GAZDASÁGI ÉS ANYAGI SZOLGÁLTATÁS/alcim:27" else
   if j == 7 then some "59" else
-  if j == 8 then some "part:27/alcim:28 A köteles polgári védelmi szervezetek" else
+  if j == 8 then some "fejezet:VI A POLGÁRI VÉDELMI SZERVEZETEK MŰKÖDÉSE, A GAZDASÁGI ÉS ANYAGI SZOLGÁLTATÁS/alcim:28 A köteles polgári védelmi szervezetek" else
   if j == 9 then some "60" else
   if j == 10 then some "60/(1)" else
   if j == 11 then some "60/(2)" else
@@ -427,31 +427,31 @@ def p_2011_CXXVIII_c6 (j : Nat) : Option String :=
   if j == 16 then some "60/(7)" else
   if j == 17 then some "60/(8)" else
   if j == 18 then some "60/(9)" else
-  if j == 19 then some "part:27/alcim:29 A központi polgári védelmi szervezet" else
+  if j == 19 then some "fejezet:VI A POLGÁRI VÉDELMI SZERVEZETEK MŰKÖDÉSE, A GAZDASÁGI ÉS ANYAGI SZOLGÁLTATÁS/alcim:29 A központi polgári védelmi szervezet" else
   if j == 20 then some "61" else
   if j == 21 then some "61/(1)" else
   if j == 22 then some "61/(2)" else
   if j == 23 then some "61/(3)" else
-  if j == 24 then some "part:27/alcim:30 A területi polgári védelmi szervezet" else
+  if j == 24 then some "fejezet:VI A POLGÁRI VÉDELMI SZERVEZETEK MŰKÖDÉSE, A GAZDASÁGI ÉS ANYAGI SZOLGÁLTATÁS/alcim:30 A területi polgári védelmi szervezet" else
   if j == 25 then some "62" else
   if j == 26 then some "62/(1)" else
   if j == 27 then some "62/(2)" else
   if j == 28 then some "62/(3)" else
-  if j == 29 then some "part:27/alcim:31 A települési polgári védelmi szervezet" else
+  if j == 29 then some "fejezet:VI A POLGÁRI VÉDELMI SZERVEZETEK MŰKÖDÉSE, A GAZDASÁGI ÉS ANYAGI SZOLGÁLTATÁS/alcim:31 A települési polgári védelmi szervezet" else
   if j == 30 then some "63" else
   if j == 31 then some "63/(1)" else
   if j == 32 then some "63/(2)" else
   if j == 33 then some "63/(3)" else
-  if j == 34 then some "part:27/alcim:32 A munkahelyi polgári védelmi szervezet" else
+  if j == 34 then some "fejezet:VI A POLGÁRI VÉDELMI SZERVEZETEK MŰKÖDÉSE, A GAZDASÁGI ÉS ANYAGI SZOLGÁLTATÁS/alcim:32 A munkahelyi polgári védelmi szervezet" else
   if j == 35 then some "64" else
   if j == 36 then some "64/(1)" else
   if j == 37 then some "64/(2)" else
-  if j == 38 then some "part:27/alcim:33 A polgári védelmi szervezetbe történő önkéntes jelentkezés" else
+  if j == 38 then some "fejezet:VI A POLGÁRI VÉDELMI SZERVEZETEK MŰKÖDÉSE, A GAZDASÁGI ÉS ANYAGI SZOLGÁLTATÁS/alcim:33 A polgári védelmi szervezetbe történő önkéntes jelentkezés" else
   if j == 39 then some "65" else
   if j == 40 then some "65/(1)" else
   if j == 41 then some "65/(2)" else
   if j == 42 then some "65/(3)" else
-  if j == 43 then some "part:27/alcim:34 Függelmi viszonyok a polgári védelmi szervezetben, utasítás a feladatok" else
+  if j == 43 then some "fejezet:VI A POLGÁRI VÉDELMI SZERVEZETEK MŰKÖDÉSE, A GAZDASÁGI ÉS ANYAGI SZOLGÁLTATÁS/alcim:34 Függelmi viszonyok a polgári védelmi szervezetben, utasítás a feladatok" else
   if j == 44 then some "66" else
   if j == 45 then some "66/(1)" else
   if j == 46 then some "66/(2)" else
@@ -459,12 +459,12 @@ def p_2011_CXXVIII_c6 (j : Nat) : Option String :=
   if j == 48 then some "66/(4)" else
   if j == 49 then some "66/(5)" else
   if j == 50 then some "66/(6)" else
-  if j == 51 then some "part:35" else
+  if j == 51 then some "fejezet:VI A POLGÁRI VÉDELMI SZERVEZETEK MŰKÖDÉSE, A GAZDASÁGI ÉS ANYAGI SZOLGÁLTATÁS/alcim:35" else
   if j == 52 then some "67" else
   if j == 53 then some "68" else
   if j == 54 then some "69" else
   if j == 55 then some "70" else
-  if j == 56 then some "part:35/alcim:36 Adatszolgáltatás, adatkezelés" else
+  if j == 56 then some "fejezet:VI A POLGÁRI VÉDELMI SZERVEZETEK MŰKÖDÉSE, A GAZDASÁGI ÉS ANYAGI SZOLGÁLTATÁS/alcim:36 Adatszolgáltatás, adatkezelés" else
   if j == 57 then some "71" else
   if j == 58 then some "71/(1)" else
   if j == 59 then some "71/(1)/a" else
@@ -518,7 +518,7 @@ def p_2011_CXXVIII_c7 (j : Nat) : Option String :=
   if j == 40 then some "72/(11)/a/aa" else
   if j == 41 then some "72/(11)/a/ab" else
   if j == 42 then some "72/(11)/b" else
-  if j == 43 then some "part:35/fejezet:VII A FELKÉSZÜLÉS ÉS A VÉDEKEZÉS KÖLTSÉGEINEK MEGTÉRÍTÉSE ÉS FEDEZETE" else
+  if j == 43 then some "fejezet:VII A FELKÉSZÜLÉS ÉS A VÉDEKEZÉS KÖLTSÉGEINEK MEGTÉRÍTÉSE ÉS FEDEZETE" else
   if j == 44 then some "73" else
   if j == 45 then some "74" else
   if j == 46 then some "75" else

@@ -101,7 +101,7 @@ references from 191 sites in 54 Acts move from `miss_prov` to `hit`; 358 of
 them are an Act's citation of its own alcím. Every other reference keeps its
 target, and the ambiguous and vacant counts are unchanged. In `2024-LXXXIV`,
 nine of the ten labels now resolve. Alcím 54 is printed as a bare `## 54.`
-and still misses (see the limits below).
+and missed until the bare-number change below.
 
 ## A point on the same line as its paragraph
 
@@ -134,6 +134,35 @@ with its new node. `tools/generate.py golden` covers the inline form, its
 nested subpoint, resolution to the new point key, a paragraph whose points
 are all repeal notes, and a repeated paragraph number.
 
+## Alcím headings printed as a bare number
+
+The snapshot prints some alcím headings without a title: `## 54.` The
+numbered heading test needs a title. The line then reached the capitals test,
+which digits pass, and became a part label. A part clears the Fejezet and
+alcím above it, so the sections below lost their Fejezet, the next titled
+alcím was filed under the false part, and a citation of the alcím missed. Where
+the bare number followed a Fejezet heading, it was taken as the Fejezet's title
+(`fejezet:II 1`). Act `2024-LXXXIV`, § 41, cites alcím 54, which is printed this
+way.
+
+A heading that is only a number of up to three digits, with an optional
+capital suffix and a full stop (`54.`, `8/C.`), is now an alcím with no title.
+A year (`2001.`) has four digits and is not one. A titled alcím printed again as
+its bare number keeps its title, as before.
+
+On the pinned snapshot, 309 headings outside annex files change from part to
+alcím, and no other heading changes. Annex files are read as one node and are
+not affected. 99 Acts have changed keys: 1,815 keys are rewritten and 1,831
+written. Every rewritten key ran through a false `part:N` segment or was a
+Fejezet that had taken a bare number as its title, except one: in
+`2011-CXCI`, alcím 26 stands above a collapsed range and now takes the range
+line as its title (see the limits below). The provision count
+rises by 16. 86 references from 70 sites in 36 Acts move from `miss_prov` to
+`hit` (80 alcím, 6 Fejezet); 82 of them are an Act's citation of itself, and
+all of `2024-LXXXIV`'s alcím citations now resolve. 156 other references keep
+their label and site, and their target path loses the false part. No reference
+became a miss, and the ambiguous, vacant and quoted counts are unchanged.
+
 ## Read by hand, and what they were
 
 The samples below were read in the snapshot. Two of them were also read on the NJT page named. They are not counted as defects in the Acts.
@@ -154,7 +183,7 @@ Nobody is being told of a defect in the live text on the strength of this pass. 
 - An annex printed after the last § of a section file is not a provision (there is no `melleklet:` node for it), and a Rész or row inside it does not resolve.
 - Chapters of an Act absent from the snapshot, including chapters XVII and XVIII of `1978-IV` cited by Tpvt. § 34/A(a).
 - A záró pont of the Fundamental Law is one node. `(2)` of closing point 19 is not a separate provision, so `(2)–(5) bekezdés` inside that point does not resolve.
-- A heading printed as a bare number (`## 54.`) is read as a part label, not as an alcím, and it clears the Fejezet above it from the path. The snapshot has 334 such headings in 108 Acts; 81 alcím citations to them miss.
+- A file that holds only a collapsed range of repealed sections (`### 84–89. §`) is read as headings, and the range line becomes a part label. The index has 99 such keys in 17 Acts. Nothing cites them, but a part clears the Fejezet and alcím above it from the path of the sections that follow.
 - A heading directly above a collapsed range of repealed sections (`### 140–142. §`) has no section under it, so it is not a provision. 39 amendment headings are in that position.
 - A quoted treaty printed as the body of a section (`hiteles … nyelvű szövege`, `hivatalos fordítás`, or `egyezmény szövege`) has its citations set aside (`quoted` in the summary), on the same idea as lean-canadian-law's quoted-text class. Its internal Cím and Czikk lines are not provisions of the Act.
 

@@ -1048,10 +1048,10 @@ def p_2013_CII_c15 (j : Nat) : Option String :=
   if j == 34 then some "70/(2)/b" else
   if j == 35 then some "70/(2)/c" else
   if j == 36 then some "70/(2)/d" else
-  if j == 37 then some "part:21/A" else
+  if j == 37 then some "fejezet:IV A HALGAZDÁLKODÁSI IGAZGATÁSSAL ÖSSZEFÜGGŐ ÁLLAMI FELADATOK ÉS HATÁSKÖRÖK/alcim:21/A" else
   if j == 38 then some "70/A" else
-  if j == 39 then some "part:21/A/fejezet:V ZÁRÓ RENDELKEZÉSEK" else
-  if j == 40 then some "part:21/A/fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:22 Felhatalmazó rendelkezések" else
+  if j == 39 then some "fejezet:V ZÁRÓ RENDELKEZÉSEK" else
+  if j == 40 then some "fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:22 Felhatalmazó rendelkezések" else
   if j == 41 then some "71" else
   if j == 42 then some "71/n:1" else
   if j == 43 then some "71/n:2" else
@@ -1106,12 +1106,12 @@ def p_2013_CII_c16 (j : Nat) : Option String :=
   if j == 25 then some "72/(1)/n:44" else
   if j == 26 then some "72/(2)" else
   if j == 27 then some "72/(2)/n:2" else
-  if j == 28 then some "part:21/A/fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:23 Hatályba léptető rendelkezés" else
+  if j == 28 then some "fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:23 Hatályba léptető rendelkezés" else
   if j == 29 then some "73" else
   if j == 30 then some "73/(1)" else
   if j == 31 then some "73/(2)" else
   if j == 32 then some "73/(3)" else
-  if j == 33 then some "part:21/A/fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:24 Átmeneti rendelkezések" else
+  if j == 33 then some "fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:24 Átmeneti rendelkezések" else
   if j == 34 then some "74" else
   if j == 35 then some "74/(1)" else
   if j == 36 then some "74/(2)" else
@@ -1125,13 +1125,13 @@ def p_2013_CII_c16 (j : Nat) : Option String :=
   if j == 44 then some "74/(9)" else
   if j == 45 then some "74/(10)" else
   if j == 46 then some "74/(11)" else
-  if j == 47 then some "part:21/A/fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:25 Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés" else
+  if j == 47 then some "fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:25 Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés" else
   if j == 48 then some "75" else
-  if j == 49 then some "part:21/A/fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:26 Az Európai Unió jogának való megfelelés" else
+  if j == 49 then some "fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:26 Az Európai Unió jogának való megfelelés" else
   if j == 50 then some "76" else
   if j == 51 then some "76/A" else
   if j == 52 then some "76/B" else
-  if j == 53 then some "part:21/A/fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:27 Hatályon kívül helyező rendelkezések" else
+  if j == 53 then some "fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:27 Hatályon kívül helyező rendelkezések" else
   if j == 54 then some "77" else
   none
 

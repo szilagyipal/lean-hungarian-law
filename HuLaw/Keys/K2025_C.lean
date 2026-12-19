@@ -321,14 +321,14 @@ def p_2025_C_c4 (j : Nat) : Option String :=
   if j == 44 then some "alcim:25 A pénzmosás és a terrorizmus finanszírozása megelőzéséről és" else
   if j == 45 then some "257" else
   if j == 46 then some "258" else
-  if j == 47 then some "part:26" else
+  if j == 47 then some "alcim:26" else
   if j == 48 then some "259" else
   if j == 49 then some "260" else
-  if j == 50 then some "part:26/alcim:27 A nemteljesítő hitelmegállapodások hitelgondozóiról és a nemteljesítő" else
+  if j == 50 then some "alcim:27 A nemteljesítő hitelmegállapodások hitelgondozóiról és a nemteljesítő" else
   if j == 51 then some "261" else
   if j == 52 then some "262" else
   if j == 53 then some "263" else
-  if j == 54 then some "part:26/alcim:28 Záró rendelkezések" else
+  if j == 54 then some "alcim:28 Záró rendelkezések" else
   if j == 55 then some "264" else
   if j == 56 then some "264/(1)" else
   if j == 57 then some "264/(2)" else

@@ -48,7 +48,7 @@ def p_2024_LXXXII_c0 (j : Nat) : Option String :=
   if j == 39 then some "7/(2)/a" else
   if j == 40 then some "7/(2)/b" else
   if j == 41 then some "7/(2)/c" else
-  if j == 42 then some "part:4" else
+  if j == 42 then some "alcim:4" else
   if j == 43 then some "8" else
   if j == 44 then some "9" else
   if j == 45 then some "10" else
@@ -56,7 +56,7 @@ def p_2024_LXXXII_c0 (j : Nat) : Option String :=
   if j == 47 then some "12" else
   if j == 48 then some "13" else
   if j == 49 then some "14" else
-  if j == 50 then some "part:4/alcim:5 A közhiteles nyilvántartások auditálása és felügyelete" else
+  if j == 50 then some "alcim:5 A közhiteles nyilvántartások auditálása és felügyelete" else
   if j == 51 then some "15" else
   if j == 52 then some "15/(1)" else
   if j == 53 then some "15/(2)" else
@@ -66,7 +66,7 @@ def p_2024_LXXXII_c0 (j : Nat) : Option String :=
   if j == 57 then some "15/(3)" else
   if j == 58 then some "15/(4)" else
   if j == 59 then some "15/(5)" else
-  if j == 60 then some "part:4/alcim:6 Záró rendelkezések" else
+  if j == 60 then some "alcim:6 Záró rendelkezések" else
   if j == 61 then some "16" else
   if j == 62 then some "16/(1)" else
   if j == 63 then some "16/(1)/a" else

@@ -322,11 +322,11 @@ def p_2025_LXVII_c4 (j : Nat) : Option String :=
   if j == 45 then some "alcim:54 A területfejlesztésről szóló 2023. évi CII. törvény módosítása" else
   if j == 46 then some "248" else
   if j == 47 then some "249" else
-  if j == 48 then some "part:55" else
+  if j == 48 then some "alcim:55" else
   if j == 49 then some "250" else
   if j == 50 then some "251" else
   if j == 51 then some "252" else
-  if j == 52 then some "part:55/alcim:56 A kriptoeszközök piacáról szóló 2024. évi VII. törvény módosítása" else
+  if j == 52 then some "alcim:56 A kriptoeszközök piacáról szóló 2024. évi VII. törvény módosítása" else
   if j == 53 then some "253" else
   if j == 54 then some "254" else
   if j == 55 then some "255" else
@@ -334,15 +334,15 @@ def p_2025_LXVII_c4 (j : Nat) : Option String :=
   if j == 57 then some "257" else
   if j == 58 then some "258" else
   if j == 59 then some "259" else
-  if j == 60 then some "part:55/alcim:57 Az online csalások elleni további hatékony fellépés érdekében szükséges és" else
+  if j == 60 then some "alcim:57 Az online csalások elleni további hatékony fellépés érdekében szükséges és" else
   if j == 61 then some "260" else
   if j == 62 then some "261" else
-  if j == 63 then some "part:55/alcim:58 Hatályba nem lépésről szóló rendelkezések" else
+  if j == 63 then some "alcim:58 Hatályba nem lépésről szóló rendelkezések" else
   none
 
 def p_2025_LXVII_c5 (j : Nat) : Option String :=
   if j == 0 then some "262" else
-  if j == 1 then some "part:55/alcim:59 Záró rendelkezések" else
+  if j == 1 then some "alcim:59 Záró rendelkezések" else
   if j == 2 then some "263" else
   if j == 3 then some "263/(1)" else
   if j == 4 then some "263/(2)" else
@@ -362,7 +362,7 @@ def p_2025_LXVII_c5 (j : Nat) : Option String :=
   if j == 18 then some "263/(15a)" else
   if j == 19 then some "263/(16)" else
   if j == 20 then some "264" else
-  if j == 21 then some "part:55/alcim:60 Az Európai Unió jogának való megfelelés" else
+  if j == 21 then some "alcim:60 Az Európai Unió jogának való megfelelés" else
   if j == 22 then some "265" else
   if j == 23 then some "265/(1)" else
   if j == 24 then some "265/(2)" else

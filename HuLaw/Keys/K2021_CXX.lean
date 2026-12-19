@@ -120,21 +120,21 @@ def p_2021_CXX_c1 (j : Nat) : Option String :=
   if j == 44 then some "54" else
   if j == 45 then some "alcim:13 A közpénzekből nyújtott támogatások átláthatóságáról szóló 2007. évi CLXXXI." else
   if j == 46 then some "55" else
-  if j == 47 then some "part:14" else
+  if j == 47 then some "alcim:14" else
   if j == 48 then some "56" else
   if j == 49 then some "57" else
-  if j == 50 then some "part:14/alcim:15 Az államháztartásról szóló 2011. évi CXCV. törvény módosítása" else
+  if j == 50 then some "alcim:15 Az államháztartásról szóló 2011. évi CXCV. törvény módosítása" else
   if j == 51 then some "58" else
   if j == 52 then some "59" else
   if j == 53 then some "60" else
   if j == 54 then some "61" else
-  if j == 55 then some "part:14/alcim:16 A létfontosságú rendszerek és létesítmények azonosításáról, kijelöléséről és" else
+  if j == 55 then some "alcim:16 A létfontosságú rendszerek és létesítmények azonosításáról, kijelöléséről és" else
   if j == 56 then some "62" else
-  if j == 57 then some "part:17" else
+  if j == 57 then some "alcim:17" else
   if j == 58 then some "63" else
-  if j == 59 then some "part:17/alcim:18 Az egységes elektronikuskártya-kibocsátási keretrendszerről szóló 2014. évi" else
+  if j == 59 then some "alcim:18 Az egységes elektronikuskártya-kibocsátási keretrendszerről szóló 2014. évi" else
   if j == 60 then some "64" else
-  if j == 61 then some "part:17/alcim:19 A rendvédelmi feladatokat ellátó szervek hivatásos állományának szolgálati" else
+  if j == 61 then some "alcim:19 A rendvédelmi feladatokat ellátó szervek hivatásos állományának szolgálati" else
   if j == 62 then some "65" else
   if j == 63 then some "66" else
   none
@@ -150,7 +150,7 @@ def p_2021_CXX_c2 (j : Nat) : Option String :=
   if j == 7 then some "73/a" else
   if j == 8 then some "73/b" else
   if j == 9 then some "73/c" else
-  if j == 10 then some "part:17/alcim:20 Az elektronikus ügyintézés és a bizalmi szolgáltatások általános szabályairól" else
+  if j == 10 then some "alcim:20 Az elektronikus ügyintézés és a bizalmi szolgáltatások általános szabályairól" else
   if j == 11 then some "74" else
   if j == 12 then some "75" else
   if j == 13 then some "76" else
@@ -162,21 +162,21 @@ def p_2021_CXX_c2 (j : Nat) : Option String :=
   if j == 19 then some "78" else
   if j == 20 then some "78/(1)" else
   if j == 21 then some "78/(2)" else
-  if j == 22 then some "part:17/alcim:21 A polgári perrendtartásról szóló 2016. évi CXXX. törvény módosítása" else
+  if j == 22 then some "alcim:21 A polgári perrendtartásról szóló 2016. évi CXXX. törvény módosítása" else
   if j == 23 then some "79" else
   if j == 24 then some "80" else
   if j == 25 then some "80/(1)" else
   if j == 26 then some "80/(2)" else
-  if j == 27 then some "part:17/alcim:22 Az Európai Határregisztrációs Rendszerrel, valamint az Európai" else
+  if j == 27 then some "alcim:22 Az Európai Határregisztrációs Rendszerrel, valamint az Európai" else
   if j == 28 then some "81" else
   if j == 29 then some "82" else
-  if j == 30 then some "part:17/alcim:23 A veszélyhelyzet megszűnésével összefüggő átmeneti szabályokról és a" else
+  if j == 30 then some "alcim:23 A veszélyhelyzet megszűnésével összefüggő átmeneti szabályokról és a" else
   if j == 31 then some "83" else
-  if j == 32 then some "part:17/alcim:24 A Kormányzati Személyügyi Döntéstámogató Rendszerről szóló 2020. évi CLXII." else
+  if j == 32 then some "alcim:24 A Kormányzati Személyügyi Döntéstámogató Rendszerről szóló 2020. évi CLXII." else
   if j == 33 then some "84" else
-  if j == 34 then some "part:17/alcim:25 A közfeladatot ellátó közérdekű vagyonkezelő alapítványokról szóló 2021. évi" else
+  if j == 34 then some "alcim:25 A közfeladatot ellátó közérdekű vagyonkezelő alapítványokról szóló 2021. évi" else
   if j == 35 then some "85" else
-  if j == 36 then some "part:17/alcim:26 A Szabályozott Tevékenységek Felügyeleti Hatóságáról szóló 2021. évi XXXII." else
+  if j == 36 then some "alcim:26 A Szabályozott Tevékenységek Felügyeleti Hatóságáról szóló 2021. évi XXXII." else
   if j == 37 then some "86" else
   if j == 38 then some "87" else
   if j == 39 then some "88" else
@@ -184,7 +184,7 @@ def p_2021_CXX_c2 (j : Nat) : Option String :=
   if j == 41 then some "88/(2)" else
   if j == 42 then some "89" else
   if j == 43 then some "90" else
-  if j == 44 then some "part:17/alcim:27 Záró rendelkezések" else
+  if j == 44 then some "alcim:27 Záró rendelkezések" else
   if j == 45 then some "91" else
   if j == 46 then some "91/(1)" else
   if j == 47 then some "91/(2)" else

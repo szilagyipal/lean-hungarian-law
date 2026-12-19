@@ -7,25 +7,25 @@ namespace HuLaw.Keys
 
 def p_2022_LIX_c0 (j : Nat) : Option String :=
   if j == 0 then some "act" else
-  if j == 1 then some "part:1" else
+  if j == 1 then some "alcim:1" else
   if j == 2 then some "1" else
   if j == 3 then some "2" else
   if j == 4 then some "3" else
   if j == 5 then some "4" else
-  if j == 6 then some "part:1/alcim:2 A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI." else
+  if j == 6 then some "alcim:2 A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI." else
   if j == 7 then some "5" else
-  if j == 8 then some "part:1/alcim:3 Az egészségügyről szóló 1997. évi CLIV. törvény módosítása" else
+  if j == 8 then some "alcim:3 Az egészségügyről szóló 1997. évi CLIV. törvény módosítása" else
   if j == 9 then some "6" else
-  if j == 10 then some "part:1/alcim:4 A külföldi bizonyítványok és oklevelek elismeréséről szóló 2001. évi C." else
+  if j == 10 then some "alcim:4 A külföldi bizonyítványok és oklevelek elismeréséről szóló 2001. évi C." else
   if j == 11 then some "7" else
   if j == 12 then some "8" else
   if j == 13 then some "9" else
   if j == 14 then some "10" else
   if j == 15 then some "11" else
   if j == 16 then some "12" else
-  if j == 17 then some "part:1/alcim:5 A harmadik országbeli állampolgárok beutazásáról és tartózkodásáról szóló" else
+  if j == 17 then some "alcim:5 A harmadik országbeli állampolgárok beutazásáról és tartózkodásáról szóló" else
   if j == 18 then some "13" else
-  if j == 19 then some "part:1/alcim:6 A Nemzeti Közszolgálati Egyetemről, valamint a közigazgatási, rendészeti és" else
+  if j == 19 then some "alcim:6 A Nemzeti Közszolgálati Egyetemről, valamint a közigazgatási, rendészeti és" else
   if j == 20 then some "14" else
   if j == 21 then some "15" else
   if j == 22 then some "16" else
@@ -38,7 +38,7 @@ def p_2022_LIX_c0 (j : Nat) : Option String :=
   if j == 29 then some "23" else
   if j == 30 then some "24" else
   if j == 31 then some "25" else
-  if j == 32 then some "part:1/alcim:7 A nemzeti felsőoktatásról szóló 2011. évi CCIV. törvény módosítása" else
+  if j == 32 then some "alcim:7 A nemzeti felsőoktatásról szóló 2011. évi CCIV. törvény módosítása" else
   if j == 33 then some "26" else
   if j == 34 then some "27" else
   if j == 35 then some "28" else
@@ -69,7 +69,7 @@ def p_2022_LIX_c0 (j : Nat) : Option String :=
   if j == 60 then some "53" else
   if j == 61 then some "54" else
   if j == 62 then some "55" else
-  if j == 63 then some "part:1/alcim:8 A felnőttképzésről szóló 2013. évi LXXVII. törvény módosítása" else
+  if j == 63 then some "alcim:8 A felnőttképzésről szóló 2013. évi LXXVII. törvény módosítása" else
   none
 
 def p_2022_LIX_c1 (j : Nat) : Option String :=
@@ -90,9 +90,9 @@ def p_2022_LIX_c1 (j : Nat) : Option String :=
   if j == 14 then some "66" else
   if j == 15 then some "67" else
   if j == 16 then some "68" else
-  if j == 17 then some "part:1/alcim:9 A tudományos kutatásról, fejlesztésről és innovációról szóló 2014. évi LXXVI." else
+  if j == 17 then some "alcim:9 A tudományos kutatásról, fejlesztésről és innovációról szóló 2014. évi LXXVI." else
   if j == 18 then some "69" else
-  if j == 19 then some "part:1/alcim:10 Az oktatási nyilvántartásról szóló 2018. évi LXXXIX. törvény módosítása" else
+  if j == 19 then some "alcim:10 Az oktatási nyilvántartásról szóló 2018. évi LXXXIX. törvény módosítása" else
   if j == 20 then some "70" else
   if j == 21 then some "71" else
   if j == 22 then some "72" else
@@ -101,13 +101,13 @@ def p_2022_LIX_c1 (j : Nat) : Option String :=
   if j == 25 then some "75" else
   if j == 26 then some "76" else
   if j == 27 then some "77" else
-  if j == 28 then some "part:1/alcim:11 A szakképzésről szóló 2019. évi LXXX. törvény módosítása" else
+  if j == 28 then some "alcim:11 A szakképzésről szóló 2019. évi LXXX. törvény módosítása" else
   if j == 29 then some "78" else
   if j == 30 then some "79" else
   if j == 31 then some "80" else
-  if j == 32 then some "part:1/alcim:12 A Soproni Egyetemért Alapítványról, a Soproni Egyetemért Alapítvány és a" else
+  if j == 32 then some "alcim:12 A Soproni Egyetemért Alapítványról, a Soproni Egyetemért Alapítvány és a" else
   if j == 33 then some "81" else
-  if j == 34 then some "part:1/alcim:13 A Széchenyi István Egyetemért Alapítványról, a Széchenyi István Egyetemért" else
+  if j == 34 then some "alcim:13 A Széchenyi István Egyetemért Alapítványról, a Széchenyi István Egyetemért" else
   if j == 35 then some "82" else
   if j == 36 then some "83" else
   if j == 37 then some "84" else
@@ -119,32 +119,32 @@ def p_2022_LIX_c1 (j : Nat) : Option String :=
   if j == 43 then some "89/(1)" else
   if j == 44 then some "89/(2)" else
   if j == 45 then some "90" else
-  if j == 46 then some "part:1/alcim:14 A Magyar Agrár- és Élettudományi Egyetemért Alapítvány létrehozásáról," else
+  if j == 46 then some "alcim:14 A Magyar Agrár- és Élettudományi Egyetemért Alapítvány létrehozásáról," else
   if j == 47 then some "91" else
   if j == 48 then some "92" else
-  if j == 49 then some "part:1/alcim:15 A közfeladatot ellátó közérdekű vagyonkezelő alapítványokról szóló 2021. évi" else
+  if j == 49 then some "alcim:15 A közfeladatot ellátó közérdekű vagyonkezelő alapítványokról szóló 2021. évi" else
   if j == 50 then some "93" else
   if j == 51 then some "94" else
   if j == 52 then some "95" else
   if j == 53 then some "96" else
-  if j == 54 then some "part:1/alcim:16 Az Eszterházy Károly Egyetem fenntartói jogának az Egri Főegyházmegye részére" else
+  if j == 54 then some "alcim:16 Az Eszterházy Károly Egyetem fenntartói jogának az Egri Főegyházmegye részére" else
   if j == 55 then some "97" else
   if j == 56 then some "98" else
   if j == 57 then some "99" else
-  if j == 58 then some "part:1/alcim:17 A Gróf Tisza István Debreceni Egyetemért Alapítványról, a Gróf Tisza István" else
+  if j == 58 then some "alcim:17 A Gróf Tisza István Debreceni Egyetemért Alapítványról, a Gróf Tisza István" else
   if j == 59 then some "100" else
-  if j == 60 then some "part:1/alcim:18 A Nyíregyházi Egyetemért Alapítványról, a Nyíregyházi Egyetemért Alapítvány" else
+  if j == 60 then some "alcim:18 A Nyíregyházi Egyetemért Alapítványról, a Nyíregyházi Egyetemért Alapítvány" else
   if j == 61 then some "101" else
-  if j == 62 then some "part:1/alcim:19 A Szegedi Tudományegyetemért Alapítványról, a Szegedi Tudományegyetemért" else
+  if j == 62 then some "alcim:19 A Szegedi Tudományegyetemért Alapítványról, a Szegedi Tudományegyetemért" else
   if j == 63 then some "102" else
   none
 
 def p_2022_LIX_c2 (j : Nat) : Option String :=
-  if j == 0 then some "part:1/alcim:20 Az Universitas Quinqueecclesiensis Alapítványról, az Universitas" else
+  if j == 0 then some "alcim:20 Az Universitas Quinqueecclesiensis Alapítványról, az Universitas" else
   if j == 1 then some "103" else
-  if j == 2 then some "part:1/alcim:21 A Fudan Hungary Egyetemért Alapítványról, a Fudan Hungary Egyetemért" else
+  if j == 2 then some "alcim:21 A Fudan Hungary Egyetemért Alapítványról, a Fudan Hungary Egyetemért" else
   if j == 3 then some "104" else
-  if j == 4 then some "part:1/alcim:22 Záró rendelkezések" else
+  if j == 4 then some "alcim:22 Záró rendelkezések" else
   if j == 5 then some "105" else
   if j == 6 then some "105/(1)" else
   if j == 7 then some "105/(2)" else

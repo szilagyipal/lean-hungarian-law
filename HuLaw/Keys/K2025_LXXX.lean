@@ -510,9 +510,9 @@ def p_2025_LXXX_c7 (j : Nat) : Option String :=
   if j == 32 then some "328" else
   if j == 33 then some "alcim:142 A klímagázokról szóló 2024. évi LXXXVII. törvény módosítása" else
   if j == 34 then some "329" else
-  if j == 35 then some "part:143" else
+  if j == 35 then some "alcim:143" else
   if j == 36 then some "330" else
-  if j == 37 then some "part:143/alcim:144 Záró rendelkezések" else
+  if j == 37 then some "alcim:144 Záró rendelkezések" else
   if j == 38 then some "331" else
   if j == 39 then some "331/(1)" else
   if j == 40 then some "331/(2)" else

@@ -1087,13 +1087,13 @@ def p_2018_CXIV_c16 (j : Nat) : Option String :=
   if j == 6 then some "99/F/(4)" else
   if j == 7 then some "99/F/(5)" else
   if j == 8 then some "99/G" else
-  if j == 9 then some "part:18" else
+  if j == 9 then some "part:## A HVT. 59. § (1) BEKEZDÉS M) PONTJA SZERINTI FELADATBAN RÉSZT VEVŐ/fejezet:VII ZÁRÓ RENDELKEZÉSEK/alcim:18" else
   if j == 10 then some "100" else
   if j == 11 then some "101" else
   if j == 12 then some "102" else
   if j == 13 then some "103" else
   if j == 14 then some "104" else
-  if j == 15 then some "part:18/alcim:19 Az Európai Unió jogi aktusainak való megfelelés" else
+  if j == 15 then some "part:## A HVT. 59. § (1) BEKEZDÉS M) PONTJA SZERINTI FELADATBAN RÉSZT VEVŐ/fejezet:VII ZÁRÓ RENDELKEZÉSEK/alcim:19 Az Európai Unió jogi aktusainak való megfelelés" else
   if j == 16 then some "105" else
   if j == 17 then some "105/a" else
   if j == 18 then some "105/b" else

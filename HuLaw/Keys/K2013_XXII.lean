@@ -120,12 +120,12 @@ def p_2013_XXII_c1 (j : Nat) : Option String :=
   if j == 44 then some "5/I/(6)" else
   if j == 45 then some "5/I/(7)" else
   if j == 46 then some "5/I/(8)" else
-  if j == 47 then some "part:3/C" else
+  if j == 47 then some "fejezet:I A MAGYAR ENERGETIKAI ÉS KÖZMŰ-SZABÁLYOZÁSI HIVATAL JOGÁLLÁSA ÉS FELADATAI/alcim:3/C" else
   if j == 48 then some "5/J" else
   if j == 49 then some "5/K" else
   if j == 50 then some "5/L" else
-  if j == 51 then some "part:3/C/fejezet:II A HIVATAL SZERVEZETE ÉS GAZDÁLKODÁSA" else
-  if j == 52 then some "part:3/C/fejezet:II A HIVATAL SZERVEZETE ÉS GAZDÁLKODÁSA/alcim:4 A Hivatal elnöke és elnökhelyettesei" else
+  if j == 51 then some "fejezet:II A HIVATAL SZERVEZETE ÉS GAZDÁLKODÁSA" else
+  if j == 52 then some "fejezet:II A HIVATAL SZERVEZETE ÉS GAZDÁLKODÁSA/alcim:4 A Hivatal elnöke és elnökhelyettesei" else
   if j == 53 then some "6" else
   if j == 54 then some "6/(1)" else
   if j == 55 then some "6/(2)" else
@@ -210,7 +210,7 @@ def p_2013_XXII_c3 (j : Nat) : Option String :=
   if j == 0 then some "13" else
   if j == 1 then some "13/(1)" else
   if j == 2 then some "13/(2)" else
-  if j == 3 then some "part:3/C/fejezet:II A HIVATAL SZERVEZETE ÉS GAZDÁLKODÁSA/alcim:5 A Hivatal állományába tartozó személyek foglalkoztatási jogviszonyára" else
+  if j == 3 then some "fejezet:II A HIVATAL SZERVEZETE ÉS GAZDÁLKODÁSA/alcim:5 A Hivatal állományába tartozó személyek foglalkoztatási jogviszonyára" else
   if j == 4 then some "14" else
   if j == 5 then some "14/(1)" else
   if j == 6 then some "14/(2)" else
@@ -229,11 +229,11 @@ def p_2013_XXII_c3 (j : Nat) : Option String :=
   if j == 19 then some "18/(3)/a" else
   if j == 20 then some "18/(3)/b" else
   if j == 21 then some "18/(4)" else
-  if j == 22 then some "part:3/C/fejezet:II A HIVATAL SZERVEZETE ÉS GAZDÁLKODÁSA/alcim:6 Titoktartási kötelezettség" else
+  if j == 22 then some "fejezet:II A HIVATAL SZERVEZETE ÉS GAZDÁLKODÁSA/alcim:6 Titoktartási kötelezettség" else
   if j == 23 then some "19" else
   if j == 24 then some "19/(1)" else
   if j == 25 then some "19/(2)" else
-  if j == 26 then some "part:3/C/fejezet:II A HIVATAL SZERVEZETE ÉS GAZDÁLKODÁSA/alcim:7 A Hivatal gazdálkodása" else
+  if j == 26 then some "fejezet:II A HIVATAL SZERVEZETE ÉS GAZDÁLKODÁSA/alcim:7 A Hivatal gazdálkodása" else
   if j == 27 then some "20" else
   if j == 28 then some "20/(1)" else
   if j == 29 then some "20/(2)" else
@@ -251,32 +251,32 @@ def p_2013_XXII_c3 (j : Nat) : Option String :=
   if j == 41 then some "20/(6)" else
   if j == 42 then some "20/(7)" else
   if j == 43 then some "20/(8)" else
-  if j == 44 then some "part:3/C/fejezet:III ZÁRÓ RENDELKEZÉSEK" else
-  if j == 45 then some "part:3/C/fejezet:III ZÁRÓ RENDELKEZÉSEK/alcim:8 Felhatalmazó rendelkezések" else
+  if j == 44 then some "fejezet:III ZÁRÓ RENDELKEZÉSEK" else
+  if j == 45 then some "fejezet:III ZÁRÓ RENDELKEZÉSEK/alcim:8 Felhatalmazó rendelkezések" else
   if j == 46 then some "20/A" else
   if j == 47 then some "21" else
   if j == 48 then some "21/n:1" else
   if j == 49 then some "21/n:2" else
   if j == 50 then some "21/A" else
-  if j == 51 then some "part:3/C/fejezet:III ZÁRÓ RENDELKEZÉSEK/alcim:9 Hatályba léptető rendelkezés" else
+  if j == 51 then some "fejezet:III ZÁRÓ RENDELKEZÉSEK/alcim:9 Hatályba léptető rendelkezés" else
   if j == 52 then some "22" else
-  if j == 53 then some "part:3/C/fejezet:III ZÁRÓ RENDELKEZÉSEK/alcim:10 Átmeneti rendelkezések" else
+  if j == 53 then some "fejezet:III ZÁRÓ RENDELKEZÉSEK/alcim:10 Átmeneti rendelkezések" else
   if j == 54 then some "23" else
   if j == 55 then some "23/(1)" else
   if j == 56 then some "23/(2)" else
   if j == 57 then some "23/(3)" else
   if j == 58 then some "23/(4)" else
   if j == 59 then some "24" else
-  if j == 60 then some "part:3/C/fejezet:III ZÁRÓ RENDELKEZÉSEK/alcim:11 Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés" else
+  if j == 60 then some "fejezet:III ZÁRÓ RENDELKEZÉSEK/alcim:11 Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés" else
   if j == 61 then some "25" else
-  if j == 62 then some "part:3/C/fejezet:III ZÁRÓ RENDELKEZÉSEK/alcim:12 Az Európai Unió jogának való megfelelés" else
+  if j == 62 then some "fejezet:III ZÁRÓ RENDELKEZÉSEK/alcim:12 Az Európai Unió jogának való megfelelés" else
   if j == 63 then some "26" else
   none
 
 def p_2013_XXII_c4 (j : Nat) : Option String :=
   if j == 0 then some "26/a" else
   if j == 1 then some "26/b" else
-  if j == 2 then some "part:3/C/fejezet:III ZÁRÓ RENDELKEZÉSEK/alcim:13 Módosító rendelkezések" else
+  if j == 2 then some "fejezet:III ZÁRÓ RENDELKEZÉSEK/alcim:13 Módosító rendelkezések" else
   if j == 3 then some "27" else
   if j == 4 then some "28" else
   if j == 5 then some "29" else
@@ -293,7 +293,7 @@ def p_2013_XXII_c4 (j : Nat) : Option String :=
   if j == 16 then some "40" else
   if j == 17 then some "41" else
   if j == 18 then some "42" else
-  if j == 19 then some "part:3/C/fejezet:III ZÁRÓ RENDELKEZÉSEK/alcim:14 Hatályon kívül helyező rendelkezések" else
+  if j == 19 then some "fejezet:III ZÁRÓ RENDELKEZÉSEK/alcim:14 Hatályon kívül helyező rendelkezések" else
   if j == 20 then some "43" else
   none
 

@@ -97,12 +97,12 @@ def p_2015_CII_c1 (j : Nat) : Option String :=
   if j == 21 then some "12/A/(3)" else
   if j == 22 then some "12/A/(4)" else
   if j == 23 then some "12/A/(5)" else
-  if j == 24 then some "part:10" else
+  if j == 24 then some "fejezet:III AZ EGYÉB KÖTÖTTPÁLYÁS KÖZLEKEDÉSI TEVÉKENYSÉGEK VÉGZÉSÉNEK FELTÉTELEI/alcim:10" else
   if j == 25 then some "13" else
-  if j == 26 then some "part:11" else
+  if j == 26 then some "fejezet:III AZ EGYÉB KÖTÖTTPÁLYÁS KÖZLEKEDÉSI TEVÉKENYSÉGEK VÉGZÉSÉNEK FELTÉTELEI/alcim:11" else
   if j == 27 then some "14" else
-  if j == 28 then some "part:11/fejezet:IV" else
-  if j == 29 then some "part:11/fejezet:IV/alcim:12 A közlekedési hatóság feladat- és hatásköre" else
+  if j == 28 then some "fejezet:IV" else
+  if j == 29 then some "fejezet:IV/alcim:12 A közlekedési hatóság feladat- és hatásköre" else
   if j == 30 then some "15" else
   if j == 31 then some "15/(1)" else
   if j == 32 then some "15/(1)/a" else
@@ -142,9 +142,9 @@ def p_2015_CII_c1 (j : Nat) : Option String :=
 def p_2015_CII_c2 (j : Nat) : Option String :=
   if j == 0 then some "18/(4)" else
   if j == 1 then some "18/(6)" else
-  if j == 2 then some "part:12/A" else
+  if j == 2 then some "fejezet:IV/alcim:12/A" else
   if j == 3 then some "18/A" else
-  if j == 4 then some "part:12/A/alcim:13 A hatósági ellenőrzés, jogkövetkezmények, bírság" else
+  if j == 4 then some "fejezet:IV/alcim:13 A hatósági ellenőrzés, jogkövetkezmények, bírság" else
   if j == 5 then some "19" else
   if j == 6 then some "19/(1)" else
   if j == 7 then some "19/(2)" else
@@ -174,7 +174,7 @@ def p_2015_CII_c2 (j : Nat) : Option String :=
   if j == 31 then some "20/A/(2)" else
   if j == 32 then some "20/A/(3)" else
   if j == 33 then some "20/A/(4)" else
-  if j == 34 then some "part:12/A/alcim:14 Adatvédelem, adatkezelés" else
+  if j == 34 then some "fejezet:IV/alcim:14 Adatvédelem, adatkezelés" else
   if j == 35 then some "21" else
   if j == 36 then some "21/a" else
   if j == 37 then some "21/b" else
@@ -191,10 +191,10 @@ def p_2015_CII_c2 (j : Nat) : Option String :=
   if j == 48 then some "22/A/(2)" else
   if j == 49 then some "22/A/(3)" else
   if j == 50 then some "22/B" else
-  if j == 51 then some "part:15" else
+  if j == 51 then some "fejezet:IV/alcim:15" else
   if j == 52 then some "23" else
-  if j == 53 then some "part:15/fejezet:V ZÁRÓ RENDELKEZÉSEK" else
-  if j == 54 then some "part:15/fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:16 Felhatalmazó rendelkezések" else
+  if j == 53 then some "fejezet:V ZÁRÓ RENDELKEZÉSEK" else
+  if j == 54 then some "fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:16 Felhatalmazó rendelkezések" else
   if j == 55 then some "24" else
   if j == 56 then some "24/(1)" else
   if j == 57 then some "24/(1)/a" else
@@ -213,11 +213,11 @@ def p_2015_CII_c3 (j : Nat) : Option String :=
   if j == 3 then some "24/(2)/c" else
   if j == 4 then some "24/(2)/d" else
   if j == 5 then some "24/(2)/e" else
-  if j == 6 then some "part:15/fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:17 Hatálybalépés" else
+  if j == 6 then some "fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:17 Hatálybalépés" else
   if j == 7 then some "25" else
-  if j == 8 then some "part:15/fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:18 Átmeneti rendelkezések" else
+  if j == 8 then some "fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:18 Átmeneti rendelkezések" else
   if j == 9 then some "26" else
-  if j == 10 then some "part:15/fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:19 Az Európai Unió jogának való megfelelés" else
+  if j == 10 then some "fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:19 Az Európai Unió jogának való megfelelés" else
   if j == 11 then some "27" else
   none
 

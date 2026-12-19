@@ -135,20 +135,20 @@ def p_2012_CLXXXVIII_c1 (j : Nat) : Option String :=
   if j == 59 then some "19" else
   if j == 60 then some "19/(1)" else
   if j == 61 then some "19/(2)" else
-  if j == 62 then some "part:10" else
+  if j == 62 then some "alcim:10" else
   if j == 63 then some "20" else
   none
 
 def p_2012_CLXXXVIII_c2 (j : Nat) : Option String :=
   if j == 0 then some "21" else
-  if j == 1 then some "part:10/alcim:11 Hatályba léptető rendelkezések" else
+  if j == 1 then some "alcim:11 Hatályba léptető rendelkezések" else
   if j == 2 then some "22" else
   if j == 3 then some "22/(1)" else
   if j == 4 then some "22/(2)" else
   if j == 5 then some "22/(3)" else
-  if j == 6 then some "part:10/alcim:12 Átmeneti rendelkezések" else
+  if j == 6 then some "alcim:12 Átmeneti rendelkezések" else
   if j == 7 then some "23" else
-  if j == 8 then some "part:10/alcim:13 Módosító rendelkezések" else
+  if j == 8 then some "alcim:13 Módosító rendelkezések" else
   if j == 9 then some "24" else
   if j == 10 then some "24/(1)" else
   if j == 11 then some "24/(5)" else

@@ -97,14 +97,14 @@ def p_2013_CXXXV_c1 (j : Nat) : Option String :=
   if j == 21 then some "4/(7)" else
   if j == 22 then some "4/(8)" else
   if j == 23 then some "4/(9)" else
-  if j == 24 then some "part:4" else
+  if j == 24 then some "fejezet:I AZ INTEGRÁCIÓS SZERVEZET/alcim:4" else
   if j == 25 then some "5" else
-  if j == 26 then some "part:4/alcim:4/A Egyetemlegesség" else
+  if j == 26 then some "fejezet:I AZ INTEGRÁCIÓS SZERVEZET/alcim:4/A Egyetemlegesség" else
   if j == 27 then some "5/A" else
   if j == 28 then some "5/A/(1)" else
   if j == 29 then some "5/A/(2)" else
   if j == 30 then some "5/A/(3)" else
-  if j == 31 then some "part:4/alcim:5 Az Integrációs Szervezet szervezete" else
+  if j == 31 then some "fejezet:I AZ INTEGRÁCIÓS SZERVEZET/alcim:5 Az Integrációs Szervezet szervezete" else
   if j == 32 then some "6" else
   if j == 33 then some "6/(1)" else
   if j == 34 then some "6/(2)" else
@@ -194,7 +194,7 @@ def p_2013_CXXXV_c2 (j : Nat) : Option String :=
   if j == 51 then some "10/A/(5)/h" else
   if j == 52 then some "10/A/(5)/i" else
   if j == 53 then some "10/A/(6)" else
-  if j == 54 then some "part:4/alcim:6 Az Integrációs Szervezet feladatai, viszonya tagjaival" else
+  if j == 54 then some "fejezet:I AZ INTEGRÁCIÓS SZERVEZET/alcim:6 Az Integrációs Szervezet feladatai, viszonya tagjaival" else
   if j == 55 then some "11" else
   if j == 56 then some "11/(1)" else
   if j == 57 then some "11/(1)/a" else
@@ -291,7 +291,7 @@ def p_2013_CXXXV_c4 (j : Nat) : Option String :=
   if j == 14 then some "11/E/(1)" else
   if j == 15 then some "11/E/(2)" else
   if j == 16 then some "11/E/(3)" else
-  if j == 17 then some "part:4/alcim:6/A Kilépés az Integrációs Szervezetből" else
+  if j == 17 then some "fejezet:I AZ INTEGRÁCIÓS SZERVEZET/alcim:6/A Kilépés az Integrációs Szervezetből" else
   if j == 18 then some "11/F" else
   if j == 19 then some "11/F/(1)" else
   if j == 20 then some "11/F/(2)" else
@@ -312,8 +312,8 @@ def p_2013_CXXXV_c4 (j : Nat) : Option String :=
   if j == 35 then some "11/G/(3)" else
   if j == 36 then some "11/G/(4)" else
   if j == 37 then some "11/G/(5)" else
-  if j == 38 then some "part:4/fejezet:II" else
-  if j == 39 then some "part:4/fejezet:II/alcim:7 Az integrációs üzleti irányító szervezet" else
+  if j == 38 then some "fejezet:II" else
+  if j == 39 then some "fejezet:II/alcim:7 Az integrációs üzleti irányító szervezet" else
   if j == 40 then some "12" else
   if j == 41 then some "13" else
   if j == 42 then some "14" else
@@ -377,7 +377,7 @@ def p_2013_CXXXV_c5 (j : Nat) : Option String :=
   if j == 33 then some "15/E/(6)" else
   if j == 34 then some "15/E/(7)" else
   if j == 35 then some "15/E/(8)" else
-  if j == 36 then some "part:4/fejezet:II/alcim:8 Felügyeleti intézkedések" else
+  if j == 36 then some "fejezet:II/alcim:8 Felügyeleti intézkedések" else
   if j == 37 then some "16" else
   if j == 38 then some "16/(1)" else
   if j == 39 then some "16/(2)" else
@@ -389,14 +389,14 @@ def p_2013_CXXXV_c5 (j : Nat) : Option String :=
   if j == 45 then some "17" else
   if j == 46 then some "17/(1)" else
   if j == 47 then some "17/(2)" else
-  if j == 48 then some "part:4/fejezet:III AZ INTEGRÁLT HITELINTÉZETEK" else
-  if j == 49 then some "part:4/fejezet:III AZ INTEGRÁLT HITELINTÉZETEK/alcim:8/A Az integrált hitelintézetekre vonatkozó szabályok" else
+  if j == 48 then some "fejezet:III AZ INTEGRÁLT HITELINTÉZETEK" else
+  if j == 49 then some "fejezet:III AZ INTEGRÁLT HITELINTÉZETEK/alcim:8/A Az integrált hitelintézetekre vonatkozó szabályok" else
   if j == 50 then some "17/A" else
-  if j == 51 then some "part:4/fejezet:III AZ INTEGRÁLT HITELINTÉZETEK/alcim:8/B Az integrált hitelintézet tevékenysége" else
+  if j == 51 then some "fejezet:III AZ INTEGRÁLT HITELINTÉZETEK/alcim:8/B Az integrált hitelintézet tevékenysége" else
   if j == 52 then some "17/B" else
   if j == 53 then some "17/B/(1)" else
   if j == 54 then some "17/B/(2)" else
-  if j == 55 then some "part:4/fejezet:III AZ INTEGRÁLT HITELINTÉZETEK/alcim:8/C Tőkekövetelmények" else
+  if j == 55 then some "fejezet:III AZ INTEGRÁLT HITELINTÉZETEK/alcim:8/C Tőkekövetelmények" else
   if j == 56 then some "17/C" else
   if j == 57 then some "17/C/(1)" else
   if j == 58 then some "17/C/(1a)" else
@@ -431,7 +431,7 @@ def p_2013_CXXXV_c6 (j : Nat) : Option String :=
   if j == 20 then some "17/C/(8)" else
   if j == 21 then some "17/C/(9)" else
   if j == 22 then some "17/C/(10)" else
-  if j == 23 then some "part:8/D" else
+  if j == 23 then some "fejezet:III AZ INTEGRÁLT HITELINTÉZETEK/alcim:8/D" else
   if j == 24 then some "17/D" else
   if j == 25 then some "17/D/(1)" else
   if j == 26 then some "17/D/(2)" else
@@ -444,7 +444,7 @@ def p_2013_CXXXV_c6 (j : Nat) : Option String :=
   if j == 33 then some "17/D/(4)" else
   if j == 34 then some "17/D/(5)" else
   if j == 35 then some "17/D/(6)" else
-  if j == 36 then some "part:8/D/alcim:8/D Alapítás és működés" else
+  if j == 36 then some "fejezet:III AZ INTEGRÁLT HITELINTÉZETEK/alcim:8/D Alapítás és működés" else
   if j == 37 then some "17/E" else
   if j == 38 then some "17/E/(1)" else
   if j == 39 then some "17/E/(2)" else
@@ -493,12 +493,12 @@ def p_2013_CXXXV_c7 (j : Nat) : Option String :=
   if j == 15 then some "17/L" else
   if j == 16 then some "17/L/(1)" else
   if j == 17 then some "17/L/(2)" else
-  if j == 18 then some "part:8/E" else
+  if j == 18 then some "fejezet:III AZ INTEGRÁLT HITELINTÉZETEK/alcim:8/E" else
   if j == 19 then some "17/M" else
   if j == 20 then some "17/N" else
   if j == 21 then some "17/O" else
   if j == 22 then some "17/P" else
-  if j == 23 then some "part:8/E/alcim:8/F Kifizetés a tagok részére, a jegyzett tőke leszállítása" else
+  if j == 23 then some "fejezet:III AZ INTEGRÁLT HITELINTÉZETEK/alcim:8/F Kifizetés a tagok részére, a jegyzett tőke leszállítása" else
   if j == 24 then some "17/Q" else
   if j == 25 then some "17/Q/(1)" else
   if j == 26 then some "17/Q/(2)" else
@@ -508,12 +508,12 @@ def p_2013_CXXXV_c7 (j : Nat) : Option String :=
   if j == 30 then some "17/Q/(6)" else
   if j == 31 then some "17/Q/(7)" else
   if j == 32 then some "17/Q/(8)" else
-  if j == 33 then some "part:8/E/alcim:8/G A tagsági jogviszony megszűnése" else
+  if j == 33 then some "fejezet:III AZ INTEGRÁLT HITELINTÉZETEK/alcim:8/G A tagsági jogviszony megszűnése" else
   if j == 34 then some "17/R" else
   if j == 35 then some "17/R/(1)" else
   if j == 36 then some "17/R/(2)" else
   if j == 37 then some "17/R/(3)" else
-  if j == 38 then some "part:8/E/alcim:8/H Átalakulás, egyesülés, szétválás" else
+  if j == 38 then some "fejezet:III AZ INTEGRÁLT HITELINTÉZETEK/alcim:8/H Átalakulás, egyesülés, szétválás" else
   if j == 39 then some "17/S" else
   if j == 40 then some "17/S/(1)" else
   if j == 41 then some "17/S/(2)" else
@@ -534,7 +534,7 @@ def p_2013_CXXXV_c7 (j : Nat) : Option String :=
   if j == 56 then some "17/S/(11)/c" else
   if j == 57 then some "17/S/(11)/d" else
   if j == 58 then some "17/S/(12)" else
-  if j == 59 then some "part:8/E/alcim:8/I Jogutód nélküli megszűnés, átalakítás" else
+  if j == 59 then some "fejezet:III AZ INTEGRÁLT HITELINTÉZETEK/alcim:8/I Jogutód nélküli megszűnés, átalakítás" else
   if j == 60 then some "17/T" else
   if j == 61 then some "17/T/(1)" else
   if j == 62 then some "17/T/(2)" else
@@ -547,8 +547,8 @@ def p_2013_CXXXV_c8 (j : Nat) : Option String :=
   if j == 2 then some "17/T/(3)/c" else
   if j == 3 then some "17/T/(3)/d" else
   if j == 4 then some "17/T/(4)" else
-  if j == 5 then some "part:8/E/fejezet:IV EGYSÉGES INFORMATIKAI RENDSZER" else
-  if j == 6 then some "part:8/E/fejezet:IV EGYSÉGES INFORMATIKAI RENDSZER/alcim:8/J Az egységes informatikai rendszer működése" else
+  if j == 5 then some "fejezet:IV EGYSÉGES INFORMATIKAI RENDSZER" else
+  if j == 6 then some "fejezet:IV EGYSÉGES INFORMATIKAI RENDSZER/alcim:8/J Az egységes informatikai rendszer működése" else
   if j == 7 then some "17/U" else
   if j == 8 then some "17/U/(1)" else
   if j == 9 then some "17/U/(2)" else
@@ -563,9 +563,9 @@ def p_2013_CXXXV_c8 (j : Nat) : Option String :=
   if j == 18 then some "17/U/(9)" else
   if j == 19 then some "17/U/(10)" else
   if j == 20 then some "17/U/(11)" else
-  if j == 21 then some "part:8/K" else
+  if j == 21 then some "fejezet:IV EGYSÉGES INFORMATIKAI RENDSZER/alcim:8/K" else
   if j == 22 then some "17/V" else
-  if j == 23 then some "part:8/K/alcim:9 Záró, átmeneti és értelmező rendelkezések" else
+  if j == 23 then some "fejezet:IV EGYSÉGES INFORMATIKAI RENDSZER/alcim:9 Záró, átmeneti és értelmező rendelkezések" else
   if j == 24 then some "18" else
   if j == 25 then some "18/(1)" else
   if j == 26 then some "18/(2)" else
@@ -638,14 +638,14 @@ def p_2013_CXXXV_c9 (j : Nat) : Option String :=
   if j == 26 then some "20/I/(1)" else
   if j == 27 then some "20/I/(2)" else
   if j == 28 then some "20/I/(3)" else
-  if j == 29 then some "part:8/K/alcim:10 Hatály, felhatalmazások" else
+  if j == 29 then some "fejezet:IV EGYSÉGES INFORMATIKAI RENDSZER/alcim:10 Hatály, felhatalmazások" else
   if j == 30 then some "21" else
   if j == 31 then some "21/A" else
   if j == 32 then some "21/A/(1)" else
   if j == 33 then some "21/A/(2)" else
   if j == 34 then some "21/B" else
   if j == 35 then some "21/C" else
-  if j == 36 then some "part:11" else
+  if j == 36 then some "fejezet:IV EGYSÉGES INFORMATIKAI RENDSZER/alcim:11" else
   if j == 37 then some "22" else
   if j == 38 then some "23" else
   if j == 39 then some "24" else

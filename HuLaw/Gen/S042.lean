@@ -436,7 +436,7 @@ def refs_a_2020_XXXVIII_c0 : Array Ref :=
   { site := "3/C/(3)", targetAct := "2020-XXXVIII", target := "3/C/(1)", actPos := 1682, provPos := 19 },
   { site := "3/D/(1)", targetAct := "2020-XXXVIII", target := "3/C/(1)", actPos := 1682, provPos := 19 },
   { site := "3/D/(1)", targetAct := "2020-XXXVIII", target := "3/C/(3)", actPos := 1682, provPos := 25 },
-  { site := "3/D/(1)", targetAct := "2011-CXCV", target := "49/B/(2)", actPos := 1092, provPos := 737 },
+  { site := "3/D/(1)", targetAct := "2011-CXCV", target := "49/B/(2)", actPos := 1092, provPos := 738 },
   { site := "3/D/(1)", targetAct := "2020-XXXVIII", target := "melleklet:3", actPos := 1682, provPos := 71 },
   { site := "3/D/(2)", targetAct := "2020-XXXVIII", target := "3/C/(1)", actPos := 1682, provPos := 19 },
   { site := "3/E", targetAct := "2020-XXXVIII", target := "3/C", actPos := 1682, provPos := 18 },
@@ -961,7 +961,7 @@ def refs_a_2020_XLV_c1 : Array Ref :=
   { site := "11/A/(2)", targetAct := "2020-XLV", target := "6/(1)", actPos := 1686, provPos := 35 },
   { site := "11/A/(2)", targetAct := "2020-XLV", target := "7/(4)", actPos := 1686, provPos := 60 },
   { site := "11/A/(2)", targetAct := "2025-LXXXIV", target := "act", actPos := 1988, provPos := 0 },
-  { site := "11/B", targetAct := "2020-XLV", target := "alcim:5", actPos := 1686, provPos := 104 },
+  { site := "11/B", targetAct := "2020-XLV", target := "alcim:5", actPos := 1686, provPos := 31 },
 ]
 
 def refs_a_2020_XLV : Array Ref :=
@@ -971,7 +971,6 @@ def faults_a_2020_XLV_c0 : Array Ref :=
 #[
   { site := "1/b", targetAct := "2020-XLV", target := "3/(10)/n:2", actPos := 1686, provPos := 104 },
   { site := "11/(1)", targetAct := "2021-CLI", target := "act", actPos := 2048, provPos := 0 },
-  { site := "11/B", targetAct := "2020-XLV", target := "alcim:5", actPos := 1686, provPos := 104 },
 ]
 
 def faults_a_2020_XLV : Array Ref :=
@@ -2002,7 +2001,7 @@ def refs_a_2020_LVIII_c12 : Array Ref :=
   { site := "408/(1)", targetAct := "2020-LVIII", target := "408/(6)", actPos := 1689, provPos := 1489 },
   { site := "408/(2)", targetAct := "2020-LVIII", target := "345", actPos := 1689, provPos := 1297 },
   { site := "408/(2)", targetAct := "2020-LVIII", target := "409/(2)", actPos := 1689, provPos := 1493 },
-  { site := "408/(2)", targetAct := "2020-LVIII", target := "part:85/A/fejezet:III EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:112 A büntetőeljárásról szóló törvény és más kapcsolódó törvények módosításáról", actPos := 1689, provPos := 1363 },
+  { site := "408/(2)", targetAct := "2020-LVIII", target := "fejezet:III EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:112 A büntetőeljárásról szóló törvény és más kapcsolódó törvények módosításáról", actPos := 1689, provPos := 1363 },
 ]
 
 def refs_a_2020_LVIII_c13 : Array Ref :=
@@ -2632,7 +2631,7 @@ def refs_a_2020_LXXI_c3 : Array Ref :=
   { site := "31", targetAct := "2020-LXXI", target := "41", actPos := 1695, provPos := 311 },
   { site := "31", targetAct := "2020-LXXI", target := "42", actPos := 1695, provPos := 312 },
   { site := "31", targetAct := "AT", target := "cikk:P)/(2)", actPos := 1010, provPos := 57 },
-  { site := "51/(2a)", targetAct := "2020-LXXI", target := "alcim:15", actPos := 1695, provPos := 357 },
+  { site := "51/(2a)", targetAct := "2020-LXXI", target := "fejezet:IV ZÁRÓ RENDELKEZÉSEK/alcim:15", actPos := 1695, provPos := 313 },
   { site := "51/(2a)", targetAct := "2024-XIX", target := "act", actPos := 2048, provPos := 0 },
   { site := "51/(3)", targetAct := "2009-XXXVII", target := "12/(1)", actPos := 918, provPos := 181 },
   { site := "53/(2a)", targetAct := "2020-LXXI", target := "51/(2a)", actPos := 1695, provPos := 328 },
@@ -2644,7 +2643,7 @@ def refs_a_2020_LXXI_c3 : Array Ref :=
   { site := "53/(7)", targetAct := "2020-LXXI", target := "53/(7a)", actPos := 1695, provPos := 343 },
   { site := "53/(7)", targetAct := "2020-LXXI", target := "53/(7i)", actPos := 1695, provPos := 351 },
   { site := "56", targetAct := "2013-CCXII", target := "act", actPos := 1249, provPos := 0 },
-  { site := "57", targetAct := "2020-LXXI", target := "alcim:15", actPos := 1695, provPos := 357 },
+  { site := "57", targetAct := "2020-LXXI", target := "fejezet:IV ZÁRÓ RENDELKEZÉSEK/alcim:15", actPos := 1695, provPos := 313 },
 ]
 
 def refs_a_2020_LXXI : Array Ref :=
@@ -2669,9 +2668,7 @@ def faults_a_2020_LXXI_c0 : Array Ref :=
   { site := "18/A/(3)/d", targetAct := "2010-XXXVIII", target := "alcim:3", actPos := 973, provPos := 864 },
   { site := "18/B/(3)/d", targetAct := "2010-XXXVIII", target := "alcim:2", actPos := 973, provPos := 864 },
   { site := "18/B/(3)/d", targetAct := "2010-XXXVIII", target := "alcim:3", actPos := 973, provPos := 864 },
-  { site := "51/(2a)", targetAct := "2020-LXXI", target := "alcim:15", actPos := 1695, provPos := 357 },
   { site := "51/(2a)", targetAct := "2024-XIX", target := "act", actPos := 2048, provPos := 0 },
-  { site := "57", targetAct := "2020-LXXI", target := "alcim:15", actPos := 1695, provPos := 357 },
 ]
 
 def faults_a_2020_LXXI : Array Ref :=

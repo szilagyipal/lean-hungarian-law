@@ -29,11 +29,11 @@ Two public pipelines were the models:
 | | Count |
 |---|---:|
 | Acts, including the Fundamental Law | 2,048 |
-| Provisions (sections, articles, paragraphs, points, chapters, annexes as one node) | 436,729 |
+| Provisions (sections, articles, paragraphs, points, chapters, annexes as one node) | 436,745 |
 | References the parser kept | 247,741 |
-| Resolved to a provision | 216,888 |
+| Resolved to a provision | 216,974 |
 | of which the provision is vacant or only a repeal placeholder | 11,827 |
-| Named provision is not in that Act | 22,254 |
+| Named provision is not in that Act | 22,168 |
 | Named Act is not in the snapshot | 6,355 |
 | References in section groups of a government decree (outside the Act snapshot) | 305 |
 | Structural label that matches more than one provision (set aside) | 35 |

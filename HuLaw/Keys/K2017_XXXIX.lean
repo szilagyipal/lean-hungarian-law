@@ -56,13 +56,13 @@ def p_2017_XXXIX_c0 (j : Nat) : Option String :=
   if j == 47 then some "83" else
   if j == 48 then some "alcim:25 A kollektív befektetési formákról és kezelőikről, valamint egyes pénzügyi" else
   if j == 49 then some "84" else
-  if j == 50 then some "part:26" else
+  if j == 50 then some "alcim:26" else
   if j == 51 then some "85" else
   if j == 52 then some "86" else
   if j == 53 then some "86/(1)" else
   if j == 54 then some "86/(2)" else
   if j == 55 then some "86/(3)" else
-  if j == 56 then some "part:26/alcim:28 Záró rendelkezések" else
+  if j == 56 then some "alcim:28 Záró rendelkezések" else
   if j == 57 then some "87" else
   if j == 58 then some "87/(1)" else
   if j == 59 then some "87/(2)" else

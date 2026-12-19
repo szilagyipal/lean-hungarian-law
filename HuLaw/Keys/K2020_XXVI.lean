@@ -8,10 +8,10 @@ namespace HuLaw.Keys
 def p_2020_XXVI_c0 (j : Nat) : Option String :=
   if j == 0 then some "act" else
   if j == 1 then some "preambulum" else
-  if j == 2 then some "part:1" else
+  if j == 2 then some "alcim:1" else
   if j == 3 then some "1" else
   if j == 4 then some "2" else
-  if j == 5 then some "part:2" else
+  if j == 5 then some "alcim:2" else
   if j == 6 then some "3" else
   if j == 7 then some "4" else
   if j == 8 then some "5" else
@@ -20,7 +20,7 @@ def p_2020_XXVI_c0 (j : Nat) : Option String :=
   if j == 11 then some "6/(2)" else
   if j == 12 then some "6/(3)" else
   if j == 13 then some "6/(4)" else
-  if j == 14 then some "part:2/alcim:4 A Maecenas Universitatis Corvini Alapítvány részére történő vagyonjuttatás" else
+  if j == 14 then some "alcim:4 A Maecenas Universitatis Corvini Alapítvány részére történő vagyonjuttatás" else
   if j == 15 then some "7" else
   if j == 16 then some "7/(1)" else
   if j == 17 then some "7/(2)" else
@@ -30,9 +30,9 @@ def p_2020_XXVI_c0 (j : Nat) : Option String :=
   if j == 21 then some "7/(6)" else
   if j == 22 then some "7/(7)" else
   if j == 23 then some "7/(8)" else
-  if j == 24 then some "part:2/alcim:5 A kormányzati igazgatásról szóló 2018. évi CXXV. törvény módosítása" else
+  if j == 24 then some "alcim:5 A kormányzati igazgatásról szóló 2018. évi CXXV. törvény módosítása" else
   if j == 25 then some "8" else
-  if j == 26 then some "part:2/alcim:6 Záró rendelkezések" else
+  if j == 26 then some "alcim:6 Záró rendelkezések" else
   if j == 27 then some "9" else
   if j == 28 then some "9/a" else
   if j == 29 then some "9/b" else

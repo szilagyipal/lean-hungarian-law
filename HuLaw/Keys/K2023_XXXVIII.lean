@@ -147,15 +147,15 @@ def p_2023_XXXVIII_c2 (j : Nat) : Option String :=
   if j == 4 then some "105" else
   if j == 5 then some "alcim:28 A szakképzésről szóló 2019. évi LXXX. törvény módosítása" else
   if j == 6 then some "106" else
-  if j == 7 then some "part:29" else
+  if j == 7 then some "alcim:29" else
   if j == 8 then some "107" else
-  if j == 9 then some "part:29/alcim:30 A társadalombiztosítás ellátásaira jogosultakról, valamint ezen ellátások" else
+  if j == 9 then some "alcim:30 A társadalombiztosítás ellátásaira jogosultakról, valamint ezen ellátások" else
   if j == 10 then some "108" else
-  if j == 11 then some "part:29/alcim:31 Az egyes vagyongazdálkodási kérdésekről, illetve egyes törvényeknek a" else
+  if j == 11 then some "alcim:31 Az egyes vagyongazdálkodási kérdésekről, illetve egyes törvényeknek a" else
   if j == 12 then some "109" else
-  if j == 13 then some "part:29/alcim:32 Magyarország biztonságát szolgáló egyes törvények módosításáról szóló 2022." else
+  if j == 13 then some "alcim:32 Magyarország biztonságát szolgáló egyes törvények módosításáról szóló 2022." else
   if j == 14 then some "110" else
-  if j == 15 then some "part:29/alcim:33 Záró rendelkezések" else
+  if j == 15 then some "alcim:33 Záró rendelkezések" else
   if j == 16 then some "111" else
   if j == 17 then some "111/(1)" else
   if j == 18 then some "111/(2)" else

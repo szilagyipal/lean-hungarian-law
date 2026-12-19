@@ -108,9 +108,9 @@ def p_2011_CIX_c1 (j : Nat) : Option String :=
   if j == 32 then some "11" else
   if j == 33 then some "11/(1)" else
   if j == 34 then some "11/(2)" else
-  if j == 35 then some "part:4" else
+  if j == 35 then some "fejezet:II AZ MMA SZERVEZETE ÉS MŰKÖDÉSE/alcim:4" else
   if j == 36 then some "12" else
-  if j == 37 then some "part:4/alcim:5 A közgyűlés" else
+  if j == 37 then some "fejezet:II AZ MMA SZERVEZETE ÉS MŰKÖDÉSE/alcim:5 A közgyűlés" else
   if j == 38 then some "13" else
   if j == 39 then some "13/(1)" else
   if j == 40 then some "13/(2)" else
@@ -145,7 +145,7 @@ def p_2011_CIX_c2 (j : Nat) : Option String :=
   if j == 2 then some "16/(2)" else
   if j == 3 then some "16/(3)" else
   if j == 4 then some "16/(4)" else
-  if j == 5 then some "part:4/alcim:6 Az elnökség" else
+  if j == 5 then some "fejezet:II AZ MMA SZERVEZETE ÉS MŰKÖDÉSE/alcim:6 Az elnökség" else
   if j == 6 then some "17" else
   if j == 7 then some "17/(1)" else
   if j == 8 then some "17/(2)" else
@@ -177,9 +177,9 @@ def p_2011_CIX_c2 (j : Nat) : Option String :=
   if j == 34 then some "17/(5)/m" else
   if j == 35 then some "17/(6)" else
   if j == 36 then some "17/(7)" else
-  if j == 37 then some "part:4/alcim:6/A A Társadalmi Tanácsadó Testület" else
+  if j == 37 then some "fejezet:II AZ MMA SZERVEZETE ÉS MŰKÖDÉSE/alcim:6/A A Társadalmi Tanácsadó Testület" else
   if j == 38 then some "17/A" else
-  if j == 39 then some "part:4/alcim:7 A felügyelő testület" else
+  if j == 39 then some "fejezet:II AZ MMA SZERVEZETE ÉS MŰKÖDÉSE/alcim:7 A felügyelő testület" else
   if j == 40 then some "18" else
   if j == 41 then some "18/(1)" else
   if j == 42 then some "18/(1a)" else
@@ -194,7 +194,7 @@ def p_2011_CIX_c2 (j : Nat) : Option String :=
   if j == 51 then some "19/(2)" else
   if j == 52 then some "19/(3)" else
   if j == 53 then some "19/(4)" else
-  if j == 54 then some "part:4/alcim:8 Tagozatok" else
+  if j == 54 then some "fejezet:II AZ MMA SZERVEZETE ÉS MŰKÖDÉSE/alcim:8 Tagozatok" else
   if j == 55 then some "20" else
   if j == 56 then some "20/(1)" else
   if j == 57 then some "20/(2)" else
@@ -203,7 +203,7 @@ def p_2011_CIX_c2 (j : Nat) : Option String :=
   if j == 60 then some "20/(4)" else
   if j == 61 then some "20/(5)" else
   if j == 62 then some "20/(6)" else
-  if j == 63 then some "part:4/alcim:9 Tisztségviselők" else
+  if j == 63 then some "fejezet:II AZ MMA SZERVEZETE ÉS MŰKÖDÉSE/alcim:9 Tisztségviselők" else
   none
 
 def p_2011_CIX_c3 (j : Nat) : Option String :=
@@ -235,7 +235,7 @@ def p_2011_CIX_c3 (j : Nat) : Option String :=
   if j == 25 then some "26/(1b)" else
   if j == 26 then some "26/(2)" else
   if j == 27 then some "26/(3)" else
-  if j == 28 then some "part:4/fejezet:III AZ MMA GAZDÁLKODÁSA ÉS VAGYONA" else
+  if j == 28 then some "fejezet:III AZ MMA GAZDÁLKODÁSA ÉS VAGYONA" else
   if j == 29 then some "27" else
   if j == 30 then some "27/(1)" else
   if j == 31 then some "27/(2)" else

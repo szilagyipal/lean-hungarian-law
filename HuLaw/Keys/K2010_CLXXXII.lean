@@ -129,11 +129,11 @@ def p_2010_CLXXXII_c1 (j : Nat) : Option String :=
   if j == 53 then some "11/A/(2)/a" else
   if j == 54 then some "11/A/(2)/b" else
   if j == 55 then some "11/A/(3)" else
-  if j == 56 then some "part:6" else
+  if j == 56 then some "alcim:6" else
   if j == 57 then some "12" else
   if j == 58 then some "13" else
   if j == 59 then some "14" else
-  if j == 60 then some "part:6/alcim:7 Záró és átmeneti rendelkezések" else
+  if j == 60 then some "alcim:7 Záró és átmeneti rendelkezések" else
   if j == 61 then some "15" else
   if j == 62 then some "15/(1)" else
   if j == 63 then some "15/(2)" else

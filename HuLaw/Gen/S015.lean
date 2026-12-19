@@ -160,7 +160,7 @@ def refs_a_2003_XLVII_c0 : Array Ref :=
   { site := "3/A/(3)", targetAct := "2003-XLVII", target := "3/A/(1)", actPos := 601, provPos := 20 },
   { site := "3/A/(4)", targetAct := "2003-XLVII", target := "3/A/(1)", actPos := 601, provPos := 20 },
   { site := "3/A/(5)", targetAct := "2003-XLVII", target := "3/A/(1)", actPos := 601, provPos := 20 },
-  { site := "3/A/(6)", targetAct := "2011-CLXXV", target := "part:4/fejezet:VI CIVIL SZERVEZETEK KÖNYVVEZETÉSÉNEK, BESZÁMOLÁSI RENDJÉNEK SZABÁLYAI/alcim:11 A beszámolási szabályok", actPos := 1084, provPos := 340 },
+  { site := "3/A/(6)", targetAct := "2011-CLXXV", target := "part:A CIVIL SZERVEZETEK EGYESÜLÉSE, SZÉTVÁLÁSA/fejezet:VI CIVIL SZERVEZETEK KÖNYVVEZETÉSÉNEK, BESZÁMOLÁSI RENDJÉNEK SZABÁLYAI/alcim:11 A beszámolási szabályok", actPos := 1084, provPos := 340 },
   { site := "3/A/(6)", targetAct := "2011-CLXXV", target := "act", actPos := 1084, provPos := 0 },
   { site := "3/A/(6)", targetAct := "2003-XLVII", target := "3/A/(1)", actPos := 601, provPos := 20 },
   { site := "4/(5)", targetAct := "2003-XLVII", target := "4/(1)", actPos := 601, provPos := 34 },

@@ -2086,17 +2086,17 @@ def p_2013_XXXVI_c31 (j : Nat) : Option String :=
   if j == 0 then some "311/(2)" else
   if j == 1 then some "311/(2a)" else
   if j == 2 then some "311/(3)" else
-  if j == 3 then some "resz:KÜLÖNÖS/part:142" else
+  if j == 3 then some "resz:KÜLÖNÖS/fejezet:XV A NEMZETISÉGI ÖNKORMÁNYZATI KÉPVISELŐK VÁLASZTÁSA/alcim:142" else
   if j == 4 then some "312" else
-  if j == 5 then some "resz:KÜLÖNÖS/part:142/alcim:143 A névjegyzék" else
+  if j == 5 then some "resz:KÜLÖNÖS/fejezet:XV A NEMZETISÉGI ÖNKORMÁNYZATI KÉPVISELŐK VÁLASZTÁSA/alcim:143 A névjegyzék" else
   if j == 6 then some "313" else
   if j == 7 then some "314" else
   if j == 8 then some "314/(1)" else
   if j == 9 then some "314/(2)" else
   if j == 10 then some "315" else
-  if j == 11 then some "resz:KÜLÖNÖS/part:142/alcim:144 A jelölt- és listaállításhoz szükséges ajánlások számának megállapítása" else
+  if j == 11 then some "resz:KÜLÖNÖS/fejezet:XV A NEMZETISÉGI ÖNKORMÁNYZATI KÉPVISELŐK VÁLASZTÁSA/alcim:144 A jelölt- és listaállításhoz szükséges ajánlások számának megállapítása" else
   if j == 12 then some "316" else
-  if j == 13 then some "resz:KÜLÖNÖS/part:142/alcim:145 Az ajánlás" else
+  if j == 13 then some "resz:KÜLÖNÖS/fejezet:XV A NEMZETISÉGI ÖNKORMÁNYZATI KÉPVISELŐK VÁLASZTÁSA/alcim:145 Az ajánlás" else
   if j == 14 then some "317" else
   if j == 15 then some "317/(1)" else
   if j == 16 then some "317/(1)/a" else
@@ -2107,13 +2107,13 @@ def p_2013_XXXVI_c31 (j : Nat) : Option String :=
   if j == 21 then some "317/(4)/a" else
   if j == 22 then some "317/(4)/b" else
   if j == 23 then some "317/(5)" else
-  if j == 24 then some "resz:KÜLÖNÖS/part:142/alcim:146 A jelölt bejelentése" else
+  if j == 24 then some "resz:KÜLÖNÖS/fejezet:XV A NEMZETISÉGI ÖNKORMÁNYZATI KÉPVISELŐK VÁLASZTÁSA/alcim:146 A jelölt bejelentése" else
   if j == 25 then some "318" else
   if j == 26 then some "318/(1)" else
   if j == 27 then some "318/(2)" else
   if j == 28 then some "318/(3)" else
   if j == 29 then some "318/(4)" else
-  if j == 30 then some "resz:KÜLÖNÖS/part:142/alcim:147 A lista bejelentése" else
+  if j == 30 then some "resz:KÜLÖNÖS/fejezet:XV A NEMZETISÉGI ÖNKORMÁNYZATI KÉPVISELŐK VÁLASZTÁSA/alcim:147 A lista bejelentése" else
   if j == 31 then some "319" else
   if j == 32 then some "319/(1)" else
   if j == 33 then some "319/(2)" else
@@ -2121,18 +2121,18 @@ def p_2013_XXXVI_c31 (j : Nat) : Option String :=
   if j == 35 then some "320" else
   if j == 36 then some "320/(1)" else
   if j == 37 then some "320/(2)" else
-  if j == 38 then some "resz:KÜLÖNÖS/part:142/alcim:148 A szavazólap adattartalma" else
+  if j == 38 then some "resz:KÜLÖNÖS/fejezet:XV A NEMZETISÉGI ÖNKORMÁNYZATI KÉPVISELŐK VÁLASZTÁSA/alcim:148 A szavazólap adattartalma" else
   if j == 39 then some "321" else
   if j == 40 then some "321/(1)" else
   if j == 41 then some "321/(2)" else
   if j == 42 then some "321/(3)" else
   if j == 43 then some "321/(4)" else
   if j == 44 then some "322" else
-  if j == 45 then some "resz:KÜLÖNÖS/part:142/alcim:150 Szavazás" else
+  if j == 45 then some "resz:KÜLÖNÖS/fejezet:XV A NEMZETISÉGI ÖNKORMÁNYZATI KÉPVISELŐK VÁLASZTÁSA/alcim:150 Szavazás" else
   if j == 46 then some "323" else
   if j == 47 then some "323/(1)" else
   if j == 48 then some "323/(2)" else
-  if j == 49 then some "resz:KÜLÖNÖS/part:142/alcim:151 A szavazatok továbbítása" else
+  if j == 49 then some "resz:KÜLÖNÖS/fejezet:XV A NEMZETISÉGI ÖNKORMÁNYZATI KÉPVISELŐK VÁLASZTÁSA/alcim:151 A szavazatok továbbítása" else
   if j == 50 then some "323/A" else
   if j == 51 then some "323/A/(1)" else
   if j == 52 then some "323/A/(2)" else
@@ -2140,9 +2140,9 @@ def p_2013_XXXVI_c31 (j : Nat) : Option String :=
   if j == 54 then some "323/A/(2)/b" else
   if j == 55 then some "323/A/(3)" else
   if j == 56 then some "324" else
-  if j == 57 then some "resz:KÜLÖNÖS/part:142/alcim:152 A szavazatszámlálás nyilvánossága" else
+  if j == 57 then some "resz:KÜLÖNÖS/fejezet:XV A NEMZETISÉGI ÖNKORMÁNYZATI KÉPVISELŐK VÁLASZTÁSA/alcim:152 A szavazatszámlálás nyilvánossága" else
   if j == 58 then some "325" else
-  if j == 59 then some "resz:KÜLÖNÖS/part:142/alcim:153 A szavazatszámlálás" else
+  if j == 59 then some "resz:KÜLÖNÖS/fejezet:XV A NEMZETISÉGI ÖNKORMÁNYZATI KÉPVISELŐK VÁLASZTÁSA/alcim:153 A szavazatszámlálás" else
   if j == 60 then some "326" else
   if j == 61 then some "326/(1)" else
   if j == 62 then some "326/(2)" else
@@ -2154,19 +2154,19 @@ def p_2013_XXXVI_c32 (j : Nat) : Option String :=
   if j == 1 then some "326/A" else
   if j == 2 then some "326/A/(1)" else
   if j == 3 then some "326/A/(2)" else
-  if j == 4 then some "resz:KÜLÖNÖS/part:142/alcim:154 A szavazatok megszámlálása" else
+  if j == 4 then some "resz:KÜLÖNÖS/fejezet:XV A NEMZETISÉGI ÖNKORMÁNYZATI KÉPVISELŐK VÁLASZTÁSA/alcim:154 A szavazatok megszámlálása" else
   if j == 5 then some "327" else
   if j == 6 then some "327/(1)" else
   if j == 7 then some "327/(2)" else
   if j == 8 then some "327/(3)" else
-  if j == 9 then some "resz:KÜLÖNÖS/part:142/alcim:155 A választás eredményének megállapítása" else
+  if j == 9 then some "resz:KÜLÖNÖS/fejezet:XV A NEMZETISÉGI ÖNKORMÁNYZATI KÉPVISELŐK VÁLASZTÁSA/alcim:155 A választás eredményének megállapítása" else
   if j == 10 then some "328" else
   if j == 11 then some "329" else
   if j == 12 then some "329/(1)" else
   if j == 13 then some "329/(2)" else
   if j == 14 then some "329/(3)" else
   if j == 15 then some "329/(4)" else
-  if j == 16 then some "resz:KÜLÖNÖS/part:142/alcim:156 A jogorvoslat" else
+  if j == 16 then some "resz:KÜLÖNÖS/fejezet:XV A NEMZETISÉGI ÖNKORMÁNYZATI KÉPVISELŐK VÁLASZTÁSA/alcim:156 A jogorvoslat" else
   if j == 17 then some "330" else
   if j == 18 then some "330/(1)" else
   if j == 19 then some "330/(1)/a" else
@@ -2181,18 +2181,18 @@ def p_2013_XXXVI_c32 (j : Nat) : Option String :=
   if j == 28 then some "330/(3)/c" else
   if j == 29 then some "330/(4)" else
   if j == 30 then some "330/(5)" else
-  if j == 31 then some "resz:KÜLÖNÖS/part:142/alcim:156/A Időközi választás" else
+  if j == 31 then some "resz:KÜLÖNÖS/fejezet:XV A NEMZETISÉGI ÖNKORMÁNYZATI KÉPVISELŐK VÁLASZTÁSA/alcim:156/A Időközi választás" else
   if j == 32 then some "330/A" else
-  if j == 33 then some "resz:KÜLÖNÖS/part:142/fejezet:XVI" else
+  if j == 33 then some "resz:KÜLÖNÖS/fejezet:XVI" else
   if j == 34 then some "331" else
   if j == 35 then some "331/(1)" else
   if j == 36 then some "331/(2)" else
   if j == 37 then some "331/(3)" else
-  if j == 38 then some "resz:KÜLÖNÖS/part:142/fejezet:XVI/alcim:157 A választás kitűzése" else
+  if j == 38 then some "resz:KÜLÖNÖS/fejezet:XVI/alcim:157 A választás kitűzése" else
   if j == 39 then some "332" else
   if j == 40 then some "332/(1)" else
   if j == 41 then some "332/(2)" else
-  if j == 42 then some "resz:KÜLÖNÖS/part:142/fejezet:XVI/alcim:158 A választási szervek" else
+  if j == 42 then some "resz:KÜLÖNÖS/fejezet:XVI/alcim:158 A választási szervek" else
   if j == 43 then some "333" else
   if j == 44 then some "333/(1)" else
   if j == 45 then some "333/(1)/a" else
@@ -2200,15 +2200,15 @@ def p_2013_XXXVI_c32 (j : Nat) : Option String :=
   if j == 47 then some "333/(1)/c" else
   if j == 48 then some "333/(1)/d" else
   if j == 49 then some "333/(2)" else
-  if j == 50 then some "resz:KÜLÖNÖS/part:142/fejezet:XVI/alcim:158/A A levélben szavazók névjegyzéke az Európai Parlament tagjainak választásán" else
+  if j == 50 then some "resz:KÜLÖNÖS/fejezet:XVI/alcim:158/A A levélben szavazók névjegyzéke az Európai Parlament tagjainak választásán" else
   if j == 51 then some "333/A" else
-  if j == 52 then some "resz:KÜLÖNÖS/part:142/fejezet:XVI/alcim:159 Az Európai Unió más tagállama állampolgárának névjegyzékbe vétele iránti kérelem" else
+  if j == 52 then some "resz:KÜLÖNÖS/fejezet:XVI/alcim:159 Az Európai Unió más tagállama állampolgárának névjegyzékbe vétele iránti kérelem" else
   if j == 53 then some "334" else
   if j == 54 then some "334/(1)" else
   if j == 55 then some "334/(1)/a" else
   if j == 56 then some "334/(1)/b" else
   if j == 57 then some "334/(2)" else
-  if j == 58 then some "resz:KÜLÖNÖS/part:142/fejezet:XVI/alcim:160 Az Európai Unió más tagállama állampolgárának névjegyzékbe vétele" else
+  if j == 58 then some "resz:KÜLÖNÖS/fejezet:XVI/alcim:160 Az Európai Unió más tagállama állampolgárának névjegyzékbe vétele" else
   if j == 59 then some "335" else
   if j == 60 then some "335/(1)" else
   if j == 61 then some "335/(1)/a" else
@@ -2220,13 +2220,13 @@ def p_2013_XXXVI_c33 (j : Nat) : Option String :=
   if j == 0 then some "335/(1)/d" else
   if j == 1 then some "335/(1)/e" else
   if j == 2 then some "335/(2)" else
-  if j == 3 then some "resz:KÜLÖNÖS/part:142/fejezet:XVI/alcim:161 A választójogukat más uniós tagállamban gyakorló választópolgárok törlése" else
+  if j == 3 then some "resz:KÜLÖNÖS/fejezet:XVI/alcim:161 A választójogukat más uniós tagállamban gyakorló választópolgárok törlése" else
   if j == 4 then some "336" else
   if j == 5 then some "336/(1)" else
   if j == 6 then some "336/(2)" else
-  if j == 7 then some "resz:KÜLÖNÖS/part:142/fejezet:XVI/alcim:162 Adatszolgáltatás a választójoggal nem rendelkező polgárok nyilvántartásából" else
+  if j == 7 then some "resz:KÜLÖNÖS/fejezet:XVI/alcim:162 Adatszolgáltatás a választójoggal nem rendelkező polgárok nyilvántartásából" else
   if j == 8 then some "337" else
-  if j == 9 then some "resz:KÜLÖNÖS/part:142/fejezet:XVI/alcim:162/A Az átjelentkezés" else
+  if j == 9 then some "resz:KÜLÖNÖS/fejezet:XVI/alcim:162/A Az átjelentkezés" else
   if j == 10 then some "337/A" else
   if j == 11 then some "337/A/(1)" else
   if j == 12 then some "337/A/(2)" else
@@ -2235,9 +2235,9 @@ def p_2013_XXXVI_c33 (j : Nat) : Option String :=
   if j == 15 then some "337/A/(3)" else
   if j == 16 then some "337/A/(3)/a" else
   if j == 17 then some "337/A/(3)/b" else
-  if j == 18 then some "resz:KÜLÖNÖS/part:142/fejezet:XVI/alcim:162/B A jelölő szervezet bejelentése" else
+  if j == 18 then some "resz:KÜLÖNÖS/fejezet:XVI/alcim:162/B A jelölő szervezet bejelentése" else
   if j == 19 then some "337/B" else
-  if j == 20 then some "resz:KÜLÖNÖS/part:142/fejezet:XVI/alcim:163 Az Európai Parlament tagjainak választásán állított lista bejelentése" else
+  if j == 20 then some "resz:KÜLÖNÖS/fejezet:XVI/alcim:163 Az Európai Parlament tagjainak választásán állított lista bejelentése" else
   if j == 21 then some "338" else
   if j == 22 then some "338/(1)" else
   if j == 23 then some "338/(2)" else
@@ -2255,14 +2255,14 @@ def p_2013_XXXVI_c33 (j : Nat) : Option String :=
   if j == 35 then some "340" else
   if j == 36 then some "340/a" else
   if j == 37 then some "340/b" else
-  if j == 38 then some "resz:KÜLÖNÖS/part:142/fejezet:XVI/alcim:164 Szavazás" else
+  if j == 38 then some "resz:KÜLÖNÖS/fejezet:XVI/alcim:164 Szavazás" else
   if j == 39 then some "341" else
   if j == 40 then some "341/A" else
   if j == 41 then some "341/A/a" else
   if j == 42 then some "341/A/b" else
-  if j == 43 then some "resz:KÜLÖNÖS/part:142/fejezet:XVI/alcim:165 A szavazatszámlálás" else
+  if j == 43 then some "resz:KÜLÖNÖS/fejezet:XVI/alcim:165 A szavazatszámlálás" else
   if j == 44 then some "342" else
-  if j == 45 then some "resz:KÜLÖNÖS/part:142/fejezet:XVI/alcim:166 A választás eredményének megállapítása" else
+  if j == 45 then some "resz:KÜLÖNÖS/fejezet:XVI/alcim:166 A választás eredményének megállapítása" else
   if j == 46 then some "343" else
   if j == 47 then some "343/(1)" else
   if j == 48 then some "343/(2)" else
@@ -2270,7 +2270,7 @@ def p_2013_XXXVI_c33 (j : Nat) : Option String :=
   if j == 50 then some "343/(2)/b" else
   if j == 51 then some "343/(2)/c" else
   if j == 52 then some "344" else
-  if j == 53 then some "resz:KÜLÖNÖS/part:142/fejezet:XVI/alcim:167 A jogorvoslat" else
+  if j == 53 then some "resz:KÜLÖNÖS/fejezet:XVI/alcim:167 A jogorvoslat" else
   if j == 54 then some "345" else
   if j == 55 then some "345/(1)" else
   if j == 56 then some "345/(1)/a" else
@@ -2287,7 +2287,7 @@ def p_2013_XXXVI_c34 (j : Nat) : Option String :=
   if j == 0 then some "345/(3)/a" else
   if j == 1 then some "345/(3)/b" else
   if j == 2 then some "345/(4)" else
-  if j == 3 then some "resz:KÜLÖNÖS/part:142/fejezet:XVI/alcim:167/A A megválasztott képviselő lemondása" else
+  if j == 3 then some "resz:KÜLÖNÖS/fejezet:XVI/alcim:167/A A megválasztott képviselő lemondása" else
   if j == 4 then some "345/A" else
   if j == 5 then some "resz:KÜLÖNÖS/part:ZÁRÓ RÉSZ" else
   if j == 6 then some "resz:KÜLÖNÖS/part:ZÁRÓ RÉSZ/fejezet:XVII Záró rendelkezések" else

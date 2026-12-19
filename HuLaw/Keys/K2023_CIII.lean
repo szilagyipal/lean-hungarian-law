@@ -1106,10 +1106,10 @@ def p_2023_CIII_c16 (j : Nat) : Option String :=
   if j == 25 then some "103" else
   if j == 26 then some "103/(1)" else
   if j == 27 then some "103/(2)" else
-  if j == 28 then some "resz:6 A BIZALMI SZOLGÁLTATÁSOKRÓL/part:53" else
+  if j == 28 then some "resz:6 A BIZALMI SZOLGÁLTATÁSOKRÓL/fejezet:XIX AZ EGYES BIZALMI SZOLGÁLTATÁSOKRA VONATKOZÓ KÜLÖNÖS RENDELKEZÉSEK/alcim:53" else
   if j == 29 then some "104" else
-  if j == 30 then some "resz:6 A BIZALMI SZOLGÁLTATÁSOKRÓL/part:53/fejezet:XX A BIZALMI SZOLGÁLTATÁSOKHOZ KAPCSOLÓDÓ EGYES KÜLÖNÖS, BIZALMI SZOLGÁLTATÁSNAK" else
-  if j == 31 then some "resz:6 A BIZALMI SZOLGÁLTATÁSOKRÓL/part:53/fejezet:XX A BIZALMI SZOLGÁLTATÁSOKHOZ KAPCSOLÓDÓ EGYES KÜLÖNÖS, BIZALMI SZOLGÁLTATÁSNAK/alcim:54 Szerepkör tanúsítása" else
+  if j == 30 then some "resz:6 A BIZALMI SZOLGÁLTATÁSOKRÓL/fejezet:XX A BIZALMI SZOLGÁLTATÁSOKHOZ KAPCSOLÓDÓ EGYES KÜLÖNÖS, BIZALMI SZOLGÁLTATÁSNAK" else
+  if j == 31 then some "resz:6 A BIZALMI SZOLGÁLTATÁSOKRÓL/fejezet:XX A BIZALMI SZOLGÁLTATÁSOKHOZ KAPCSOLÓDÓ EGYES KÜLÖNÖS, BIZALMI SZOLGÁLTATÁSNAK/alcim:54 Szerepkör tanúsítása" else
   if j == 32 then some "105" else
   if j == 33 then some "106" else
   if j == 34 then some "106/(1)" else

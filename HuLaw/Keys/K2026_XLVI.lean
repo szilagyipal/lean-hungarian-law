@@ -230,76 +230,76 @@ def p_2026_XLVI_c3 (j : Nat) : Option String :=
   if j == 20 then some "127" else
   if j == 21 then some "alcim:60 A szociális hozzájárulási adóról szóló 2018. évi LII. törvény módosítása" else
   if j == 22 then some "128" else
-  if j == 23 then some "part:61" else
+  if j == 23 then some "alcim:61" else
   if j == 24 then some "129" else
-  if j == 25 then some "part:61/alcim:62 A társadalombiztosítás ellátásaira jogosultakról, valamint ezen ellátások" else
+  if j == 25 then some "alcim:62 A társadalombiztosítás ellátásaira jogosultakról, valamint ezen ellátások" else
   if j == 26 then some "130" else
   if j == 27 then some "131" else
-  if j == 28 then some "part:61/alcim:63 A Kormányzati Személyügyi Döntéstámogató Rendszerről szóló 2020. évi CLXII." else
+  if j == 28 then some "alcim:63 A Kormányzati Személyügyi Döntéstámogató Rendszerről szóló 2020. évi CLXII." else
   if j == 29 then some "132" else
   if j == 30 then some "133" else
-  if j == 31 then some "part:61/alcim:64 A pénzügyi és egyéb szolgáltatók azonosítási feladatához kapcsolódó" else
+  if j == 31 then some "alcim:64 A pénzügyi és egyéb szolgáltatók azonosítási feladatához kapcsolódó" else
   if j == 32 then some "134" else
   if j == 33 then some "135" else
-  if j == 34 then some "part:61/alcim:65 A védelmi és biztonsági tevékenységek összehangolásáról szóló 2021. évi" else
+  if j == 34 then some "alcim:65 A védelmi és biztonsági tevékenységek összehangolásáról szóló 2021. évi" else
   if j == 35 then some "136" else
   if j == 36 then some "137" else
-  if j == 37 then some "part:61/alcim:66 Az ingatlan-nyilvántartásról szóló 2021. évi C. törvény módosítása" else
+  if j == 37 then some "alcim:66 Az ingatlan-nyilvántartásról szóló 2021. évi C. törvény módosítása" else
   if j == 38 then some "138" else
   if j == 39 then some "139" else
   if j == 40 then some "140" else
-  if j == 41 then some "part:61/alcim:67 A honvédelemről és a Magyar Honvédségről szóló 2021. évi CXL. törvény" else
+  if j == 41 then some "alcim:67 A honvédelemről és a Magyar Honvédségről szóló 2021. évi CXL. törvény" else
   if j == 42 then some "141" else
   if j == 43 then some "142" else
-  if j == 44 then some "part:68" else
+  if j == 44 then some "alcim:68" else
   if j == 45 then some "143" else
-  if j == 46 then some "part:68/alcim:69 A honvédelmi adatkezelésekről szóló 2022. évi XXI. törvény módosítása" else
+  if j == 46 then some "alcim:69 A honvédelmi adatkezelésekről szóló 2022. évi XXI. törvény módosítása" else
   if j == 47 then some "144" else
   if j == 48 then some "145" else
   if j == 49 then some "146" else
-  if j == 50 then some "part:68/alcim:70 A területi közigazgatás működésével kapcsolatos egyes kérdésekről, valamint" else
+  if j == 50 then some "alcim:70 A területi közigazgatás működésével kapcsolatos egyes kérdésekről, valamint" else
   if j == 51 then some "147" else
   if j == 52 then some "148" else
   if j == 53 then some "149" else
-  if j == 54 then some "part:68/alcim:71 A magyar építészetről szóló 2023. évi C. törvény módosítása" else
+  if j == 54 then some "alcim:71 A magyar építészetről szóló 2023. évi C. törvény módosítása" else
   if j == 55 then some "150" else
-  if j == 56 then some "part:68/alcim:72 A digitális államról és a digitális szolgáltatások nyújtásának egyes" else
+  if j == 56 then some "alcim:72 A digitális államról és a digitális szolgáltatások nyújtásának egyes" else
   if j == 57 then some "151" else
   if j == 58 then some "152" else
   if j == 59 then some "153" else
   if j == 60 then some "154" else
-  if j == 61 then some "part:68/alcim:73 Az Országgyűlési Őrség hivatásos állományát érintő humánigazgatási tárgyú" else
+  if j == 61 then some "alcim:73 Az Országgyűlési Őrség hivatásos állományát érintő humánigazgatási tárgyú" else
   if j == 62 then some "155" else
-  if j == 63 then some "part:68/alcim:74 Az Országgyűlési Őrség egyenruha-ellátásra jogosult hivatásos állományának" else
+  if j == 63 then some "alcim:74 Az Országgyűlési Őrség egyenruha-ellátásra jogosult hivatásos állományának" else
   none
 
 def p_2026_XLVI_c4 (j : Nat) : Option String :=
   if j == 0 then some "156" else
-  if j == 1 then some "part:68/alcim:75 Az Országgyűlési Őrség szolgálati szabályzatáról szóló 84/2012. (XII. 28.) BM" else
+  if j == 1 then some "alcim:75 Az Országgyűlési Őrség szolgálati szabályzatáról szóló 84/2012. (XII. 28.) BM" else
   if j == 2 then some "157" else
-  if j == 3 then some "part:68/alcim:76 Az Országgyűlési Őrség hivatásos állományát érintő gazdasági tárgyú" else
+  if j == 3 then some "alcim:76 Az Országgyűlési Őrség hivatásos állományát érintő gazdasági tárgyú" else
   if j == 4 then some "158" else
-  if j == 5 then some "part:68/alcim:77 Az Országgyűlési Őrség munkavédelmi feladatai és foglalkozás-egészségügyi" else
+  if j == 5 then some "alcim:77 Az Országgyűlési Őrség munkavédelmi feladatai és foglalkozás-egészségügyi" else
   if j == 6 then some "159" else
-  if j == 7 then some "part:68/alcim:78 Az Országgyűlési Őrség hivatásos állománya egyéni teljesítményértékelésének" else
+  if j == 7 then some "alcim:78 Az Országgyűlési Őrség hivatásos állománya egyéni teljesítményértékelésének" else
   if j == 8 then some "160" else
-  if j == 9 then some "part:68/alcim:79 Az Országgyűlési Őrség által alkalmazott kényszerítő eszközök" else
+  if j == 9 then some "alcim:79 Az Országgyűlési Őrség által alkalmazott kényszerítő eszközök" else
   if j == 10 then some "161" else
-  if j == 11 then some "part:68/alcim:80 Az Országgyűlési Őrség hivatásos állományú tagjai által szolgálatban" else
+  if j == 11 then some "alcim:80 Az Országgyűlési Őrség hivatásos állományú tagjai által szolgálatban" else
   if j == 12 then some "162" else
-  if j == 13 then some "part:68/alcim:81 Az Országgyűlési Őrség hivatásos állományú tagjainak szolgálatképes állapota" else
+  if j == 13 then some "alcim:81 Az Országgyűlési Őrség hivatásos állományú tagjainak szolgálatképes állapota" else
   if j == 14 then some "163" else
-  if j == 15 then some "part:68/alcim:82 Az Országgyűlési Őrség hivatásos állományú tagjai esetében a technikai" else
+  if j == 15 then some "alcim:82 Az Országgyűlési Őrség hivatásos állományú tagjai esetében a technikai" else
   if j == 16 then some "164" else
-  if j == 17 then some "part:68/alcim:83 Az Országgyűlési Őrség parancsnoki nyomozásának különös szabályairól szóló" else
+  if j == 17 then some "alcim:83 Az Országgyűlési Őrség parancsnoki nyomozásának különös szabályairól szóló" else
   if j == 18 then some "165" else
-  if j == 19 then some "part:68/alcim:84 Az Országgyűlési Őrség hivatásos állományának továbbképzési és vezetőképzési" else
+  if j == 19 then some "alcim:84 Az Országgyűlési Őrség hivatásos állományának továbbképzési és vezetőképzési" else
   if j == 20 then some "166" else
-  if j == 21 then some "part:68/alcim:85 Az Országgyűlési Őrségnél foglalkoztatott hivatásos állomány" else
+  if j == 21 then some "alcim:85 Az Országgyűlési Őrségnél foglalkoztatott hivatásos állomány" else
   if j == 22 then some "167" else
-  if j == 23 then some "part:68/alcim:86 Az Országgyűlési Őrségnél alkalmazható rendvédelmi egészségkárosodási" else
+  if j == 23 then some "alcim:86 Az Országgyűlési Őrségnél alkalmazható rendvédelmi egészségkárosodási" else
   if j == 24 then some "168" else
-  if j == 25 then some "part:68/alcim:87 Záró rendelkezések" else
+  if j == 25 then some "alcim:87 Záró rendelkezések" else
   if j == 26 then some "169" else
   if j == 27 then some "169/(1)" else
   if j == 28 then some "169/(2)" else

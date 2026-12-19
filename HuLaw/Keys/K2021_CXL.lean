@@ -1139,14 +1139,14 @@ def p_2021_CXL_c16 (j : Nat) : Option String :=
   if j == 58 then some "110/(3)/c" else
   if j == 59 then some "110/(3)/d" else
   if j == 60 then some "110/(4)" else
-  if j == 61 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/part:57" else
+  if j == 61 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:XVII A TÖRVÉNY HATÁLYBALÉPÉSE ÉS VÉGREHAJTÁSA/alcim:57" else
   if j == 62 then some "111" else
-  if j == 63 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/part:57/alcim:58 Átmeneti rendelkezések" else
+  if j == 63 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:XVII A TÖRVÉNY HATÁLYBALÉPÉSE ÉS VÉGREHAJTÁSA/alcim:58 Átmeneti rendelkezések" else
   none
 
 def p_2021_CXL_c17 (j : Nat) : Option String :=
   if j == 0 then some "112" else
-  if j == 1 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/part:57/alcim:59 Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés" else
+  if j == 1 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:XVII A TÖRVÉNY HATÁLYBALÉPÉSE ÉS VÉGREHAJTÁSA/alcim:59 Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés" else
   if j == 2 then some "113" else
   if j == 3 then some "113/a" else
   if j == 4 then some "113/b" else
@@ -1155,9 +1155,9 @@ def p_2021_CXL_c17 (j : Nat) : Option String :=
   if j == 7 then some "113/e" else
   if j == 8 then some "113/f" else
   if j == 9 then some "113/g" else
-  if j == 10 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/part:57/alcim:59/A Az Európai Unió jogának való megfelelés" else
+  if j == 10 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:XVII A TÖRVÉNY HATÁLYBALÉPÉSE ÉS VÉGREHAJTÁSA/alcim:59/A Az Európai Unió jogának való megfelelés" else
   if j == 11 then some "113/A" else
-  if j == 12 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/part:57/alcim:60 Hatályon kívül helyező és hatályba nem lépésről szóló rendelkezések" else
+  if j == 12 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:XVII A TÖRVÉNY HATÁLYBALÉPÉSE ÉS VÉGREHAJTÁSA/alcim:60 Hatályon kívül helyező és hatályba nem lépésről szóló rendelkezések" else
   if j == 13 then some "114" else
   if j == 14 then some "115" else
   if j == 15 then some "116" else

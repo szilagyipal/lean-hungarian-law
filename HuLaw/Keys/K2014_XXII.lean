@@ -69,12 +69,12 @@ def p_2014_XXII_c0 (j : Nat) : Option String :=
   if j == 60 then some "5/(4)" else
   if j == 61 then some "5/(5)" else
   if j == 62 then some "5/A" else
-  if j == 63 then some "part:5" else
+  if j == 63 then some "alcim:5" else
   none
 
 def p_2014_XXII_c1 (j : Nat) : Option String :=
   if j == 0 then some "6" else
-  if j == 1 then some "part:5/alcim:6 Eljárási rendelkezések" else
+  if j == 1 then some "alcim:6 Eljárási rendelkezések" else
   if j == 2 then some "7" else
   if j == 3 then some "7/(1)" else
   if j == 4 then some "7/(2)" else
@@ -106,7 +106,7 @@ def p_2014_XXII_c1 (j : Nat) : Option String :=
   if j == 30 then some "8" else
   if j == 31 then some "8/(1)" else
   if j == 32 then some "8/(2)" else
-  if j == 33 then some "part:5/alcim:7 Záró rendelkezések" else
+  if j == 33 then some "alcim:7 Záró rendelkezések" else
   if j == 34 then some "8/A" else
   if j == 35 then some "8/A/(1)" else
   if j == 36 then some "8/A/(2)" else

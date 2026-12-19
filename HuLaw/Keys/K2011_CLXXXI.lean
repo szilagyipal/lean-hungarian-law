@@ -410,20 +410,20 @@ def p_2011_CLXXXI_c5 (j : Nat) : Option String :=
 def p_2011_CLXXXI_c6 (j : Nat) : Option String :=
   if j == 0 then some "49/(3)" else
   if j == 1 then some "49/(4)" else
-  if j == 2 then some "part:22" else
+  if j == 2 then some "fejezet:IV AZ EGYES NYILVÁNTARTOTT SZERVEZETEKRE VONATKOZÓ SPECIÁLIS SZABÁLYOK/alcim:22" else
   if j == 3 then some "50" else
-  if j == 4 then some "part:22/alcim:23 Az alapítvány nyilvántartásba vételére irányuló eljárás" else
+  if j == 4 then some "fejezet:IV AZ EGYES NYILVÁNTARTOTT SZERVEZETEKRE VONATKOZÓ SPECIÁLIS SZABÁLYOK/alcim:23 Az alapítvány nyilvántartásba vételére irányuló eljárás" else
   if j == 5 then some "51" else
   if j == 6 then some "51/A" else
   if j == 7 then some "51/A/(1)" else
   if j == 8 then some "51/A/(2)" else
   if j == 9 then some "52" else
-  if j == 10 then some "part:22/alcim:23/A Az alapítói jogok gyakorlásának felfüggesztésére irányuló eljárás" else
+  if j == 10 then some "fejezet:IV AZ EGYES NYILVÁNTARTOTT SZERVEZETEKRE VONATKOZÓ SPECIÁLIS SZABÁLYOK/alcim:23/A Az alapítói jogok gyakorlásának felfüggesztésére irányuló eljárás" else
   if j == 11 then some "52/A" else
   if j == 12 then some "52/A/(1)" else
   if j == 13 then some "52/A/(2)" else
   if j == 14 then some "52/A/(3)" else
-  if j == 15 then some "part:22/alcim:24 Az alapítvány nyilvántartásban szereplő adatainak módosítására irányuló eljárás" else
+  if j == 15 then some "fejezet:IV AZ EGYES NYILVÁNTARTOTT SZERVEZETEKRE VONATKOZÓ SPECIÁLIS SZABÁLYOK/alcim:24 Az alapítvány nyilvántartásban szereplő adatainak módosítására irányuló eljárás" else
   if j == 16 then some "53" else
   if j == 17 then some "53/(1)" else
   if j == 18 then some "53/(2)" else
@@ -450,7 +450,7 @@ def p_2011_CLXXXI_c6 (j : Nat) : Option String :=
   if j == 39 then some "57/(3)" else
   if j == 40 then some "57/(4)" else
   if j == 41 then some "57/(5)" else
-  if j == 42 then some "part:22/alcim:28 Az alapítványok egyesülésének és szétválásának bejegyzése iránti eljárás" else
+  if j == 42 then some "fejezet:IV AZ EGYES NYILVÁNTARTOTT SZERVEZETEKRE VONATKOZÓ SPECIÁLIS SZABÁLYOK/alcim:28 Az alapítványok egyesülésének és szétválásának bejegyzése iránti eljárás" else
   if j == 43 then some "58" else
   if j == 44 then some "58/(1)" else
   if j == 45 then some "58/(2)" else
@@ -496,9 +496,9 @@ def p_2011_CLXXXI_c7 (j : Nat) : Option String :=
   if j == 18 then some "59/(1)/d" else
   if j == 19 then some "59/(1)/e" else
   if j == 20 then some "59/(2)" else
-  if j == 21 then some "part:30" else
+  if j == 21 then some "fejezet:IV AZ EGYES NYILVÁNTARTOTT SZERVEZETEKRE VONATKOZÓ SPECIÁLIS SZABÁLYOK/alcim:30" else
   if j == 22 then some "60" else
-  if j == 23 then some "part:31" else
+  if j == 23 then some "fejezet:IV AZ EGYES NYILVÁNTARTOTT SZERVEZETEKRE VONATKOZÓ SPECIÁLIS SZABÁLYOK/alcim:31" else
   if j == 24 then some "61" else
   if j == 25 then some "62" else
   if j == 26 then some "62/(1)" else
@@ -520,7 +520,7 @@ def p_2011_CLXXXI_c7 (j : Nat) : Option String :=
   if j == 42 then some "62/A/(1)/d" else
   if j == 43 then some "62/A/(1)/e" else
   if j == 44 then some "62/A/(2)" else
-  if j == 45 then some "part:31/alcim:33 Az egyesület nyilvántartásba vétele iránti kérelem tartalmi elemei" else
+  if j == 45 then some "fejezet:IV AZ EGYES NYILVÁNTARTOTT SZERVEZETEKRE VONATKOZÓ SPECIÁLIS SZABÁLYOK/alcim:33 Az egyesület nyilvántartásba vétele iránti kérelem tartalmi elemei" else
   if j == 46 then some "63" else
   if j == 47 then some "63/a" else
   if j == 48 then some "63/b" else
@@ -530,7 +530,7 @@ def p_2011_CLXXXI_c7 (j : Nat) : Option String :=
   if j == 52 then some "66" else
   if j == 53 then some "66/(1)" else
   if j == 54 then some "66/(2)" else
-  if j == 55 then some "part:31/alcim:34 Az egyesület nyilvántartásba vételére irányuló eljárás egyes szabályai" else
+  if j == 55 then some "fejezet:IV AZ EGYES NYILVÁNTARTOTT SZERVEZETEKRE VONATKOZÓ SPECIÁLIS SZABÁLYOK/alcim:34 Az egyesület nyilvántartásba vételére irányuló eljárás egyes szabályai" else
   if j == 56 then some "67" else
   if j == 57 then some "67/(1)" else
   if j == 58 then some "67/(1a)" else
@@ -545,9 +545,9 @@ def p_2011_CLXXXI_c8 (j : Nat) : Option String :=
   if j == 0 then some "67/(3)" else
   if j == 1 then some "67/(4)" else
   if j == 2 then some "67/(5)" else
-  if j == 3 then some "part:31/alcim:35 A szövetség nyilvántartásban szereplő adatainak módosítására irányuló eljárás" else
+  if j == 3 then some "fejezet:IV AZ EGYES NYILVÁNTARTOTT SZERVEZETEKRE VONATKOZÓ SPECIÁLIS SZABÁLYOK/alcim:35 A szövetség nyilvántartásban szereplő adatainak módosítására irányuló eljárás" else
   if j == 4 then some "68" else
-  if j == 5 then some "part:31/alcim:35/A Az egyesületek egyesülésének és szétválásának bejegyzése iránti eljárás" else
+  if j == 5 then some "fejezet:IV AZ EGYES NYILVÁNTARTOTT SZERVEZETEKRE VONATKOZÓ SPECIÁLIS SZABÁLYOK/alcim:35/A Az egyesületek egyesülésének és szétválásának bejegyzése iránti eljárás" else
   if j == 6 then some "68/A" else
   if j == 7 then some "68/B" else
   if j == 8 then some "68/B/(1)" else
@@ -556,7 +556,7 @@ def p_2011_CLXXXI_c8 (j : Nat) : Option String :=
   if j == 11 then some "68/B/(1)/c" else
   if j == 12 then some "68/B/(1)/d" else
   if j == 13 then some "68/B/(2)" else
-  if j == 14 then some "part:31/alcim:36 Egyéb szervezetek" else
+  if j == 14 then some "fejezet:IV AZ EGYES NYILVÁNTARTOTT SZERVEZETEKRE VONATKOZÓ SPECIÁLIS SZABÁLYOK/alcim:36 Egyéb szervezetek" else
   if j == 15 then some "69" else
   if j == 16 then some "70" else
   if j == 17 then some "70/(1)" else

@@ -465,11 +465,11 @@ def p_2011_CLXII_c6 (j : Nat) : Option String :=
   if j == 54 then some "59" else
   if j == 55 then some "59/(1)" else
   if j == 56 then some "59/(2)" else
-  if j == 57 then some "part:29" else
+  if j == 57 then some "fejezet:IV A BÍRÓ JOGAI ÉS KÖTELEZETTSÉGEI/alcim:29" else
   if j == 58 then some "60" else
   if j == 59 then some "61" else
   if j == 60 then some "62" else
-  if j == 61 then some "part:29/alcim:29/A Az érintett szervhez beosztott bíró jogállása" else
+  if j == 61 then some "fejezet:IV A BÍRÓ JOGAI ÉS KÖTELEZETTSÉGEI/alcim:29/A Az érintett szervhez beosztott bíró jogállása" else
   if j == 62 then some "62/A" else
   if j == 63 then some "62/A/(1)" else
   none
@@ -488,7 +488,7 @@ def p_2011_CLXII_c7 (j : Nat) : Option String :=
   if j == 10 then some "62/C/(2)" else
   if j == 11 then some "62/C/(3)" else
   if j == 12 then some "62/C/(4)" else
-  if j == 13 then some "part:29/alcim:30 A Kúriára beosztott bíró jogállása" else
+  if j == 13 then some "fejezet:IV A BÍRÓ JOGAI ÉS KÖTELEZETTSÉGEI/alcim:30 A Kúriára beosztott bíró jogállása" else
   if j == 14 then some "63" else
   if j == 15 then some "63/(1)" else
   if j == 16 then some "63/(2)" else
@@ -499,29 +499,29 @@ def p_2011_CLXII_c7 (j : Nat) : Option String :=
   if j == 21 then some "64/(1)/a" else
   if j == 22 then some "64/(1)/b" else
   if j == 23 then some "64/(2)" else
-  if j == 24 then some "part:29/fejezet:V A BÍRÓ MUNKÁJÁNAK ÉRTÉKELÉSE ÉS AZ ALKALMATLANSÁGI ELJÁRÁSOK" else
-  if j == 25 then some "part:29/fejezet:V A BÍRÓ MUNKÁJÁNAK ÉRTÉKELÉSE ÉS AZ ALKALMATLANSÁGI ELJÁRÁSOK/alcim:31 Általános rendelkezések" else
+  if j == 24 then some "fejezet:V A BÍRÓ MUNKÁJÁNAK ÉRTÉKELÉSE ÉS AZ ALKALMATLANSÁGI ELJÁRÁSOK" else
+  if j == 25 then some "fejezet:V A BÍRÓ MUNKÁJÁNAK ÉRTÉKELÉSE ÉS AZ ALKALMATLANSÁGI ELJÁRÁSOK/alcim:31 Általános rendelkezések" else
   if j == 26 then some "65" else
   if j == 27 then some "65/(1)" else
   if j == 28 then some "65/(2)" else
   if j == 29 then some "66" else
-  if j == 30 then some "part:29/fejezet:V A BÍRÓ MUNKÁJÁNAK ÉRTÉKELÉSE ÉS AZ ALKALMATLANSÁGI ELJÁRÁSOK/alcim:32 Az értékelést elősegítő tevékenységi kimutatás" else
+  if j == 30 then some "fejezet:V A BÍRÓ MUNKÁJÁNAK ÉRTÉKELÉSE ÉS AZ ALKALMATLANSÁGI ELJÁRÁSOK/alcim:32 Az értékelést elősegítő tevékenységi kimutatás" else
   if j == 31 then some "67" else
-  if j == 32 then some "part:29/fejezet:V A BÍRÓ MUNKÁJÁNAK ÉRTÉKELÉSE ÉS AZ ALKALMATLANSÁGI ELJÁRÁSOK/alcim:33 Rendszeres és soron kívüli értékelés" else
+  if j == 32 then some "fejezet:V A BÍRÓ MUNKÁJÁNAK ÉRTÉKELÉSE ÉS AZ ALKALMATLANSÁGI ELJÁRÁSOK/alcim:33 Rendszeres és soron kívüli értékelés" else
   if j == 33 then some "68" else
   if j == 34 then some "69" else
   if j == 35 then some "69/a" else
   if j == 36 then some "69/b" else
   if j == 37 then some "69/c" else
   if j == 38 then some "69/A" else
-  if j == 39 then some "part:29/fejezet:V A BÍRÓ MUNKÁJÁNAK ÉRTÉKELÉSE ÉS AZ ALKALMATLANSÁGI ELJÁRÁSOK/alcim:34 Az értékelést megalapozó vizsgálat elrendelése" else
+  if j == 39 then some "fejezet:V A BÍRÓ MUNKÁJÁNAK ÉRTÉKELÉSE ÉS AZ ALKALMATLANSÁGI ELJÁRÁSOK/alcim:34 Az értékelést megalapozó vizsgálat elrendelése" else
   if j == 40 then some "70" else
   if j == 41 then some "70/(1)" else
   if j == 42 then some "70/(2)" else
   if j == 43 then some "70/(3)" else
   if j == 44 then some "70/(3a)" else
   if j == 45 then some "70/(4)" else
-  if j == 46 then some "part:29/fejezet:V A BÍRÓ MUNKÁJÁNAK ÉRTÉKELÉSE ÉS AZ ALKALMATLANSÁGI ELJÁRÁSOK/alcim:35 A vizsgálat lefolytatása" else
+  if j == 46 then some "fejezet:V A BÍRÓ MUNKÁJÁNAK ÉRTÉKELÉSE ÉS AZ ALKALMATLANSÁGI ELJÁRÁSOK/alcim:35 A vizsgálat lefolytatása" else
   if j == 47 then some "71" else
   if j == 48 then some "71/(1)" else
   if j == 49 then some "71/(1a)" else
@@ -561,7 +561,7 @@ def p_2011_CLXII_c8 (j : Nat) : Option String :=
   if j == 16 then some "72/(4)" else
   if j == 17 then some "72/(5)" else
   if j == 18 then some "73" else
-  if j == 19 then some "part:29/fejezet:V A BÍRÓ MUNKÁJÁNAK ÉRTÉKELÉSE ÉS AZ ALKALMATLANSÁGI ELJÁRÁSOK/alcim:36 Az értékelés" else
+  if j == 19 then some "fejezet:V A BÍRÓ MUNKÁJÁNAK ÉRTÉKELÉSE ÉS AZ ALKALMATLANSÁGI ELJÁRÁSOK/alcim:36 Az értékelés" else
   if j == 20 then some "74" else
   if j == 21 then some "75" else
   if j == 22 then some "75/(1)" else
@@ -576,10 +576,10 @@ def p_2011_CLXII_c8 (j : Nat) : Option String :=
   if j == 31 then some "76/(2)" else
   if j == 32 then some "77" else
   if j == 33 then some "78" else
-  if j == 34 then some "part:29/fejezet:V A BÍRÓ MUNKÁJÁNAK ÉRTÉKELÉSE ÉS AZ ALKALMATLANSÁGI ELJÁRÁSOK/alcim:37 Jogorvoslat az értékelés eredményével szemben" else
+  if j == 34 then some "fejezet:V A BÍRÓ MUNKÁJÁNAK ÉRTÉKELÉSE ÉS AZ ALKALMATLANSÁGI ELJÁRÁSOK/alcim:37 Jogorvoslat az értékelés eredményével szemben" else
   if j == 35 then some "79" else
   if j == 36 then some "80" else
-  if j == 37 then some "part:29/fejezet:V A BÍRÓ MUNKÁJÁNAK ÉRTÉKELÉSE ÉS AZ ALKALMATLANSÁGI ELJÁRÁSOK/alcim:38 A szakmai alkalmatlansági eljárás" else
+  if j == 37 then some "fejezet:V A BÍRÓ MUNKÁJÁNAK ÉRTÉKELÉSE ÉS AZ ALKALMATLANSÁGI ELJÁRÁSOK/alcim:38 A szakmai alkalmatlansági eljárás" else
   if j == 38 then some "81" else
   if j == 39 then some "81/(1)" else
   if j == 40 then some "81/(2)" else
@@ -605,7 +605,7 @@ def p_2011_CLXII_c8 (j : Nat) : Option String :=
   if j == 60 then some "85/(4)/a" else
   if j == 61 then some "85/(4)/b" else
   if j == 62 then some "85/(4)/c" else
-  if j == 63 then some "part:29/fejezet:V A BÍRÓ MUNKÁJÁNAK ÉRTÉKELÉSE ÉS AZ ALKALMATLANSÁGI ELJÁRÁSOK/alcim:40 Az egészségügyi alkalmatlansági eljárás" else
+  if j == 63 then some "fejezet:V A BÍRÓ MUNKÁJÁNAK ÉRTÉKELÉSE ÉS AZ ALKALMATLANSÁGI ELJÁRÁSOK/alcim:40 Az egészségügyi alkalmatlansági eljárás" else
   none
 
 def p_2011_CLXII_c9 (j : Nat) : Option String :=
@@ -616,8 +616,8 @@ def p_2011_CLXII_c9 (j : Nat) : Option String :=
   if j == 4 then some "87" else
   if j == 5 then some "87/(1)" else
   if j == 6 then some "87/(2)" else
-  if j == 7 then some "part:29/fejezet:VI A BÍRÓ SZOLGÁLATI VISZONYÁNAK SZÜNETELÉSE ÉS MEGSZŰNÉSE" else
-  if j == 8 then some "part:29/fejezet:VI A BÍRÓ SZOLGÁLATI VISZONYÁNAK SZÜNETELÉSE ÉS MEGSZŰNÉSE/alcim:41 A bíró szolgálati viszonyának szünetelése" else
+  if j == 7 then some "fejezet:VI A BÍRÓ SZOLGÁLATI VISZONYÁNAK SZÜNETELÉSE ÉS MEGSZŰNÉSE" else
+  if j == 8 then some "fejezet:VI A BÍRÓ SZOLGÁLATI VISZONYÁNAK SZÜNETELÉSE ÉS MEGSZŰNÉSE/alcim:41 A bíró szolgálati viszonyának szünetelése" else
   if j == 9 then some "88" else
   if j == 10 then some "88/(1)" else
   if j == 11 then some "88/(1a)" else
@@ -625,7 +625,7 @@ def p_2011_CLXII_c9 (j : Nat) : Option String :=
   if j == 13 then some "88/(1a)/b" else
   if j == 14 then some "88/(2)" else
   if j == 15 then some "88/(3)" else
-  if j == 16 then some "part:29/fejezet:VI A BÍRÓ SZOLGÁLATI VISZONYÁNAK SZÜNETELÉSE ÉS MEGSZŰNÉSE/alcim:42 A bírói szolgálati viszonyának megszűnése" else
+  if j == 16 then some "fejezet:VI A BÍRÓ SZOLGÁLATI VISZONYÁNAK SZÜNETELÉSE ÉS MEGSZŰNÉSE/alcim:42 A bírói szolgálati viszonyának megszűnése" else
   if j == 17 then some "89" else
   if j == 18 then some "89/a" else
   if j == 19 then some "89/b" else
@@ -676,8 +676,8 @@ def p_2011_CLXII_c9 (j : Nat) : Option String :=
   none
 
 def p_2011_CLXII_c10 (j : Nat) : Option String :=
-  if j == 0 then some "part:29/fejezet:VII A MUNKÁLTATÓI JOGKÖR" else
-  if j == 1 then some "part:29/fejezet:VII A MUNKÁLTATÓI JOGKÖR/alcim:43 A munkáltatói jogkör gyakorlója és egyes jogosítványai" else
+  if j == 0 then some "fejezet:VII A MUNKÁLTATÓI JOGKÖR" else
+  if j == 1 then some "fejezet:VII A MUNKÁLTATÓI JOGKÖR/alcim:43 A munkáltatói jogkör gyakorlója és egyes jogosítványai" else
   if j == 2 then some "99" else
   if j == 3 then some "99/(1)" else
   if j == 4 then some "99/(1)/a" else
@@ -692,8 +692,8 @@ def p_2011_CLXII_c10 (j : Nat) : Option String :=
   if j == 13 then some "100/(2)" else
   if j == 14 then some "100/(3)" else
   if j == 15 then some "100/(4)" else
-  if j == 16 then some "part:29/fejezet:VIII A BÍRÓ FEGYELMI FELELŐSSÉGE" else
-  if j == 17 then some "part:29/fejezet:VIII A BÍRÓ FEGYELMI FELELŐSSÉGE/alcim:44 Szolgálati bíróság" else
+  if j == 16 then some "fejezet:VIII A BÍRÓ FEGYELMI FELELŐSSÉGE" else
+  if j == 17 then some "fejezet:VIII A BÍRÓ FEGYELMI FELELŐSSÉGE/alcim:44 Szolgálati bíróság" else
   if j == 18 then some "101" else
   if j == 19 then some "102" else
   if j == 20 then some "102/(1)" else
@@ -726,11 +726,11 @@ def p_2011_CLXII_c10 (j : Nat) : Option String :=
   if j == 47 then some "104/B/(1)" else
   if j == 48 then some "104/B/(2)" else
   if j == 49 then some "104/B/(3)" else
-  if j == 50 then some "part:29/fejezet:VIII A BÍRÓ FEGYELMI FELELŐSSÉGE/alcim:45 A fegyelmi vétség" else
+  if j == 50 then some "fejezet:VIII A BÍRÓ FEGYELMI FELELŐSSÉGE/alcim:45 A fegyelmi vétség" else
   if j == 51 then some "105" else
   if j == 52 then some "105/a" else
   if j == 53 then some "105/b" else
-  if j == 54 then some "part:29/fejezet:VIII A BÍRÓ FEGYELMI FELELŐSSÉGE/alcim:46 A fegyelmi eljárás kezdeményezése" else
+  if j == 54 then some "fejezet:VIII A BÍRÓ FEGYELMI FELELŐSSÉGE/alcim:46 A fegyelmi eljárás kezdeményezése" else
   if j == 55 then some "106" else
   if j == 56 then some "106/(1)" else
   if j == 57 then some "106/(2)" else
@@ -753,7 +753,7 @@ def p_2011_CLXII_c11 (j : Nat) : Option String :=
   if j == 7 then some "110/(2)" else
   if j == 8 then some "110/(2)/a" else
   if j == 9 then some "110/(2)/b" else
-  if j == 10 then some "part:29/fejezet:VIII A BÍRÓ FEGYELMI FELELŐSSÉGE/alcim:47 A fegyelmi eljárás megindítására és az eljáró tanácsra vonatkozó szabályok" else
+  if j == 10 then some "fejezet:VIII A BÍRÓ FEGYELMI FELELŐSSÉGE/alcim:47 A fegyelmi eljárás megindítására és az eljáró tanácsra vonatkozó szabályok" else
   if j == 11 then some "111" else
   if j == 12 then some "112" else
   if j == 13 then some "112/(1)" else
@@ -776,7 +776,7 @@ def p_2011_CLXII_c11 (j : Nat) : Option String :=
   if j == 30 then some "116/(1)" else
   if j == 31 then some "116/(2)" else
   if j == 32 then some "116/(3)" else
-  if j == 33 then some "part:29/fejezet:VIII A BÍRÓ FEGYELMI FELELŐSSÉGE/alcim:48 A bírói tisztségből való felfüggesztés" else
+  if j == 33 then some "fejezet:VIII A BÍRÓ FEGYELMI FELELŐSSÉGE/alcim:48 A bírói tisztségből való felfüggesztés" else
   if j == 34 then some "117" else
   if j == 35 then some "117/(1)" else
   if j == 36 then some "117/(1)/a" else
@@ -790,7 +790,7 @@ def p_2011_CLXII_c11 (j : Nat) : Option String :=
   if j == 44 then some "118/(2)" else
   if j == 45 then some "118/(3)" else
   if j == 46 then some "118/(4)" else
-  if j == 47 then some "part:29/fejezet:VIII A BÍRÓ FEGYELMI FELELŐSSÉGE/alcim:49 A fegyelmi eljárás" else
+  if j == 47 then some "fejezet:VIII A BÍRÓ FEGYELMI FELELŐSSÉGE/alcim:49 A fegyelmi eljárás" else
   if j == 48 then some "119" else
   if j == 49 then some "120" else
   if j == 50 then some "120/(1)" else
@@ -829,7 +829,7 @@ def p_2011_CLXII_c12 (j : Nat) : Option String :=
   if j == 16 then some "124/(2a)" else
   if j == 17 then some "124/(3)" else
   if j == 18 then some "124/(4)" else
-  if j == 19 then some "part:29/fejezet:VIII A BÍRÓ FEGYELMI FELELŐSSÉGE/alcim:50 A másodfokú fegyelmi eljárás" else
+  if j == 19 then some "fejezet:VIII A BÍRÓ FEGYELMI FELELŐSSÉGE/alcim:50 A másodfokú fegyelmi eljárás" else
   if j == 20 then some "125" else
   if j == 21 then some "125/(1)" else
   if j == 22 then some "125/(2)" else
@@ -850,14 +850,14 @@ def p_2011_CLXII_c12 (j : Nat) : Option String :=
   if j == 37 then some "127/(1)" else
   if j == 38 then some "127/(2)" else
   if j == 39 then some "128" else
-  if j == 40 then some "part:29/fejezet:VIII A BÍRÓ FEGYELMI FELELŐSSÉGE/alcim:51 Új eljárás kezdeményezése" else
+  if j == 40 then some "fejezet:VIII A BÍRÓ FEGYELMI FELELŐSSÉGE/alcim:51 Új eljárás kezdeményezése" else
   if j == 41 then some "129" else
   if j == 42 then some "129/(1)" else
   if j == 43 then some "129/(2)" else
   if j == 44 then some "129/(3)" else
   if j == 45 then some "130" else
-  if j == 46 then some "part:29/fejezet:IX A KÁRTÉRÍTÉSI FELELŐSSÉG" else
-  if j == 47 then some "part:29/fejezet:IX A KÁRTÉRÍTÉSI FELELŐSSÉG/alcim:53 A bíró kártérítési felelőssége és sérelemdíj megfizetésére kötelezhetősége" else
+  if j == 46 then some "fejezet:IX A KÁRTÉRÍTÉSI FELELŐSSÉG" else
+  if j == 47 then some "fejezet:IX A KÁRTÉRÍTÉSI FELELŐSSÉG/alcim:53 A bíró kártérítési felelőssége és sérelemdíj megfizetésére kötelezhetősége" else
   if j == 48 then some "131" else
   if j == 49 then some "131/(1)" else
   if j == 50 then some "131/(2)" else
@@ -871,7 +871,7 @@ def p_2011_CLXII_c12 (j : Nat) : Option String :=
   if j == 58 then some "134/(1)" else
   if j == 59 then some "134/(2)" else
   if j == 60 then some "134/A" else
-  if j == 61 then some "part:29/fejezet:IX A KÁRTÉRÍTÉSI FELELŐSSÉG/alcim:54 A munkáltató kártérítési felelőssége és sérelemdíj megfizetésére kötelezhetősége" else
+  if j == 61 then some "fejezet:IX A KÁRTÉRÍTÉSI FELELŐSSÉG/alcim:54 A munkáltató kártérítési felelőssége és sérelemdíj megfizetésére kötelezhetősége" else
   if j == 62 then some "135" else
   if j == 63 then some "135/(1)" else
   none
@@ -923,8 +923,8 @@ def p_2011_CLXII_c13 (j : Nat) : Option String :=
   if j == 43 then some "144/(1)" else
   if j == 44 then some "144/(2)" else
   if j == 45 then some "144/A" else
-  if j == 46 then some "part:29/fejezet:X A BÍRÓI SZOLGÁLATI VISZONYBÓL EREDŐ JOGVITA" else
-  if j == 47 then some "part:29/fejezet:X A BÍRÓI SZOLGÁLATI VISZONYBÓL EREDŐ JOGVITA/alcim:55 A szolgálati jogvita és az eljáró szervek" else
+  if j == 46 then some "fejezet:X A BÍRÓI SZOLGÁLATI VISZONYBÓL EREDŐ JOGVITA" else
+  if j == 47 then some "fejezet:X A BÍRÓI SZOLGÁLATI VISZONYBÓL EREDŐ JOGVITA/alcim:55 A szolgálati jogvita és az eljáró szervek" else
   if j == 48 then some "145" else
   if j == 49 then some "145/(1)" else
   if j == 50 then some "145/(2)" else
@@ -936,8 +936,8 @@ def p_2011_CLXII_c13 (j : Nat) : Option String :=
   if j == 56 then some "146" else
   if j == 57 then some "146/(1)" else
   if j == 58 then some "146/(2)" else
-  if j == 59 then some "part:29/fejezet:XI A SZEMÉLYI NYILVÁNTARTÁS" else
-  if j == 60 then some "part:29/fejezet:XI A SZEMÉLYI NYILVÁNTARTÁS/alcim:56 A személyi nyilvántartás adattartalma és kezelése" else
+  if j == 59 then some "fejezet:XI A SZEMÉLYI NYILVÁNTARTÁS" else
+  if j == 60 then some "fejezet:XI A SZEMÉLYI NYILVÁNTARTÁS/alcim:56 A személyi nyilvántartás adattartalma és kezelése" else
   if j == 61 then some "147" else
   if j == 62 then some "147/(1)" else
   if j == 63 then some "147/(2)" else
@@ -957,8 +957,8 @@ def p_2011_CLXII_c14 (j : Nat) : Option String :=
   if j == 10 then some "148/(3)/c" else
   if j == 11 then some "148/(3)/d" else
   if j == 12 then some "149" else
-  if j == 13 then some "part:29/fejezet:XII A BÍRÁK JAVADALMAZÁSA" else
-  if j == 14 then some "part:29/fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:57 A Kúria elnökének illetménye és juttatásai" else
+  if j == 13 then some "fejezet:XII A BÍRÁK JAVADALMAZÁSA" else
+  if j == 14 then some "fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:57 A Kúria elnökének illetménye és juttatásai" else
   if j == 15 then some "150" else
   if j == 16 then some "150/(1)" else
   if j == 17 then some "150/(2)" else
@@ -979,44 +979,44 @@ def p_2011_CLXII_c14 (j : Nat) : Option String :=
   if j == 32 then some "154" else
   if j == 33 then some "155" else
   if j == 34 then some "156" else
-  if j == 35 then some "part:29/fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:58 A Kúria elnökhelyettesének illetménye és juttatásai" else
+  if j == 35 then some "fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:58 A Kúria elnökhelyettesének illetménye és juttatásai" else
   if j == 36 then some "157" else
   if j == 37 then some "158" else
-  if j == 38 then some "part:29/fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:58/A A Kúria főtitkárának és főtitkár-helyettesének juttatásai" else
+  if j == 38 then some "fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:58/A A Kúria főtitkárának és főtitkár-helyettesének juttatásai" else
   if j == 39 then some "158/A" else
   if j == 40 then some "158/A/(1)" else
   if j == 41 then some "158/A/(2)" else
-  if j == 42 then some "part:29/fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:58/B A Kúria további vezetőinek illetménye" else
+  if j == 42 then some "fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:58/B A Kúria további vezetőinek illetménye" else
   if j == 43 then some "158/B" else
   if j == 44 then some "158/B/(1)" else
   if j == 45 then some "158/B/(2)" else
-  if j == 46 then some "part:29/fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:58/C A Kúria bíráinak illetménye" else
+  if j == 46 then some "fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:58/C A Kúria bíráinak illetménye" else
   if j == 47 then some "158/C" else
-  if j == 48 then some "part:29/fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:59 Az OBH elnökének illetménye és juttatásai" else
+  if j == 48 then some "fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:59 Az OBH elnökének illetménye és juttatásai" else
   if j == 49 then some "159" else
   if j == 50 then some "160" else
   if j == 51 then some "161" else
-  if j == 52 then some "part:29/fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:60 Az OBH elnökhelyettesének illetménye és juttatásai" else
+  if j == 52 then some "fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:60 Az OBH elnökhelyettesének illetménye és juttatásai" else
   if j == 53 then some "162" else
   if j == 54 then some "163" else
   if j == 55 then some "164" else
-  if j == 56 then some "part:29/fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:61 Közös szabályok" else
+  if j == 56 then some "fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:61 Közös szabályok" else
   if j == 57 then some "165" else
   if j == 58 then some "166" else
   if j == 59 then some "166/(1)" else
   if j == 60 then some "166/(2)" else
-  if j == 61 then some "part:29/fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:61/A Az OBT elnökének és elnökhelyettesének juttatása" else
+  if j == 61 then some "fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:61/A Az OBT elnökének és elnökhelyettesének juttatása" else
   if j == 62 then some "166/A" else
   if j == 63 then some "166/A/(1)" else
   none
 
 def p_2011_CLXII_c15 (j : Nat) : Option String :=
   if j == 0 then some "166/A/(2)" else
-  if j == 1 then some "part:29/fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:62 A javadalmazás általános szabálya" else
+  if j == 1 then some "fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:62 A javadalmazás általános szabálya" else
   if j == 2 then some "167" else
   if j == 3 then some "167/a" else
   if j == 4 then some "167/b" else
-  if j == 5 then some "part:29/fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:63 A bíró illetménye" else
+  if j == 5 then some "fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:63 A bíró illetménye" else
   if j == 6 then some "168" else
   if j == 7 then some "168/A" else
   if j == 8 then some "168/A/(1)" else
@@ -1032,7 +1032,7 @@ def p_2011_CLXII_c15 (j : Nat) : Option String :=
   if j == 18 then some "168/A/(4)" else
   if j == 19 then some "168/A/(5)" else
   if j == 20 then some "168/A/(6)" else
-  if j == 21 then some "part:29/fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:64 A bírói illetményalap és a bíró alapilletménye" else
+  if j == 21 then some "fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:64 A bírói illetményalap és a bíró alapilletménye" else
   if j == 22 then some "169" else
   if j == 23 then some "169/(1)" else
   if j == 24 then some "169/(2)" else
@@ -1044,7 +1044,7 @@ def p_2011_CLXII_c15 (j : Nat) : Option String :=
   if j == 30 then some "172/(1)" else
   if j == 31 then some "172/(2)" else
   if j == 32 then some "172/(3)" else
-  if j == 33 then some "part:29/fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:65 A beosztási pótlék és a címpótlék" else
+  if j == 33 then some "fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:65 A beosztási pótlék és a címpótlék" else
   if j == 34 then some "173" else
   if j == 35 then some "173/(1)" else
   if j == 36 then some "173/(2)" else
@@ -1065,7 +1065,7 @@ def p_2011_CLXII_c15 (j : Nat) : Option String :=
   if j == 51 then some "174/(2)/d" else
   if j == 52 then some "174/(3)" else
   if j == 53 then some "175" else
-  if j == 54 then some "part:29/fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:66 A vezetői pótlék" else
+  if j == 54 then some "fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:66 A vezetői pótlék" else
   if j == 55 then some "176" else
   if j == 56 then some "176/(1)" else
   if j == 57 then some "176/(2)" else
@@ -1074,7 +1074,7 @@ def p_2011_CLXII_c15 (j : Nat) : Option String :=
   if j == 60 then some "177/(1)" else
   if j == 61 then some "177/(2)" else
   if j == 62 then some "178" else
-  if j == 63 then some "part:29/fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:67 Az idegennyelv-ismereti pótlék" else
+  if j == 63 then some "fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:67 Az idegennyelv-ismereti pótlék" else
   none
 
 def p_2011_CLXII_c16 (j : Nat) : Option String :=
@@ -1092,7 +1092,7 @@ def p_2011_CLXII_c16 (j : Nat) : Option String :=
   if j == 11 then some "180/(3)" else
   if j == 12 then some "180/(4)" else
   if j == 13 then some "180/(5)" else
-  if j == 14 then some "part:29/fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:68 A kiegészítő pótlék és a képzettségi pótlék" else
+  if j == 14 then some "fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:68 A kiegészítő pótlék és a képzettségi pótlék" else
   if j == 15 then some "181" else
   if j == 16 then some "181/(1)" else
   if j == 17 then some "181/(2)" else
@@ -1100,7 +1100,7 @@ def p_2011_CLXII_c16 (j : Nat) : Option String :=
   if j == 19 then some "182/(1)" else
   if j == 20 then some "182/(2)" else
   if j == 21 then some "182/(3)" else
-  if j == 22 then some "part:29/fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:69 Egyéb javadalmazások, kedvezmények és költségtérítések" else
+  if j == 22 then some "fejezet:XII A BÍRÁK JAVADALMAZÁSA/alcim:69 Egyéb javadalmazások, kedvezmények és költségtérítések" else
   if j == 23 then some "183" else
   if j == 24 then some "183/(1)" else
   if j == 25 then some "183/(2)" else
@@ -1220,8 +1220,8 @@ def p_2011_CLXII_c18 (j : Nat) : Option String :=
   if j == 5 then some "196/(1)" else
   if j == 6 then some "196/(2)" else
   if j == 7 then some "196/(3)" else
-  if j == 8 then some "part:29/fejezet:XIII VAGYONNYILATKOZAT" else
-  if j == 9 then some "part:29/fejezet:XIII VAGYONNYILATKOZAT/alcim:71 A vagyonnyilatkozat-tételi kötelezettség és a vagyonnyilatkozat-tételre" else
+  if j == 8 then some "fejezet:XIII VAGYONNYILATKOZAT" else
+  if j == 9 then some "fejezet:XIII VAGYONNYILATKOZAT/alcim:71 A vagyonnyilatkozat-tételi kötelezettség és a vagyonnyilatkozat-tételre" else
   if j == 10 then some "197" else
   if j == 11 then some "198" else
   if j == 12 then some "199" else
@@ -1229,11 +1229,11 @@ def p_2011_CLXII_c18 (j : Nat) : Option String :=
   if j == 14 then some "199/(2)" else
   if j == 15 then some "199/(3)" else
   if j == 16 then some "199/(4)" else
-  if j == 17 then some "part:29/fejezet:XIII VAGYONNYILATKOZAT/alcim:72 A soron kívüli vagyonnyilatkozat" else
+  if j == 17 then some "fejezet:XIII VAGYONNYILATKOZAT/alcim:72 A soron kívüli vagyonnyilatkozat" else
   if j == 18 then some "200" else
   if j == 19 then some "200/(1)" else
   if j == 20 then some "200/(2)" else
-  if j == 21 then some "part:29/fejezet:XIII VAGYONNYILATKOZAT/alcim:73 A vagyonnyilatkozat kezelése és a vagyonnyilatkozatba való betekintés" else
+  if j == 21 then some "fejezet:XIII VAGYONNYILATKOZAT/alcim:73 A vagyonnyilatkozat kezelése és a vagyonnyilatkozatba való betekintés" else
   if j == 22 then some "201" else
   if j == 23 then some "201/(1)" else
   if j == 24 then some "201/(2)" else
@@ -1249,7 +1249,7 @@ def p_2011_CLXII_c18 (j : Nat) : Option String :=
   if j == 34 then some "203/(3)" else
   if j == 35 then some "203/(4)" else
   if j == 36 then some "203/(5)" else
-  if j == 37 then some "part:29/fejezet:XIII VAGYONNYILATKOZAT/alcim:74 Az ellenőrzési eljárás" else
+  if j == 37 then some "fejezet:XIII VAGYONNYILATKOZAT/alcim:74 Az ellenőrzési eljárás" else
   if j == 38 then some "204" else
   if j == 39 then some "205" else
   if j == 40 then some "205/(1)" else
@@ -1267,7 +1267,7 @@ def p_2011_CLXII_c18 (j : Nat) : Option String :=
   if j == 52 then some "207/A/(1)" else
   if j == 53 then some "207/A/(2)" else
   if j == 54 then some "207/A/(3)" else
-  if j == 55 then some "part:29/fejezet:XIII VAGYONNYILATKOZAT/alcim:75 A Kúria elnökére és az OBH elnökére vonatkozó rendelkezések" else
+  if j == 55 then some "fejezet:XIII VAGYONNYILATKOZAT/alcim:75 A Kúria elnökére és az OBH elnökére vonatkozó rendelkezések" else
   if j == 56 then some "208" else
   if j == 57 then some "208/(1)" else
   if j == 58 then some "208/(2)" else
@@ -1286,8 +1286,8 @@ def p_2011_CLXII_c19 (j : Nat) : Option String :=
   if j == 4 then some "209/(8)" else
   if j == 5 then some "210" else
   if j == 6 then some "211" else
-  if j == 7 then some "part:29/fejezet:XIV AZ ÜLNÖK JOGÁLLÁSA ÉS JAVADALMAZÁSA" else
-  if j == 8 then some "part:29/fejezet:XIV AZ ÜLNÖK JOGÁLLÁSA ÉS JAVADALMAZÁSA/alcim:77 Az ülnök jogállása és választása" else
+  if j == 7 then some "fejezet:XIV AZ ÜLNÖK JOGÁLLÁSA ÉS JAVADALMAZÁSA" else
+  if j == 8 then some "fejezet:XIV AZ ÜLNÖK JOGÁLLÁSA ÉS JAVADALMAZÁSA/alcim:77 Az ülnök jogállása és választása" else
   if j == 9 then some "212" else
   if j == 10 then some "212/(1)" else
   if j == 11 then some "212/(2)" else
@@ -1335,7 +1335,7 @@ def p_2011_CLXII_c19 (j : Nat) : Option String :=
   if j == 53 then some "219/(4)/b" else
   if j == 54 then some "219/(5)" else
   if j == 55 then some "219/(6)" else
-  if j == 56 then some "part:29/fejezet:XIV AZ ÜLNÖK JOGÁLLÁSA ÉS JAVADALMAZÁSA/alcim:78 Az ülnök megbízatásának megszűnése" else
+  if j == 56 then some "fejezet:XIV AZ ÜLNÖK JOGÁLLÁSA ÉS JAVADALMAZÁSA/alcim:78 Az ülnök megbízatásának megszűnése" else
   if j == 57 then some "220" else
   if j == 58 then some "220/(1)" else
   if j == 59 then some "220/(1)/a" else
@@ -1352,7 +1352,7 @@ def p_2011_CLXII_c20 (j : Nat) : Option String :=
   if j == 3 then some "220/(4)" else
   if j == 4 then some "220/(5)" else
   if j == 5 then some "220/(6)" else
-  if j == 6 then some "part:29/fejezet:XIV AZ ÜLNÖK JOGÁLLÁSA ÉS JAVADALMAZÁSA/alcim:79 Az ülnök javadalmazása" else
+  if j == 6 then some "fejezet:XIV AZ ÜLNÖK JOGÁLLÁSA ÉS JAVADALMAZÁSA/alcim:79 Az ülnök javadalmazása" else
   if j == 7 then some "221" else
   if j == 8 then some "221/(1)" else
   if j == 9 then some "221/(2)" else
@@ -1360,7 +1360,7 @@ def p_2011_CLXII_c20 (j : Nat) : Option String :=
   if j == 11 then some "221/(4)" else
   if j == 12 then some "221/(5)" else
   if j == 13 then some "221/(6)" else
-  if j == 14 then some "part:29/fejezet:XV ZÁRÓ RENDELKEZÉSEK" else
+  if j == 14 then some "fejezet:XV ZÁRÓ RENDELKEZÉSEK" else
   if j == 15 then some "222" else
   if j == 16 then some "222/(1)" else
   if j == 17 then some "222/(2)" else

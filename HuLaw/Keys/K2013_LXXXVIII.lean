@@ -203,12 +203,12 @@ def p_2013_LXXXVIII_c2 (j : Nat) : Option String :=
   if j == 60 then some "5/(5)" else
   if j == 61 then some "5/(5)/a" else
   if j == 62 then some "5/(5)/b" else
-  if j == 63 then some "part:6" else
+  if j == 63 then some "fejezet:II A KÖRÖZÉSI NYILVÁNTARTÁSI RENDSZER/alcim:6" else
   none
 
 def p_2013_LXXXVIII_c3 (j : Nat) : Option String :=
   if j == 0 then some "6" else
-  if j == 1 then some "part:6/alcim:7 A nyilvántartás használatára jogosultak nyilvántartása" else
+  if j == 1 then some "fejezet:II A KÖRÖZÉSI NYILVÁNTARTÁSI RENDSZER/alcim:7 A nyilvántartás használatára jogosultak nyilvántartása" else
   if j == 2 then some "7" else
   if j == 3 then some "7/(1)" else
   if j == 4 then some "7/(2)" else
@@ -225,7 +225,7 @@ def p_2013_LXXXVIII_c3 (j : Nat) : Option String :=
   if j == 15 then some "7/(2)/g/gd" else
   if j == 16 then some "7/(2)/g/ge" else
   if j == 17 then some "7/(3)" else
-  if j == 18 then some "part:6/alcim:8 A nyilvántartás közérdekből nyilvános adattartalma" else
+  if j == 18 then some "fejezet:II A KÖRÖZÉSI NYILVÁNTARTÁSI RENDSZER/alcim:8 A nyilvántartás közérdekből nyilvános adattartalma" else
   if j == 19 then some "8" else
   if j == 20 then some "8/(1)" else
   if j == 21 then some "8/(2)" else
@@ -251,7 +251,7 @@ def p_2013_LXXXVIII_c3 (j : Nat) : Option String :=
   if j == 41 then some "9/(4)" else
   if j == 42 then some "9/(5)" else
   if j == 43 then some "9/(6)" else
-  if j == 44 then some "part:6/alcim:10 Közvetlen hozzáféréssel történő adatátvétel a nyilvántartásból" else
+  if j == 44 then some "fejezet:II A KÖRÖZÉSI NYILVÁNTARTÁSI RENDSZER/alcim:10 Közvetlen hozzáféréssel történő adatátvétel a nyilvántartásból" else
   if j == 45 then some "10" else
   if j == 46 then some "10/(1)" else
   if j == 47 then some "10/(1)/a" else
@@ -292,7 +292,7 @@ def p_2013_LXXXVIII_c4 (j : Nat) : Option String :=
   if j == 15 then some "11/(4)/a" else
   if j == 16 then some "11/(4)/b" else
   if j == 17 then some "11/(4)/c" else
-  if j == 18 then some "part:6/alcim:12 Közvetlen hozzáféréssel történő adatátvétel követelményei" else
+  if j == 18 then some "fejezet:II A KÖRÖZÉSI NYILVÁNTARTÁSI RENDSZER/alcim:12 Közvetlen hozzáféréssel történő adatátvétel követelményei" else
   if j == 19 then some "12" else
   if j == 20 then some "12/(1)" else
   if j == 21 then some "12/(1)/a" else
@@ -303,7 +303,7 @@ def p_2013_LXXXVIII_c4 (j : Nat) : Option String :=
   if j == 26 then some "12/(1)/d/db" else
   if j == 27 then some "12/(1)/d/dc" else
   if j == 28 then some "12/(2)" else
-  if j == 29 then some "part:6/alcim:13 A nyilvántartásból adatigénylés alapján történő adattovábbítás követelményei" else
+  if j == 29 then some "fejezet:II A KÖRÖZÉSI NYILVÁNTARTÁSI RENDSZER/alcim:13 A nyilvántartásból adatigénylés alapján történő adattovábbítás követelményei" else
   if j == 30 then some "13" else
   if j == 31 then some "13/(1)" else
   if j == 32 then some "13/(1)/a" else
@@ -320,7 +320,7 @@ def p_2013_LXXXVIII_c4 (j : Nat) : Option String :=
   if j == 43 then some "13/(3)" else
   if j == 44 then some "13/(4)" else
   if j == 45 then some "13/(5)" else
-  if j == 46 then some "part:6/alcim:14 Adattovábbítási nyilvántartás" else
+  if j == 46 then some "fejezet:II A KÖRÖZÉSI NYILVÁNTARTÁSI RENDSZER/alcim:14 Adattovábbítási nyilvántartás" else
   if j == 47 then some "14" else
   if j == 48 then some "14/(1)" else
   if j == 49 then some "14/(2)" else
@@ -337,7 +337,7 @@ def p_2013_LXXXVIII_c4 (j : Nat) : Option String :=
   if j == 60 then some "14/(4)/c" else
   if j == 61 then some "14/(4)/d" else
   if j == 62 then some "14/(4)/e" else
-  if j == 63 then some "part:6/alcim:14/A Az érintettek jogai és ezek érvényesítése" else
+  if j == 63 then some "fejezet:II A KÖRÖZÉSI NYILVÁNTARTÁSI RENDSZER/alcim:14/A Az érintettek jogai és ezek érvényesítése" else
   none
 
 def p_2013_LXXXVIII_c5 (j : Nat) : Option String :=
@@ -598,9 +598,9 @@ def p_2013_LXXXVIII_c8 (j : Nat) : Option String :=
   if j == 53 then some "22/(1)" else
   if j == 54 then some "22/(2)" else
   if j == 55 then some "22/(3)" else
-  if j == 56 then some "part:21" else
+  if j == 56 then some "part:A KÖRÖZÉSI ELJÁRÁSHOZ KAPCSOLÓDÓ BIOMETRIKUS ADATOK NYILVÁNTARTÁSA/fejezet:III A KÖRÖZÉSI ELJÁRÁS/alcim:21" else
   if j == 57 then some "23" else
-  if j == 58 then some "part:21/alcim:22 A rendőrség körözési eljárása során tett intézkedései" else
+  if j == 58 then some "part:A KÖRÖZÉSI ELJÁRÁSHOZ KAPCSOLÓDÓ BIOMETRIKUS ADATOK NYILVÁNTARTÁSA/fejezet:III A KÖRÖZÉSI ELJÁRÁS/alcim:22 A rendőrség körözési eljárása során tett intézkedései" else
   if j == 59 then some "24" else
   if j == 60 then some "24/(1)" else
   if j == 61 then some "24/(2)" else
@@ -690,8 +690,8 @@ def p_2013_LXXXVIII_c10 (j : Nat) : Option String :=
   if j == 11 then some "29/(5)/a" else
   if j == 12 then some "29/(5)/b" else
   if j == 13 then some "29/A" else
-  if j == 14 then some "part:21/fejezet:IV ZÁRÓ RENDELKEZÉSEK" else
-  if j == 15 then some "part:21/fejezet:IV ZÁRÓ RENDELKEZÉSEK/alcim:23 Felhatalmazó rendelkezések" else
+  if j == 14 then some "part:A KÖRÖZÉSI ELJÁRÁSHOZ KAPCSOLÓDÓ BIOMETRIKUS ADATOK NYILVÁNTARTÁSA/fejezet:IV ZÁRÓ RENDELKEZÉSEK" else
+  if j == 15 then some "part:A KÖRÖZÉSI ELJÁRÁSHOZ KAPCSOLÓDÓ BIOMETRIKUS ADATOK NYILVÁNTARTÁSA/fejezet:IV ZÁRÓ RENDELKEZÉSEK/alcim:23 Felhatalmazó rendelkezések" else
   if j == 16 then some "30" else
   if j == 17 then some "30/(1)" else
   if j == 18 then some "30/(1)/a" else
@@ -703,7 +703,7 @@ def p_2013_LXXXVIII_c10 (j : Nat) : Option String :=
   if j == 24 then some "30/(2)/c" else
   if j == 25 then some "30/(2)/d" else
   if j == 26 then some "30/(2)/e" else
-  if j == 27 then some "part:21/fejezet:IV ZÁRÓ RENDELKEZÉSEK/alcim:24 Hatályba léptető és átmeneti rendelkezések" else
+  if j == 27 then some "part:A KÖRÖZÉSI ELJÁRÁSHOZ KAPCSOLÓDÓ BIOMETRIKUS ADATOK NYILVÁNTARTÁSA/fejezet:IV ZÁRÓ RENDELKEZÉSEK/alcim:24 Hatályba léptető és átmeneti rendelkezések" else
   if j == 28 then some "31" else
   if j == 29 then some "31/(1)" else
   if j == 30 then some "31/(2)" else
@@ -724,17 +724,17 @@ def p_2013_LXXXVIII_c10 (j : Nat) : Option String :=
   if j == 45 then some "31/(6)/a" else
   if j == 46 then some "31/(6)/b" else
   if j == 47 then some "31/(6)/n:2023" else
-  if j == 48 then some "part:21/fejezet:IV ZÁRÓ RENDELKEZÉSEK/alcim:25 Sarkalatossági záradék" else
+  if j == 48 then some "part:A KÖRÖZÉSI ELJÁRÁSHOZ KAPCSOLÓDÓ BIOMETRIKUS ADATOK NYILVÁNTARTÁSA/fejezet:IV ZÁRÓ RENDELKEZÉSEK/alcim:25 Sarkalatossági záradék" else
   if j == 49 then some "32" else
   if j == 50 then some "32/a" else
   if j == 51 then some "32/b" else
-  if j == 52 then some "part:21/fejezet:IV ZÁRÓ RENDELKEZÉSEK/alcim:26 Az Európai Unió jogának való megfelelés" else
+  if j == 52 then some "part:A KÖRÖZÉSI ELJÁRÁSHOZ KAPCSOLÓDÓ BIOMETRIKUS ADATOK NYILVÁNTARTÁSA/fejezet:IV ZÁRÓ RENDELKEZÉSEK/alcim:26 Az Európai Unió jogának való megfelelés" else
   if j == 53 then some "33" else
   if j == 54 then some "33/(1)" else
   if j == 55 then some "33/(2)" else
   if j == 56 then some "33/(3)" else
   if j == 57 then some "33/(4)" else
-  if j == 58 then some "part:21/fejezet:IV ZÁRÓ RENDELKEZÉSEK/alcim:27 Módosuló jogszabályok" else
+  if j == 58 then some "part:A KÖRÖZÉSI ELJÁRÁSHOZ KAPCSOLÓDÓ BIOMETRIKUS ADATOK NYILVÁNTARTÁSA/fejezet:IV ZÁRÓ RENDELKEZÉSEK/alcim:27 Módosuló jogszabályok" else
   if j == 59 then some "34" else
   if j == 60 then some "34/(1)" else
   if j == 61 then some "34/(2)" else

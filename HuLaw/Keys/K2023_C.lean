@@ -2641,9 +2641,9 @@ def p_2023_C_c39 (j : Nat) : Option String :=
   if j == 19 then some "217/(5)" else
   if j == 20 then some "217/(6)" else
   if j == 21 then some "217/(7)" else
-  if j == 22 then some "resz:3 A DOLOGI ÉPÍTÉSJOG/part:47" else
+  if j == 22 then some "resz:3 A DOLOGI ÉPÍTÉSJOG/fejezet:XVI NYILVÁNTARTÁSOK, SZAKRENDSZEREK ÉS ELEKTRONIKUS FELÜLETEK/alcim:47" else
   if j == 23 then some "218" else
-  if j == 24 then some "resz:3 A DOLOGI ÉPÍTÉSJOG/part:47/alcim:48 Nemzeti Építőipari Felügyeleti és Adatszolgáltató Rendszer" else
+  if j == 24 then some "resz:3 A DOLOGI ÉPÍTÉSJOG/fejezet:XVI NYILVÁNTARTÁSOK, SZAKRENDSZEREK ÉS ELEKTRONIKUS FELÜLETEK/alcim:48 Nemzeti Építőipari Felügyeleti és Adatszolgáltató Rendszer" else
   if j == 25 then some "219" else
   if j == 26 then some "219/n:1" else
   if j == 27 then some "219/n:2" else

@@ -1505,8 +1505,8 @@ def refs_a_2018_XLIX_c1 : Array Ref :=
   { site := "18/(4)", targetAct := "2018-XLIX", target := "18/(1)", actPos := 1549, provPos := 126 },
   { site := "19/(1)", targetAct := "2018-XLIX", target := "18/(1)", actPos := 1549, provPos := 126 },
   { site := "19/(1)", targetAct := "2018-XLIX", target := "14", actPos := 1549, provPos := 84 },
-  { site := "19/(1)", targetAct := "2011-CXCV", target := "31/A/(5)", actPos := 1092, provPos := 464 },
-  { site := "19/(1)", targetAct := "2011-CXCV", target := "31/A/(6)", actPos := 1092, provPos := 471 },
+  { site := "19/(1)", targetAct := "2011-CXCV", target := "31/A/(5)", actPos := 1092, provPos := 465 },
+  { site := "19/(1)", targetAct := "2011-CXCV", target := "31/A/(6)", actPos := 1092, provPos := 472 },
   { site := "19/(2)", targetAct := "2018-XLIX", target := "19/(1)", actPos := 1549, provPos := 132 },
   { site := "19/(3)", targetAct := "2018-XLIX", target := "19/(1)", actPos := 1549, provPos := 132 },
   { site := "19/(4)", targetAct := "2015-CXLIII", target := "act", actPos := 1348, provPos := 0 },
@@ -1540,8 +1540,8 @@ def refs_a_2018_XLIX_c1 : Array Ref :=
 def refs_a_2018_XLIX_c2 : Array Ref :=
 #[
   { site := "19/A/(9)", targetAct := "2018-XLIX", target := "19/A/(4)", actPos := 1549, provPos := 190 },
-  { site := "19/A/(10)", targetAct := "2011-CXCV", target := "31/A/(5)", actPos := 1092, provPos := 464 },
-  { site := "19/A/(10)", targetAct := "2011-CXCV", target := "31/A/(6)", actPos := 1092, provPos := 471 },
+  { site := "19/A/(10)", targetAct := "2011-CXCV", target := "31/A/(5)", actPos := 1092, provPos := 465 },
+  { site := "19/A/(10)", targetAct := "2011-CXCV", target := "31/A/(6)", actPos := 1092, provPos := 472 },
   { site := "19/A/(11)", targetAct := "2015-CXLIII", target := "act", actPos := 1348, provPos := 0 },
   { site := "19/A/(11)", targetAct := "2018-XLIX", target := "19/A/(4)", actPos := 1549, provPos := 190 },
   { site := "19/B/(3)", targetAct := "2018-XLIX", target := "19/B/(2)", actPos := 1549, provPos := 203 },
@@ -1728,7 +1728,7 @@ def refs_a_2018_LII_c0 : Array Ref :=
 def refs_a_2018_LII_c1 : Array Ref :=
 #[
   { site := "5/(1)/e/ea", targetAct := "2019-LXXX", target := "83/(1)", actPos := 1641, provPos := 615 },
-  { site := "5/(1)/e/ea", targetAct := "2019-LXXX", target := "125/(3)/b", actPos := 1641, provPos := 1031 },
+  { site := "5/(1)/e/ea", targetAct := "2019-LXXX", target := "125/(3)/b", actPos := 1641, provPos := 1032 },
   { site := "5/(1)/e/eb", targetAct := "2011-CCIV", target := "44/(1)/a", actPos := 1097, provPos := 616 },
   { site := "5/(1)/h", targetAct := "2018-LII", target := "1/(9)", actPos := 1550, provPos := 25 },
   { site := "5/(1a)", targetAct := "2018-LII", target := "5/(1)", actPos := 1550, provPos := 57 },

@@ -545,7 +545,7 @@ def refs_a_2008_LXX_c0 : Array Ref :=
   { site := "5/(3)", targetAct := "2008-LXX", target := "5/(1)", actPos := 885, provPos := 26 },
   { site := "6/(1)/b", targetAct := "2008-LXX", target := "5/(1)", actPos := 885, provPos := 26 },
   { site := "6/(2)", targetAct := "2008-LXX", target := "6", actPos := 885, provPos := 29 },
-  { site := "6/(3)", targetAct := "2011-CXCV", target := "99", actPos := 1092, provPos := 1225 },
+  { site := "6/(3)", targetAct := "2011-CXCV", target := "99", actPos := 1092, provPos := 1227 },
   { site := "6/(3)", targetAct := "2008-LXX", target := "6/(1)/b", actPos := 885, provPos := 32 },
   { site := "7/(2)", targetAct := "2008-LXX", target := "6/(2)", actPos := 885, provPos := 33 },
   { site := "7/(2)", targetAct := "2008-LXX", target := "6/(3)", actPos := 885, provPos := 34 },

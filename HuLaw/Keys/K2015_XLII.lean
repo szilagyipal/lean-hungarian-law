@@ -4137,13 +4137,13 @@ def p_2015_XLII_c61 (j : Nat) : Option String :=
   if j == 41 then some "319/M" else
   if j == 42 then some "319/M/(1)" else
   if j == 43 then some "319/M/(2)" else
-  if j == 44 then some "resz:73 szolgálatteljesítési időben foglalkoztatás/part:124/B" else
+  if j == 44 then some "resz:73 szolgálatteljesítési időben foglalkoztatás/part:A RENDVÉDELMI SZERVNÉL MŰKÖDŐ EGÉSZSÉGÜGYI SZOLGÁLTATÓNÁL FOGLALKOZTATOTTAKRA/fejezet:XXXI EGYES RENDVÉDELMI SZERVEKRE VONATKOZÓ ELTÉRŐ RENDELKEZÉSEK/alcim:124/B" else
   if j == 45 then some "319/N" else
   if j == 46 then some "319/O" else
   if j == 47 then some "319/P" else
   if j == 48 then some "319/Q" else
   if j == 49 then some "319/R" else
-  if j == 50 then some "resz:73 szolgálatteljesítési időben foglalkoztatás/part:124/B/alcim:125 Különleges foglalkoztatási állomány" else
+  if j == 50 then some "resz:73 szolgálatteljesítési időben foglalkoztatás/part:A RENDVÉDELMI SZERVNÉL MŰKÖDŐ EGÉSZSÉGÜGYI SZOLGÁLTATÓNÁL FOGLALKOZTATOTTAKRA/fejezet:XXXI EGYES RENDVÉDELMI SZERVEKRE VONATKOZÓ ELTÉRŐ RENDELKEZÉSEK/alcim:125 Különleges foglalkoztatási állomány" else
   if j == 51 then some "320" else
   if j == 52 then some "320/(1)" else
   if j == 53 then some "320/(1)/a" else
@@ -4176,14 +4176,14 @@ def p_2015_XLII_c62 (j : Nat) : Option String :=
   if j == 13 then some "325/(2)" else
   if j == 14 then some "325/(3)" else
   if j == 15 then some "326" else
-  if j == 16 then some "resz:73 szolgálatteljesítési időben foglalkoztatás/part:124/B/alcim:126 A hivatásos katasztrófavédelmi szerv hivatásos állományára vonatkozó szabályok" else
+  if j == 16 then some "resz:73 szolgálatteljesítési időben foglalkoztatás/part:A RENDVÉDELMI SZERVNÉL MŰKÖDŐ EGÉSZSÉGÜGYI SZOLGÁLTATÓNÁL FOGLALKOZTATOTTAKRA/fejezet:XXXI EGYES RENDVÉDELMI SZERVEKRE VONATKOZÓ ELTÉRŐ RENDELKEZÉSEK/alcim:126 A hivatásos katasztrófavédelmi szerv hivatásos állományára vonatkozó szabályok" else
   if j == 17 then some "327" else
   if j == 18 then some "327/A" else
   if j == 19 then some "328" else
   if j == 20 then some "328/(1)" else
   if j == 21 then some "328/(2)" else
   if j == 22 then some "328/(3)" else
-  if j == 23 then some "resz:73 szolgálatteljesítési időben foglalkoztatás/part:124/B/alcim:126/A A büntetés-végrehajtási szervezet állományára vonatkozó szabályok" else
+  if j == 23 then some "resz:73 szolgálatteljesítési időben foglalkoztatás/part:A RENDVÉDELMI SZERVNÉL MŰKÖDŐ EGÉSZSÉGÜGYI SZOLGÁLTATÓNÁL FOGLALKOZTATOTTAKRA/fejezet:XXXI EGYES RENDVÉDELMI SZERVEKRE VONATKOZÓ ELTÉRŐ RENDELKEZÉSEK/alcim:126/A A büntetés-végrehajtási szervezet állományára vonatkozó szabályok" else
   if j == 24 then some "328/A" else
   if j == 25 then some "328/A/(1)" else
   if j == 26 then some "328/A/(2)" else
@@ -4199,10 +4199,10 @@ def p_2015_XLII_c62 (j : Nat) : Option String :=
   if j == 36 then some "328/A/(2)/j" else
   if j == 37 then some "328/A/(3)" else
   if j == 38 then some "328/B" else
-  if j == 39 then some "resz:73 szolgálatteljesítési időben foglalkoztatás/part:127" else
+  if j == 39 then some "resz:73 szolgálatteljesítési időben foglalkoztatás/part:A RENDVÉDELMI SZERVNÉL MŰKÖDŐ EGÉSZSÉGÜGYI SZOLGÁLTATÓNÁL FOGLALKOZTATOTTAKRA/fejezet:XXXI EGYES RENDVÉDELMI SZERVEKRE VONATKOZÓ ELTÉRŐ RENDELKEZÉSEK/alcim:127" else
   if j == 40 then some "329" else
   if j == 41 then some "330" else
-  if j == 42 then some "resz:73 szolgálatteljesítési időben foglalkoztatás/part:128" else
+  if j == 42 then some "resz:73 szolgálatteljesítési időben foglalkoztatás/part:A RENDVÉDELMI SZERVNÉL MŰKÖDŐ EGÉSZSÉGÜGYI SZOLGÁLTATÓNÁL FOGLALKOZTATOTTAKRA/fejezet:XXXI EGYES RENDVÉDELMI SZERVEKRE VONATKOZÓ ELTÉRŐ RENDELKEZÉSEK/alcim:128" else
   if j == 43 then some "331" else
   if j == 44 then some "332" else
   if j == 45 then some "333" else
