@@ -292,7 +292,7 @@ def p_2022_IV_c4 (j : Nat) : Option String :=
   if j == 15 then some "161" else
   if j == 16 then some "alcim:100 A jövedéki adóról szóló 2016. évi LXVIII. törvény módosítása" else
   if j == 17 then some "162" else
-  if j == 18 then some "part:101" else
+  if j == 18 then some "alcim:101" else
   if j == 19 then some "163" else
   if j == 20 then some "164" else
   if j == 21 then some "165" else
@@ -303,32 +303,32 @@ def p_2022_IV_c4 (j : Nat) : Option String :=
   if j == 26 then some "170" else
   if j == 27 then some "171" else
   if j == 28 then some "172" else
-  if j == 29 then some "part:101/alcim:102 Az ENSZ Éghajlatváltozási Keretegyezményben Részes Feleinek 21." else
+  if j == 29 then some "alcim:102 Az ENSZ Éghajlatváltozási Keretegyezményben Részes Feleinek 21." else
   if j == 30 then some "173" else
-  if j == 31 then some "part:101/alcim:103 A polgári perrendtartásról szóló 2016. évi CXXX. törvény módosítása" else
+  if j == 31 then some "alcim:103 A polgári perrendtartásról szóló 2016. évi CXXX. törvény módosítása" else
   if j == 32 then some "174" else
-  if j == 33 then some "part:101/alcim:104 A Honvédelmi Sportszövetségről szóló 2016. évi CXXXII. törvény módosítása" else
+  if j == 33 then some "alcim:104 A Honvédelmi Sportszövetségről szóló 2016. évi CXXXII. törvény módosítása" else
   if j == 34 then some "175" else
-  if j == 35 then some "part:101/alcim:105 A hivatalos statisztikáról szóló 2016. évi CLV. törvény módosítása" else
+  if j == 35 then some "alcim:105 A hivatalos statisztikáról szóló 2016. évi CLV. törvény módosítása" else
   if j == 36 then some "176" else
-  if j == 37 then some "part:101/alcim:106 Az ügyvédi tevékenységről szóló 2017. évi LXXVIII. törvény módosítása" else
+  if j == 37 then some "alcim:106 Az ügyvédi tevékenységről szóló 2017. évi LXXVIII. törvény módosítása" else
   if j == 38 then some "177" else
-  if j == 39 then some "part:101/alcim:107 A Magyarország Kormánya és Maryland Állam között a felsőoktatás területén" else
+  if j == 39 then some "alcim:107 A Magyarország Kormánya és Maryland Állam között a felsőoktatás területén" else
   if j == 40 then some "178" else
-  if j == 41 then some "part:101/alcim:108 A Magyarország és a Kínai Népköztársaság (Heilongjiang Tartomány Oktatási" else
+  if j == 41 then some "alcim:108 A Magyarország és a Kínai Népköztársaság (Heilongjiang Tartomány Oktatási" else
   if j == 42 then some "179" else
-  if j == 43 then some "part:101/alcim:109 Az Európai Táj Egyezményt módosító Jegyzőkönyv kihirdetéséről és a" else
+  if j == 43 then some "alcim:109 Az Európai Táj Egyezményt módosító Jegyzőkönyv kihirdetéséről és a" else
   if j == 44 then some "180" else
-  if j == 45 then some "part:101/alcim:110 A Budapest és az agglomeráció fejlesztésével összefüggő állami feladatokról," else
+  if j == 45 then some "alcim:110 A Budapest és az agglomeráció fejlesztésével összefüggő állami feladatokról," else
   if j == 46 then some "181" else
   if j == 47 then some "182" else
-  if j == 48 then some "part:101/alcim:111 A Magyarország és a Thaiföldi Királyság között a" else
+  if j == 48 then some "alcim:111 A Magyarország és a Thaiföldi Királyság között a" else
   if j == 49 then some "183" else
-  if j == 50 then some "part:101/alcim:112 A Magyarország Kormánya és Indiana Állam között a felsőoktatás területén" else
+  if j == 50 then some "alcim:112 A Magyarország Kormánya és Indiana Állam között a felsőoktatás területén" else
   if j == 51 then some "184" else
-  if j == 52 then some "part:101/alcim:113 Az oktatási nyilvántartásról szóló 2018. évi LXXXIX. törvény módosítása" else
+  if j == 52 then some "alcim:113 Az oktatási nyilvántartásról szóló 2018. évi LXXXIX. törvény módosítása" else
   if j == 53 then some "185" else
-  if j == 54 then some "part:101/alcim:114 A kormányzati igazgatásról szóló 2018. évi CXXV. törvény módosítása" else
+  if j == 54 then some "alcim:114 A kormányzati igazgatásról szóló 2018. évi CXXV. törvény módosítása" else
   if j == 55 then some "186" else
   if j == 56 then some "187" else
   if j == 57 then some "188" else
@@ -355,84 +355,84 @@ def p_2022_IV_c5 (j : Nat) : Option String :=
   if j == 11 then some "206" else
   if j == 12 then some "207" else
   if j == 13 then some "208" else
-  if j == 14 then some "part:101/alcim:115 A Magyarország Kormánya és az Oroszországi Föderáció Kormánya között a" else
+  if j == 14 then some "alcim:115 A Magyarország Kormánya és az Oroszországi Föderáció Kormánya között a" else
   if j == 15 then some "209" else
-  if j == 16 then some "part:101/alcim:116 A Magyarország Kormánya és a Szerb Köztársaság Kormánya között a" else
+  if j == 16 then some "alcim:116 A Magyarország Kormánya és a Szerb Köztársaság Kormánya között a" else
   if j == 17 then some "210" else
-  if j == 18 then some "part:101/alcim:117 A szakképzésről szóló 2019. évi LXXX. törvény módosítása" else
+  if j == 18 then some "alcim:117 A szakképzésről szóló 2019. évi LXXX. törvény módosítása" else
   if j == 19 then some "211" else
-  if j == 20 then some "part:101/alcim:118 Az Európai Határregisztrációs Rendszerrel, valamint az Európai" else
+  if j == 20 then some "alcim:118 Az Európai Határregisztrációs Rendszerrel, valamint az Európai" else
   if j == 21 then some "212" else
-  if j == 22 then some "part:101/alcim:119 A különleges jogállású szervekről és az általuk foglalkoztatottak" else
+  if j == 22 then some "alcim:119 A különleges jogállású szervekről és az általuk foglalkoztatottak" else
   if j == 23 then some "213" else
   if j == 24 then some "214" else
-  if j == 25 then some "part:101/alcim:120 A társadalombiztosítás ellátásaira jogosultakról, valamint ezen ellátások" else
+  if j == 25 then some "alcim:120 A társadalombiztosítás ellátásaira jogosultakról, valamint ezen ellátások" else
   if j == 26 then some "215" else
-  if j == 27 then some "part:101/alcim:121 Az egyházak szociális és gyermekvédelmi ellátások terén betöltött szerepének" else
+  if j == 27 then some "alcim:121 Az egyházak szociális és gyermekvédelmi ellátások terén betöltött szerepének" else
   if j == 28 then some "216" else
-  if j == 29 then some "part:101/alcim:122 A Schengeni Információs Rendszer keretében történő információcserével" else
+  if j == 29 then some "alcim:122 A Schengeni Információs Rendszer keretében történő információcserével" else
   if j == 30 then some "217" else
-  if j == 31 then some "part:101/alcim:123 A Közép-európai Oktatási Alapítványról és a Közép-európai Oktatási Alapítvány" else
+  if j == 31 then some "alcim:123 A Közép-európai Oktatási Alapítványról és a Közép-európai Oktatási Alapítvány" else
   if j == 32 then some "218" else
-  if j == 33 then some "part:101/alcim:124 A Nemzeti Adó- és Vámhivatal személyi állományának jogállásáról szóló 2020." else
+  if j == 33 then some "alcim:124 A Nemzeti Adó- és Vámhivatal személyi állományának jogállásáról szóló 2020." else
   if j == 34 then some "219" else
   if j == 35 then some "220" else
   if j == 36 then some "221" else
-  if j == 37 then some "part:101/alcim:125 A közfeladatot ellátó közérdekű vagyonkezelő alapítványokról szóló 2021. évi" else
+  if j == 37 then some "alcim:125 A közfeladatot ellátó közérdekű vagyonkezelő alapítványokról szóló 2021. évi" else
   if j == 38 then some "222" else
-  if j == 39 then some "part:101/alcim:126 A Budapesti Gazdasági Egyetemért Alapítványról, a Budapesti Gazdasági" else
+  if j == 39 then some "alcim:126 A Budapesti Gazdasági Egyetemért Alapítványról, a Budapesti Gazdasági" else
   if j == 40 then some "223" else
-  if j == 41 then some "part:101/alcim:127 A Dunaújvárosi Egyetemért Alapítványról, a Dunaújvárosi Egyetemért Alapítvány" else
+  if j == 41 then some "alcim:127 A Dunaújvárosi Egyetemért Alapítványról, a Dunaújvárosi Egyetemért Alapítvány" else
   if j == 42 then some "224" else
-  if j == 43 then some "part:101/alcim:128 A Gróf Tisza István Debreceni Egyetemért Alapítványról, a Gróf Tisza István" else
+  if j == 43 then some "alcim:128 A Gróf Tisza István Debreceni Egyetemért Alapítványról, a Gróf Tisza István" else
   if j == 44 then some "225" else
-  if j == 45 then some "part:101/alcim:129 A Magyar Táncművészeti Egyetemért Alapítványról, a Magyar Táncművészeti" else
+  if j == 45 then some "alcim:129 A Magyar Táncművészeti Egyetemért Alapítványról, a Magyar Táncművészeti" else
   if j == 46 then some "226" else
-  if j == 47 then some "part:101/alcim:130 A Nemzeti Egészségügyi és Orvosképzésért Alapítványról, a Nemzeti" else
+  if j == 47 then some "alcim:130 A Nemzeti Egészségügyi és Orvosképzésért Alapítványról, a Nemzeti" else
   if j == 48 then some "227" else
-  if j == 49 then some "part:101/alcim:131 A Nyíregyházi Egyetemért Alapítványról, a Nyíregyházi Egyetemért Alapítvány" else
+  if j == 49 then some "alcim:131 A Nyíregyházi Egyetemért Alapítványról, a Nyíregyházi Egyetemért Alapítvány" else
   if j == 50 then some "228" else
-  if j == 51 then some "part:101/alcim:132 A Rudolf Kalman Óbudai Egyetemért Alapítványról, a Rudolf Kalman Óbudai" else
+  if j == 51 then some "alcim:132 A Rudolf Kalman Óbudai Egyetemért Alapítványról, a Rudolf Kalman Óbudai" else
   if j == 52 then some "229" else
-  if j == 53 then some "part:101/alcim:133 A Szegedi Tudományegyetemért Alapítványról, a Szegedi Tudományegyetemért" else
+  if j == 53 then some "alcim:133 A Szegedi Tudományegyetemért Alapítványról, a Szegedi Tudományegyetemért" else
   if j == 54 then some "230" else
-  if j == 55 then some "part:101/alcim:134 A Testnevelési Egyetemért Alapítványról, a Testnevelési Egyetemért Alapítvány" else
+  if j == 55 then some "alcim:134 A Testnevelési Egyetemért Alapítványról, a Testnevelési Egyetemért Alapítvány" else
   if j == 56 then some "231" else
-  if j == 57 then some "part:101/alcim:135 A Tokaj-Hegyalja Egyetemért Alapítványról, a Tokaj-Hegyalja Egyetemért" else
+  if j == 57 then some "alcim:135 A Tokaj-Hegyalja Egyetemért Alapítványról, a Tokaj-Hegyalja Egyetemért" else
   if j == 58 then some "232" else
-  if j == 59 then some "part:101/alcim:136 Az Universitas Quinqueecclesiensis Alapítványról, az Universitas" else
+  if j == 59 then some "alcim:136 Az Universitas Quinqueecclesiensis Alapítványról, az Universitas" else
   if j == 60 then some "233" else
-  if j == 61 then some "part:101/alcim:137 A Szabályozott Tevékenységek Felügyeleti Hatóságáról szóló 2021. évi XXXII." else
+  if j == 61 then some "alcim:137 A Szabályozott Tevékenységek Felügyeleti Hatóságáról szóló 2021. évi XXXII." else
   if j == 62 then some "234" else
-  if j == 63 then some "part:101/alcim:138 A Magyarország Kormánya és az Oroszországi Föderáció Kormánya között a" else
+  if j == 63 then some "alcim:138 A Magyarország Kormánya és az Oroszországi Föderáció Kormánya között a" else
   none
 
 def p_2022_IV_c6 (j : Nat) : Option String :=
   if j == 0 then some "235" else
-  if j == 1 then some "part:101/alcim:139 A Budapest Diákváros megvalósításáról szóló 2021. évi LXXX. törvény módosítása" else
+  if j == 1 then some "alcim:139 A Budapest Diákváros megvalósításáról szóló 2021. évi LXXX. törvény módosítása" else
   if j == 2 then some "236" else
-  if j == 3 then some "part:101/alcim:140 A Fudan Hungary Egyetemért Alapítványról, a Fudan Hungary Egyetemért" else
+  if j == 3 then some "alcim:140 A Fudan Hungary Egyetemért Alapítványról, a Fudan Hungary Egyetemért" else
   if j == 4 then some "237" else
-  if j == 5 then some "part:101/alcim:141 A védelmi és biztonsági tevékenységek összehangolásáról szóló 2021. évi" else
+  if j == 5 then some "alcim:141 A védelmi és biztonsági tevékenységek összehangolásáról szóló 2021. évi" else
   if j == 6 then some "238" else
   if j == 7 then some "238/(1)" else
   if j == 8 then some "238/(2)" else
-  if j == 9 then some "part:101/alcim:142 A Magyarország Kormánya és Ukrajna Miniszteri Kabinetje között a végzettséget" else
+  if j == 9 then some "alcim:142 A Magyarország Kormánya és Ukrajna Miniszteri Kabinetje között a végzettséget" else
   if j == 10 then some "239" else
-  if j == 11 then some "part:101/alcim:143 Az ingatlan-nyilvántartásról szóló 2021. évi C. törvény eltérő szöveggel" else
+  if j == 11 then some "alcim:143 Az ingatlan-nyilvántartásról szóló 2021. évi C. törvény eltérő szöveggel" else
   if j == 12 then some "240" else
-  if j == 13 then some "part:101/alcim:144 Az egyes eljárások korszerűsítését és a polgárok biztonságának további" else
+  if j == 13 then some "alcim:144 Az egyes eljárások korszerűsítését és a polgárok biztonságának további" else
   if j == 14 then some "241" else
-  if j == 15 then some "part:145" else
+  if j == 15 then some "alcim:145" else
   if j == 16 then some "242" else
-  if j == 17 then some "part:145/alcim:146 A határok, a vízumügy, a rendőrségi és igazságügyi együttműködés, valamint a" else
+  if j == 17 then some "alcim:146 A határok, a vízumügy, a rendőrségi és igazságügyi együttműködés, valamint a" else
   if j == 18 then some "243" else
   if j == 19 then some "244" else
-  if j == 20 then some "part:145/alcim:147 A honvédelemről és a Magyar Honvédségről szóló 2021. évi CXL. törvény" else
+  if j == 20 then some "alcim:147 A honvédelemről és a Magyar Honvédségről szóló 2021. évi CXL. törvény" else
   if j == 21 then some "245" else
   if j == 22 then some "246" else
   if j == 23 then some "247" else
-  if j == 24 then some "part:145/alcim:148 Záró rendelkezések" else
+  if j == 24 then some "alcim:148 Záró rendelkezések" else
   if j == 25 then some "248" else
   if j == 26 then some "248/(1)" else
   if j == 27 then some "248/(2)" else

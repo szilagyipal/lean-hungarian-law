@@ -3076,64 +3076,64 @@ def p_2023_XC_c45 (j : Nat) : Option String :=
   if j == 52 then some "308" else
   if j == 53 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:166 A lakások és helyiségek bérletére, valamint az elidegenítésükre vonatkozó" else
   if j == 54 then some "309" else
-  if j == 55 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167" else
+  if j == 55 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:167" else
   if j == 56 then some "310" else
   if j == 57 then some "311" else
-  if j == 58 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:168 A bírósági végrehajtásról szóló 1994. évi LIII. törvény módosítása" else
+  if j == 58 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:168 A bírósági végrehajtásról szóló 1994. évi LIII. törvény módosítása" else
   if j == 59 then some "312" else
-  if j == 60 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:169 A szabadalmi ügyvivőkről szóló 1995. évi XXXII. törvény módosítása" else
+  if j == 60 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:169 A szabadalmi ügyvivőkről szóló 1995. évi XXXII. törvény módosítása" else
   if j == 61 then some "313" else
-  if j == 62 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:170 A légiközlekedésről szóló 1995. évi XCVII. törvény módosítása" else
+  if j == 62 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:170 A légiközlekedésről szóló 1995. évi XCVII. törvény módosítása" else
   if j == 63 then some "314" else
   none
 
 def p_2023_XC_c46 (j : Nat) : Option String :=
-  if j == 0 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:171 A személyi jövedelemadóról szóló 1995. évi CXVII. törvény módosítása" else
+  if j == 0 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:171 A személyi jövedelemadóról szóló 1995. évi CXVII. törvény módosítása" else
   if j == 1 then some "315" else
   if j == 2 then some "316" else
   if j == 3 then some "317" else
-  if j == 4 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:172 A nemzetbiztonsági szolgálatokról szóló 1995. évi CXXV. törvény módosítása" else
+  if j == 4 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:172 A nemzetbiztonsági szolgálatokról szóló 1995. évi CXXV. törvény módosítása" else
   if j == 5 then some "318" else
   if j == 6 then some "319" else
   if j == 7 then some "320" else
-  if j == 8 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:173 A személyazonosító jel helyébe lépő azonosítási módokról és az azonosító" else
+  if j == 8 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:173 A személyazonosító jel helyébe lépő azonosítási módokról és az azonosító" else
   if j == 9 then some "321" else
-  if j == 10 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:174 A nemzetközi bűnügyi jogsegélyről szóló 1996. évi XXXVIII. törvény módosítása" else
+  if j == 10 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:174 A nemzetközi bűnügyi jogsegélyről szóló 1996. évi XXXVIII. törvény módosítása" else
   if j == 11 then some "322" else
-  if j == 12 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:175 A tervező- és szakértő mérnökök, valamint építészek szakmai kamaráiról szóló" else
+  if j == 12 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:175 A tervező- és szakértő mérnökök, valamint építészek szakmai kamaráiról szóló" else
   if j == 13 then some "323" else
-  if j == 14 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:176 A lakástakarékpénztárakról szóló 1996. évi CXIII. törvény módosítása" else
+  if j == 14 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:176 A lakástakarékpénztárakról szóló 1996. évi CXIII. törvény módosítása" else
   if j == 15 then some "324" else
-  if j == 16 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:177 A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI." else
+  if j == 16 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:177 A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI." else
   if j == 17 then some "325" else
-  if j == 18 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:178 Az egészségügyről szóló 1997. évi CLIV. törvény módosítása" else
+  if j == 18 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:178 Az egészségügyről szóló 1997. évi CLIV. törvény módosítása" else
   if j == 19 then some "326" else
-  if j == 20 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:179 A külföldre utazásról szóló 1998. évi XII. törvény módosítása" else
+  if j == 20 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:179 A külföldre utazásról szóló 1998. évi XII. törvény módosítása" else
   if j == 21 then some "327" else
-  if j == 22 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:180 A fogyatékos személyek jogairól és esélyegyenlőségük biztosításáról szóló" else
+  if j == 22 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:180 A fogyatékos személyek jogairól és esélyegyenlőségük biztosításáról szóló" else
   if j == 23 then some "328" else
-  if j == 24 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:181 A családok támogatásáról szóló 1998. évi LXXXIV. törvény módosítása" else
+  if j == 24 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:181 A családok támogatásáról szóló 1998. évi LXXXIV. törvény módosítása" else
   if j == 25 then some "329" else
-  if j == 26 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:182 A szomszédos államokban élő magyarokról szóló 2001. évi LXII. törvény módosítása" else
+  if j == 26 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:182 A szomszédos államokban élő magyarokról szóló 2001. évi LXII. törvény módosítása" else
   if j == 27 then some "330" else
-  if j == 28 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:183 A büntetőeljárásban résztvevők, az igazságszolgáltatást segítők Védelmi" else
+  if j == 28 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:183 A büntetőeljárásban résztvevők, az igazságszolgáltatást segítők Védelmi" else
   if j == 29 then some "331" else
-  if j == 30 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:184 A devizakorlátozások megszüntetéséről, valamint egyes kapcsolódó törvények" else
+  if j == 30 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:184 A devizakorlátozások megszüntetéséről, valamint egyes kapcsolódó törvények" else
   if j == 31 then some "332" else
-  if j == 32 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:185 A külföldi bizonyítványok és oklevelek elismeréséről szóló 2001. évi C." else
+  if j == 32 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:185 A külföldi bizonyítványok és oklevelek elismeréséről szóló 2001. évi C." else
   if j == 33 then some "333" else
   if j == 34 then some "334" else
   if j == 35 then some "335" else
-  if j == 36 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:186 A jogi segítségnyújtásról szóló 2003. évi LXXX. törvény módosítása" else
+  if j == 36 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:186 A jogi segítségnyújtásról szóló 2003. évi LXXX. törvény módosítása" else
   if j == 37 then some "336" else
   if j == 38 then some "337" else
   if j == 39 then some "338" else
   if j == 40 then some "339" else
-  if j == 41 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:187 A mozgóképről szóló 2004. évi II. törvény módosítása" else
+  if j == 41 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:187 A mozgóképről szóló 2004. évi II. törvény módosítása" else
   if j == 42 then some "340" else
-  if j == 43 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:188 A közérdekű önkéntes tevékenységről szóló 2005. évi LXXXVIII. törvény módosítása" else
+  if j == 43 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:188 A közérdekű önkéntes tevékenységről szóló 2005. évi LXXXVIII. törvény módosítása" else
   if j == 44 then some "341" else
-  if j == 45 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:189 A szabad mozgás és tartózkodás jogával rendelkező személyek beutazásáról és" else
+  if j == 45 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:189 A szabad mozgás és tartózkodás jogával rendelkező személyek beutazásáról és" else
   if j == 46 then some "342" else
   if j == 47 then some "343" else
   if j == 48 then some "344" else
@@ -3142,79 +3142,79 @@ def p_2023_XC_c46 (j : Nat) : Option String :=
   if j == 51 then some "347" else
   if j == 52 then some "348" else
   if j == 53 then some "349" else
-  if j == 54 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:190 A harmadik országbeli állampolgárok beutazásáról és tartózkodásáról szóló" else
+  if j == 54 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:190 A harmadik országbeli állampolgárok beutazásáról és tartózkodásáról szóló" else
   if j == 55 then some "350" else
   if j == 56 then some "351" else
-  if j == 57 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:191 A menedékjogról szóló 2007. évi LXXX. törvény módosítása" else
+  if j == 57 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:191 A menedékjogról szóló 2007. évi LXXX. törvény módosítása" else
   if j == 58 then some "352" else
   if j == 59 then some "353" else
-  if j == 60 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:192 A lakáscélú kölcsönökre vonatkozó állami készfizető kezességről szóló 2009." else
+  if j == 60 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:192 A lakáscélú kölcsönökre vonatkozó állami készfizető kezességről szóló 2009." else
   if j == 61 then some "354" else
-  if j == 62 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:193 Az egyéni vállalkozóról és az egyéni cégről szóló 2009. évi CXV." else
+  if j == 62 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:193 Az egyéni vállalkozóról és az egyéni cégről szóló 2009. évi CXV." else
   if j == 63 then some "355" else
   none
 
 def p_2023_XC_c47 (j : Nat) : Option String :=
-  if j == 0 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:194 A magyar jelnyelvről és a magyar jelnyelv használatáról szóló 2009. évi" else
+  if j == 0 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:194 A magyar jelnyelvről és a magyar jelnyelv használatáról szóló 2009. évi" else
   if j == 1 then some "356" else
-  if j == 2 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:195 Az anyakönyvi eljárásról szóló 2010. évi I. törvény módosítása" else
+  if j == 2 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:195 Az anyakönyvi eljárásról szóló 2010. évi I. törvény módosítása" else
   if j == 3 then some "357" else
-  if j == 4 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:196 Az egyszerűsített foglalkoztatásról szóló 2010. évi LXXV. törvény módosítása" else
+  if j == 4 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:196 Az egyszerűsített foglalkoztatásról szóló 2010. évi LXXV. törvény módosítása" else
   if j == 5 then some "358" else
-  if j == 6 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:197 A devizakölcsönök törlesztési árfolyamának rögzítéséről és a lakóingatlanok" else
+  if j == 6 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:197 A devizakölcsönök törlesztési árfolyamának rögzítéséről és a lakóingatlanok" else
   if j == 7 then some "359" else
-  if j == 8 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:198 A közfoglalkoztatásról és a közfoglalkoztatáshoz kapcsolódó, valamint egyéb" else
+  if j == 8 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:198 A közfoglalkoztatásról és a közfoglalkoztatáshoz kapcsolódó, valamint egyéb" else
   if j == 9 then some "360" else
-  if j == 10 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:199 A Nemzeti Közszolgálati Egyetemről, valamint a közigazgatási, rendészeti és" else
+  if j == 10 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:199 A Nemzeti Közszolgálati Egyetemről, valamint a közigazgatási, rendészeti és" else
   if j == 11 then some "361" else
-  if j == 12 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:200 A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosítása" else
+  if j == 12 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:200 A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosítása" else
   if j == 13 then some "362" else
-  if j == 14 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:201 A megváltozott munkaképességű személyek ellátásairól és egyes törvények" else
+  if j == 14 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:201 A megváltozott munkaképességű személyek ellátásairól és egyes törvények" else
   if j == 15 then some "363" else
-  if j == 16 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:202 A nemzeti felsőoktatásról szóló 2011. évi CCIV. törvény módosítása" else
+  if j == 16 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:202 A nemzeti felsőoktatásról szóló 2011. évi CCIV. törvény módosítása" else
   if j == 17 then some "364" else
-  if j == 18 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:203 A szabálysértésekről, a szabálysértési eljárásról és a szabálysértési" else
+  if j == 18 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:203 A szabálysértésekről, a szabálysértési eljárásról és a szabálysértési" else
   if j == 19 then some "365" else
   if j == 20 then some "366" else
-  if j == 21 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:204 A munka törvénykönyvéről szóló 2012. évi I. törvény hatálybalépésével" else
+  if j == 21 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:204 A munka törvénykönyvéről szóló 2012. évi I. törvény hatálybalépésével" else
   if j == 22 then some "367" else
-  if j == 23 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:205 A Büntető Törvénykönyvről szóló 2012. évi C. törvény módosítása" else
+  if j == 23 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:205 A Büntető Törvénykönyvről szóló 2012. évi C. törvény módosítása" else
   if j == 24 then some "368" else
   if j == 25 then some "369" else
-  if j == 26 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:206 A Schengeni Információs Rendszer második generációja keretében történő" else
+  if j == 26 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:206 A Schengeni Információs Rendszer második generációja keretében történő" else
   if j == 27 then some "370" else
-  if j == 28 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:207 A felnőttképzésről szóló 2013. évi LXXVII. törvény módosítása" else
+  if j == 28 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:207 A felnőttképzésről szóló 2013. évi LXXVII. törvény módosítása" else
   if j == 29 then some "371" else
-  if j == 30 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:208 A körözési nyilvántartási rendszerről és a személyek, dolgok felkutatásáról" else
+  if j == 30 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:208 A körözési nyilvántartási rendszerről és a személyek, dolgok felkutatásáról" else
   if j == 31 then some "372" else
   if j == 32 then some "373" else
-  if j == 33 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:209 A büntetések, az intézkedések, egyes kényszerintézkedések és a szabálysértési" else
+  if j == 33 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:209 A büntetések, az intézkedések, egyes kényszerintézkedések és a szabálysértési" else
   if j == 34 then some "374" else
-  if j == 35 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:210 A közbeszerzésekről szóló 2015. évi CXLIII. törvény módosítása" else
+  if j == 35 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:210 A közbeszerzésekről szóló 2015. évi CXLIII. törvény módosítása" else
   if j == 36 then some "375" else
-  if j == 37 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:211 Az arcképelemzési nyilvántartásról és az arcképelemző rendszerről szóló 2015." else
+  if j == 37 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:211 Az arcképelemzési nyilvántartásról és az arcképelemző rendszerről szóló 2015." else
   if j == 38 then some "376" else
   if j == 39 then some "377" else
   if j == 40 then some "378" else
-  if j == 41 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:212 Az elektronikus ügyintézés és a bizalmi szolgáltatások általános szabályairól" else
+  if j == 41 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:212 Az elektronikus ügyintézés és a bizalmi szolgáltatások általános szabályairól" else
   if j == 42 then some "379" else
-  if j == 43 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:213 A nemzeti otthonteremtési közösségekről szóló 2016. évi XV. törvény módosítása" else
+  if j == 43 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:213 A nemzeti otthonteremtési közösségekről szóló 2016. évi XV. törvény módosítása" else
   if j == 44 then some "380" else
-  if j == 45 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:214 A védelmi és biztonsági célú beszerzésekről szóló 2016. évi XXX. törvény" else
+  if j == 45 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:214 A védelmi és biztonsági célú beszerzésekről szóló 2016. évi XXX. törvény" else
   if j == 46 then some "381" else
-  if j == 47 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:215 Az ügyvédi tevékenységről szóló 2017. évi LXXVIII. törvény módosítása" else
+  if j == 47 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:215 Az ügyvédi tevékenységről szóló 2017. évi LXXVIII. törvény módosítása" else
   if j == 48 then some "382" else
-  if j == 49 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:216 A büntetőeljárásról szóló 2017. évi XC. törvény módosítása" else
+  if j == 49 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:216 A büntetőeljárásról szóló 2017. évi XC. törvény módosítása" else
   if j == 50 then some "383" else
-  if j == 51 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:217 Az adóhatóság által foganatosítandó végrehajtási eljárásokról szóló 2017. évi" else
+  if j == 51 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:217 Az adóhatóság által foganatosítandó végrehajtási eljárásokról szóló 2017. évi" else
   if j == 52 then some "384" else
-  if j == 53 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:218 A szociális hozzájárulási adóról szóló 2018. évi LII. törvény módosítása" else
+  if j == 53 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:218 A szociális hozzájárulási adóról szóló 2018. évi LII. törvény módosítása" else
   if j == 54 then some "385" else
-  if j == 55 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:219 A gyülekezési jogról szóló 2018. évi LV. törvény módosítása" else
+  if j == 55 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:219 A gyülekezési jogról szóló 2018. évi LV. törvény módosítása" else
   if j == 56 then some "386" else
-  if j == 57 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:220 Az oktatási nyilvántartásról szóló 2018. évi LXXXIX. törvény módosítása" else
+  if j == 57 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:220 Az oktatási nyilvántartásról szóló 2018. évi LXXXIX. törvény módosítása" else
   if j == 58 then some "387" else
-  if j == 59 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:167/alcim:221 A Nemzeti Eszközkezelő Programban részt vevő természetes személyek" else
+  if j == 59 then some "resz:10 A HARMADIK ORSZÁGBELI ÁLLAMPOLGÁROK ADATAINAK KEZELÉSÉRE VONATKOZÓ SZABÁLYOK/part:ZÁRÓ RENDELKEZÉSEK/fejezet:XXXIV EGYES TÖRVÉNYEKET MÓDOSÍTÓ RENDELKEZÉSEK/alcim:221 A Nemzeti Eszközkezelő Programban részt vevő természetes személyek" else
   none
 
 def p_2023_XC (i : Nat) : Option String :=

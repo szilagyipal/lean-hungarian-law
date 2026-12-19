@@ -288,10 +288,10 @@ def p_2012_CLIX_c4 (j : Nat) : Option String :=
   if j == 11 then some "21/A/(3)" else
   if j == 12 then some "21/A/(4)" else
   if j == 13 then some "21/A/(5)" else
-  if j == 14 then some "part:16" else
+  if j == 14 then some "fejezet:IV AZ EGYETEMES POSTAI SZOLGÁLTATÁS/alcim:16" else
   if j == 15 then some "22" else
   if j == 16 then some "23" else
-  if j == 17 then some "part:16/alcim:17 Az egyetemes postai szolgáltató különleges jogai és kötelezettségei" else
+  if j == 17 then some "fejezet:IV AZ EGYETEMES POSTAI SZOLGÁLTATÁS/alcim:17 Az egyetemes postai szolgáltató különleges jogai és kötelezettségei" else
   if j == 18 then some "24" else
   if j == 19 then some "24/(1)" else
   if j == 20 then some "24/(2)" else
@@ -330,7 +330,7 @@ def p_2012_CLIX_c4 (j : Nat) : Option String :=
   if j == 53 then some "30/(3)" else
   if j == 54 then some "30/(4)" else
   if j == 55 then some "30/(5)" else
-  if j == 56 then some "part:16/alcim:19 Az egyetemes postai szolgáltató egyéb jogai és kötelezettségei" else
+  if j == 56 then some "fejezet:IV AZ EGYETEMES POSTAI SZOLGÁLTATÁS/alcim:19 Az egyetemes postai szolgáltató egyéb jogai és kötelezettségei" else
   if j == 57 then some "31" else
   if j == 58 then some "31/(1)" else
   if j == 59 then some "31/(2)" else
@@ -355,7 +355,7 @@ def p_2012_CLIX_c5 (j : Nat) : Option String :=
   if j == 11 then some "32/(12)" else
   if j == 12 then some "32/(13)" else
   if j == 13 then some "32/(14)" else
-  if j == 14 then some "part:16/alcim:20 Egyetemes postai szolgáltató közreműködése közszolgáltatásokban" else
+  if j == 14 then some "fejezet:IV AZ EGYETEMES POSTAI SZOLGÁLTATÁS/alcim:20 Egyetemes postai szolgáltató közreműködése közszolgáltatásokban" else
   if j == 15 then some "33" else
   if j == 16 then some "33/(1)" else
   if j == 17 then some "33/(2)" else
@@ -367,7 +367,7 @@ def p_2012_CLIX_c5 (j : Nat) : Option String :=
   if j == 23 then some "33/(3)/a" else
   if j == 24 then some "33/(3)/b" else
   if j == 25 then some "33/(4)" else
-  if j == 26 then some "part:16/alcim:21 Az egyetemes postai szolgáltatás korlátozása, szünetelése" else
+  if j == 26 then some "fejezet:IV AZ EGYETEMES POSTAI SZOLGÁLTATÁS/alcim:21 Az egyetemes postai szolgáltatás korlátozása, szünetelése" else
   if j == 27 then some "34" else
   if j == 28 then some "34/(1)" else
   if j == 29 then some "34/(2)" else
@@ -377,8 +377,8 @@ def p_2012_CLIX_c5 (j : Nat) : Option String :=
   if j == 33 then some "34/(4)" else
   if j == 34 then some "34/(5)" else
   if j == 35 then some "34/(6)" else
-  if j == 36 then some "part:16/fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA" else
-  if j == 37 then some "part:16/fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA/alcim:22 A postai szolgáltatás nyújtásának általános szabályai" else
+  if j == 36 then some "fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA" else
+  if j == 37 then some "fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA/alcim:22 A postai szolgáltatás nyújtásának általános szabályai" else
   if j == 38 then some "35" else
   if j == 39 then some "35/(1)" else
   if j == 40 then some "35/(2)" else
@@ -397,7 +397,7 @@ def p_2012_CLIX_c5 (j : Nat) : Option String :=
   if j == 53 then some "37/(2)" else
   if j == 54 then some "37/(3)" else
   if j == 55 then some "38" else
-  if j == 56 then some "part:16/fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA/alcim:23 A postai szolgáltatási szerződés általános szabályai" else
+  if j == 56 then some "fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA/alcim:23 A postai szolgáltatási szerződés általános szabályai" else
   if j == 57 then some "39" else
   if j == 58 then some "39/(1)" else
   if j == 59 then some "39/(2)" else
@@ -416,7 +416,7 @@ def p_2012_CLIX_c6 (j : Nat) : Option String :=
   if j == 5 then some "39/(9a)/b" else
   if j == 6 then some "39/(9b)" else
   if j == 7 then some "39/(10)" else
-  if j == 8 then some "part:16/fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA/alcim:24 A postai szolgáltatási szerződés létrejötte" else
+  if j == 8 then some "fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA/alcim:24 A postai szolgáltatási szerződés létrejötte" else
   if j == 9 then some "40" else
   if j == 10 then some "40/(1)" else
   if j == 11 then some "40/(2)" else
@@ -433,7 +433,7 @@ def p_2012_CLIX_c6 (j : Nat) : Option String :=
   if j == 22 then some "40/(9)" else
   if j == 23 then some "40/(10)" else
   if j == 24 then some "40/(11)" else
-  if j == 25 then some "part:16/fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA/alcim:25 A postai szolgáltatási szerződés teljesítése, a küldemény kézbesítése" else
+  if j == 25 then some "fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA/alcim:25 A postai szolgáltatási szerződés teljesítése, a küldemény kézbesítése" else
   if j == 26 then some "41" else
   if j == 27 then some "41/(1)" else
   if j == 28 then some "41/(2)" else
@@ -466,7 +466,7 @@ def p_2012_CLIX_c6 (j : Nat) : Option String :=
   if j == 55 then some "42/(8)" else
   if j == 56 then some "42/(9)" else
   if j == 57 then some "43" else
-  if j == 58 then some "part:16/fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA/alcim:26 A postai szolgáltató kártérítési felelőssége" else
+  if j == 58 then some "fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA/alcim:26 A postai szolgáltató kártérítési felelőssége" else
   if j == 59 then some "44" else
   if j == 60 then some "44/(1)" else
   if j == 61 then some "44/(2)" else
@@ -479,7 +479,7 @@ def p_2012_CLIX_c7 (j : Nat) : Option String :=
   if j == 1 then some "44/(6)" else
   if j == 2 then some "44/(7)" else
   if j == 3 then some "44/(8)" else
-  if j == 4 then some "part:16/fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA/alcim:27 Felelősség a postai küldemény megsemmisüléséért, elveszéséért, megsérüléséért" else
+  if j == 4 then some "fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA/alcim:27 Felelősség a postai küldemény megsemmisüléséért, elveszéséért, megsérüléséért" else
   if j == 5 then some "45" else
   if j == 6 then some "45/(1)" else
   if j == 7 then some "45/(1)/a" else
@@ -503,7 +503,7 @@ def p_2012_CLIX_c7 (j : Nat) : Option String :=
   if j == 25 then some "47/(4)" else
   if j == 26 then some "47/(4)/a" else
   if j == 27 then some "47/(4)/b" else
-  if j == 28 then some "part:16/fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA/alcim:28 Felelősség a postai küldemény késedelmes kézbesítéséért" else
+  if j == 28 then some "fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA/alcim:28 Felelősség a postai küldemény késedelmes kézbesítéséért" else
   if j == 29 then some "48" else
   if j == 30 then some "48/(1)" else
   if j == 31 then some "48/(2)" else
@@ -511,11 +511,11 @@ def p_2012_CLIX_c7 (j : Nat) : Option String :=
   if j == 33 then some "48/(3)/a" else
   if j == 34 then some "48/(3)/b" else
   if j == 35 then some "48/(3)/c" else
-  if j == 36 then some "part:16/fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA/alcim:29 A kártérítés különös esetei" else
+  if j == 36 then some "fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA/alcim:29 A kártérítés különös esetei" else
   if j == 37 then some "49" else
   if j == 38 then some "49/(1)" else
   if j == 39 then some "49/(2)" else
-  if j == 40 then some "part:16/fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA/alcim:30 A kártérítési igény érvényesítése" else
+  if j == 40 then some "fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA/alcim:30 A kártérítési igény érvényesítése" else
   if j == 41 then some "50" else
   if j == 42 then some "50/(1)" else
   if j == 43 then some "50/(2)" else
@@ -535,10 +535,10 @@ def p_2012_CLIX_c7 (j : Nat) : Option String :=
   if j == 57 then some "51/(5)/c" else
   if j == 58 then some "51/(6)" else
   if j == 59 then some "51/(7)" else
-  if j == 60 then some "part:16/fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA/alcim:31 A postai küldemény által okozott kár" else
+  if j == 60 then some "fejezet:V A POSTAI SZOLGÁLTATÁS NYÚJTÁSA/alcim:31 A postai küldemény által okozott kár" else
   if j == 61 then some "52" else
-  if j == 62 then some "part:16/fejezet:VI ADAT- ÉS TITOKVÉDELEM, PANASZKEZELÉS" else
-  if j == 63 then some "part:16/fejezet:VI ADAT- ÉS TITOKVÉDELEM, PANASZKEZELÉS/alcim:32 Adatszolgáltatás" else
+  if j == 62 then some "fejezet:VI ADAT- ÉS TITOKVÉDELEM, PANASZKEZELÉS" else
+  if j == 63 then some "fejezet:VI ADAT- ÉS TITOKVÉDELEM, PANASZKEZELÉS/alcim:32 Adatszolgáltatás" else
   none
 
 def p_2012_CLIX_c8 (j : Nat) : Option String :=
@@ -548,7 +548,7 @@ def p_2012_CLIX_c8 (j : Nat) : Option String :=
   if j == 3 then some "53/(3)" else
   if j == 4 then some "53/(4)" else
   if j == 5 then some "53/(5)" else
-  if j == 6 then some "part:16/fejezet:VI ADAT- ÉS TITOKVÉDELEM, PANASZKEZELÉS/alcim:33 Személyes adatok védelme, titokvédelmi kötelezettség" else
+  if j == 6 then some "fejezet:VI ADAT- ÉS TITOKVÉDELEM, PANASZKEZELÉS/alcim:33 Személyes adatok védelme, titokvédelmi kötelezettség" else
   if j == 7 then some "54" else
   if j == 8 then some "54/(1)" else
   if j == 9 then some "54/(2)" else
@@ -568,9 +568,9 @@ def p_2012_CLIX_c8 (j : Nat) : Option String :=
   if j == 23 then some "55/(5)" else
   if j == 24 then some "55/(6)" else
   if j == 25 then some "55/(7)" else
-  if j == 26 then some "part:16/fejezet:VI ADAT- ÉS TITOKVÉDELEM, PANASZKEZELÉS/alcim:34 A postai alkalmazott, megbízott és közreműködő adat- és titokvédelmi felelőssége" else
+  if j == 26 then some "fejezet:VI ADAT- ÉS TITOKVÉDELEM, PANASZKEZELÉS/alcim:34 A postai alkalmazott, megbízott és közreműködő adat- és titokvédelmi felelőssége" else
   if j == 27 then some "56" else
-  if j == 28 then some "part:16/fejezet:VI ADAT- ÉS TITOKVÉDELEM, PANASZKEZELÉS/alcim:35 Panaszkezelés, ügyfélszolgálat" else
+  if j == 28 then some "fejezet:VI ADAT- ÉS TITOKVÉDELEM, PANASZKEZELÉS/alcim:35 Panaszkezelés, ügyfélszolgálat" else
   if j == 29 then some "57" else
   if j == 30 then some "57/(1)" else
   if j == 31 then some "57/(2)" else
@@ -589,8 +589,8 @@ def p_2012_CLIX_c8 (j : Nat) : Option String :=
   if j == 44 then some "57/(12)" else
   if j == 45 then some "57/(13)" else
   if j == 46 then some "57/(14)" else
-  if j == 47 then some "part:16/fejezet:VII SZÁMVITELI KÖVETELMÉNYEK" else
-  if j == 48 then some "part:16/fejezet:VII SZÁMVITELI KÖVETELMÉNYEK/alcim:36 A postai szolgáltatások bevételei, költségei és ráfordításai kimutatására" else
+  if j == 47 then some "fejezet:VII SZÁMVITELI KÖVETELMÉNYEK" else
+  if j == 48 then some "fejezet:VII SZÁMVITELI KÖVETELMÉNYEK/alcim:36 A postai szolgáltatások bevételei, költségei és ráfordításai kimutatására" else
   if j == 49 then some "58" else
   if j == 50 then some "58/(1)" else
   if j == 51 then some "58/(2)" else
@@ -605,11 +605,11 @@ def p_2012_CLIX_c8 (j : Nat) : Option String :=
   if j == 60 then some "58/(5)" else
   if j == 61 then some "58/(6)" else
   if j == 62 then some "58/(7)" else
-  if j == 63 then some "part:16/fejezet:VIII ÁLLAMI FELADATOK" else
+  if j == 63 then some "fejezet:VIII ÁLLAMI FELADATOK" else
   none
 
 def p_2012_CLIX_c9 (j : Nat) : Option String :=
-  if j == 0 then some "part:16/fejezet:VIII ÁLLAMI FELADATOK/alcim:37 A postai ágazat irányításának állami feladatai" else
+  if j == 0 then some "fejezet:VIII ÁLLAMI FELADATOK/alcim:37 A postai ágazat irányításának állami feladatai" else
   if j == 1 then some "59" else
   if j == 2 then some "59/(1)" else
   if j == 3 then some "59/(1)/a" else
@@ -623,7 +623,7 @@ def p_2012_CLIX_c9 (j : Nat) : Option String :=
   if j == 11 then some "59/(1)/g/gb" else
   if j == 12 then some "59/(1)/h" else
   if j == 13 then some "59/(2)" else
-  if j == 14 then some "part:16/fejezet:VIII ÁLLAMI FELADATOK/alcim:38 A Kormány feladatai" else
+  if j == 14 then some "fejezet:VIII ÁLLAMI FELADATOK/alcim:38 A Kormány feladatai" else
   if j == 15 then some "60" else
   if j == 16 then some "60/a" else
   if j == 17 then some "60/b" else
@@ -633,7 +633,7 @@ def p_2012_CLIX_c9 (j : Nat) : Option String :=
   if j == 21 then some "60/f" else
   if j == 22 then some "60/g" else
   if j == 23 then some "60/h" else
-  if j == 24 then some "part:16/fejezet:VIII ÁLLAMI FELADATOK/alcim:39 A miniszter feladatai" else
+  if j == 24 then some "fejezet:VIII ÁLLAMI FELADATOK/alcim:39 A miniszter feladatai" else
   if j == 25 then some "61" else
   if j == 26 then some "61/a" else
   if j == 27 then some "61/b" else
@@ -647,7 +647,7 @@ def p_2012_CLIX_c9 (j : Nat) : Option String :=
   if j == 35 then some "61/j" else
   if j == 36 then some "61/k" else
   if j == 37 then some "61/l" else
-  if j == 38 then some "part:16/fejezet:VIII ÁLLAMI FELADATOK/alcim:40 A Hatóság postai feladatai" else
+  if j == 38 then some "fejezet:VIII ÁLLAMI FELADATOK/alcim:40 A Hatóság postai feladatai" else
   if j == 39 then some "62" else
   if j == 40 then some "63" else
   if j == 41 then some "63/a" else
@@ -657,7 +657,7 @@ def p_2012_CLIX_c9 (j : Nat) : Option String :=
   if j == 45 then some "63/e" else
   if j == 46 then some "63/f" else
   if j == 47 then some "63/g" else
-  if j == 48 then some "part:16/fejezet:VIII ÁLLAMI FELADATOK/alcim:41 Együttműködés más hatóságokkal" else
+  if j == 48 then some "fejezet:VIII ÁLLAMI FELADATOK/alcim:41 Együttműködés más hatóságokkal" else
   if j == 49 then some "64" else
   if j == 50 then some "64/(1)" else
   if j == 51 then some "64/(1)/a" else
@@ -667,7 +667,7 @@ def p_2012_CLIX_c9 (j : Nat) : Option String :=
   if j == 55 then some "64/(1)/e" else
   if j == 56 then some "64/(2)" else
   if j == 57 then some "64/(3)" else
-  if j == 58 then some "part:16/fejezet:VIII ÁLLAMI FELADATOK/alcim:42 A Hatóság és annak eljárásai" else
+  if j == 58 then some "fejezet:VIII ÁLLAMI FELADATOK/alcim:42 A Hatóság és annak eljárásai" else
   if j == 59 then some "65" else
   if j == 60 then some "65/(1)" else
   if j == 61 then some "65/(2)" else
@@ -726,7 +726,7 @@ def p_2012_CLIX_c10 (j : Nat) : Option String :=
   if j == 47 then some "69/(1)/h" else
   if j == 48 then some "69/(2)" else
   if j == 49 then some "69/(3)" else
-  if j == 50 then some "part:16/fejezet:VIII ÁLLAMI FELADATOK/alcim:43 Általános hatósági felügyelet" else
+  if j == 50 then some "fejezet:VIII ÁLLAMI FELADATOK/alcim:43 Általános hatósági felügyelet" else
   if j == 51 then some "70" else
   if j == 52 then some "70/(1)" else
   if j == 53 then some "70/(2)" else
@@ -736,7 +736,7 @@ def p_2012_CLIX_c10 (j : Nat) : Option String :=
   if j == 57 then some "70/(6)" else
   if j == 58 then some "70/(7)" else
   if j == 59 then some "70/(8)" else
-  if j == 60 then some "part:16/fejezet:VIII ÁLLAMI FELADATOK/alcim:44 Hatósági szerződés" else
+  if j == 60 then some "fejezet:VIII ÁLLAMI FELADATOK/alcim:44 Hatósági szerződés" else
   if j == 61 then some "71" else
   if j == 62 then some "71/(1)" else
   if j == 63 then some "71/(2)" else
@@ -752,7 +752,7 @@ def p_2012_CLIX_c11 (j : Nat) : Option String :=
   if j == 6 then some "72/(4)" else
   if j == 7 then some "72/(5)" else
   if j == 8 then some "72/(6)" else
-  if j == 9 then some "part:16/fejezet:VIII ÁLLAMI FELADATOK/alcim:45 Piacfelügyelet" else
+  if j == 9 then some "fejezet:VIII ÁLLAMI FELADATOK/alcim:45 Piacfelügyelet" else
   if j == 10 then some "73" else
   if j == 11 then some "73/(1)" else
   if j == 12 then some "73/(2)" else
@@ -769,7 +769,7 @@ def p_2012_CLIX_c11 (j : Nat) : Option String :=
   if j == 23 then some "73/(11)" else
   if j == 24 then some "73/(12)" else
   if j == 25 then some "73/(13)" else
-  if j == 26 then some "part:16/fejezet:VIII ÁLLAMI FELADATOK/alcim:46 Nyilvántartások vezetése" else
+  if j == 26 then some "fejezet:VIII ÁLLAMI FELADATOK/alcim:46 Nyilvántartások vezetése" else
   if j == 27 then some "74" else
   if j == 28 then some "74/(1)" else
   if j == 29 then some "74/(2)" else
@@ -780,13 +780,13 @@ def p_2012_CLIX_c11 (j : Nat) : Option String :=
   if j == 34 then some "74/(2)/e" else
   if j == 35 then some "74/(2)/f" else
   if j == 36 then some "74/(3)" else
-  if j == 37 then some "part:16/fejezet:IX ZÁRÓ RENDELKEZÉSEK" else
-  if j == 38 then some "part:16/fejezet:IX ZÁRÓ RENDELKEZÉSEK/alcim:47 Vegyes rendelkezések" else
+  if j == 37 then some "fejezet:IX ZÁRÓ RENDELKEZÉSEK" else
+  if j == 38 then some "fejezet:IX ZÁRÓ RENDELKEZÉSEK/alcim:47 Vegyes rendelkezések" else
   if j == 39 then some "75" else
   if j == 40 then some "75/(1)" else
   if j == 41 then some "75/(2)" else
   if j == 42 then some "75/(3)" else
-  if j == 43 then some "part:16/fejezet:IX ZÁRÓ RENDELKEZÉSEK/alcim:48 Hatálybalépés" else
+  if j == 43 then some "fejezet:IX ZÁRÓ RENDELKEZÉSEK/alcim:48 Hatálybalépés" else
   if j == 44 then some "76" else
   if j == 45 then some "76/(1)" else
   if j == 46 then some "76/(1a)" else
@@ -794,14 +794,14 @@ def p_2012_CLIX_c11 (j : Nat) : Option String :=
   if j == 48 then some "76/(2a)" else
   if j == 49 then some "76/(3)" else
   if j == 50 then some "76/(4)" else
-  if j == 51 then some "part:16/fejezet:IX ZÁRÓ RENDELKEZÉSEK/alcim:49 Átmeneti rendelkezések" else
+  if j == 51 then some "fejezet:IX ZÁRÓ RENDELKEZÉSEK/alcim:49 Átmeneti rendelkezések" else
   if j == 52 then some "77" else
   if j == 53 then some "77/A" else
   if j == 54 then some "77/B" else
   if j == 55 then some "77/C" else
   if j == 56 then some "77/D" else
   if j == 57 then some "77/E" else
-  if j == 58 then some "part:16/fejezet:IX ZÁRÓ RENDELKEZÉSEK/alcim:50 Felhatalmazó rendelkezések" else
+  if j == 58 then some "fejezet:IX ZÁRÓ RENDELKEZÉSEK/alcim:50 Felhatalmazó rendelkezések" else
   if j == 59 then some "78" else
   if j == 60 then some "78/(1)" else
   if j == 61 then some "78/(1)/a" else
@@ -834,7 +834,7 @@ def p_2012_CLIX_c12 (j : Nat) : Option String :=
   if j == 21 then some "78/(5)/c" else
   if j == 22 then some "78/(5)/d" else
   if j == 23 then some "78/(5)/e" else
-  if j == 24 then some "part:16/fejezet:IX ZÁRÓ RENDELKEZÉSEK/alcim:51 Az Európai Unió jogának való megfelelés" else
+  if j == 24 then some "fejezet:IX ZÁRÓ RENDELKEZÉSEK/alcim:51 Az Európai Unió jogának való megfelelés" else
   if j == 25 then some "79" else
   if j == 26 then some "79/(1)" else
   if j == 27 then some "79/(1)/a" else
@@ -843,12 +843,12 @@ def p_2012_CLIX_c12 (j : Nat) : Option String :=
   if j == 30 then some "79/(1a)" else
   if j == 31 then some "79/(2)" else
   if j == 32 then some "79/(3)" else
-  if j == 33 then some "part:16/fejezet:IX ZÁRÓ RENDELKEZÉSEK/alcim:52 Módosító és hatályon kívül helyező rendelkezések" else
+  if j == 33 then some "fejezet:IX ZÁRÓ RENDELKEZÉSEK/alcim:52 Módosító és hatályon kívül helyező rendelkezések" else
   if j == 34 then some "80" else
   if j == 35 then some "81" else
   if j == 36 then some "81/(1)" else
   if j == 37 then some "81/(2)" else
-  if j == 38 then some "part:16/fejezet:IX ZÁRÓ RENDELKEZÉSEK/alcim:53 Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés" else
+  if j == 38 then some "fejezet:IX ZÁRÓ RENDELKEZÉSEK/alcim:53 Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés" else
   if j == 39 then some "82" else
   none
 

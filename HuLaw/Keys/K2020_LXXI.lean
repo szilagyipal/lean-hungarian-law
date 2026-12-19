@@ -331,7 +331,7 @@ def p_2020_LXXI_c4 (j : Nat) : Option String :=
   if j == 54 then some "fejezet:IV ZÁRÓ RENDELKEZÉSEK/alcim:14 A mező- és erdőgazdasági földek forgalmáról szóló 2013. évi CXXII. törvény" else
   if j == 55 then some "41" else
   if j == 56 then some "42" else
-  if j == 57 then some "part:15" else
+  if j == 57 then some "fejezet:IV ZÁRÓ RENDELKEZÉSEK/alcim:15" else
   if j == 58 then some "43" else
   if j == 59 then some "44" else
   if j == 60 then some "45" else

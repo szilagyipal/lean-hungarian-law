@@ -144,15 +144,15 @@ def p_2023_XXXIX_c2 (j : Nat) : Option String :=
   if j == 1 then some "107" else
   if j == 2 then some "108" else
   if j == 3 then some "109" else
-  if j == 4 then some "part:23" else
+  if j == 4 then some "alcim:23" else
   if j == 5 then some "110" else
   if j == 6 then some "111" else
-  if j == 7 then some "part:23/alcim:24 Az egyes fizetési szolgáltatókról szóló 2013. évi CCXXXV. törvény módosítása" else
+  if j == 7 then some "alcim:24 Az egyes fizetési szolgáltatókról szóló 2013. évi CCXXXV. törvény módosítása" else
   if j == 8 then some "112" else
   if j == 9 then some "113" else
   if j == 10 then some "114" else
   if j == 11 then some "115" else
-  if j == 12 then some "part:23/alcim:25 A hitelintézetekről és a pénzügyi vállalkozásokról szóló 2013. évi CCXXXVII." else
+  if j == 12 then some "alcim:25 A hitelintézetekről és a pénzügyi vállalkozásokról szóló 2013. évi CCXXXVII." else
   if j == 13 then some "116" else
   if j == 14 then some "117" else
   if j == 15 then some "118" else
@@ -171,23 +171,23 @@ def p_2023_XXXIX_c2 (j : Nat) : Option String :=
   if j == 28 then some "131" else
   if j == 29 then some "132" else
   if j == 30 then some "133" else
-  if j == 31 then some "part:23/alcim:26 A kollektív befektetési formákról és kezelőikről, valamint egyes pénzügyi" else
+  if j == 31 then some "alcim:26 A kollektív befektetési formákról és kezelőikről, valamint egyes pénzügyi" else
   if j == 32 then some "134" else
   if j == 33 then some "135" else
   if j == 34 then some "136" else
   if j == 35 then some "137" else
-  if j == 36 then some "part:23/alcim:27 A pénzügyi közvetítőrendszer egyes szereplőinek biztonságát erősítő" else
+  if j == 36 then some "alcim:27 A pénzügyi közvetítőrendszer egyes szereplőinek biztonságát erősítő" else
   if j == 37 then some "138" else
   if j == 38 then some "139" else
   if j == 39 then some "140" else
   if j == 40 then some "141" else
   if j == 41 then some "142" else
-  if j == 42 then some "part:23/alcim:28 A biztosítási tevékenységről szóló 2014. évi LXXXVIII. törvény módosítása" else
+  if j == 42 then some "alcim:28 A biztosítási tevékenységről szóló 2014. évi LXXXVIII. törvény módosítása" else
   if j == 43 then some "143" else
   if j == 44 then some "144" else
   if j == 45 then some "145" else
   if j == 46 then some "146" else
-  if j == 47 then some "part:23/alcim:29 Az energiahatékonyságról szóló 2015. évi LVII. törvény módosítása" else
+  if j == 47 then some "alcim:29 Az energiahatékonyságról szóló 2015. évi LVII. törvény módosítása" else
   if j == 48 then some "147" else
   if j == 49 then some "148" else
   if j == 50 then some "149" else
@@ -200,18 +200,18 @@ def p_2023_XXXIX_c2 (j : Nat) : Option String :=
   if j == 57 then some "156" else
   if j == 58 then some "157" else
   if j == 59 then some "158" else
-  if j == 60 then some "part:30" else
+  if j == 60 then some "alcim:30" else
   if j == 61 then some "159" else
   if j == 62 then some "160" else
-  if j == 63 then some "part:30/alcim:31 A tőkeegyesítő társaságok határokon átnyúló átalakulásáról, egyesüléséről," else
+  if j == 63 then some "alcim:31 A tőkeegyesítő társaságok határokon átnyúló átalakulásáról, egyesüléséről," else
   none
 
 def p_2023_XXXIX_c3 (j : Nat) : Option String :=
   if j == 0 then some "161" else
   if j == 1 then some "162" else
-  if j == 2 then some "part:32" else
+  if j == 2 then some "alcim:32" else
   if j == 3 then some "163" else
-  if j == 4 then some "part:32/alcim:33 Záró rendelkezések" else
+  if j == 4 then some "alcim:33 Záró rendelkezések" else
   if j == 5 then some "164" else
   if j == 6 then some "164/(1)" else
   if j == 7 then some "164/(2)" else

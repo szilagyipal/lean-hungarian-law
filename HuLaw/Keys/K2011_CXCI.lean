@@ -714,9 +714,9 @@ def p_2011_CXCI_c10 (j : Nat) : Option String :=
   if j == 35 then some "118" else
   if j == 36 then some "alcim:40 A kormánytisztviselők jogállásáról szóló 2010. évi LVIII. törvény módosítása" else
   if j == 37 then some "119" else
-  if j == 38 then some "part:41" else
+  if j == 38 then some "alcim:41" else
   if j == 39 then some "120" else
-  if j == 40 then some "part:41/alcim:42 A szociális igazgatásról és szociális ellátásokról szóló 1993. évi III." else
+  if j == 40 then some "alcim:42 A szociális igazgatásról és szociális ellátásokról szóló 1993. évi III." else
   if j == 41 then some "121" else
   if j == 42 then some "122" else
   if j == 43 then some "123" else
@@ -739,7 +739,7 @@ def p_2011_CXCI_c10 (j : Nat) : Option String :=
   if j == 60 then some "140" else
   if j == 61 then some "141" else
   if j == 62 then some "142" else
-  if j == 63 then some "part:41/alcim:43 A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI." else
+  if j == 63 then some "alcim:43 A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI." else
   none
 
 def p_2011_CXCI_c11 (j : Nat) : Option String :=
@@ -760,7 +760,7 @@ def p_2011_CXCI_c11 (j : Nat) : Option String :=
   if j == 14 then some "157" else
   if j == 15 then some "158" else
   if j == 16 then some "159" else
-  if j == 17 then some "part:41/alcim:44 A családok támogatásáról szóló 1998. évi LXXXIV. törvény módosítása" else
+  if j == 17 then some "alcim:44 A családok támogatásáról szóló 1998. évi LXXXIV. törvény módosítása" else
   if j == 18 then some "160" else
   if j == 19 then some "161" else
   if j == 20 then some "162" else
@@ -770,9 +770,9 @@ def p_2011_CXCI_c11 (j : Nat) : Option String :=
   if j == 24 then some "166" else
   if j == 25 then some "167" else
   if j == 26 then some "168" else
-  if j == 27 then some "part:41/alcim:45 A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi" else
+  if j == 27 then some "alcim:45 A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi" else
   if j == 28 then some "169" else
-  if j == 29 then some "part:41/alcim:46 A munkavédelemről szóló 1993. évi XCIII. törvény módosítása" else
+  if j == 29 then some "alcim:46 A munkavédelemről szóló 1993. évi XCIII. törvény módosítása" else
   if j == 30 then some "170" else
   if j == 31 then some "171" else
   if j == 32 then some "172" else
@@ -790,19 +790,19 @@ def p_2011_CXCI_c11 (j : Nat) : Option String :=
   if j == 44 then some "184" else
   if j == 45 then some "185" else
   if j == 46 then some "186" else
-  if j == 47 then some "part:41/alcim:47 A szabálysértésekről szóló 1999. évi LXIX. törvény módosítása" else
+  if j == 47 then some "alcim:47 A szabálysértésekről szóló 1999. évi LXIX. törvény módosítása" else
   if j == 48 then some "187" else
-  if j == 49 then some "part:41/alcim:48 A felnőttképzésről szóló 2001. évi CI. törvény módosítása" else
+  if j == 49 then some "alcim:48 A felnőttképzésről szóló 2001. évi CI. törvény módosítása" else
   if j == 50 then some "188" else
-  if j == 51 then some "part:41/alcim:49 Az egyszerűsített foglalkoztatásról szóló 2010. évi LXXV. törvény módosítása" else
+  if j == 51 then some "alcim:49 Az egyszerűsített foglalkoztatásról szóló 2010. évi LXXV. törvény módosítása" else
   if j == 52 then some "189" else
-  if j == 53 then some "part:50" else
+  if j == 53 then some "alcim:50" else
   if j == 54 then some "190" else
-  if j == 55 then some "part:51" else
+  if j == 55 then some "alcim:51" else
   if j == 56 then some "191" else
   if j == 57 then some "192" else
   if j == 58 then some "193" else
-  if j == 59 then some "part:51/alcim:52 Az ágazati párbeszéd bizottságokról és a középszintű szociális párbeszéd" else
+  if j == 59 then some "alcim:52 Az ágazati párbeszéd bizottságokról és a középszintű szociális párbeszéd" else
   if j == 60 then some "194" else
   if j == 61 then some "195" else
   if j == 62 then some "196" else
@@ -810,20 +810,20 @@ def p_2011_CXCI_c11 (j : Nat) : Option String :=
   none
 
 def p_2011_CXCI_c12 (j : Nat) : Option String :=
-  if j == 0 then some "part:53" else
+  if j == 0 then some "alcim:53" else
   if j == 1 then some "198" else
-  if j == 2 then some "part:54" else
+  if j == 2 then some "alcim:54" else
   if j == 3 then some "199" else
   if j == 4 then some "199/(1)" else
   if j == 5 then some "199/(2)" else
   if j == 6 then some "200" else
-  if j == 7 then some "part:55" else
+  if j == 7 then some "alcim:55" else
   if j == 8 then some "201" else
   if j == 9 then some "part:### 55-65. §" else
   if j == 10 then some "part:### 67-69. §" else
   if j == 11 then some "part:### 70-71. §" else
   if j == 12 then some "part:### 78-82. §" else
-  if j == 13 then some "part:### 84-89. §" else
+  if j == 13 then some "part:### 78-82. §/alcim:26 ### 84-89. §" else
   if j == 14 then some "part:### 94-103. §" else
   if j == 15 then some "part:### 107-111. §" else
   none

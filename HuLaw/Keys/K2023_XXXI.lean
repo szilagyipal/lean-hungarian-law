@@ -129,7 +129,7 @@ def p_2023_XXXI_c1 (j : Nat) : Option String :=
   if j == 53 then some "93" else
   if j == 54 then some "alcim:25 A hitelintézetekről és a pénzügyi vállalkozásokról szóló 2013. évi CCXXXVII." else
   if j == 55 then some "94" else
-  if j == 56 then some "part:26" else
+  if j == 56 then some "alcim:26" else
   if j == 57 then some "95" else
   if j == 58 then some "96" else
   if j == 59 then some "97" else
@@ -169,7 +169,7 @@ def p_2023_XXXI_c2 (j : Nat) : Option String :=
   if j == 26 then some "128" else
   if j == 27 then some "129" else
   if j == 28 then some "130" else
-  if j == 29 then some "part:26/alcim:27 A természetes személyek adósságrendezéséről szóló 2015. évi CV. törvény" else
+  if j == 29 then some "alcim:27 A természetes személyek adósságrendezéséről szóló 2015. évi CV. törvény" else
   if j == 30 then some "131" else
   if j == 31 then some "132" else
   if j == 32 then some "133" else
@@ -181,10 +181,10 @@ def p_2023_XXXI_c2 (j : Nat) : Option String :=
   if j == 38 then some "139" else
   if j == 39 then some "140" else
   if j == 40 then some "141" else
-  if j == 41 then some "part:26/alcim:28 Az igazságügyi szakértőkről szóló 2016. évi XXIX. törvény módosítása" else
+  if j == 41 then some "alcim:28 Az igazságügyi szakértőkről szóló 2016. évi XXIX. törvény módosítása" else
   if j == 42 then some "142" else
   if j == 43 then some "143" else
-  if j == 44 then some "part:26/alcim:29 A szerzői jogok és a szerzői joghoz kapcsolódó jogok közös kezeléséről" else
+  if j == 44 then some "alcim:29 A szerzői jogok és a szerzői joghoz kapcsolódó jogok közös kezeléséről" else
   if j == 45 then some "144" else
   if j == 46 then some "145" else
   if j == 47 then some "146" else
@@ -194,13 +194,13 @@ def p_2023_XXXI_c2 (j : Nat) : Option String :=
   if j == 51 then some "150" else
   if j == 52 then some "151" else
   if j == 53 then some "152" else
-  if j == 54 then some "part:26/alcim:30 A polgári perrendtartásról szóló 2016. évi CXXX. törvény módosítása" else
+  if j == 54 then some "alcim:30 A polgári perrendtartásról szóló 2016. évi CXXX. törvény módosítása" else
   if j == 55 then some "153" else
-  if j == 56 then some "part:26/alcim:31 A választottbíráskodásról szóló 2017. évi LX. törvény módosítása" else
+  if j == 56 then some "alcim:31 A választottbíráskodásról szóló 2017. évi LX. törvény módosítása" else
   if j == 57 then some "154" else
   if j == 58 then some "155" else
   if j == 59 then some "156" else
-  if j == 60 then some "part:26/alcim:32 A büntetőeljárásról szóló 2017. évi XC. törvény módosítása" else
+  if j == 60 then some "alcim:32 A büntetőeljárásról szóló 2017. évi XC. törvény módosítása" else
   if j == 61 then some "157" else
   if j == 62 then some "158" else
   if j == 63 then some "159" else
@@ -215,11 +215,11 @@ def p_2023_XXXI_c3 (j : Nat) : Option String :=
   if j == 5 then some "165" else
   if j == 6 then some "166" else
   if j == 7 then some "167" else
-  if j == 8 then some "part:26/alcim:33 A jogi személyek nyilvántartásáról és a nyilvántartási eljárásról szóló 2021." else
+  if j == 8 then some "alcim:33 A jogi személyek nyilvántartásáról és a nyilvántartási eljárásról szóló 2021." else
   if j == 9 then some "168" else
-  if j == 10 then some "part:26/alcim:34 A Polgári Törvénykönyvről szóló 2013. évi V. törvény módosításáról szóló" else
+  if j == 10 then some "alcim:34 A Polgári Törvénykönyvről szóló 2013. évi V. törvény módosításáról szóló" else
   if j == 11 then some "169" else
-  if j == 12 then some "part:26/alcim:35 Záró rendelkezések" else
+  if j == 12 then some "alcim:35 Záró rendelkezések" else
   if j == 13 then some "170" else
   if j == 14 then some "170/(1)" else
   if j == 15 then some "170/(2)" else

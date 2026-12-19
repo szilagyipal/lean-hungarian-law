@@ -276,15 +276,15 @@ def p_2011_CLXXV_c3 (j : Nat) : Option String :=
 def p_2011_CLXXV_c4 (j : Nat) : Option String :=
   if j == 0 then some "11/(6)" else
   if j == 1 then some "11/(7)" else
-  if j == 2 then some "part:4" else
+  if j == 2 then some "part:A CIVIL SZERVEZETEK EGYESÜLÉSE, SZÉTVÁLÁSA/fejezet:III A CIVIL SZERVEZETEK FELETTI TÖRVÉNYESSÉGI ELLENŐRZÉS/alcim:4" else
   if j == 3 then some "12" else
-  if j == 4 then some "part:4/fejezet:IV CIVIL SZERVEZETEK NYILVÁNTARTÁSA" else
-  if j == 5 then some "part:4/fejezet:IV CIVIL SZERVEZETEK NYILVÁNTARTÁSA/alcim:5 A nyilvántartás vezetése és kezelése" else
+  if j == 4 then some "part:A CIVIL SZERVEZETEK EGYESÜLÉSE, SZÉTVÁLÁSA/fejezet:IV CIVIL SZERVEZETEK NYILVÁNTARTÁSA" else
+  if j == 5 then some "part:A CIVIL SZERVEZETEK EGYESÜLÉSE, SZÉTVÁLÁSA/fejezet:IV CIVIL SZERVEZETEK NYILVÁNTARTÁSA/alcim:5 A nyilvántartás vezetése és kezelése" else
   if j == 6 then some "13" else
   if j == 7 then some "13/(1)" else
   if j == 8 then some "13/(2)" else
   if j == 9 then some "13/(3)" else
-  if j == 10 then some "part:4/fejezet:IV CIVIL SZERVEZETEK NYILVÁNTARTÁSA/alcim:6 Civil Információs Portál" else
+  if j == 10 then some "part:A CIVIL SZERVEZETEK EGYESÜLÉSE, SZÉTVÁLÁSA/fejezet:IV CIVIL SZERVEZETEK NYILVÁNTARTÁSA/alcim:6 Civil Információs Portál" else
   if j == 11 then some "14" else
   if j == 12 then some "14/(1)" else
   if j == 13 then some "14/(2)" else
@@ -297,7 +297,7 @@ def p_2011_CLXXV_c4 (j : Nat) : Option String :=
   if j == 20 then some "14/(4)" else
   if j == 21 then some "14/(5)" else
   if j == 22 then some "14/(6)" else
-  if j == 23 then some "part:4/fejezet:IV CIVIL SZERVEZETEK NYILVÁNTARTÁSA/alcim:7 A nyilvántartáshoz való hozzáférés" else
+  if j == 23 then some "part:A CIVIL SZERVEZETEK EGYESÜLÉSE, SZÉTVÁLÁSA/fejezet:IV CIVIL SZERVEZETEK NYILVÁNTARTÁSA/alcim:7 A nyilvántartáshoz való hozzáférés" else
   if j == 24 then some "15" else
   if j == 25 then some "15/(1)" else
   if j == 26 then some "15/(2)" else
@@ -305,8 +305,8 @@ def p_2011_CLXXV_c4 (j : Nat) : Option String :=
   if j == 28 then some "15/(4)" else
   if j == 29 then some "16" else
   if j == 30 then some "16/A" else
-  if j == 31 then some "part:4/fejezet:V A CIVIL SZERVEZET GAZDÁLKODÁSA" else
-  if j == 32 then some "part:4/fejezet:V A CIVIL SZERVEZET GAZDÁLKODÁSA/alcim:8 A gazdálkodás általános szabályai" else
+  if j == 31 then some "part:A CIVIL SZERVEZETEK EGYESÜLÉSE, SZÉTVÁLÁSA/fejezet:V A CIVIL SZERVEZET GAZDÁLKODÁSA" else
+  if j == 32 then some "part:A CIVIL SZERVEZETEK EGYESÜLÉSE, SZÉTVÁLÁSA/fejezet:V A CIVIL SZERVEZET GAZDÁLKODÁSA/alcim:8 A gazdálkodás általános szabályai" else
   if j == 33 then some "17" else
   if j == 34 then some "17/(1)" else
   if j == 35 then some "17/(2)" else
@@ -350,18 +350,18 @@ def p_2011_CLXXV_c5 (j : Nat) : Option String :=
   if j == 6 then some "22/(1)" else
   if j == 7 then some "22/(2)" else
   if j == 8 then some "23" else
-  if j == 9 then some "part:4/fejezet:V A CIVIL SZERVEZET GAZDÁLKODÁSA/alcim:9 Az adománygyűjtés szabályai" else
+  if j == 9 then some "part:A CIVIL SZERVEZETEK EGYESÜLÉSE, SZÉTVÁLÁSA/fejezet:V A CIVIL SZERVEZET GAZDÁLKODÁSA/alcim:9 Az adománygyűjtés szabályai" else
   if j == 10 then some "24" else
   if j == 11 then some "25" else
   if j == 12 then some "25/(1)" else
   if j == 13 then some "25/(2)" else
   if j == 14 then some "26" else
-  if j == 15 then some "part:4/fejezet:VI CIVIL SZERVEZETEK KÖNYVVEZETÉSÉNEK, BESZÁMOLÁSI RENDJÉNEK SZABÁLYAI" else
-  if j == 16 then some "part:4/fejezet:VI CIVIL SZERVEZETEK KÖNYVVEZETÉSÉNEK, BESZÁMOLÁSI RENDJÉNEK SZABÁLYAI/alcim:10 A könyvvezetés nyilvántartási szabályai" else
+  if j == 15 then some "part:A CIVIL SZERVEZETEK EGYESÜLÉSE, SZÉTVÁLÁSA/fejezet:VI CIVIL SZERVEZETEK KÖNYVVEZETÉSÉNEK, BESZÁMOLÁSI RENDJÉNEK SZABÁLYAI" else
+  if j == 16 then some "part:A CIVIL SZERVEZETEK EGYESÜLÉSE, SZÉTVÁLÁSA/fejezet:VI CIVIL SZERVEZETEK KÖNYVVEZETÉSÉNEK, BESZÁMOLÁSI RENDJÉNEK SZABÁLYAI/alcim:10 A könyvvezetés nyilvántartási szabályai" else
   if j == 17 then some "27" else
   if j == 18 then some "27/(1)" else
   if j == 19 then some "27/(2)" else
-  if j == 20 then some "part:4/fejezet:VI CIVIL SZERVEZETEK KÖNYVVEZETÉSÉNEK, BESZÁMOLÁSI RENDJÉNEK SZABÁLYAI/alcim:11 A beszámolási szabályok" else
+  if j == 20 then some "part:A CIVIL SZERVEZETEK EGYESÜLÉSE, SZÉTVÁLÁSA/fejezet:VI CIVIL SZERVEZETEK KÖNYVVEZETÉSÉNEK, BESZÁMOLÁSI RENDJÉNEK SZABÁLYAI/alcim:11 A beszámolási szabályok" else
   if j == 21 then some "28" else
   if j == 22 then some "28/(1)" else
   if j == 23 then some "28/(2)" else
@@ -385,8 +385,8 @@ def p_2011_CLXXV_c5 (j : Nat) : Option String :=
   if j == 41 then some "30/(4)" else
   if j == 42 then some "30/(5)" else
   if j == 43 then some "30/(6)" else
-  if j == 44 then some "part:4/fejezet:VII A KÖZHASZNÚ JOGÁLLÁS" else
-  if j == 45 then some "part:4/fejezet:VII A KÖZHASZNÚ JOGÁLLÁS/alcim:12 A közhasznú jogállás megszerzésének feltételei" else
+  if j == 44 then some "part:A CIVIL SZERVEZETEK EGYESÜLÉSE, SZÉTVÁLÁSA/fejezet:VII A KÖZHASZNÚ JOGÁLLÁS" else
+  if j == 45 then some "part:A CIVIL SZERVEZETEK EGYESÜLÉSE, SZÉTVÁLÁSA/fejezet:VII A KÖZHASZNÚ JOGÁLLÁS/alcim:12 A közhasznú jogállás megszerzésének feltételei" else
   if j == 46 then some "31" else
   if j == 47 then some "32" else
   if j == 48 then some "32/(1)" else
@@ -438,7 +438,7 @@ def p_2011_CLXXV_c6 (j : Nat) : Option String :=
   if j == 27 then some "37/(5)/a" else
   if j == 28 then some "37/(5)/b" else
   if j == 29 then some "37/(5)/c" else
-  if j == 30 then some "part:4/fejezet:VII A KÖZHASZNÚ JOGÁLLÁS/alcim:13 A közhasznú szervezet működésével kapcsolatos szabályok" else
+  if j == 30 then some "part:A CIVIL SZERVEZETEK EGYESÜLÉSE, SZÉTVÁLÁSA/fejezet:VII A KÖZHASZNÚ JOGÁLLÁS/alcim:13 A közhasznú szervezet működésével kapcsolatos szabályok" else
   if j == 31 then some "38" else
   if j == 32 then some "38/(1)" else
   if j == 33 then some "38/(1)/a" else
@@ -467,7 +467,7 @@ def p_2011_CLXXV_c6 (j : Nat) : Option String :=
   if j == 56 then some "41/(3)/b" else
   if j == 57 then some "41/(4)" else
   if j == 58 then some "41/(5)" else
-  if j == 59 then some "part:4/fejezet:VII A KÖZHASZNÚ JOGÁLLÁS/alcim:13/A A közhasznú jogállású alapítványokra vonatkozó különös szabályok" else
+  if j == 59 then some "part:A CIVIL SZERVEZETEK EGYESÜLÉSE, SZÉTVÁLÁSA/fejezet:VII A KÖZHASZNÚ JOGÁLLÁS/alcim:13/A A közhasznú jogállású alapítványokra vonatkozó különös szabályok" else
   if j == 60 then some "41/A" else
   if j == 61 then some "41/A/(1)" else
   if j == 62 then some "41/A/(2)" else
@@ -477,7 +477,7 @@ def p_2011_CLXXV_c6 (j : Nat) : Option String :=
 def p_2011_CLXXV_c7 (j : Nat) : Option String :=
   if j == 0 then some "41/A/(4)" else
   if j == 1 then some "41/A/(5)" else
-  if j == 2 then some "part:4/fejezet:VII A KÖZHASZNÚ JOGÁLLÁS/alcim:14 A közhasznú szervezet gazdálkodására vonatkozó különös szabályok" else
+  if j == 2 then some "part:A CIVIL SZERVEZETEK EGYESÜLÉSE, SZÉTVÁLÁSA/fejezet:VII A KÖZHASZNÚ JOGÁLLÁS/alcim:14 A közhasznú szervezet gazdálkodására vonatkozó különös szabályok" else
   if j == 3 then some "42" else
   if j == 4 then some "42/(1)" else
   if j == 5 then some "42/(2)" else
@@ -491,7 +491,7 @@ def p_2011_CLXXV_c7 (j : Nat) : Option String :=
   if j == 13 then some "46" else
   if j == 14 then some "46/(1)" else
   if j == 15 then some "46/(2)" else
-  if j == 16 then some "part:4/fejezet:VII A KÖZHASZNÚ JOGÁLLÁS/alcim:15 A közhasznú működés felügyelete, a közhasznúsági nyilvántartás" else
+  if j == 16 then some "part:A CIVIL SZERVEZETEK EGYESÜLÉSE, SZÉTVÁLÁSA/fejezet:VII A KÖZHASZNÚ JOGÁLLÁS/alcim:15 A közhasznú működés felügyelete, a közhasznúsági nyilvántartás" else
   if j == 17 then some "47" else
   if j == 18 then some "48" else
   if j == 19 then some "49" else
@@ -503,7 +503,7 @@ def p_2011_CLXXV_c7 (j : Nat) : Option String :=
   if j == 25 then some "49/(4)" else
   if j == 26 then some "49/(5)" else
   if j == 27 then some "50" else
-  if j == 28 then some "part:4/fejezet:VIII CIVIL KÖZÖSSÉGI SZOLGÁLTATÓ KÖZPONTOK" else
+  if j == 28 then some "part:A CIVIL SZERVEZETEK EGYESÜLÉSE, SZÉTVÁLÁSA/fejezet:VIII CIVIL KÖZÖSSÉGI SZOLGÁLTATÓ KÖZPONTOK" else
   if j == 29 then some "51" else
   if j == 30 then some "51/(1)" else
   if j == 31 then some "51/(2)" else
@@ -777,7 +777,7 @@ def p_2011_CLXXV_c11 (j : Nat) : Option String :=
   if j == 31 then some "76/(1)/c" else
   if j == 32 then some "76/(1)/d" else
   if j == 33 then some "76/(2)" else
-  if j == 34 then some "part:27" else
+  if j == 34 then some "part:A CSALÁD, ESÉLYTEREMTŐ ÉS ÖNKÉNTES HÁZAK/fejezet:XI ZÁRÓ RENDELKEZÉSEK/alcim:27" else
   if j == 35 then some "77" else
   if j == 36 then some "78" else
   if j == 37 then some "79" else
@@ -900,7 +900,7 @@ def p_2011_CLXXV_c13 (j : Nat) : Option String :=
   if j == 20 then some "187" else
   if j == 21 then some "188" else
   if j == 22 then some "189" else
-  if j == 23 then some "part:28" else
+  if j == 23 then some "part:A CSALÁD, ESÉLYTEREMTŐ ÉS ÖNKÉNTES HÁZAK/fejezet:XI ZÁRÓ RENDELKEZÉSEK/alcim:28" else
   if j == 24 then some "190" else
   if j == 25 then some "191" else
   if j == 26 then some "192" else
@@ -921,7 +921,7 @@ def p_2011_CLXXV_c13 (j : Nat) : Option String :=
   if j == 41 then some "207" else
   if j == 42 then some "208" else
   if j == 43 then some "209" else
-  if j == 44 then some "part:29" else
+  if j == 44 then some "part:A CSALÁD, ESÉLYTEREMTŐ ÉS ÖNKÉNTES HÁZAK/fejezet:XI ZÁRÓ RENDELKEZÉSEK/alcim:29" else
   if j == 45 then some "210" else
   if j == 46 then some "211" else
   none

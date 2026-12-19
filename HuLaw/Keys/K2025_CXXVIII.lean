@@ -93,44 +93,44 @@ def p_2025_CXXVIII_c1 (j : Nat) : Option String :=
   if j == 17 then some "56" else
   if j == 18 then some "57" else
   if j == 19 then some "58" else
-  if j == 20 then some "part:25" else
+  if j == 20 then some "alcim:25" else
   if j == 21 then some "59" else
-  if j == 22 then some "part:25/alcim:26 A különleges jogállású szervekről és az általuk foglalkoztatottak" else
+  if j == 22 then some "alcim:26 A különleges jogállású szervekről és az általuk foglalkoztatottak" else
   if j == 23 then some "60" else
   if j == 24 then some "61" else
   if j == 25 then some "62" else
   if j == 26 then some "63" else
   if j == 27 then some "64" else
-  if j == 28 then some "part:25/alcim:27 A veszélyhelyzet megszűnésével összefüggő átmeneti szabályokról és a" else
+  if j == 28 then some "alcim:27 A veszélyhelyzet megszűnésével összefüggő átmeneti szabályokról és a" else
   if j == 29 then some "65" else
-  if j == 30 then some "part:25/alcim:28 A Nemzeti Adó- és Vámhivatal személyi állományának jogállásáról szóló 2020." else
+  if j == 30 then some "alcim:28 A Nemzeti Adó- és Vámhivatal személyi állományának jogállásáról szóló 2020." else
   if j == 31 then some "66" else
   if j == 32 then some "67" else
   if j == 33 then some "68" else
-  if j == 34 then some "part:25/alcim:29 A Kormányzati Személyügyi Döntéstámogató Rendszerről szóló 2020. évi CLXII." else
+  if j == 34 then some "alcim:29 A Kormányzati Személyügyi Döntéstámogató Rendszerről szóló 2020. évi CLXII." else
   if j == 35 then some "69" else
-  if j == 36 then some "part:25/alcim:30 A veszélyhelyzettel összefüggő átmeneti szabályokról szóló 2021. évi XCIX." else
+  if j == 36 then some "alcim:30 A veszélyhelyzettel összefüggő átmeneti szabályokról szóló 2021. évi XCIX." else
   if j == 37 then some "70" else
-  if j == 38 then some "part:31" else
+  if j == 38 then some "alcim:31" else
   if j == 39 then some "71" else
-  if j == 40 then some "part:31/alcim:32 A honvédelmi adatkezelésekről szóló 2022. évi XXI. törvény módosítása" else
+  if j == 40 then some "alcim:32 A honvédelmi adatkezelésekről szóló 2022. évi XXI. törvény módosítása" else
   if j == 41 then some "72" else
-  if j == 42 then some "part:31/alcim:33 Az Európai Unió Tanácsa 2024. második félévi magyar elnökségével kapcsolatos" else
+  if j == 42 then some "alcim:33 Az Európai Unió Tanácsa 2024. második félévi magyar elnökségével kapcsolatos" else
   if j == 43 then some "73" else
-  if j == 44 then some "part:34" else
+  if j == 44 then some "alcim:34" else
   if j == 45 then some "74" else
-  if j == 46 then some "part:34/alcim:35 A digitális államról és a digitális szolgáltatások nyújtásának egyes" else
+  if j == 46 then some "alcim:35 A digitális államról és a digitális szolgáltatások nyújtásának egyes" else
   if j == 47 then some "75" else
-  if j == 48 then some "part:34/alcim:36 Magyarország kiberbiztonságáról szóló 2024. évi LXIX. törvény módosítása" else
+  if j == 48 then some "alcim:36 Magyarország kiberbiztonságáról szóló 2024. évi LXIX. törvény módosítása" else
   if j == 49 then some "76" else
-  if j == 50 then some "part:34/alcim:37 A polgári nemzetbiztonsági szolgálatok személyi állományának jogállásáról" else
+  if j == 50 then some "alcim:37 A polgári nemzetbiztonsági szolgálatok személyi állományának jogállásáról" else
   if j == 51 then some "77" else
   if j == 52 then some "78" else
   if j == 53 then some "79" else
-  if j == 54 then some "part:34/alcim:38 A kritikus szervezetek ellenálló képességéről szóló 2024. évi LXXXIV. törvény" else
+  if j == 54 then some "alcim:38 A kritikus szervezetek ellenálló képességéről szóló 2024. évi LXXXIV. törvény" else
   if j == 55 then some "80" else
   if j == 56 then some "81" else
-  if j == 57 then some "part:34/alcim:39 Záró rendelkezések" else
+  if j == 57 then some "alcim:39 Záró rendelkezések" else
   if j == 58 then some "82" else
   if j == 59 then some "82/(1)" else
   if j == 60 then some "82/(2)" else

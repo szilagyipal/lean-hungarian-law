@@ -64,9 +64,9 @@ def p_2011_CX_c0 (j : Nat) : Option String :=
   if j == 55 then some "6/E/(2)/e" else
   if j == 56 then some "6/E/(3)" else
   if j == 57 then some "6/E/(4)" else
-  if j == 58 then some "part:3" else
+  if j == 58 then some "alcim:3" else
   if j == 59 then some "7" else
-  if j == 60 then some "part:3/alcim:4 A köztársasági elnök tiszteletdíja" else
+  if j == 60 then some "alcim:4 A köztársasági elnök tiszteletdíja" else
   if j == 61 then some "8" else
   if j == 62 then some "8/(1)" else
   if j == 63 then some "8/(2)" else
@@ -75,7 +75,7 @@ def p_2011_CX_c0 (j : Nat) : Option String :=
 def p_2011_CX_c1 (j : Nat) : Option String :=
   if j == 0 then some "8/(3)" else
   if j == 1 then some "9" else
-  if j == 2 then some "part:3/alcim:5 A köztársasági elnök juttatásai" else
+  if j == 2 then some "alcim:5 A köztársasági elnök juttatásai" else
   if j == 3 then some "10" else
   if j == 4 then some "10/(1)" else
   if j == 5 then some "10/(2)" else
@@ -113,7 +113,7 @@ def p_2011_CX_c1 (j : Nat) : Option String :=
   if j == 37 then some "14/A/(3)" else
   if j == 38 then some "14/A/(4)" else
   if j == 39 then some "14/A/(5)" else
-  if j == 40 then some "part:6" else
+  if j == 40 then some "alcim:6" else
   if j == 41 then some "15" else
   if j == 42 then some "16" else
   if j == 43 then some "16/A" else
@@ -125,7 +125,7 @@ def p_2011_CX_c1 (j : Nat) : Option String :=
   if j == 49 then some "16/B/(2)" else
   if j == 50 then some "16/B/(3)" else
   if j == 51 then some "16/B/(4)" else
-  if j == 52 then some "part:6/alcim:7 A volt köztársasági elnök jogállása és juttatásai" else
+  if j == 52 then some "alcim:7 A volt köztársasági elnök jogállása és juttatásai" else
   if j == 53 then some "17" else
   if j == 54 then some "17/A" else
   if j == 55 then some "17/A/(1)" else
@@ -170,7 +170,7 @@ def p_2011_CX_c2 (j : Nat) : Option String :=
   if j == 27 then some "22/(1)" else
   if j == 28 then some "22/(2)" else
   if j == 29 then some "22/(3)" else
-  if j == 30 then some "part:6/alcim:8 Záró rendelkezések" else
+  if j == 30 then some "alcim:8 Záró rendelkezések" else
   if j == 31 then some "23" else
   if j == 32 then some "24" else
   if j == 33 then some "25" else

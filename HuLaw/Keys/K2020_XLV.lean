@@ -37,9 +37,9 @@ def p_2020_XLV_c0 (j : Nat) : Option String :=
   if j == 28 then some "4/(2)/a" else
   if j == 29 then some "4/(2)/b" else
   if j == 30 then some "4/(3)" else
-  if j == 31 then some "part:5" else
+  if j == 31 then some "alcim:5" else
   if j == 32 then some "5" else
-  if j == 33 then some "part:5/alcim:6 Adómérték" else
+  if j == 33 then some "alcim:6 Adómérték" else
   if j == 34 then some "6" else
   if j == 35 then some "6/(1)" else
   if j == 36 then some "6/(1)/a" else
@@ -56,7 +56,7 @@ def p_2020_XLV_c0 (j : Nat) : Option String :=
   if j == 47 then some "6/(3)/b" else
   if j == 48 then some "6/(4)" else
   if j == 49 then some "6/(5)" else
-  if j == 50 then some "part:5/alcim:7 Eljárási rendelkezések" else
+  if j == 50 then some "alcim:7 Eljárási rendelkezések" else
   if j == 51 then some "7" else
   if j == 52 then some "7/(1)" else
   if j == 53 then some "7/(1a)" else
@@ -75,7 +75,7 @@ def p_2020_XLV_c0 (j : Nat) : Option String :=
 def p_2020_XLV_c1 (j : Nat) : Option String :=
   if j == 0 then some "7/(7)" else
   if j == 1 then some "7/(8)" else
-  if j == 2 then some "part:5/alcim:8 Záró rendelkezések" else
+  if j == 2 then some "alcim:8 Záró rendelkezések" else
   if j == 3 then some "8" else
   if j == 4 then some "9" else
   if j == 5 then some "9/(1)" else

@@ -7871,7 +7871,7 @@ def refs_a_1997_XXXI_c45 : Array Ref :=
 #[
   { site := "145/(2)/a", targetAct := "1997-XXXI", target := "145/(2)/b", actPos := 311, provPos := 3020 },
   { site := "145/(2a)", targetAct := "1997-XXXI", target := "145/(2)", actPos := 311, provPos := 3018 },
-  { site := "145/(2b)/c", targetAct := "2011-CXCV", target := "14/(3)", actPos := 1092, provPos := 314 },
+  { site := "145/(2b)/c", targetAct := "2011-CXCV", target := "14/(3)", actPos := 1092, provPos := 315 },
   { site := "145/(2c)/d", targetAct := "1997-XXXI", target := "145/(2)", actPos := 311, provPos := 3018 },
   { site := "145/(2d)", targetAct := "1997-XXXI", target := "145/(2c)", actPos := 311, provPos := 3026 },
   { site := "145/(2d)", targetAct := "1997-XXXI", target := "145/(2c)", actPos := 311, provPos := 3026 },

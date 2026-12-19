@@ -147,7 +147,7 @@ def p_2012_V_c2 (j : Nat) : Option String :=
   if j == 4 then some "53/(4)" else
   if j == 5 then some "53/(5)" else
   if j == 6 then some "53/(6)" else
-  if j == 7 then some "part:4" else
+  if j == 7 then some "alcim:4" else
   if j == 8 then some "54" else
   if j == 9 then some "62" else
   if j == 10 then some "part:### 7-8. §" else

@@ -1687,10 +1687,10 @@ def p_2012_I_c25 (j : Nat) : Option String :=
   if j == 3 then some "224" else
   if j == 4 then some "225" else
   if j == 5 then some "226" else
-  if j == 6 then some "resz:2 A MUNKAVISZONY/part:101" else
+  if j == 6 then some "resz:2 A MUNKAVISZONY/fejezet:XVII/alcim:101" else
   if j == 7 then some "227" else
-  if j == 8 then some "resz:2 A MUNKAVISZONY/part:101/fejezet:XVIII A MUNKAVISZONYHOZ KAPCSOLÓDÓ EGYES MEGÁLLAPODÁSOK" else
-  if j == 9 then some "resz:2 A MUNKAVISZONY/part:101/fejezet:XVIII A MUNKAVISZONYHOZ KAPCSOLÓDÓ EGYES MEGÁLLAPODÁSOK/alcim:102 A versenytilalmi megállapodás" else
+  if j == 8 then some "resz:2 A MUNKAVISZONY/fejezet:XVIII A MUNKAVISZONYHOZ KAPCSOLÓDÓ EGYES MEGÁLLAPODÁSOK" else
+  if j == 9 then some "resz:2 A MUNKAVISZONY/fejezet:XVIII A MUNKAVISZONYHOZ KAPCSOLÓDÓ EGYES MEGÁLLAPODÁSOK/alcim:102 A versenytilalmi megállapodás" else
   if j == 10 then some "228" else
   if j == 11 then some "228/(1)" else
   if j == 12 then some "228/(2)" else
@@ -1698,7 +1698,7 @@ def p_2012_I_c25 (j : Nat) : Option String :=
   if j == 14 then some "228/(4)" else
   if j == 15 then some "228/(5)" else
   if j == 16 then some "228/(6)" else
-  if j == 17 then some "resz:2 A MUNKAVISZONY/part:101/fejezet:XVIII A MUNKAVISZONYHOZ KAPCSOLÓDÓ EGYES MEGÁLLAPODÁSOK/alcim:103 A tanulmányi szerződés" else
+  if j == 17 then some "resz:2 A MUNKAVISZONY/fejezet:XVIII A MUNKAVISZONYHOZ KAPCSOLÓDÓ EGYES MEGÁLLAPODÁSOK/alcim:103 A tanulmányi szerződés" else
   if j == 18 then some "229" else
   if j == 19 then some "229/(1)" else
   if j == 20 then some "229/(2)" else

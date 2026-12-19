@@ -304,10 +304,10 @@ def p_2010_CXXX_c4 (j : Nat) : Option String :=
   if j == 27 then some "29" else
   if j == 28 then some "29/(1)" else
   if j == 29 then some "29/(2)" else
-  if j == 30 then some "part:15/A" else
+  if j == 30 then some "fejezet:VII A KIHIRDETÉS, A KÖZZÉTÉTEL ÉS A NEMZETI JOGSZABÁLYTÁR/alcim:15/A" else
   if j == 31 then some "29/A" else
-  if j == 32 then some "part:15/A/fejezet:VIII ZÁRÓ RENDELKEZÉSEK" else
-  if j == 33 then some "part:15/A/fejezet:VIII ZÁRÓ RENDELKEZÉSEK/alcim:16 Felhatalmazó rendelkezések" else
+  if j == 32 then some "fejezet:VIII ZÁRÓ RENDELKEZÉSEK" else
+  if j == 33 then some "fejezet:VIII ZÁRÓ RENDELKEZÉSEK/alcim:16 Felhatalmazó rendelkezések" else
   if j == 34 then some "30" else
   if j == 35 then some "30/(1)" else
   if j == 36 then some "30/(1)/a" else
@@ -336,14 +336,14 @@ def p_2010_CXXX_c4 (j : Nat) : Option String :=
   if j == 59 then some "31/(2)" else
   if j == 60 then some "31/(2)/a" else
   if j == 61 then some "31/(2)/b" else
-  if j == 62 then some "part:15/A/fejezet:VIII ZÁRÓ RENDELKEZÉSEK/alcim:17 Hatálybalépés" else
+  if j == 62 then some "fejezet:VIII ZÁRÓ RENDELKEZÉSEK/alcim:17 Hatálybalépés" else
   if j == 63 then some "32" else
   none
 
 def p_2010_CXXX_c5 (j : Nat) : Option String :=
   if j == 0 then some "32/(1)" else
   if j == 1 then some "32/(2)" else
-  if j == 2 then some "part:15/A/fejezet:VIII ZÁRÓ RENDELKEZÉSEK/alcim:18 Átmeneti rendelkezések" else
+  if j == 2 then some "fejezet:VIII ZÁRÓ RENDELKEZÉSEK/alcim:18 Átmeneti rendelkezések" else
   if j == 3 then some "33" else
   if j == 4 then some "33/(1)" else
   if j == 5 then some "33/(2)" else
@@ -359,7 +359,7 @@ def p_2010_CXXX_c5 (j : Nat) : Option String :=
   if j == 15 then some "37/(1)" else
   if j == 16 then some "37/(2)" else
   if j == 17 then some "37/(3)" else
-  if j == 18 then some "part:19" else
+  if j == 18 then some "fejezet:VIII ZÁRÓ RENDELKEZÉSEK/alcim:19" else
   if j == 19 then some "38" else
   if j == 20 then some "39" else
   if j == 21 then some "40" else
@@ -369,7 +369,7 @@ def p_2010_CXXX_c5 (j : Nat) : Option String :=
   if j == 25 then some "44" else
   if j == 26 then some "45" else
   if j == 27 then some "46" else
-  if j == 28 then some "part:20" else
+  if j == 28 then some "fejezet:VIII ZÁRÓ RENDELKEZÉSEK/alcim:20" else
   if j == 29 then some "47" else
   if j == 30 then some "48" else
   if j == 31 then some "48/(1)" else

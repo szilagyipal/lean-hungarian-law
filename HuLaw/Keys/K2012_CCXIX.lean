@@ -478,14 +478,14 @@ def p_2012_CCXIX_c7 (j : Nat) : Option String :=
   if j == 0 then some "52" else
   if j == 1 then some "52/(1)" else
   if j == 2 then some "52/(2)" else
-  if j == 3 then some "part:30" else
+  if j == 3 then some "fejezet:VIII A HEGYKÖZSÉGEKKEL KAPCSOLATOS ÁLLAMI TEVÉKENYSÉG/alcim:30" else
   if j == 4 then some "53" else
-  if j == 5 then some "part:30/fejezet:IX ÁTMENETI RENDELKEZÉSEK" else
-  if j == 6 then some "part:30/fejezet:IX ÁTMENETI RENDELKEZÉSEK/alcim:31 Hegyközségek beolvadása" else
+  if j == 5 then some "fejezet:IX ÁTMENETI RENDELKEZÉSEK" else
+  if j == 6 then some "fejezet:IX ÁTMENETI RENDELKEZÉSEK/alcim:31 Hegyközségek beolvadása" else
   if j == 7 then some "54" else
   if j == 8 then some "54/(1)" else
   if j == 9 then some "54/(2)" else
-  if j == 10 then some "part:30/fejezet:IX ÁTMENETI RENDELKEZÉSEK/alcim:32 A hegyközségi szervezetek tisztújítása" else
+  if j == 10 then some "fejezet:IX ÁTMENETI RENDELKEZÉSEK/alcim:32 A hegyközségi szervezetek tisztújítása" else
   if j == 11 then some "55" else
   if j == 12 then some "55/(1)" else
   if j == 13 then some "55/(1)/a" else
@@ -494,20 +494,20 @@ def p_2012_CCXIX_c7 (j : Nat) : Option String :=
   if j == 16 then some "55/(2)" else
   if j == 17 then some "56" else
   if j == 18 then some "57" else
-  if j == 19 then some "part:30/fejezet:IX ÁTMENETI RENDELKEZÉSEK/alcim:33 A hegybírók kinevezése" else
+  if j == 19 then some "fejezet:IX ÁTMENETI RENDELKEZÉSEK/alcim:33 A hegybírók kinevezése" else
   if j == 20 then some "58" else
   if j == 21 then some "58/(1)" else
   if j == 22 then some "58/(2)" else
   if j == 23 then some "58/(3)" else
   if j == 24 then some "58/(4)" else
-  if j == 25 then some "part:30/fejezet:IX ÁTMENETI RENDELKEZÉSEK/alcim:34 A hegyközségek ellenőrzése" else
+  if j == 25 then some "fejezet:IX ÁTMENETI RENDELKEZÉSEK/alcim:34 A hegyközségek ellenőrzése" else
   if j == 26 then some "59" else
   if j == 27 then some "59/A" else
   if j == 28 then some "59/B" else
-  if j == 29 then some "part:30/fejezet:X VEGYES ÉS ZÁRÓ RENDELKEZÉSEK" else
-  if j == 30 then some "part:30/fejezet:X VEGYES ÉS ZÁRÓ RENDELKEZÉSEK/alcim:35 Névhasználat" else
+  if j == 29 then some "fejezet:X VEGYES ÉS ZÁRÓ RENDELKEZÉSEK" else
+  if j == 30 then some "fejezet:X VEGYES ÉS ZÁRÓ RENDELKEZÉSEK/alcim:35 Névhasználat" else
   if j == 31 then some "60" else
-  if j == 32 then some "part:30/fejezet:X VEGYES ÉS ZÁRÓ RENDELKEZÉSEK/alcim:36 Felhatalmazó rendelkezések" else
+  if j == 32 then some "fejezet:X VEGYES ÉS ZÁRÓ RENDELKEZÉSEK/alcim:36 Felhatalmazó rendelkezések" else
   if j == 33 then some "61" else
   if j == 34 then some "61/(1)" else
   if j == 35 then some "61/(2)" else
@@ -516,7 +516,7 @@ def p_2012_CCXIX_c7 (j : Nat) : Option String :=
   if j == 38 then some "61/(2)/c" else
   if j == 39 then some "61/(2)/d" else
   if j == 40 then some "61/(2)/e" else
-  if j == 41 then some "part:30/fejezet:X VEGYES ÉS ZÁRÓ RENDELKEZÉSEK/alcim:37 Hatályba léptető és hatályon kívül helyező rendelkezések" else
+  if j == 41 then some "fejezet:X VEGYES ÉS ZÁRÓ RENDELKEZÉSEK/alcim:37 Hatályba léptető és hatályon kívül helyező rendelkezések" else
   if j == 42 then some "62" else
   if j == 43 then some "62/(1)" else
   if j == 44 then some "62/(2)" else

@@ -1095,9 +1095,9 @@ def p_2012_CLXXXV_c16 (j : Nat) : Option String :=
   if j == 14 then some "73/(2)" else
   if j == 15 then some "73/(3)" else
   if j == 16 then some "73/(4)" else
-  if j == 17 then some "part:32" else
+  if j == 17 then some "part:A HULLADÉKGAZDÁLKODÁSI KONCESSZIÓRA VONATKOZÓ ÁGAZATI SZABÁLYOK/fejezet:IX A HULLADÉKGAZDÁLKODÁS TERVEZÉSE/alcim:32" else
   if j == 18 then some "74" else
-  if j == 19 then some "part:32/alcim:33 Az OHT-re és az OMP-re vonatkozó közös szabályok" else
+  if j == 19 then some "part:A HULLADÉKGAZDÁLKODÁSI KONCESSZIÓRA VONATKOZÓ ÁGAZATI SZABÁLYOK/fejezet:IX A HULLADÉKGAZDÁLKODÁS TERVEZÉSE/alcim:33 Az OHT-re és az OMP-re vonatkozó közös szabályok" else
   if j == 20 then some "75" else
   if j == 21 then some "75/(1)" else
   if j == 22 then some "75/(2)" else

@@ -430,12 +430,12 @@ def p_2013_LXXVII_c6 (j : Nat) : Option String :=
   if j == 19 then some "34" else
   if j == 20 then some "34/(1)" else
   if j == 21 then some "34/(2)" else
-  if j == 22 then some "part:18" else
+  if j == 22 then some "part:A JOGI SZAKVIZSGA/fejezet:IX ZÁRÓ RENDELKEZÉSEK/alcim:18" else
   if j == 23 then some "35" else
   if j == 24 then some "36" else
   if j == 25 then some "37" else
   if j == 26 then some "38" else
-  if j == 27 then some "part:19" else
+  if j == 27 then some "part:A JOGI SZAKVIZSGA/fejezet:IX ZÁRÓ RENDELKEZÉSEK/alcim:19" else
   if j == 28 then some "39" else
   if j == 29 then some "39/a" else
   if j == 30 then some "39/c" else

@@ -1541,7 +1541,7 @@ def p_2016_CXXX_c22 (j : Nat) : Option String :=
   if j == 58 then some "232/(3)" else
   if j == 59 then some "232/(4)" else
   if j == 60 then some "232/(5)" else
-  if j == 61 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/part:69/A" else
+  if j == 61 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/fejezet:XIV A PERFELVÉTELI ÉS AZ ÉRDEMI TÁRGYALÁSI SZAKBAN ALKALMAZANDÓ KÖZÖS RENDELKEZÉSEK/alcim:69/A" else
   if j == 62 then some "232/A" else
   if j == 63 then some "232/B" else
   none
@@ -1549,7 +1549,7 @@ def p_2016_CXXX_c22 (j : Nat) : Option String :=
 def p_2016_CXXX_c23 (j : Nat) : Option String :=
   if j == 0 then some "232/C" else
   if j == 1 then some "232/D" else
-  if j == 2 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/part:69/A/alcim:70 Pervezetés" else
+  if j == 2 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/fejezet:XIV A PERFELVÉTELI ÉS AZ ÉRDEMI TÁRGYALÁSI SZAKBAN ALKALMAZANDÓ KÖZÖS RENDELKEZÉSEK/alcim:70 Pervezetés" else
   if j == 3 then some "233" else
   if j == 4 then some "233/(1)" else
   if j == 5 then some "233/(2)" else
@@ -1578,7 +1578,7 @@ def p_2016_CXXX_c23 (j : Nat) : Option String :=
   if j == 28 then some "237/(3)/c" else
   if j == 29 then some "237/(4)" else
   if j == 30 then some "237/(5)" else
-  if j == 31 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/part:69/A/alcim:71 Egyezség" else
+  if j == 31 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/fejezet:XIV A PERFELVÉTELI ÉS AZ ÉRDEMI TÁRGYALÁSI SZAKBAN ALKALMAZANDÓ KÖZÖS RENDELKEZÉSEK/alcim:71 Egyezség" else
   if j == 32 then some "238" else
   if j == 33 then some "238/(1)" else
   if j == 34 then some "238/(2)" else
@@ -1586,7 +1586,7 @@ def p_2016_CXXX_c23 (j : Nat) : Option String :=
   if j == 36 then some "239/(1)" else
   if j == 37 then some "239/(2)" else
   if j == 38 then some "239/(3)" else
-  if j == 39 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/part:69/A/alcim:72 Az eljárás megszüntetése" else
+  if j == 39 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/fejezet:XIV A PERFELVÉTELI ÉS AZ ÉRDEMI TÁRGYALÁSI SZAKBAN ALKALMAZANDÓ KÖZÖS RENDELKEZÉSEK/alcim:72 Az eljárás megszüntetése" else
   if j == 40 then some "240" else
   if j == 41 then some "240/(1)" else
   if j == 42 then some "240/(1)/a" else
@@ -1627,16 +1627,16 @@ def p_2016_CXXX_c24 (j : Nat) : Option String :=
   if j == 10 then some "243" else
   if j == 11 then some "243/(1)" else
   if j == 12 then some "243/(2)" else
-  if j == 13 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/part:69/A/fejezet:XV ELTÉRŐ RENDELKEZÉSEK JOGI KÉPVISELŐ NÉLKÜL ELJÁRÓ FÉLRE" else
-  if j == 14 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/part:69/A/fejezet:XV ELTÉRŐ RENDELKEZÉSEK JOGI KÉPVISELŐ NÉLKÜL ELJÁRÓ FÉLRE/alcim:73 Jogi képviselet igénybevétele" else
+  if j == 13 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/fejezet:XV ELTÉRŐ RENDELKEZÉSEK JOGI KÉPVISELŐ NÉLKÜL ELJÁRÓ FÉLRE" else
+  if j == 14 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/fejezet:XV ELTÉRŐ RENDELKEZÉSEK JOGI KÉPVISELŐ NÉLKÜL ELJÁRÓ FÉLRE/alcim:73 Jogi képviselet igénybevétele" else
   if j == 15 then some "244" else
   if j == 16 then some "244/(1)" else
   if j == 17 then some "244/(2)" else
   if j == 18 then some "244/(3)" else
   if j == 19 then some "244/(4)" else
-  if j == 20 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/part:69/A/fejezet:XV ELTÉRŐ RENDELKEZÉSEK JOGI KÉPVISELŐ NÉLKÜL ELJÁRÓ FÉLRE/alcim:74 Általános rendelkezések" else
+  if j == 20 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/fejezet:XV ELTÉRŐ RENDELKEZÉSEK JOGI KÉPVISELŐ NÉLKÜL ELJÁRÓ FÉLRE/alcim:74 Általános rendelkezések" else
   if j == 21 then some "245" else
-  if j == 22 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/part:69/A/fejezet:XV ELTÉRŐ RENDELKEZÉSEK JOGI KÉPVISELŐ NÉLKÜL ELJÁRÓ FÉLRE/alcim:75 A perindítás, a perfelvételi és érdemi tárgyalási szak" else
+  if j == 22 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/fejezet:XV ELTÉRŐ RENDELKEZÉSEK JOGI KÉPVISELŐ NÉLKÜL ELJÁRÓ FÉLRE/alcim:75 A perindítás, a perfelvételi és érdemi tárgyalási szak" else
   if j == 23 then some "246" else
   if j == 24 then some "246/(1)" else
   if j == 25 then some "246/(1)/a" else
@@ -1664,8 +1664,8 @@ def p_2016_CXXX_c24 (j : Nat) : Option String :=
   if j == 47 then some "253" else
   if j == 48 then some "253/a" else
   if j == 49 then some "253/b" else
-  if j == 50 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/part:69/A/fejezet:XVI A FIZETÉSI MEGHAGYÁSOS ELJÁRÁSSAL ÖSSZEFÜGGŐ PEREK" else
-  if j == 51 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/part:69/A/fejezet:XVI A FIZETÉSI MEGHAGYÁSOS ELJÁRÁSSAL ÖSSZEFÜGGŐ PEREK/alcim:76 A perindítás" else
+  if j == 50 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/fejezet:XVI A FIZETÉSI MEGHAGYÁSOS ELJÁRÁSSAL ÖSSZEFÜGGŐ PEREK" else
+  if j == 51 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/fejezet:XVI A FIZETÉSI MEGHAGYÁSOS ELJÁRÁSSAL ÖSSZEFÜGGŐ PEREK/alcim:76 A perindítás" else
   if j == 52 then some "254" else
   if j == 53 then some "254/(1)" else
   if j == 54 then some "254/(2)" else
@@ -1701,7 +1701,7 @@ def p_2016_CXXX_c25 (j : Nat) : Option String :=
   if j == 17 then some "259/(3)" else
   if j == 18 then some "259/(4)" else
   if j == 19 then some "260" else
-  if j == 20 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/part:69/A/fejezet:XVI A FIZETÉSI MEGHAGYÁSOS ELJÁRÁSSAL ÖSSZEFÜGGŐ PEREK/alcim:77 A fizetési meghagyásos eljárással összefüggő perekre vonatkozó egyéb szabályok" else
+  if j == 20 then some "resz:3 ELSŐFOKÚ ELJÁRÁS/fejezet:XVI A FIZETÉSI MEGHAGYÁSOS ELJÁRÁSSAL ÖSSZEFÜGGŐ PEREK/alcim:77 A fizetési meghagyásos eljárással összefüggő perekre vonatkozó egyéb szabályok" else
   if j == 21 then some "261" else
   if j == 22 then some "261/(1)" else
   if j == 23 then some "261/(2)" else

@@ -303,18 +303,18 @@ def p_2022_L_c4 (j : Nat) : Option String :=
   if j == 26 then some "223" else
   if j == 27 then some "224" else
   if j == 28 then some "225" else
-  if j == 29 then some "part:60" else
+  if j == 29 then some "alcim:60" else
   if j == 30 then some "226" else
   if j == 31 then some "227" else
-  if j == 32 then some "part:60/alcim:61 Az egyes törvényeknek a Magyarország minisztériumainak felsorolásáról szóló" else
+  if j == 32 then some "alcim:61 Az egyes törvényeknek a Magyarország minisztériumainak felsorolásáról szóló" else
   if j == 33 then some "228" else
-  if j == 34 then some "part:60/alcim:62 Az általános rendőrségi feladatok ellátására létrehozott szerv állományába" else
+  if j == 34 then some "alcim:62 Az általános rendőrségi feladatok ellátására létrehozott szerv állományába" else
   if j == 35 then some "229" else
-  if j == 36 then some "part:60/alcim:63 A rendvédelmi feladatokat ellátó szervek hivatásos állományának szolgálati" else
+  if j == 36 then some "alcim:63 A rendvédelmi feladatokat ellátó szervek hivatásos állományának szolgálati" else
   if j == 37 then some "230" else
-  if j == 38 then some "part:60/alcim:64 A veszélyhelyzet ideje alatt a rendszeres gyermekvédelmi kedvezményre való" else
+  if j == 38 then some "alcim:64 A veszélyhelyzet ideje alatt a rendszeres gyermekvédelmi kedvezményre való" else
   if j == 39 then some "231" else
-  if j == 40 then some "part:60/alcim:65 Záró rendelkezések" else
+  if j == 40 then some "alcim:65 Záró rendelkezések" else
   if j == 41 then some "232" else
   if j == 42 then some "232/(1)" else
   if j == 43 then some "232/(2)" else

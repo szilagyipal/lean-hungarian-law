@@ -433,11 +433,11 @@ def p_2013_CCXII_c6 (j : Nat) : Option String :=
   if j == 22 then some "65/A/(4)" else
   if j == 23 then some "65/A/(5)" else
   if j == 24 then some "65/A/(6)" else
-  if j == 25 then some "part:18" else
+  if j == 25 then some "fejezet:IX A FÖLDHASZNÁLATI SZERZŐDÉSEK/alcim:18" else
   if j == 26 then some "66" else
-  if j == 27 then some "part:19" else
+  if j == 27 then some "fejezet:IX A FÖLDHASZNÁLATI SZERZŐDÉSEK/alcim:19" else
   if j == 28 then some "67" else
-  if j == 29 then some "part:19/alcim:20 Szívességi földhasználat" else
+  if j == 29 then some "fejezet:IX A FÖLDHASZNÁLATI SZERZŐDÉSEK/alcim:20 Szívességi földhasználat" else
   if j == 30 then some "68" else
   if j == 31 then some "68/(1)" else
   if j == 32 then some "68/(2)" else

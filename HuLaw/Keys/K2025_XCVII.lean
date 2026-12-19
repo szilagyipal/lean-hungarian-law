@@ -168,34 +168,34 @@ def p_2025_XCVII_c2 (j : Nat) : Option String :=
   if j == 25 then some "alcim:11 A szőlészetről és borászatról szóló 2020. évi CLXIII. törvény módosítása" else
   if j == 26 then some "98" else
   if j == 27 then some "99" else
-  if j == 28 then some "part:12" else
+  if j == 28 then some "alcim:12" else
   if j == 29 then some "100" else
   if j == 30 then some "101" else
   if j == 31 then some "102" else
-  if j == 32 then some "part:12/alcim:13 A Jövő Nemzedék Földje Alapítványról, a Jövő Nemzedék Földje Alapítvány" else
+  if j == 32 then some "alcim:13 A Jövő Nemzedék Földje Alapítványról, a Jövő Nemzedék Földje Alapítvány" else
   if j == 33 then some "103" else
   if j == 34 then some "104" else
   if j == 35 then some "105" else
-  if j == 36 then some "part:12/alcim:14 Az egyes agrártárgyú törvények módosításáról szóló 2021. évi LX. törvény" else
+  if j == 36 then some "alcim:14 Az egyes agrártárgyú törvények módosításáról szóló 2021. évi LX. törvény" else
   if j == 37 then some "106" else
-  if j == 38 then some "part:12/alcim:15 Az agrárgazdaságok átadásáról szóló 2021. évi CXLIII. törvény módosítása" else
+  if j == 38 then some "alcim:15 Az agrárgazdaságok átadásáról szóló 2021. évi CXLIII. törvény módosítása" else
   if j == 39 then some "107" else
   if j == 40 then some "108" else
   if j == 41 then some "109" else
   if j == 42 then some "110" else
   if j == 43 then some "111" else
-  if j == 44 then some "part:12/alcim:16 Az agrártermékek eredetvédelméről szóló 2022. évi LXVI. törvény módosítása" else
+  if j == 44 then some "alcim:16 Az agrártermékek eredetvédelméről szóló 2022. évi LXVI. törvény módosítása" else
   if j == 45 then some "112" else
   if j == 46 then some "113" else
   if j == 47 then some "114" else
   if j == 48 then some "115" else
   if j == 49 then some "116" else
   if j == 50 then some "117" else
-  if j == 51 then some "part:12/alcim:17 Az igazgatási szünetről szóló 2023. évi XXVI. törvény módosítása" else
+  if j == 51 then some "alcim:17 Az igazgatási szünetről szóló 2023. évi XXVI. törvény módosítása" else
   if j == 52 then some "118" else
   if j == 53 then some "118/a" else
   if j == 54 then some "118/b" else
-  if j == 55 then some "part:12/alcim:18 Záró rendelkezések" else
+  if j == 55 then some "alcim:18 Záró rendelkezések" else
   if j == 56 then some "119" else
   if j == 57 then some "119/(1)" else
   if j == 58 then some "119/(2)" else

@@ -57,9 +57,9 @@ def p_2025_CXXXVI_c0 (j : Nat) : Option String :=
   if j == 48 then some "35" else
   if j == 49 then some "36" else
   if j == 50 then some "37" else
-  if j == 51 then some "part:13" else
+  if j == 51 then some "alcim:13" else
   if j == 52 then some "38" else
-  if j == 53 then some "part:13/alcim:14 Záró rendelkezések" else
+  if j == 53 then some "alcim:14 Záró rendelkezések" else
   if j == 54 then some "39" else
   if j == 55 then some "39/(1)" else
   if j == 56 then some "39/(2)" else

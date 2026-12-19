@@ -431,11 +431,11 @@ def p_2013_LXVII_c6 (j : Nat) : Option String :=
   if j == 20 then some "29" else
   if j == 21 then some "29/(1)" else
   if j == 22 then some "29/(2)" else
-  if j == 23 then some "part:15/A" else
+  if j == 23 then some "fejezet:VI ZÁRÓ RENDELKEZÉSEK/alcim:15/A" else
   if j == 24 then some "29/A" else
-  if j == 25 then some "part:15/A/alcim:16 Átmeneti rendelkezések" else
+  if j == 25 then some "fejezet:VI ZÁRÓ RENDELKEZÉSEK/alcim:16 Átmeneti rendelkezések" else
   if j == 26 then some "30" else
-  if j == 27 then some "part:15/A/alcim:17 Az Európai Unió jogának való megfelelés" else
+  if j == 27 then some "fejezet:VI ZÁRÓ RENDELKEZÉSEK/alcim:17 Az Európai Unió jogának való megfelelés" else
   if j == 28 then some "31" else
   if j == 29 then some "31/(1)" else
   if j == 30 then some "31/(1)/n:1" else
@@ -451,7 +451,7 @@ def p_2013_LXVII_c6 (j : Nat) : Option String :=
   if j == 40 then some "31/(2)/c" else
   if j == 41 then some "31/(2)/d" else
   if j == 42 then some "32" else
-  if j == 43 then some "part:15/A/alcim:18 Módosító rendelkezések" else
+  if j == 43 then some "fejezet:VI ZÁRÓ RENDELKEZÉSEK/alcim:18 Módosító rendelkezések" else
   if j == 44 then some "33" else
   if j == 45 then some "34" else
   if j == 46 then some "35" else

@@ -2016,580 +2016,581 @@ def p_2012_II_c29 (j : Nat) : Option String :=
   none
 
 def p_2012_II_c30 (j : Nat) : Option String :=
-  if j == 0 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C" else
-  if j == 1 then some "179/A" else
-  if j == 2 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK" else
-  if j == 3 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:134 Becsületsértés" else
-  if j == 4 then some "180" else
-  if j == 5 then some "180/(1)" else
-  if j == 6 then some "180/(2)" else
-  if j == 7 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:135 Megelőző távoltartás alaptalan kezdeményezése" else
-  if j == 8 then some "181" else
-  if j == 9 then some "181/(1)" else
-  if j == 10 then some "181/(2)" else
-  if j == 11 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:136 Polgári felhasználású robbanóanyaggal és pirotechnikai termékkel kapcsolatos" else
-  if j == 12 then some "182" else
-  if j == 13 then some "182/(1)" else
-  if j == 14 then some "182/(2)" else
-  if j == 15 then some "182/(3)" else
-  if j == 16 then some "182/(4)" else
-  if j == 17 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:136/A Korlátozott robbanóanyag-prekurzorral kapcsolatos szabálysértés" else
-  if j == 18 then some "182/A" else
-  if j == 19 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:137 Lőfegyverrel kapcsolatos szabálysértés" else
-  if j == 20 then some "183" else
-  if j == 21 then some "183/(1)" else
-  if j == 22 then some "183/(1)/a" else
-  if j == 23 then some "183/(1)/b" else
-  if j == 24 then some "183/(1a)" else
-  if j == 25 then some "183/(1a)/a" else
-  if j == 26 then some "183/(1a)/b" else
-  if j == 27 then some "183/(2)" else
-  if j == 28 then some "183/(2)/a" else
-  if j == 29 then some "183/(2)/b" else
-  if j == 30 then some "183/(2a)" else
-  if j == 31 then some "183/(2b)" else
-  if j == 32 then some "183/(3)" else
-  if j == 33 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:137/A Jogosulatlan címhasználat" else
-  if j == 34 then some "183/A" else
-  if j == 35 then some "183/A/(1)" else
-  if j == 36 then some "183/A/(1)/a" else
-  if j == 37 then some "183/A/(1)/b" else
-  if j == 38 then some "183/A/(1)/c" else
-  if j == 39 then some "183/A/(1)/d" else
-  if j == 40 then some "183/A/(2)" else
-  if j == 41 then some "183/A/(2)/a" else
-  if j == 42 then some "183/A/(2)/b" else
-  if j == 43 then some "183/A/(2a)" else
-  if j == 44 then some "183/A/(3)" else
-  if j == 45 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:138 Szexuális szolgáltatásra való felhívás tilalma" else
-  if j == 46 then some "184" else
-  if j == 47 then some "184/(1)" else
-  if j == 48 then some "184/(2)" else
-  if j == 49 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:139 Koldulás" else
-  if j == 50 then some "185" else
-  if j == 51 then some "185/(1)" else
-  if j == 52 then some "185/(1)/a" else
-  if j == 53 then some "185/(1)/b" else
-  if j == 54 then some "185/(2)" else
-  if j == 55 then some "185/(3)" else
-  if j == 56 then some "185/(4)" else
-  if j == 57 then some "185/(5)" else
-  if j == 58 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:140 Közterületen életvitelszerű lakhatás tilalmának megszegése" else
-  if j == 59 then some "186" else
-  if j == 60 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:141 Természetvédelmi szabálysértés" else
-  if j == 61 then some "187" else
-  if j == 62 then some "187/(1)" else
-  if j == 63 then some "187/(1)/a" else
+  if j == 0 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK" else
+  if j == 1 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/alcim:133/C" else
+  if j == 2 then some "179/A" else
+  if j == 3 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK" else
+  if j == 4 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:134 Becsületsértés" else
+  if j == 5 then some "180" else
+  if j == 6 then some "180/(1)" else
+  if j == 7 then some "180/(2)" else
+  if j == 8 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:135 Megelőző távoltartás alaptalan kezdeményezése" else
+  if j == 9 then some "181" else
+  if j == 10 then some "181/(1)" else
+  if j == 11 then some "181/(2)" else
+  if j == 12 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:136 Polgári felhasználású robbanóanyaggal és pirotechnikai termékkel kapcsolatos" else
+  if j == 13 then some "182" else
+  if j == 14 then some "182/(1)" else
+  if j == 15 then some "182/(2)" else
+  if j == 16 then some "182/(3)" else
+  if j == 17 then some "182/(4)" else
+  if j == 18 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:136/A Korlátozott robbanóanyag-prekurzorral kapcsolatos szabálysértés" else
+  if j == 19 then some "182/A" else
+  if j == 20 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:137 Lőfegyverrel kapcsolatos szabálysértés" else
+  if j == 21 then some "183" else
+  if j == 22 then some "183/(1)" else
+  if j == 23 then some "183/(1)/a" else
+  if j == 24 then some "183/(1)/b" else
+  if j == 25 then some "183/(1a)" else
+  if j == 26 then some "183/(1a)/a" else
+  if j == 27 then some "183/(1a)/b" else
+  if j == 28 then some "183/(2)" else
+  if j == 29 then some "183/(2)/a" else
+  if j == 30 then some "183/(2)/b" else
+  if j == 31 then some "183/(2a)" else
+  if j == 32 then some "183/(2b)" else
+  if j == 33 then some "183/(3)" else
+  if j == 34 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:137/A Jogosulatlan címhasználat" else
+  if j == 35 then some "183/A" else
+  if j == 36 then some "183/A/(1)" else
+  if j == 37 then some "183/A/(1)/a" else
+  if j == 38 then some "183/A/(1)/b" else
+  if j == 39 then some "183/A/(1)/c" else
+  if j == 40 then some "183/A/(1)/d" else
+  if j == 41 then some "183/A/(2)" else
+  if j == 42 then some "183/A/(2)/a" else
+  if j == 43 then some "183/A/(2)/b" else
+  if j == 44 then some "183/A/(2a)" else
+  if j == 45 then some "183/A/(3)" else
+  if j == 46 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:138 Szexuális szolgáltatásra való felhívás tilalma" else
+  if j == 47 then some "184" else
+  if j == 48 then some "184/(1)" else
+  if j == 49 then some "184/(2)" else
+  if j == 50 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:139 Koldulás" else
+  if j == 51 then some "185" else
+  if j == 52 then some "185/(1)" else
+  if j == 53 then some "185/(1)/a" else
+  if j == 54 then some "185/(1)/b" else
+  if j == 55 then some "185/(2)" else
+  if j == 56 then some "185/(3)" else
+  if j == 57 then some "185/(4)" else
+  if j == 58 then some "185/(5)" else
+  if j == 59 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:140 Közterületen életvitelszerű lakhatás tilalmának megszegése" else
+  if j == 60 then some "186" else
+  if j == 61 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:141 Természetvédelmi szabálysértés" else
+  if j == 62 then some "187" else
+  if j == 63 then some "187/(1)" else
   none
 
 def p_2012_II_c31 (j : Nat) : Option String :=
-  if j == 0 then some "187/(1)/b" else
-  if j == 1 then some "187/(1)/c" else
-  if j == 2 then some "187/(2)" else
-  if j == 3 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:141/A Fémkereső műszer jogellenes használata" else
-  if j == 4 then some "187/A" else
-  if j == 5 then some "187/A/(1)" else
-  if j == 6 then some "187/A/(2)" else
-  if j == 7 then some "187/A/(2)/a" else
-  if j == 8 then some "187/A/(2)/b" else
-  if j == 9 then some "187/A/(2)/c" else
-  if j == 10 then some "187/A/(2)/d" else
-  if j == 11 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:142 A vallásgyakorlás jogának megsértése" else
-  if j == 12 then some "188" else
-  if j == 13 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:143 Gyülekezési joggal visszaélés" else
-  if j == 14 then some "189" else
-  if j == 15 then some "189/(1)" else
-  if j == 16 then some "189/(1)/a" else
-  if j == 17 then some "189/(1)/b" else
-  if j == 18 then some "189/(1)/c" else
-  if j == 19 then some "189/(1)/d" else
-  if j == 20 then some "189/(2)" else
-  if j == 21 then some "189/(3)" else
-  if j == 22 then some "189/(3)/a" else
-  if j == 23 then some "189/(3)/b" else
-  if j == 24 then some "189/(3a)" else
-  if j == 25 then some "189/(3a)/a" else
-  if j == 26 then some "189/(3a)/b" else
-  if j == 27 then some "189/(3a)/c" else
-  if j == 28 then some "189/(3a)/d" else
-  if j == 29 then some "189/(3a)/e" else
-  if j == 30 then some "189/(4)" else
-  if j == 31 then some "189/(5)" else
-  if j == 32 then some "189/(5)/a" else
-  if j == 33 then some "189/(5)/b" else
-  if j == 34 then some "189/(6)" else
-  if j == 35 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:144 Az egyesülési, a gyülekezési szabadság megsértése" else
-  if j == 36 then some "190" else
-  if j == 37 then some "190/(1)" else
-  if j == 38 then some "190/(2)" else
-  if j == 39 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:145 Tiltott szerencsejáték" else
-  if j == 40 then some "191" else
-  if j == 41 then some "191/(1)" else
-  if j == 42 then some "191/(2)" else
-  if j == 43 then some "191/(3)" else
-  if j == 44 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:146 Közerkölcs megsértése" else
-  if j == 45 then some "192" else
-  if j == 46 then some "192/(1)" else
-  if j == 47 then some "192/(2)" else
-  if j == 48 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:147 Veszélyeztetés kutyával" else
-  if j == 49 then some "193" else
-  if j == 50 then some "193/(1)" else
-  if j == 51 then some "193/(1)/a" else
-  if j == 52 then some "193/(1)/b" else
-  if j == 53 then some "193/(1)/c" else
-  if j == 54 then some "193/(1)/d" else
-  if j == 55 then some "193/(2)" else
-  if j == 56 then some "193/(2a)" else
-  if j == 57 then some "193/(3)" else
-  if j == 58 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:148 Büntetés-végrehajtási intézet környezetének megzavarása" else
-  if j == 59 then some "194" else
-  if j == 60 then some "194/(1)" else
-  if j == 61 then some "194/(1)/a" else
-  if j == 62 then some "194/(1)/b" else
-  if j == 63 then some "194/(1)/c" else
+  if j == 0 then some "187/(1)/a" else
+  if j == 1 then some "187/(1)/b" else
+  if j == 2 then some "187/(1)/c" else
+  if j == 3 then some "187/(2)" else
+  if j == 4 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:141/A Fémkereső műszer jogellenes használata" else
+  if j == 5 then some "187/A" else
+  if j == 6 then some "187/A/(1)" else
+  if j == 7 then some "187/A/(2)" else
+  if j == 8 then some "187/A/(2)/a" else
+  if j == 9 then some "187/A/(2)/b" else
+  if j == 10 then some "187/A/(2)/c" else
+  if j == 11 then some "187/A/(2)/d" else
+  if j == 12 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:142 A vallásgyakorlás jogának megsértése" else
+  if j == 13 then some "188" else
+  if j == 14 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:143 Gyülekezési joggal visszaélés" else
+  if j == 15 then some "189" else
+  if j == 16 then some "189/(1)" else
+  if j == 17 then some "189/(1)/a" else
+  if j == 18 then some "189/(1)/b" else
+  if j == 19 then some "189/(1)/c" else
+  if j == 20 then some "189/(1)/d" else
+  if j == 21 then some "189/(2)" else
+  if j == 22 then some "189/(3)" else
+  if j == 23 then some "189/(3)/a" else
+  if j == 24 then some "189/(3)/b" else
+  if j == 25 then some "189/(3a)" else
+  if j == 26 then some "189/(3a)/a" else
+  if j == 27 then some "189/(3a)/b" else
+  if j == 28 then some "189/(3a)/c" else
+  if j == 29 then some "189/(3a)/d" else
+  if j == 30 then some "189/(3a)/e" else
+  if j == 31 then some "189/(4)" else
+  if j == 32 then some "189/(5)" else
+  if j == 33 then some "189/(5)/a" else
+  if j == 34 then some "189/(5)/b" else
+  if j == 35 then some "189/(6)" else
+  if j == 36 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:144 Az egyesülési, a gyülekezési szabadság megsértése" else
+  if j == 37 then some "190" else
+  if j == 38 then some "190/(1)" else
+  if j == 39 then some "190/(2)" else
+  if j == 40 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:145 Tiltott szerencsejáték" else
+  if j == 41 then some "191" else
+  if j == 42 then some "191/(1)" else
+  if j == 43 then some "191/(2)" else
+  if j == 44 then some "191/(3)" else
+  if j == 45 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:146 Közerkölcs megsértése" else
+  if j == 46 then some "192" else
+  if j == 47 then some "192/(1)" else
+  if j == 48 then some "192/(2)" else
+  if j == 49 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:147 Veszélyeztetés kutyával" else
+  if j == 50 then some "193" else
+  if j == 51 then some "193/(1)" else
+  if j == 52 then some "193/(1)/a" else
+  if j == 53 then some "193/(1)/b" else
+  if j == 54 then some "193/(1)/c" else
+  if j == 55 then some "193/(1)/d" else
+  if j == 56 then some "193/(2)" else
+  if j == 57 then some "193/(2a)" else
+  if j == 58 then some "193/(3)" else
+  if j == 59 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:148 Büntetés-végrehajtási intézet környezetének megzavarása" else
+  if j == 60 then some "194" else
+  if j == 61 then some "194/(1)" else
+  if j == 62 then some "194/(1)/a" else
+  if j == 63 then some "194/(1)/b" else
   none
 
 def p_2012_II_c32 (j : Nat) : Option String :=
-  if j == 0 then some "194/(1)/d" else
-  if j == 1 then some "194/(2)" else
-  if j == 2 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:148/A Büntetés-végrehajtási intézet rendjének megzavarása" else
-  if j == 3 then some "194/A" else
-  if j == 4 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:149 Csendháborítás" else
-  if j == 5 then some "195" else
-  if j == 6 then some "195/(1)" else
-  if j == 7 then some "195/(2)" else
-  if j == 8 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:150 Köztisztasági szabálysértés" else
-  if j == 9 then some "196" else
-  if j == 10 then some "196/(1)" else
-  if j == 11 then some "196/(1)/a" else
-  if j == 12 then some "196/(1)/b" else
-  if j == 13 then some "196/(2)" else
-  if j == 14 then some "196/(2a)" else
-  if j == 15 then some "196/(3)" else
-  if j == 16 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:151 Veszélyeztetés tárgyak elhelyezésével, eldobásával" else
-  if j == 17 then some "197" else
-  if j == 18 then some "197/(1)" else
-  if j == 19 then some "197/(1)/a" else
-  if j == 20 then some "197/(1)/b" else
-  if j == 21 then some "197/(2)" else
-  if j == 22 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:152 A közbiztonságra különösen veszélyes eszközzel kapcsolatos szabálysértés" else
-  if j == 23 then some "198" else
-  if j == 24 then some "198/(1)" else
-  if j == 25 then some "198/(2)" else
-  if j == 26 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:153 Kábítószer-rendészeti szabálysértés" else
-  if j == 27 then some "199" else
-  if j == 28 then some "199/(1)" else
-  if j == 29 then some "199/(1)/a" else
-  if j == 30 then some "199/(1)/b" else
-  if j == 31 then some "199/(2)" else
-  if j == 32 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:133/C/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:153/A Gyógyszerrendészeti szabálysértés" else
-  if j == 33 then some "199/A" else
-  if j == 34 then some "199/A/(1)" else
-  if j == 35 then some "199/A/(1)/a" else
-  if j == 36 then some "199/A/(1)/b" else
-  if j == 37 then some "199/A/(1)/c" else
-  if j == 38 then some "199/A/(2)" else
-  if j == 39 then some "199/A/(3)" else
-  if j == 40 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B" else
-  if j == 41 then some "199/B" else
-  if j == 42 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/alcim:153/C Nem-konvencionális eljárással kapcsolatos szabálysértés" else
-  if j == 43 then some "199/C" else
-  if j == 44 then some "199/C/(1)" else
-  if j == 45 then some "199/C/(2)" else
-  if j == 46 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/alcim:154 Szeszesital-árusítás, -kiszolgálás és -fogyasztás tilalmának megszegése" else
-  if j == 47 then some "200" else
-  if j == 48 then some "200/(1)" else
-  if j == 49 then some "200/(1)/a" else
-  if j == 50 then some "200/(1)/b" else
-  if j == 51 then some "200/(1)/c" else
-  if j == 52 then some "200/(1)/d" else
-  if j == 53 then some "200/(2)" else
-  if j == 54 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/alcim:154/A Jogosulatlan közterületi értékesítés" else
-  if j == 55 then some "200/A" else
-  if j == 56 then some "200/A/(1)" else
-  if j == 57 then some "200/A/(2)" else
-  if j == 58 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/alcim:155 A kitiltás, illetve az eltiltás szabályainak megszegése" else
-  if j == 59 then some "201" else
-  if j == 60 then some "201/(1)" else
-  if j == 61 then some "201/(2)" else
-  if j == 62 then some "201/(3)" else
-  if j == 63 then some "201/(4)" else
+  if j == 0 then some "194/(1)/c" else
+  if j == 1 then some "194/(1)/d" else
+  if j == 2 then some "194/(2)" else
+  if j == 3 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:148/A Büntetés-végrehajtási intézet rendjének megzavarása" else
+  if j == 4 then some "194/A" else
+  if j == 5 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:149 Csendháborítás" else
+  if j == 6 then some "195" else
+  if j == 7 then some "195/(1)" else
+  if j == 8 then some "195/(2)" else
+  if j == 9 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:150 Köztisztasági szabálysértés" else
+  if j == 10 then some "196" else
+  if j == 11 then some "196/(1)" else
+  if j == 12 then some "196/(1)/a" else
+  if j == 13 then some "196/(1)/b" else
+  if j == 14 then some "196/(2)" else
+  if j == 15 then some "196/(2a)" else
+  if j == 16 then some "196/(3)" else
+  if j == 17 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:151 Veszélyeztetés tárgyak elhelyezésével, eldobásával" else
+  if j == 18 then some "197" else
+  if j == 19 then some "197/(1)" else
+  if j == 20 then some "197/(1)/a" else
+  if j == 21 then some "197/(1)/b" else
+  if j == 22 then some "197/(2)" else
+  if j == 23 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:152 A közbiztonságra különösen veszélyes eszközzel kapcsolatos szabálysértés" else
+  if j == 24 then some "198" else
+  if j == 25 then some "198/(1)" else
+  if j == 26 then some "198/(2)" else
+  if j == 27 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:153 Kábítószer-rendészeti szabálysértés" else
+  if j == 28 then some "199" else
+  if j == 29 then some "199/(1)" else
+  if j == 30 then some "199/(1)/a" else
+  if j == 31 then some "199/(1)/b" else
+  if j == 32 then some "199/(2)" else
+  if j == 33 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:153/A Gyógyszerrendészeti szabálysértés" else
+  if j == 34 then some "199/A" else
+  if j == 35 then some "199/A/(1)" else
+  if j == 36 then some "199/A/(1)/a" else
+  if j == 37 then some "199/A/(1)/b" else
+  if j == 38 then some "199/A/(1)/c" else
+  if j == 39 then some "199/A/(2)" else
+  if j == 40 then some "199/A/(3)" else
+  if j == 41 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:153/B" else
+  if j == 42 then some "199/B" else
+  if j == 43 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:153/C Nem-konvencionális eljárással kapcsolatos szabálysértés" else
+  if j == 44 then some "199/C" else
+  if j == 45 then some "199/C/(1)" else
+  if j == 46 then some "199/C/(2)" else
+  if j == 47 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:154 Szeszesital-árusítás, -kiszolgálás és -fogyasztás tilalmának megszegése" else
+  if j == 48 then some "200" else
+  if j == 49 then some "200/(1)" else
+  if j == 50 then some "200/(1)/a" else
+  if j == 51 then some "200/(1)/b" else
+  if j == 52 then some "200/(1)/c" else
+  if j == 53 then some "200/(1)/d" else
+  if j == 54 then some "200/(2)" else
+  if j == 55 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:154/A Jogosulatlan közterületi értékesítés" else
+  if j == 56 then some "200/A" else
+  if j == 57 then some "200/A/(1)" else
+  if j == 58 then some "200/A/(2)" else
+  if j == 59 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:155 A kitiltás, illetve az eltiltás szabályainak megszegése" else
+  if j == 60 then some "201" else
+  if j == 61 then some "201/(1)" else
+  if j == 62 then some "201/(2)" else
+  if j == 63 then some "201/(3)" else
   none
 
 def p_2012_II_c33 (j : Nat) : Option String :=
-  if j == 0 then some "201/(5)" else
-  if j == 1 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/alcim:156 Jégen tartózkodás szabályainak megszegése" else
-  if j == 2 then some "202" else
-  if j == 3 then some "202/(1)" else
-  if j == 4 then some "202/(2)" else
-  if j == 5 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/alcim:156/A Tiltott fürdés" else
-  if j == 6 then some "202/A" else
-  if j == 7 then some "202/A/(1)" else
-  if j == 8 then some "202/A/(2)" else
-  if j == 9 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/alcim:157 Számszeríj, szigonypuska jogellenes használata" else
-  if j == 10 then some "203" else
-  if j == 11 then some "203/(1)" else
-  if j == 12 then some "203/(2)" else
-  if j == 13 then some "203/(3)" else
-  if j == 14 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/alcim:158 Tiltott határátlépés, útiokmánnyal kapcsolatos szabálysértés" else
-  if j == 15 then some "204" else
-  if j == 16 then some "204/(1)" else
-  if j == 17 then some "204/(2)" else
-  if j == 18 then some "204/(3)" else
-  if j == 19 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/alcim:159 Határrendészeti szabálysértés" else
-  if j == 20 then some "205" else
-  if j == 21 then some "205/(1)" else
-  if j == 22 then some "205/(1)/a" else
-  if j == 23 then some "205/(1)/b" else
-  if j == 24 then some "205/(2)" else
-  if j == 25 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/alcim:160 Minősített adat biztonságának megsértése" else
-  if j == 26 then some "206" else
-  if j == 27 then some "206/(1)" else
-  if j == 28 then some "206/(1)/a" else
-  if j == 29 then some "206/(1)/b" else
-  if j == 30 then some "206/(1)/c" else
-  if j == 31 then some "206/(1)/d" else
-  if j == 32 then some "206/(1)/e" else
-  if j == 33 then some "206/(1)/f" else
-  if j == 34 then some "206/(1)/g" else
-  if j == 35 then some "206/(2)" else
-  if j == 36 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/alcim:160/A A bejelentő üldözése" else
-  if j == 37 then some "206/A" else
-  if j == 38 then some "206/A/(1)" else
-  if j == 39 then some "206/A/(2)" else
-  if j == 40 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/alcim:160/B Hamis statisztikai adatszolgáltatás" else
-  if j == 41 then some "206/B" else
-  if j == 42 then some "206/B/(1)" else
-  if j == 43 then some "206/B/(2)" else
-  if j == 44 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/alcim:160/C Segélyhívó számok rendeltetéstől eltérő igénybevétele" else
-  if j == 45 then some "206/C" else
-  if j == 46 then some "206/C/(1)" else
-  if j == 47 then some "206/C/(2)" else
-  if j == 48 then some "206/C/(3)" else
-  if j == 49 then some "206/C/(4)" else
-  if j == 50 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/alcim:161 Személyazonosság igazolásával kapcsolatos kötelességek megszegése" else
-  if j == 51 then some "207" else
-  if j == 52 then some "207/(1)" else
-  if j == 53 then some "207/(2)" else
-  if j == 54 then some "207/(3)" else
-  if j == 55 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/alcim:162 Külföldiek rendészetével kapcsolatos szabálysértés" else
-  if j == 56 then some "208" else
-  if j == 57 then some "208/(1)" else
-  if j == 58 then some "208/(2)" else
-  if j == 59 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/alcim:162/A Sajtórendészeti szabálysértés" else
-  if j == 60 then some "208/A" else
-  if j == 61 then some "208/A/(1)" else
-  if j == 62 then some "208/A/(2)" else
-  if j == 63 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/fejezet:XXV A PÉNZÜGYI ÉS KERESKEDELMI SZABÁLYSÉRTÉSEK" else
+  if j == 0 then some "201/(4)" else
+  if j == 1 then some "201/(5)" else
+  if j == 2 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:156 Jégen tartózkodás szabályainak megszegése" else
+  if j == 3 then some "202" else
+  if j == 4 then some "202/(1)" else
+  if j == 5 then some "202/(2)" else
+  if j == 6 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:156/A Tiltott fürdés" else
+  if j == 7 then some "202/A" else
+  if j == 8 then some "202/A/(1)" else
+  if j == 9 then some "202/A/(2)" else
+  if j == 10 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:157 Számszeríj, szigonypuska jogellenes használata" else
+  if j == 11 then some "203" else
+  if j == 12 then some "203/(1)" else
+  if j == 13 then some "203/(2)" else
+  if j == 14 then some "203/(3)" else
+  if j == 15 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:158 Tiltott határátlépés, útiokmánnyal kapcsolatos szabálysértés" else
+  if j == 16 then some "204" else
+  if j == 17 then some "204/(1)" else
+  if j == 18 then some "204/(2)" else
+  if j == 19 then some "204/(3)" else
+  if j == 20 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:159 Határrendészeti szabálysértés" else
+  if j == 21 then some "205" else
+  if j == 22 then some "205/(1)" else
+  if j == 23 then some "205/(1)/a" else
+  if j == 24 then some "205/(1)/b" else
+  if j == 25 then some "205/(2)" else
+  if j == 26 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:160 Minősített adat biztonságának megsértése" else
+  if j == 27 then some "206" else
+  if j == 28 then some "206/(1)" else
+  if j == 29 then some "206/(1)/a" else
+  if j == 30 then some "206/(1)/b" else
+  if j == 31 then some "206/(1)/c" else
+  if j == 32 then some "206/(1)/d" else
+  if j == 33 then some "206/(1)/e" else
+  if j == 34 then some "206/(1)/f" else
+  if j == 35 then some "206/(1)/g" else
+  if j == 36 then some "206/(2)" else
+  if j == 37 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:160/A A bejelentő üldözése" else
+  if j == 38 then some "206/A" else
+  if j == 39 then some "206/A/(1)" else
+  if j == 40 then some "206/A/(2)" else
+  if j == 41 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:160/B Hamis statisztikai adatszolgáltatás" else
+  if j == 42 then some "206/B" else
+  if j == 43 then some "206/B/(1)" else
+  if j == 44 then some "206/B/(2)" else
+  if j == 45 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:160/C Segélyhívó számok rendeltetéstől eltérő igénybevétele" else
+  if j == 46 then some "206/C" else
+  if j == 47 then some "206/C/(1)" else
+  if j == 48 then some "206/C/(2)" else
+  if j == 49 then some "206/C/(3)" else
+  if j == 50 then some "206/C/(4)" else
+  if j == 51 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:161 Személyazonosság igazolásával kapcsolatos kötelességek megszegése" else
+  if j == 52 then some "207" else
+  if j == 53 then some "207/(1)" else
+  if j == 54 then some "207/(2)" else
+  if j == 55 then some "207/(3)" else
+  if j == 56 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:162 Külföldiek rendészetével kapcsolatos szabálysértés" else
+  if j == 57 then some "208" else
+  if j == 58 then some "208/(1)" else
+  if j == 59 then some "208/(2)" else
+  if j == 60 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIV AZ EMBERI MÉLTÓSÁG, A SZEMÉLYI SZABADSÁG ÉS A KÖZREND ELLENI SZABÁLYSÉRTÉSEK/alcim:162/A Sajtórendészeti szabálysértés" else
+  if j == 61 then some "208/A" else
+  if j == 62 then some "208/A/(1)" else
+  if j == 63 then some "208/A/(2)" else
   none
 
 def p_2012_II_c34 (j : Nat) : Option String :=
-  if j == 0 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/fejezet:XXV A PÉNZÜGYI ÉS KERESKEDELMI SZABÁLYSÉRTÉSEK/alcim:163 Vámszabálysértés" else
-  if j == 1 then some "209" else
-  if j == 2 then some "209/(1)" else
-  if j == 3 then some "209/(2)" else
-  if j == 4 then some "209/(3)" else
-  if j == 5 then some "209/(3a)" else
-  if j == 6 then some "209/(4)" else
-  if j == 7 then some "209/(4)/a" else
-  if j == 8 then some "209/(4)/b" else
-  if j == 9 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/fejezet:XXV A PÉNZÜGYI ÉS KERESKEDELMI SZABÁLYSÉRTÉSEK/alcim:164 Vámszabálysértés elkövetőjének segítése" else
-  if j == 10 then some "210" else
-  if j == 11 then some "210/(1)" else
-  if j == 12 then some "210/(2)" else
-  if j == 13 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/fejezet:XXV A PÉNZÜGYI ÉS KERESKEDELMI SZABÁLYSÉRTÉSEK/alcim:165 Vámorgazdaság" else
-  if j == 14 then some "211" else
-  if j == 15 then some "211/(1)" else
-  if j == 16 then some "211/(2)" else
-  if j == 17 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/fejezet:XXV A PÉNZÜGYI ÉS KERESKEDELMI SZABÁLYSÉRTÉSEK/alcim:166 Fémjelzési szabálysértés" else
-  if j == 18 then some "212" else
-  if j == 19 then some "212/(1)" else
-  if j == 20 then some "212/(2)" else
-  if j == 21 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/fejezet:XXV A PÉNZÜGYI ÉS KERESKEDELMI SZABÁLYSÉRTÉSEK/alcim:167 A pénzutánzatra vonatkozó szabályok megszegése" else
-  if j == 22 then some "213" else
-  if j == 23 then some "213/(1)" else
-  if j == 24 then some "213/(2)" else
-  if j == 25 then some "213/(3)" else
-  if j == 26 then some "213/(4)" else
-  if j == 27 then some "213/(4)/a" else
-  if j == 28 then some "213/(4)/b" else
-  if j == 29 then some "213/(4)/c" else
-  if j == 30 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/fejezet:XXV A PÉNZÜGYI ÉS KERESKEDELMI SZABÁLYSÉRTÉSEK/alcim:168 Hatásköri rendelkezés" else
-  if j == 31 then some "214" else
-  if j == 32 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/fejezet:XXVI A RENDÉSZETI IGAZGATÁS RENDJÉT VESZÉLYEZTETŐ SZABÁLYSÉRTÉSEK" else
-  if j == 33 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:153/B/fejezet:XXVI A RENDÉSZETI IGAZGATÁS RENDJÉT VESZÉLYEZTETŐ SZABÁLYSÉRTÉSEK/alcim:169 Vadászati, halászati, legeltetési tilalom megszegése" else
-  if j == 34 then some "215" else
-  if j == 35 then some "215/(1)" else
-  if j == 36 then some "215/(2)" else
-  if j == 37 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:169/A" else
-  if j == 38 then some "215/A" else
-  if j == 39 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:169/A/alcim:169/B Honvédelmi kötelezettség megszegése" else
-  if j == 40 then some "215/B" else
-  if j == 41 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:169/C" else
-  if j == 42 then some "215/C" else
-  if j == 43 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:169/C/alcim:170 A helyszín biztosításával kapcsolatos szabálysértés" else
-  if j == 44 then some "216" else
-  if j == 45 then some "216/(1)" else
-  if j == 46 then some "216/(1)/a" else
-  if j == 47 then some "216/(1)/b" else
-  if j == 48 then some "216/(1)/c" else
-  if j == 49 then some "216/(1)/d" else
-  if j == 50 then some "216/(1)/e" else
-  if j == 51 then some "216/(2)" else
-  if j == 52 then some "216/(3)" else
-  if j == 53 then some "216/(4)" else
-  if j == 54 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:169/C/alcim:170/A Az Országgyűlési nemzetbiztonsággal foglalkozó állandó bizottsága" else
-  if j == 55 then some "216/A" else
-  if j == 56 then some "216/A/(1)" else
-  if j == 57 then some "216/A/(1)/a" else
-  if j == 58 then some "216/A/(1)/b" else
-  if j == 59 then some "216/A/(1)/c" else
-  if j == 60 then some "216/A/(2)" else
-  if j == 61 then some "216/A/(3)" else
-  if j == 62 then some "216/A/(4)" else
-  if j == 63 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:169/C/fejezet:XXVII A KIEMELT KÖZLEKEDÉSI SZABÁLYSÉRTÉSEK" else
+  if j == 0 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXV A PÉNZÜGYI ÉS KERESKEDELMI SZABÁLYSÉRTÉSEK" else
+  if j == 1 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXV A PÉNZÜGYI ÉS KERESKEDELMI SZABÁLYSÉRTÉSEK/alcim:163 Vámszabálysértés" else
+  if j == 2 then some "209" else
+  if j == 3 then some "209/(1)" else
+  if j == 4 then some "209/(2)" else
+  if j == 5 then some "209/(3)" else
+  if j == 6 then some "209/(3a)" else
+  if j == 7 then some "209/(4)" else
+  if j == 8 then some "209/(4)/a" else
+  if j == 9 then some "209/(4)/b" else
+  if j == 10 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXV A PÉNZÜGYI ÉS KERESKEDELMI SZABÁLYSÉRTÉSEK/alcim:164 Vámszabálysértés elkövetőjének segítése" else
+  if j == 11 then some "210" else
+  if j == 12 then some "210/(1)" else
+  if j == 13 then some "210/(2)" else
+  if j == 14 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXV A PÉNZÜGYI ÉS KERESKEDELMI SZABÁLYSÉRTÉSEK/alcim:165 Vámorgazdaság" else
+  if j == 15 then some "211" else
+  if j == 16 then some "211/(1)" else
+  if j == 17 then some "211/(2)" else
+  if j == 18 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXV A PÉNZÜGYI ÉS KERESKEDELMI SZABÁLYSÉRTÉSEK/alcim:166 Fémjelzési szabálysértés" else
+  if j == 19 then some "212" else
+  if j == 20 then some "212/(1)" else
+  if j == 21 then some "212/(2)" else
+  if j == 22 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXV A PÉNZÜGYI ÉS KERESKEDELMI SZABÁLYSÉRTÉSEK/alcim:167 A pénzutánzatra vonatkozó szabályok megszegése" else
+  if j == 23 then some "213" else
+  if j == 24 then some "213/(1)" else
+  if j == 25 then some "213/(2)" else
+  if j == 26 then some "213/(3)" else
+  if j == 27 then some "213/(4)" else
+  if j == 28 then some "213/(4)/a" else
+  if j == 29 then some "213/(4)/b" else
+  if j == 30 then some "213/(4)/c" else
+  if j == 31 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXV A PÉNZÜGYI ÉS KERESKEDELMI SZABÁLYSÉRTÉSEK/alcim:168 Hatásköri rendelkezés" else
+  if j == 32 then some "214" else
+  if j == 33 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVI A RENDÉSZETI IGAZGATÁS RENDJÉT VESZÉLYEZTETŐ SZABÁLYSÉRTÉSEK" else
+  if j == 34 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVI A RENDÉSZETI IGAZGATÁS RENDJÉT VESZÉLYEZTETŐ SZABÁLYSÉRTÉSEK/alcim:169 Vadászati, halászati, legeltetési tilalom megszegése" else
+  if j == 35 then some "215" else
+  if j == 36 then some "215/(1)" else
+  if j == 37 then some "215/(2)" else
+  if j == 38 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVI A RENDÉSZETI IGAZGATÁS RENDJÉT VESZÉLYEZTETŐ SZABÁLYSÉRTÉSEK/alcim:169/A" else
+  if j == 39 then some "215/A" else
+  if j == 40 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVI A RENDÉSZETI IGAZGATÁS RENDJÉT VESZÉLYEZTETŐ SZABÁLYSÉRTÉSEK/alcim:169/B Honvédelmi kötelezettség megszegése" else
+  if j == 41 then some "215/B" else
+  if j == 42 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVI A RENDÉSZETI IGAZGATÁS RENDJÉT VESZÉLYEZTETŐ SZABÁLYSÉRTÉSEK/alcim:169/C" else
+  if j == 43 then some "215/C" else
+  if j == 44 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVI A RENDÉSZETI IGAZGATÁS RENDJÉT VESZÉLYEZTETŐ SZABÁLYSÉRTÉSEK/alcim:170 A helyszín biztosításával kapcsolatos szabálysértés" else
+  if j == 45 then some "216" else
+  if j == 46 then some "216/(1)" else
+  if j == 47 then some "216/(1)/a" else
+  if j == 48 then some "216/(1)/b" else
+  if j == 49 then some "216/(1)/c" else
+  if j == 50 then some "216/(1)/d" else
+  if j == 51 then some "216/(1)/e" else
+  if j == 52 then some "216/(2)" else
+  if j == 53 then some "216/(3)" else
+  if j == 54 then some "216/(4)" else
+  if j == 55 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVI A RENDÉSZETI IGAZGATÁS RENDJÉT VESZÉLYEZTETŐ SZABÁLYSÉRTÉSEK/alcim:170/A Az Országgyűlési nemzetbiztonsággal foglalkozó állandó bizottsága" else
+  if j == 56 then some "216/A" else
+  if j == 57 then some "216/A/(1)" else
+  if j == 58 then some "216/A/(1)/a" else
+  if j == 59 then some "216/A/(1)/b" else
+  if j == 60 then some "216/A/(1)/c" else
+  if j == 61 then some "216/A/(2)" else
+  if j == 62 then some "216/A/(3)" else
+  if j == 63 then some "216/A/(4)" else
   none
 
 def p_2012_II_c35 (j : Nat) : Option String :=
-  if j == 0 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:169/C/fejezet:XXVII A KIEMELT KÖZLEKEDÉSI SZABÁLYSÉRTÉSEK/alcim:171 Ittas vezetés" else
-  if j == 1 then some "217" else
-  if j == 2 then some "217/a" else
-  if j == 3 then some "217/b" else
-  if j == 4 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:169/C/fejezet:XXVII A KIEMELT KÖZLEKEDÉSI SZABÁLYSÉRTÉSEK/alcim:172 Az elsőbbség és az előzés szabályainak megsértése" else
-  if j == 5 then some "218" else
-  if j == 6 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:169/C/fejezet:XXVII A KIEMELT KÖZLEKEDÉSI SZABÁLYSÉRTÉSEK/alcim:173 A közúti közlekedés rendjének megzavarása" else
-  if j == 7 then some "219" else
-  if j == 8 then some "219/(1)" else
-  if j == 9 then some "219/(2)" else
-  if j == 10 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174" else
-  if j == 11 then some "220" else
-  if j == 12 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174/alcim:175 Érvénytelen hatósági engedéllyel vagy jelzéssel való közlekedés" else
-  if j == 13 then some "221" else
-  if j == 14 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174/alcim:176 Vasúti átjárón áthaladás szabályainak megsértése" else
-  if j == 15 then some "222" else
-  if j == 16 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174/alcim:177 Megkülönböztető jelzést adó készülékkel kapcsolatos szabálysértés" else
-  if j == 17 then some "223" else
-  if j == 18 then some "223/a" else
-  if j == 19 then some "223/b" else
-  if j == 20 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174/fejezet:XXVIII KÖZLEKEDÉSSEL KAPCSOLATOS EGYÉB SZABÁLYSÉRTÉSEK" else
-  if j == 21 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174/fejezet:XXVIII KÖZLEKEDÉSSEL KAPCSOLATOS EGYÉB SZABÁLYSÉRTÉSEK/alcim:178 Közúti közlekedési szabályok kisebb fokú megsértése" else
-  if j == 22 then some "224" else
-  if j == 23 then some "224/(1)" else
-  if j == 24 then some "224/(2)" else
-  if j == 25 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174/fejezet:XXVIII KÖZLEKEDÉSSEL KAPCSOLATOS EGYÉB SZABÁLYSÉRTÉSEK/alcim:179 Közúti közlekedési igazgatási szabályok megsértése" else
-  if j == 26 then some "225" else
-  if j == 27 then some "225/(1)" else
-  if j == 28 then some "225/(2)" else
-  if j == 29 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174/fejezet:XXVIII KÖZLEKEDÉSSEL KAPCSOLATOS EGYÉB SZABÁLYSÉRTÉSEK/alcim:179/A Vasúti szabálysértés" else
-  if j == 30 then some "225/A" else
-  if j == 31 then some "225/A/(1)" else
-  if j == 32 then some "225/A/(1)/a" else
-  if j == 33 then some "225/A/(1)/b" else
-  if j == 34 then some "225/A/(1)/c" else
-  if j == 35 then some "225/A/(1)/d" else
-  if j == 36 then some "225/A/(1)/e" else
-  if j == 37 then some "225/A/(1)/f" else
-  if j == 38 then some "225/A/(1)/g" else
-  if j == 39 then some "225/A/(2)" else
-  if j == 40 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174/fejezet:XXVIII KÖZLEKEDÉSSEL KAPCSOLATOS EGYÉB SZABÁLYSÉRTÉSEK/alcim:180 Víziközlekedési szabályok megsértése" else
-  if j == 41 then some "226" else
-  if j == 42 then some "226/(1)" else
-  if j == 43 then some "226/(1)/a" else
-  if j == 44 then some "226/(1)/b" else
-  if j == 45 then some "226/(1)/c" else
-  if j == 46 then some "226/(2)" else
-  if j == 47 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174/fejezet:XXVIII KÖZLEKEDÉSSEL KAPCSOLATOS EGYÉB SZABÁLYSÉRTÉSEK/alcim:181 Légi jármű fedélzetén elkövetett szabálysértés" else
-  if j == 48 then some "227" else
-  if j == 49 then some "227/a" else
-  if j == 50 then some "227/b" else
-  if j == 51 then some "227/c" else
-  if j == 52 then some "227/d" else
-  if j == 53 then some "227/e" else
-  if j == 54 then some "227/f" else
-  if j == 55 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174/fejezet:XXVIII KÖZLEKEDÉSSEL KAPCSOLATOS EGYÉB SZABÁLYSÉRTÉSEK/alcim:182 A légiközlekedés biztonságát és védelmét szolgáló szabályok megszegése" else
-  if j == 56 then some "228" else
-  if j == 57 then some "228/(1)" else
-  if j == 58 then some "228/(2)" else
-  if j == 59 then some "228/(3)" else
-  if j == 60 then some "228/(4)" else
-  if j == 61 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174/fejezet:XXVIII KÖZLEKEDÉSSEL KAPCSOLATOS EGYÉB SZABÁLYSÉRTÉSEK/alcim:183 Pilóta nélküli légijárművel végzett jogosulatlan tevékenység" else
-  if j == 62 then some "229" else
-  if j == 63 then some "229/(1)" else
+  if j == 0 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVII A KIEMELT KÖZLEKEDÉSI SZABÁLYSÉRTÉSEK" else
+  if j == 1 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVII A KIEMELT KÖZLEKEDÉSI SZABÁLYSÉRTÉSEK/alcim:171 Ittas vezetés" else
+  if j == 2 then some "217" else
+  if j == 3 then some "217/a" else
+  if j == 4 then some "217/b" else
+  if j == 5 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVII A KIEMELT KÖZLEKEDÉSI SZABÁLYSÉRTÉSEK/alcim:172 Az elsőbbség és az előzés szabályainak megsértése" else
+  if j == 6 then some "218" else
+  if j == 7 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVII A KIEMELT KÖZLEKEDÉSI SZABÁLYSÉRTÉSEK/alcim:173 A közúti közlekedés rendjének megzavarása" else
+  if j == 8 then some "219" else
+  if j == 9 then some "219/(1)" else
+  if j == 10 then some "219/(2)" else
+  if j == 11 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVII A KIEMELT KÖZLEKEDÉSI SZABÁLYSÉRTÉSEK/alcim:174" else
+  if j == 12 then some "220" else
+  if j == 13 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVII A KIEMELT KÖZLEKEDÉSI SZABÁLYSÉRTÉSEK/alcim:175 Érvénytelen hatósági engedéllyel vagy jelzéssel való közlekedés" else
+  if j == 14 then some "221" else
+  if j == 15 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVII A KIEMELT KÖZLEKEDÉSI SZABÁLYSÉRTÉSEK/alcim:176 Vasúti átjárón áthaladás szabályainak megsértése" else
+  if j == 16 then some "222" else
+  if j == 17 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVII A KIEMELT KÖZLEKEDÉSI SZABÁLYSÉRTÉSEK/alcim:177 Megkülönböztető jelzést adó készülékkel kapcsolatos szabálysértés" else
+  if j == 18 then some "223" else
+  if j == 19 then some "223/a" else
+  if j == 20 then some "223/b" else
+  if j == 21 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVIII KÖZLEKEDÉSSEL KAPCSOLATOS EGYÉB SZABÁLYSÉRTÉSEK" else
+  if j == 22 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVIII KÖZLEKEDÉSSEL KAPCSOLATOS EGYÉB SZABÁLYSÉRTÉSEK/alcim:178 Közúti közlekedési szabályok kisebb fokú megsértése" else
+  if j == 23 then some "224" else
+  if j == 24 then some "224/(1)" else
+  if j == 25 then some "224/(2)" else
+  if j == 26 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVIII KÖZLEKEDÉSSEL KAPCSOLATOS EGYÉB SZABÁLYSÉRTÉSEK/alcim:179 Közúti közlekedési igazgatási szabályok megsértése" else
+  if j == 27 then some "225" else
+  if j == 28 then some "225/(1)" else
+  if j == 29 then some "225/(2)" else
+  if j == 30 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVIII KÖZLEKEDÉSSEL KAPCSOLATOS EGYÉB SZABÁLYSÉRTÉSEK/alcim:179/A Vasúti szabálysértés" else
+  if j == 31 then some "225/A" else
+  if j == 32 then some "225/A/(1)" else
+  if j == 33 then some "225/A/(1)/a" else
+  if j == 34 then some "225/A/(1)/b" else
+  if j == 35 then some "225/A/(1)/c" else
+  if j == 36 then some "225/A/(1)/d" else
+  if j == 37 then some "225/A/(1)/e" else
+  if j == 38 then some "225/A/(1)/f" else
+  if j == 39 then some "225/A/(1)/g" else
+  if j == 40 then some "225/A/(2)" else
+  if j == 41 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVIII KÖZLEKEDÉSSEL KAPCSOLATOS EGYÉB SZABÁLYSÉRTÉSEK/alcim:180 Víziközlekedési szabályok megsértése" else
+  if j == 42 then some "226" else
+  if j == 43 then some "226/(1)" else
+  if j == 44 then some "226/(1)/a" else
+  if j == 45 then some "226/(1)/b" else
+  if j == 46 then some "226/(1)/c" else
+  if j == 47 then some "226/(2)" else
+  if j == 48 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVIII KÖZLEKEDÉSSEL KAPCSOLATOS EGYÉB SZABÁLYSÉRTÉSEK/alcim:181 Légi jármű fedélzetén elkövetett szabálysértés" else
+  if j == 49 then some "227" else
+  if j == 50 then some "227/a" else
+  if j == 51 then some "227/b" else
+  if j == 52 then some "227/c" else
+  if j == 53 then some "227/d" else
+  if j == 54 then some "227/e" else
+  if j == 55 then some "227/f" else
+  if j == 56 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVIII KÖZLEKEDÉSSEL KAPCSOLATOS EGYÉB SZABÁLYSÉRTÉSEK/alcim:182 A légiközlekedés biztonságát és védelmét szolgáló szabályok megszegése" else
+  if j == 57 then some "228" else
+  if j == 58 then some "228/(1)" else
+  if j == 59 then some "228/(2)" else
+  if j == 60 then some "228/(3)" else
+  if j == 61 then some "228/(4)" else
+  if j == 62 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVIII KÖZLEKEDÉSSEL KAPCSOLATOS EGYÉB SZABÁLYSÉRTÉSEK/alcim:183 Pilóta nélküli légijárművel végzett jogosulatlan tevékenység" else
+  if j == 63 then some "229" else
   none
 
 def p_2012_II_c36 (j : Nat) : Option String :=
-  if j == 0 then some "229/(2)" else
-  if j == 1 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174/fejezet:XXVIII KÖZLEKEDÉSSEL KAPCSOLATOS EGYÉB SZABÁLYSÉRTÉSEK/alcim:184 Szmogriadó szabályainak mozgó légszennyező forrásokkal való megsértése" else
-  if j == 2 then some "230" else
-  if j == 3 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174/fejezet:XXIX AZ ÉLELMISZERLÁNC-BIZTONSÁGI ÉS FOGYASZTÓVÉDELMI SZABÁLYSÉRTÉSEK" else
-  if j == 4 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174/fejezet:XXIX AZ ÉLELMISZERLÁNC-BIZTONSÁGI ÉS FOGYASZTÓVÉDELMI SZABÁLYSÉRTÉSEK/alcim:185 Versenytárs utánzása" else
-  if j == 5 then some "231" else
-  if j == 6 then some "231/(1)" else
-  if j == 7 then some "231/(2)" else
-  if j == 8 then some "231/(3)" else
-  if j == 9 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174/fejezet:XXIX AZ ÉLELMISZERLÁNC-BIZTONSÁGI ÉS FOGYASZTÓVÉDELMI SZABÁLYSÉRTÉSEK/alcim:186 Árdrágítás" else
-  if j == 10 then some "232" else
-  if j == 11 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174/fejezet:XXIX AZ ÉLELMISZERLÁNC-BIZTONSÁGI ÉS FOGYASZTÓVÉDELMI SZABÁLYSÉRTÉSEK/alcim:187 Árak megállapításának, közlésének és feltüntetésének elmulasztása" else
-  if j == 12 then some "233" else
-  if j == 13 then some "233/a" else
-  if j == 14 then some "233/b" else
-  if j == 15 then some "233/c" else
-  if j == 16 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174/fejezet:XXIX AZ ÉLELMISZERLÁNC-BIZTONSÁGI ÉS FOGYASZTÓVÉDELMI SZABÁLYSÉRTÉSEK/alcim:188 Minőség tanúsítási kötelezettség megszegése" else
-  if j == 17 then some "234" else
-  if j == 18 then some "234/(1)" else
-  if j == 19 then some "234/(2)" else
-  if j == 20 then some "234/(3)" else
-  if j == 21 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174/fejezet:XXIX AZ ÉLELMISZERLÁNC-BIZTONSÁGI ÉS FOGYASZTÓVÉDELMI SZABÁLYSÉRTÉSEK/alcim:189 Megfelelőségi jelölés jogosulatlan használata" else
-  if j == 22 then some "235" else
-  if j == 23 then some "235/(1)" else
-  if j == 24 then some "235/(2)" else
-  if j == 25 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174/fejezet:XXIX AZ ÉLELMISZERLÁNC-BIZTONSÁGI ÉS FOGYASZTÓVÉDELMI SZABÁLYSÉRTÉSEK/alcim:190 Rossz minőségű termék forgalomba hozatala" else
-  if j == 26 then some "236" else
-  if j == 27 then some "236/(1)" else
-  if j == 28 then some "236/(2)" else
-  if j == 29 then some "236/(3)" else
-  if j == 30 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174/fejezet:XXIX AZ ÉLELMISZERLÁNC-BIZTONSÁGI ÉS FOGYASZTÓVÉDELMI SZABÁLYSÉRTÉSEK/alcim:191 Vásárlók megkárosítása" else
-  if j == 31 then some "237" else
-  if j == 32 then some "237/(1)" else
-  if j == 33 then some "237/(2)" else
-  if j == 34 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:174/fejezet:XXIX AZ ÉLELMISZERLÁNC-BIZTONSÁGI ÉS FOGYASZTÓVÉDELMI SZABÁLYSÉRTÉSEK/alcim:192 Élelmiszer engedély nélküli előállítása, forgalomba hozatala" else
-  if j == 35 then some "238" else
-  if j == 36 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK" else
-  if j == 37 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/alcim:192/A Szerzői vagy szerzői joghoz kapcsolódó jogok megsértése" else
-  if j == 38 then some "238/A" else
-  if j == 39 then some "238/A/(1)" else
-  if j == 40 then some "238/A/(1)/a" else
-  if j == 41 then some "238/A/(1)/b" else
-  if j == 42 then some "238/A/(2)" else
-  if j == 43 then some "238/A/(3)" else
-  if j == 44 then some "238/A/(4)" else
-  if j == 45 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/alcim:192/B Iparjogvédelmi jogok megsértése" else
-  if j == 46 then some "238/B" else
-  if j == 47 then some "238/B/(1)" else
-  if j == 48 then some "238/B/(1)/a" else
-  if j == 49 then some "238/B/(1)/b" else
-  if j == 50 then some "238/B/(2)" else
-  if j == 51 then some "238/B/(3)" else
-  if j == 52 then some "238/C" else
-  if j == 53 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXX A JÁRVÁNYÜGYI, ERDŐVÉDELMI, MEZŐ-, ERDŐ- ÉS VÍZGAZDÁLKODÁSI SZABÁLYSÉRTÉSEK" else
-  if j == 54 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXX A JÁRVÁNYÜGYI, ERDŐVÉDELMI, MEZŐ-, ERDŐ- ÉS VÍZGAZDÁLKODÁSI SZABÁLYSÉRTÉSEK/alcim:193 Fertőző betegség elleni védekezés elmulasztása" else
-  if j == 55 then some "239" else
-  if j == 56 then some "239/(1)" else
-  if j == 57 then some "239/(1)/a" else
-  if j == 58 then some "239/(1)/b" else
-  if j == 59 then some "239/(2)" else
-  if j == 60 then some "239/(3)" else
-  if j == 61 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXX A JÁRVÁNYÜGYI, ERDŐVÉDELMI, MEZŐ-, ERDŐ- ÉS VÍZGAZDÁLKODÁSI SZABÁLYSÉRTÉSEK/alcim:193/A Védelmi intézkedés megszegése" else
-  if j == 62 then some "239/A" else
-  if j == 63 then some "239/A/(1)" else
+  if j == 0 then some "229/(1)" else
+  if j == 1 then some "229/(2)" else
+  if j == 2 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXVIII KÖZLEKEDÉSSEL KAPCSOLATOS EGYÉB SZABÁLYSÉRTÉSEK/alcim:184 Szmogriadó szabályainak mozgó légszennyező forrásokkal való megsértése" else
+  if j == 3 then some "230" else
+  if j == 4 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIX AZ ÉLELMISZERLÁNC-BIZTONSÁGI ÉS FOGYASZTÓVÉDELMI SZABÁLYSÉRTÉSEK" else
+  if j == 5 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIX AZ ÉLELMISZERLÁNC-BIZTONSÁGI ÉS FOGYASZTÓVÉDELMI SZABÁLYSÉRTÉSEK/alcim:185 Versenytárs utánzása" else
+  if j == 6 then some "231" else
+  if j == 7 then some "231/(1)" else
+  if j == 8 then some "231/(2)" else
+  if j == 9 then some "231/(3)" else
+  if j == 10 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIX AZ ÉLELMISZERLÁNC-BIZTONSÁGI ÉS FOGYASZTÓVÉDELMI SZABÁLYSÉRTÉSEK/alcim:186 Árdrágítás" else
+  if j == 11 then some "232" else
+  if j == 12 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIX AZ ÉLELMISZERLÁNC-BIZTONSÁGI ÉS FOGYASZTÓVÉDELMI SZABÁLYSÉRTÉSEK/alcim:187 Árak megállapításának, közlésének és feltüntetésének elmulasztása" else
+  if j == 13 then some "233" else
+  if j == 14 then some "233/a" else
+  if j == 15 then some "233/b" else
+  if j == 16 then some "233/c" else
+  if j == 17 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIX AZ ÉLELMISZERLÁNC-BIZTONSÁGI ÉS FOGYASZTÓVÉDELMI SZABÁLYSÉRTÉSEK/alcim:188 Minőség tanúsítási kötelezettség megszegése" else
+  if j == 18 then some "234" else
+  if j == 19 then some "234/(1)" else
+  if j == 20 then some "234/(2)" else
+  if j == 21 then some "234/(3)" else
+  if j == 22 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIX AZ ÉLELMISZERLÁNC-BIZTONSÁGI ÉS FOGYASZTÓVÉDELMI SZABÁLYSÉRTÉSEK/alcim:189 Megfelelőségi jelölés jogosulatlan használata" else
+  if j == 23 then some "235" else
+  if j == 24 then some "235/(1)" else
+  if j == 25 then some "235/(2)" else
+  if j == 26 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIX AZ ÉLELMISZERLÁNC-BIZTONSÁGI ÉS FOGYASZTÓVÉDELMI SZABÁLYSÉRTÉSEK/alcim:190 Rossz minőségű termék forgalomba hozatala" else
+  if j == 27 then some "236" else
+  if j == 28 then some "236/(1)" else
+  if j == 29 then some "236/(2)" else
+  if j == 30 then some "236/(3)" else
+  if j == 31 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIX AZ ÉLELMISZERLÁNC-BIZTONSÁGI ÉS FOGYASZTÓVÉDELMI SZABÁLYSÉRTÉSEK/alcim:191 Vásárlók megkárosítása" else
+  if j == 32 then some "237" else
+  if j == 33 then some "237/(1)" else
+  if j == 34 then some "237/(2)" else
+  if j == 35 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:KÖZÉRDEKŰ MUNKÁVAL BÜNTETHETŐ SZABÁLYSÉRTÉSEK/fejezet:XXIX AZ ÉLELMISZERLÁNC-BIZTONSÁGI ÉS FOGYASZTÓVÉDELMI SZABÁLYSÉRTÉSEK/alcim:192 Élelmiszer engedély nélküli előállítása, forgalomba hozatala" else
+  if j == 36 then some "238" else
+  if j == 37 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK" else
+  if j == 38 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/alcim:192/A Szerzői vagy szerzői joghoz kapcsolódó jogok megsértése" else
+  if j == 39 then some "238/A" else
+  if j == 40 then some "238/A/(1)" else
+  if j == 41 then some "238/A/(1)/a" else
+  if j == 42 then some "238/A/(1)/b" else
+  if j == 43 then some "238/A/(2)" else
+  if j == 44 then some "238/A/(3)" else
+  if j == 45 then some "238/A/(4)" else
+  if j == 46 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/alcim:192/B Iparjogvédelmi jogok megsértése" else
+  if j == 47 then some "238/B" else
+  if j == 48 then some "238/B/(1)" else
+  if j == 49 then some "238/B/(1)/a" else
+  if j == 50 then some "238/B/(1)/b" else
+  if j == 51 then some "238/B/(2)" else
+  if j == 52 then some "238/B/(3)" else
+  if j == 53 then some "238/C" else
+  if j == 54 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXX A JÁRVÁNYÜGYI, ERDŐVÉDELMI, MEZŐ-, ERDŐ- ÉS VÍZGAZDÁLKODÁSI SZABÁLYSÉRTÉSEK" else
+  if j == 55 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXX A JÁRVÁNYÜGYI, ERDŐVÉDELMI, MEZŐ-, ERDŐ- ÉS VÍZGAZDÁLKODÁSI SZABÁLYSÉRTÉSEK/alcim:193 Fertőző betegség elleni védekezés elmulasztása" else
+  if j == 56 then some "239" else
+  if j == 57 then some "239/(1)" else
+  if j == 58 then some "239/(1)/a" else
+  if j == 59 then some "239/(1)/b" else
+  if j == 60 then some "239/(2)" else
+  if j == 61 then some "239/(3)" else
+  if j == 62 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXX A JÁRVÁNYÜGYI, ERDŐVÉDELMI, MEZŐ-, ERDŐ- ÉS VÍZGAZDÁLKODÁSI SZABÁLYSÉRTÉSEK/alcim:193/A Védelmi intézkedés megszegése" else
+  if j == 63 then some "239/A" else
   none
 
 def p_2012_II_c37 (j : Nat) : Option String :=
-  if j == 0 then some "239/A/(1)/a" else
-  if j == 1 then some "239/A/(1)/b" else
-  if j == 2 then some "239/A/(2)" else
-  if j == 3 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXX A JÁRVÁNYÜGYI, ERDŐVÉDELMI, MEZŐ-, ERDŐ- ÉS VÍZGAZDÁLKODÁSI SZABÁLYSÉRTÉSEK/alcim:194 Kábítószer előállítására alkalmas növényekkel kapcsolatos előírások megszegése" else
-  if j == 4 then some "240" else
-  if j == 5 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXX A JÁRVÁNYÜGYI, ERDŐVÉDELMI, MEZŐ-, ERDŐ- ÉS VÍZGAZDÁLKODÁSI SZABÁLYSÉRTÉSEK/alcim:195 Mezei szabálysértés" else
-  if j == 6 then some "241" else
-  if j == 7 then some "241/(1)" else
-  if j == 8 then some "241/(2)" else
-  if j == 9 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXX A JÁRVÁNYÜGYI, ERDŐVÉDELMI, MEZŐ-, ERDŐ- ÉS VÍZGAZDÁLKODÁSI SZABÁLYSÉRTÉSEK/alcim:196 Erdőrendészeti szabálysértés" else
-  if j == 10 then some "242" else
-  if j == 11 then some "242/(1)" else
-  if j == 12 then some "242/(2)" else
-  if j == 13 then some "242/(2a)" else
-  if j == 14 then some "242/(2b)" else
-  if j == 15 then some "242/(3)" else
-  if j == 16 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXX A JÁRVÁNYÜGYI, ERDŐVÉDELMI, MEZŐ-, ERDŐ- ÉS VÍZGAZDÁLKODÁSI SZABÁLYSÉRTÉSEK/alcim:197 Erdei haszonvételek jogosulatlan gyakorlása" else
-  if j == 17 then some "243" else
-  if j == 18 then some "243/(1)" else
-  if j == 19 then some "243/(1)/a" else
-  if j == 20 then some "243/(1)/b" else
-  if j == 21 then some "243/(1a)" else
-  if j == 22 then some "243/(2)" else
-  if j == 23 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXX A JÁRVÁNYÜGYI, ERDŐVÉDELMI, MEZŐ-, ERDŐ- ÉS VÍZGAZDÁLKODÁSI SZABÁLYSÉRTÉSEK/alcim:198 Felhívással szembeni engedetlenség" else
-  if j == 24 then some "244" else
-  if j == 25 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXX A JÁRVÁNYÜGYI, ERDŐVÉDELMI, MEZŐ-, ERDŐ- ÉS VÍZGAZDÁLKODÁSI SZABÁLYSÉRTÉSEK/alcim:199 Vízszennyezés" else
-  if j == 26 then some "245" else
-  if j == 27 then some "245/(1)" else
-  if j == 28 then some "245/(1)/a" else
-  if j == 29 then some "245/(1)/b" else
-  if j == 30 then some "245/(1)/c" else
-  if j == 31 then some "245/(2)" else
-  if j == 32 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXX A JÁRVÁNYÜGYI, ERDŐVÉDELMI, MEZŐ-, ERDŐ- ÉS VÍZGAZDÁLKODÁSI SZABÁLYSÉRTÉSEK/alcim:200 Ár- és belvízvédelmi szabálysértés" else
-  if j == 33 then some "246" else
-  if j == 34 then some "246/(1)" else
-  if j == 35 then some "246/(1)/a" else
-  if j == 36 then some "246/(1)/b" else
-  if j == 37 then some "246/(1)/c" else
-  if j == 38 then some "246/(1)/d" else
-  if j == 39 then some "246/(1)/e" else
-  if j == 40 then some "246/(2)" else
-  if j == 41 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXXI A KÖZNEVELÉS, A SZAKKÉPZÉS ÉS A FELSŐOKTATÁS RENDJÉT VESZÉLYEZTETŐ" else
-  if j == 42 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXXI A KÖZNEVELÉS, A SZAKKÉPZÉS ÉS A FELSŐOKTATÁS RENDJÉT VESZÉLYEZTETŐ/alcim:201 Az óvodai nevelésben való részvételi kötelezettség és a tankötelezettség" else
-  if j == 43 then some "247" else
-  if j == 44 then some "247/(1)" else
-  if j == 45 then some "247/(1)/a" else
-  if j == 46 then some "247/(1)/b" else
-  if j == 47 then some "247/(1)/c" else
-  if j == 48 then some "247/(2)" else
-  if j == 49 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXXI A KÖZNEVELÉS, A SZAKKÉPZÉS ÉS A FELSŐOKTATÁS RENDJÉT VESZÉLYEZTETŐ/alcim:202 Nevelési-oktatási, szakképzési vagy felsőoktatási tevékenység folytatására" else
-  if j == 50 then some "248" else
-  if j == 51 then some "248/(1)" else
-  if j == 52 then some "248/(1)/a" else
-  if j == 53 then some "248/(1)/b" else
-  if j == 54 then some "248/(2)" else
-  if j == 55 then some "248/(2)/a" else
-  if j == 56 then some "248/(2)/b" else
-  if j == 57 then some "248/(2)/c" else
-  if j == 58 then some "248/(3)" else
-  if j == 59 then some "248/(3)/a" else
-  if j == 60 then some "248/(3)/b" else
-  if j == 61 then some "248/(3)/c" else
-  if j == 62 then some "248/(3)/d" else
-  if j == 63 then some "248/(4)" else
+  if j == 0 then some "239/A/(1)" else
+  if j == 1 then some "239/A/(1)/a" else
+  if j == 2 then some "239/A/(1)/b" else
+  if j == 3 then some "239/A/(2)" else
+  if j == 4 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXX A JÁRVÁNYÜGYI, ERDŐVÉDELMI, MEZŐ-, ERDŐ- ÉS VÍZGAZDÁLKODÁSI SZABÁLYSÉRTÉSEK/alcim:194 Kábítószer előállítására alkalmas növényekkel kapcsolatos előírások megszegése" else
+  if j == 5 then some "240" else
+  if j == 6 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXX A JÁRVÁNYÜGYI, ERDŐVÉDELMI, MEZŐ-, ERDŐ- ÉS VÍZGAZDÁLKODÁSI SZABÁLYSÉRTÉSEK/alcim:195 Mezei szabálysértés" else
+  if j == 7 then some "241" else
+  if j == 8 then some "241/(1)" else
+  if j == 9 then some "241/(2)" else
+  if j == 10 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXX A JÁRVÁNYÜGYI, ERDŐVÉDELMI, MEZŐ-, ERDŐ- ÉS VÍZGAZDÁLKODÁSI SZABÁLYSÉRTÉSEK/alcim:196 Erdőrendészeti szabálysértés" else
+  if j == 11 then some "242" else
+  if j == 12 then some "242/(1)" else
+  if j == 13 then some "242/(2)" else
+  if j == 14 then some "242/(2a)" else
+  if j == 15 then some "242/(2b)" else
+  if j == 16 then some "242/(3)" else
+  if j == 17 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXX A JÁRVÁNYÜGYI, ERDŐVÉDELMI, MEZŐ-, ERDŐ- ÉS VÍZGAZDÁLKODÁSI SZABÁLYSÉRTÉSEK/alcim:197 Erdei haszonvételek jogosulatlan gyakorlása" else
+  if j == 18 then some "243" else
+  if j == 19 then some "243/(1)" else
+  if j == 20 then some "243/(1)/a" else
+  if j == 21 then some "243/(1)/b" else
+  if j == 22 then some "243/(1a)" else
+  if j == 23 then some "243/(2)" else
+  if j == 24 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXX A JÁRVÁNYÜGYI, ERDŐVÉDELMI, MEZŐ-, ERDŐ- ÉS VÍZGAZDÁLKODÁSI SZABÁLYSÉRTÉSEK/alcim:198 Felhívással szembeni engedetlenség" else
+  if j == 25 then some "244" else
+  if j == 26 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXX A JÁRVÁNYÜGYI, ERDŐVÉDELMI, MEZŐ-, ERDŐ- ÉS VÍZGAZDÁLKODÁSI SZABÁLYSÉRTÉSEK/alcim:199 Vízszennyezés" else
+  if j == 27 then some "245" else
+  if j == 28 then some "245/(1)" else
+  if j == 29 then some "245/(1)/a" else
+  if j == 30 then some "245/(1)/b" else
+  if j == 31 then some "245/(1)/c" else
+  if j == 32 then some "245/(2)" else
+  if j == 33 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXX A JÁRVÁNYÜGYI, ERDŐVÉDELMI, MEZŐ-, ERDŐ- ÉS VÍZGAZDÁLKODÁSI SZABÁLYSÉRTÉSEK/alcim:200 Ár- és belvízvédelmi szabálysértés" else
+  if j == 34 then some "246" else
+  if j == 35 then some "246/(1)" else
+  if j == 36 then some "246/(1)/a" else
+  if j == 37 then some "246/(1)/b" else
+  if j == 38 then some "246/(1)/c" else
+  if j == 39 then some "246/(1)/d" else
+  if j == 40 then some "246/(1)/e" else
+  if j == 41 then some "246/(2)" else
+  if j == 42 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXXI A KÖZNEVELÉS, A SZAKKÉPZÉS ÉS A FELSŐOKTATÁS RENDJÉT VESZÉLYEZTETŐ" else
+  if j == 43 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXXI A KÖZNEVELÉS, A SZAKKÉPZÉS ÉS A FELSŐOKTATÁS RENDJÉT VESZÉLYEZTETŐ/alcim:201 Az óvodai nevelésben való részvételi kötelezettség és a tankötelezettség" else
+  if j == 44 then some "247" else
+  if j == 45 then some "247/(1)" else
+  if j == 46 then some "247/(1)/a" else
+  if j == 47 then some "247/(1)/b" else
+  if j == 48 then some "247/(1)/c" else
+  if j == 49 then some "247/(2)" else
+  if j == 50 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXXI A KÖZNEVELÉS, A SZAKKÉPZÉS ÉS A FELSŐOKTATÁS RENDJÉT VESZÉLYEZTETŐ/alcim:202 Nevelési-oktatási, szakképzési vagy felsőoktatási tevékenység folytatására" else
+  if j == 51 then some "248" else
+  if j == 52 then some "248/(1)" else
+  if j == 53 then some "248/(1)/a" else
+  if j == 54 then some "248/(1)/b" else
+  if j == 55 then some "248/(2)" else
+  if j == 56 then some "248/(2)/a" else
+  if j == 57 then some "248/(2)/b" else
+  if j == 58 then some "248/(2)/c" else
+  if j == 59 then some "248/(3)" else
+  if j == 60 then some "248/(3)/a" else
+  if j == 61 then some "248/(3)/b" else
+  if j == 62 then some "248/(3)/c" else
+  if j == 63 then some "248/(3)/d" else
   none
 
 def p_2012_II_c38 (j : Nat) : Option String :=
-  if j == 0 then some "248/(4)/a" else
-  if j == 1 then some "248/(4)/b" else
-  if j == 2 then some "248/(4)/c" else
-  if j == 3 then some "248/(4)/d" else
-  if j == 4 then some "248/(5)" else
-  if j == 5 then some "249" else
-  if j == 6 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXXII A GYERMEKVÉDELEM RENDJÉT VESZÉLYEZTETŐ SZABÁLYSÉRTÉSEK" else
-  if j == 7 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXXII A GYERMEKVÉDELEM RENDJÉT VESZÉLYEZTETŐ SZABÁLYSÉRTÉSEK/alcim:203/A A gyermek befogadásának jelzésére vonatkozó szabályok megszegése" else
-  if j == 8 then some "249/A" else
-  if j == 9 then some "resz:6 ZÁRÓ RENDELKEZÉSEK" else
-  if j == 10 then some "resz:6 ZÁRÓ RENDELKEZÉSEK/alcim:204 Felhatalmazó rendelkezések" else
-  if j == 11 then some "250" else
-  if j == 12 then some "250/(1)" else
-  if j == 13 then some "250/(1)/a" else
-  if j == 14 then some "250/(1)/b" else
-  if j == 15 then some "250/(1)/c" else
-  if j == 16 then some "250/(1)/d" else
-  if j == 17 then some "250/(1)/e" else
-  if j == 18 then some "250/(1)/f" else
-  if j == 19 then some "250/(1)/g" else
-  if j == 20 then some "250/(1)/h" else
-  if j == 21 then some "250/(2)" else
-  if j == 22 then some "250/(2)/a" else
-  if j == 23 then some "250/(2)/b" else
-  if j == 24 then some "250/(2)/c" else
-  if j == 25 then some "250/(2)/d" else
-  if j == 26 then some "250/(2)/e" else
-  if j == 27 then some "250/(2)/f" else
-  if j == 28 then some "250/(2)/g" else
-  if j == 29 then some "250/(2)/h" else
-  if j == 30 then some "250/(2)/i" else
-  if j == 31 then some "250/(2)/j" else
-  if j == 32 then some "250/(3)" else
-  if j == 33 then some "250/(3a)" else
-  if j == 34 then some "250/(4)" else
-  if j == 35 then some "resz:6 ZÁRÓ RENDELKEZÉSEK/alcim:205 Hatálybalépés" else
-  if j == 36 then some "251" else
-  if j == 37 then some "251/(1)" else
+  if j == 0 then some "248/(4)" else
+  if j == 1 then some "248/(4)/a" else
+  if j == 2 then some "248/(4)/b" else
+  if j == 3 then some "248/(4)/c" else
+  if j == 4 then some "248/(4)/d" else
+  if j == 5 then some "248/(5)" else
+  if j == 6 then some "249" else
+  if j == 7 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXXII A GYERMEKVÉDELEM RENDJÉT VESZÉLYEZTETŐ SZABÁLYSÉRTÉSEK" else
+  if j == 8 then some "resz:5 EGYES SZABÁLYSÉRTÉSEK/part:A SZELLEMI TULAJDON ELLENI SZABÁLYSÉRTÉSEK/fejezet:XXXII A GYERMEKVÉDELEM RENDJÉT VESZÉLYEZTETŐ SZABÁLYSÉRTÉSEK/alcim:203/A A gyermek befogadásának jelzésére vonatkozó szabályok megszegése" else
+  if j == 9 then some "249/A" else
+  if j == 10 then some "resz:6 ZÁRÓ RENDELKEZÉSEK" else
+  if j == 11 then some "resz:6 ZÁRÓ RENDELKEZÉSEK/alcim:204 Felhatalmazó rendelkezések" else
+  if j == 12 then some "250" else
+  if j == 13 then some "250/(1)" else
+  if j == 14 then some "250/(1)/a" else
+  if j == 15 then some "250/(1)/b" else
+  if j == 16 then some "250/(1)/c" else
+  if j == 17 then some "250/(1)/d" else
+  if j == 18 then some "250/(1)/e" else
+  if j == 19 then some "250/(1)/f" else
+  if j == 20 then some "250/(1)/g" else
+  if j == 21 then some "250/(1)/h" else
+  if j == 22 then some "250/(2)" else
+  if j == 23 then some "250/(2)/a" else
+  if j == 24 then some "250/(2)/b" else
+  if j == 25 then some "250/(2)/c" else
+  if j == 26 then some "250/(2)/d" else
+  if j == 27 then some "250/(2)/e" else
+  if j == 28 then some "250/(2)/f" else
+  if j == 29 then some "250/(2)/g" else
+  if j == 30 then some "250/(2)/h" else
+  if j == 31 then some "250/(2)/i" else
+  if j == 32 then some "250/(2)/j" else
+  if j == 33 then some "250/(3)" else
+  if j == 34 then some "250/(3a)" else
+  if j == 35 then some "250/(4)" else
+  if j == 36 then some "resz:6 ZÁRÓ RENDELKEZÉSEK/alcim:205 Hatálybalépés" else
+  if j == 37 then some "251" else
+  if j == 38 then some "251/(1)" else
   none
 
 def p_2012_II (i : Nat) : Option String :=

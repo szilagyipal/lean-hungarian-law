@@ -670,9 +670,9 @@ def p_2012_CLXXX_c9 (j : Nat) : Option String :=
   if j == 58 then some "64/(6)" else
   if j == 59 then some "64/(7)" else
   if j == 60 then some "64/(8)" else
-  if j == 61 then some "resz:3 ELJÁRÁSI JOGSEGÉLYEK/part:30" else
+  if j == 61 then some "resz:3 ELJÁRÁSI JOGSEGÉLYEK/fejezet:IV AZ EURÓPAI NYOMOZÁSI HATÁROZAT VÉGREHAJTÁSÁRA IRÁNYULÓ JOGSEGÉLY/alcim:30" else
   if j == 62 then some "64/A" else
-  if j == 63 then some "resz:3 ELJÁRÁSI JOGSEGÉLYEK/part:30/alcim:31 Leplezett eszközök alkalmazása" else
+  if j == 63 then some "resz:3 ELJÁRÁSI JOGSEGÉLYEK/fejezet:IV AZ EURÓPAI NYOMOZÁSI HATÁROZAT VÉGREHAJTÁSÁRA IRÁNYULÓ JOGSEGÉLY/alcim:31 Leplezett eszközök alkalmazása" else
   none
 
 def p_2012_CLXXX_c10 (j : Nat) : Option String :=
@@ -920,9 +920,9 @@ def p_2012_CLXXX_c13 (j : Nat) : Option String :=
   if j == 40 then some "68/E/(6)" else
   if j == 41 then some "68/E/(7)" else
   if j == 42 then some "68/E/(8)" else
-  if j == 43 then some "resz:3 ELJÁRÁSI JOGSEGÉLYEK/part:36/B" else
+  if j == 43 then some "resz:3 ELJÁRÁSI JOGSEGÉLYEK/part:ELJÁRÁSI JOGSEGÉLY AZ EURÓPAI NYOMOZÁSI HATÁROZATOT NEM ALKALMAZÓ TAGÁLLAMOKKAL/alcim:36/B" else
   if j == 44 then some "68/F" else
-  if j == 45 then some "resz:3 ELJÁRÁSI JOGSEGÉLYEK/part:36/B/alcim:36/C Ellenőrzött szállítás" else
+  if j == 45 then some "resz:3 ELJÁRÁSI JOGSEGÉLYEK/part:ELJÁRÁSI JOGSEGÉLY AZ EURÓPAI NYOMOZÁSI HATÁROZATOT NEM ALKALMAZÓ TAGÁLLAMOKKAL/alcim:36/C Ellenőrzött szállítás" else
   if j == 46 then some "69" else
   if j == 47 then some "69/(1)" else
   if j == 48 then some "69/(2)" else
@@ -953,7 +953,7 @@ def p_2012_CLXXX_c14 (j : Nat) : Option String :=
   if j == 6 then some "69/B/b" else
   if j == 7 then some "69/B/c" else
   if j == 8 then some "69/B/d" else
-  if j == 9 then some "resz:3 ELJÁRÁSI JOGSEGÉLYEK/part:36/B/alcim:36/D Fedett nyomozó alkalmazása" else
+  if j == 9 then some "resz:3 ELJÁRÁSI JOGSEGÉLYEK/part:ELJÁRÁSI JOGSEGÉLY AZ EURÓPAI NYOMOZÁSI HATÁROZATOT NEM ALKALMAZÓ TAGÁLLAMOKKAL/alcim:36/D Fedett nyomozó alkalmazása" else
   if j == 10 then some "69/C" else
   if j == 11 then some "69/C/(1)" else
   if j == 12 then some "69/C/(2)" else
@@ -966,7 +966,7 @@ def p_2012_CLXXX_c14 (j : Nat) : Option String :=
   if j == 19 then some "69/D/(3)" else
   if j == 20 then some "69/D/(4)" else
   if j == 21 then some "69/D/(5)" else
-  if j == 22 then some "resz:3 ELJÁRÁSI JOGSEGÉLYEK/part:36/B/alcim:36/E Leplezett eszközök alkalmazása" else
+  if j == 22 then some "resz:3 ELJÁRÁSI JOGSEGÉLYEK/part:ELJÁRÁSI JOGSEGÉLY AZ EURÓPAI NYOMOZÁSI HATÁROZATOT NEM ALKALMAZÓ TAGÁLLAMOKKAL/alcim:36/E Leplezett eszközök alkalmazása" else
   if j == 23 then some "69/E" else
   if j == 24 then some "69/E/(1)" else
   if j == 25 then some "69/E/(2)" else
@@ -2399,9 +2399,9 @@ def p_2012_CLXXX_c35 (j : Nat) : Option String :=
   if j == 45 then some "resz:5 AZ EUROPOL ÉS AZ EUROJUST/fejezet:XIII AZ EUROJUST/alcim:63 Az Eurojust eljárásának formái" else
   if j == 46 then some "174" else
   if j == 47 then some "175" else
-  if j == 48 then some "resz:5 AZ EUROPOL ÉS AZ EUROJUST/part:64" else
+  if j == 48 then some "resz:5 AZ EUROPOL ÉS AZ EUROJUST/fejezet:XIII AZ EUROJUST/alcim:64" else
   if j == 49 then some "176" else
-  if j == 50 then some "resz:5 AZ EUROPOL ÉS AZ EUROJUST/part:64/alcim:65 Az Eurojust és a magyar igazságügyi hatóság közötti információcsere" else
+  if j == 50 then some "resz:5 AZ EUROPOL ÉS AZ EUROJUST/fejezet:XIII AZ EUROJUST/alcim:65 Az Eurojust és a magyar igazságügyi hatóság közötti információcsere" else
   if j == 51 then some "177" else
   if j == 52 then some "resz:6 ZÁRÓ RENDELKEZÉSEK" else
   if j == 53 then some "resz:6 ZÁRÓ RENDELKEZÉSEK/alcim:66 Hatálybalépés" else

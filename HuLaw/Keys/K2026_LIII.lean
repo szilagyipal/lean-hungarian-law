@@ -30,12 +30,12 @@ def p_2026_LIII_c0 (j : Nat) : Option String :=
   if j == 21 then some "13" else
   if j == 22 then some "alcim:6 Az oktatási nyilvántartásról szóló 2018. évi LXXXIX. törvény módosítása" else
   if j == 23 then some "14" else
-  if j == 24 then some "part:7" else
+  if j == 24 then some "alcim:7" else
   if j == 25 then some "15" else
   if j == 26 then some "16" else
-  if j == 27 then some "part:7/alcim:8 A bírósági tárgyalás online nyilvánosságára vonatkozó részletes szabályokról" else
+  if j == 27 then some "alcim:8 A bírósági tárgyalás online nyilvánosságára vonatkozó részletes szabályokról" else
   if j == 28 then some "17" else
-  if j == 29 then some "part:7/alcim:9 Záró rendelkezések" else
+  if j == 29 then some "alcim:9 Záró rendelkezések" else
   if j == 30 then some "18" else
   if j == 31 then some "18/(1)" else
   if j == 32 then some "18/(2)" else

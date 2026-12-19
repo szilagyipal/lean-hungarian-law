@@ -743,11 +743,11 @@ def p_2024_LXXXIV_c10 (j : Nat) : Option String :=
   none
 
 def p_2024_LXXXIV_c11 (j : Nat) : Option String :=
-  if j == 0 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/part:54" else
+  if j == 0 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:XI MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:54" else
   if j == 1 then some "133" else
-  if j == 2 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/part:54/alcim:55 Az egyes törvényeknek a Magyarország minisztériumainak felsorolásáról szóló" else
+  if j == 2 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:XI MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:55 Az egyes törvényeknek a Magyarország minisztériumainak felsorolásáról szóló" else
   if j == 3 then some "134" else
-  if j == 4 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/part:54/alcim:56 A harmadik országbeli állampolgárok beutazására és tartózkodására vonatkozó" else
+  if j == 4 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:XI MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:56 A harmadik országbeli állampolgárok beutazására és tartózkodására vonatkozó" else
   if j == 5 then some "135" else
   if j == 6 then some "136" else
   if j == 7 then some "137" else
@@ -767,7 +767,7 @@ def p_2024_LXXXIV_c11 (j : Nat) : Option String :=
   if j == 21 then some "151" else
   if j == 22 then some "152" else
   if j == 23 then some "153" else
-  if j == 24 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/part:54/alcim:57 A digitális állam megvalósítása érdekében egyes törvények módosításáról szóló" else
+  if j == 24 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:XI MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:57 A digitális állam megvalósítása érdekében egyes törvények módosításáról szóló" else
   if j == 25 then some "154" else
   if j == 26 then some "melleklet:1" else
   if j == 27 then some "melleklet:2" else

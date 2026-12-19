@@ -462,7 +462,7 @@ def refs_a_2024_XLVIII_c0 : Array Ref :=
   { site := "11/(2)", targetAct := "2024-XLVIII", target := "37", actPos := 1931, provPos := 94 },
   { site := "11/(2)", targetAct := "2024-XLVIII", target := "31", actPos := 1931, provPos := 94 },
   { site := "11/(2)", targetAct := "2024-XLVIII", target := "melleklet:3", actPos := 1931, provPos := 93 },
-  { site := "13/(1)", targetAct := "2011-CXCV", target := "58/(1)", actPos := 1092, provPos := 851 },
+  { site := "13/(1)", targetAct := "2011-CXCV", target := "58/(1)", actPos := 1092, provPos := 852 },
   { site := "13/(1)", targetAct := "2024-XLVIII", target := "13/(4)", actPos := 1931, provPos := 75 },
   { site := "13/(2)", targetAct := "2024-XLVIII", target := "13/(1)", actPos := 1931, provPos := 70 },
   { site := "13/(4)", targetAct := "2024-XLVIII", target := "58", actPos := 1931, provPos := 94 },
@@ -555,7 +555,7 @@ def refs_a_2024_LIII_c0 : Array Ref :=
   { site := "25/D/(1)", targetAct := "2024-LIII", target := "25/B/(3)", actPos := 1932, provPos := 9 },
   { site := "25/D/(1)", targetAct := "2024-LIII", target := "25/C/(4)", actPos := 1932, provPos := 28 },
   { site := "25/D/(2)", targetAct := "2024-LIII", target := "25/D/(1)", actPos := 1932, provPos := 32 },
-  { site := "25/E/(1)", targetAct := "2012-XXXVI", target := "melleklet:1", actPos := 1118, provPos := 1668 },
+  { site := "25/E/(1)", targetAct := "2012-XXXVI", target := "melleklet:1", actPos := 1118, provPos := 1669 },
   { site := "25/E/(1)", targetAct := "2012-XXXVI", target := "act", actPos := 1118, provPos := 0 },
   { site := "25/E/(2)", targetAct := "2024-LIII", target := "25/E/(1)", actPos := 1932, provPos := 35 },
   { site := "25/E/(4)", targetAct := "2022-XXVII", target := "act", actPos := 1828, provPos := 0 },
@@ -3345,8 +3345,8 @@ def refs_a_2024_LXXI_c1 : Array Ref :=
   { site := "135/(3)", targetAct := "2024-LXXI", target := "alcim:49 Az Országgyűlésről szóló 2012. évi XXXVI. törvény módosítása", actPos := 1943, provPos := 127 },
   { site := "135/(3)", targetAct := "2024-LXXI", target := "alcim:63 A honvédelmi alkalmazottak jogállásáról szóló 2018. évi CXIV. törvény módosítása", actPos := 1943, provPos := 175 },
   { site := "135/(3)", targetAct := "2024-LXXI", target := "alcim:71 A honvédelemről és a Magyar Honvédségről szóló 2021. évi CXL. törvény", actPos := 1943, provPos := 200 },
-  { site := "135/(3)", targetAct := "2024-LXXI", target := "part:72/alcim:73 A honvédelmi adatkezelésekről szóló 2022. évi XXI. törvény módosítása", actPos := 1943, provPos := 204 },
-  { site := "135/(3)", targetAct := "2024-LXXI", target := "part:72/alcim:74 A pedagógusok új életpályájáról szóló 2023. évi LII. törvény módosítása", actPos := 1943, provPos := 206 },
+  { site := "135/(3)", targetAct := "2024-LXXI", target := "alcim:73 A honvédelmi adatkezelésekről szóló 2022. évi XXI. törvény módosítása", actPos := 1943, provPos := 204 },
+  { site := "135/(3)", targetAct := "2024-LXXI", target := "alcim:74 A pedagógusok új életpályájáról szóló 2023. évi LII. törvény módosítása", actPos := 1943, provPos := 206 },
   { site := "135/(3)", targetAct := "2024-LXXI", target := "melleklet:1", actPos := 1943, provPos := 227 },
   { site := "135/(3)", targetAct := "2024-LXXI", target := "melleklet:2", actPos := 1943, provPos := 228 },
   { site := "135/(4)", targetAct := "2024-LXXI", target := "7/b", actPos := 1943, provPos := 229 },
@@ -3367,7 +3367,7 @@ def refs_a_2024_LXXI_c1 : Array Ref :=
   { site := "135/(5)", targetAct := "2024-LXXI", target := "58/(3)", actPos := 1943, provPos := 96 },
   { site := "135/(5)", targetAct := "2024-LXXI", target := "133", actPos := 1943, provPos := 211 },
   { site := "135/(5)", targetAct := "2024-LXXI", target := "134", actPos := 1943, provPos := 212 },
-  { site := "135/(5)", targetAct := "2024-LXXI", target := "alcim:72", actPos := 1943, provPos := 229 },
+  { site := "135/(5)", targetAct := "2024-LXXI", target := "alcim:72", actPos := 1943, provPos := 202 },
   { site := "135/(5)", targetAct := "2024-LXXI", target := "135/(1)", actPos := 1943, provPos := 215 },
 ]
 
@@ -3377,7 +3377,7 @@ def refs_a_2024_LXXI_c2 : Array Ref :=
   { site := "135/(6)", targetAct := "2024-LXXI", target := "58/(3)", actPos := 1943, provPos := 96 },
   { site := "135/(6)", targetAct := "2024-LXXI", target := "133", actPos := 1943, provPos := 211 },
   { site := "135/(6)", targetAct := "2024-LXXI", target := "134", actPos := 1943, provPos := 212 },
-  { site := "135/(6)", targetAct := "2024-LXXI", target := "alcim:72", actPos := 1943, provPos := 229 },
+  { site := "135/(6)", targetAct := "2024-LXXI", target := "alcim:72", actPos := 1943, provPos := 202 },
   { site := "136/(1)", targetAct := "2024-LXXI", target := "17", actPos := 1943, provPos := 31 },
   { site := "136/(1)", targetAct := "2024-LXXI", target := "18", actPos := 1943, provPos := 32 },
   { site := "136/(1)", targetAct := "2024-LXXI", target := "19", actPos := 1943, provPos := 33 },
@@ -3393,7 +3393,7 @@ def refs_a_2024_LXXI_c2 : Array Ref :=
   { site := "136/(1)", targetAct := "2024-LXXI", target := "32/f", actPos := 1943, provPos := 229 },
   { site := "136/(1)", targetAct := "2024-LXXI", target := "32/g", actPos := 1943, provPos := 229 },
   { site := "136/(1)", targetAct := "AT", target := "cikk:46/(6)", actPos := 1010, provPos := 637 },
-  { site := "136/(1)", targetAct := "2024-LXXI", target := "alcim:72", actPos := 1943, provPos := 229 },
+  { site := "136/(1)", targetAct := "2024-LXXI", target := "alcim:72", actPos := 1943, provPos := 202 },
   { site := "136/(2)", targetAct := "2024-LXXI", target := "68", actPos := 1943, provPos := 114 },
   { site := "136/(2)", targetAct := "AT", target := "cikk:25/(8)", actPos := 1010, provPos := 487 },
   { site := "136/(3)", targetAct := "AT", target := "cikk:29/(7)", actPos := 1010, provPos := 518 },
@@ -3458,12 +3458,9 @@ def faults_a_2024_LXXI_c0 : Array Ref :=
   { site := "135/(4)", targetAct := "2024-LXXI", target := "7/b", actPos := 1943, provPos := 229 },
   { site := "135/(4)", targetAct := "2024-LXXI", target := "7/c", actPos := 1943, provPos := 229 },
   { site := "135/(4)", targetAct := "2024-LXXI", target := "43/b", actPos := 1943, provPos := 229 },
-  { site := "135/(5)", targetAct := "2024-LXXI", target := "alcim:72", actPos := 1943, provPos := 229 },
-  { site := "135/(6)", targetAct := "2024-LXXI", target := "alcim:72", actPos := 1943, provPos := 229 },
   { site := "136/(1)", targetAct := "2024-LXXI", target := "32/a", actPos := 1943, provPos := 229 },
   { site := "136/(1)", targetAct := "2024-LXXI", target := "32/f", actPos := 1943, provPos := 229 },
   { site := "136/(1)", targetAct := "2024-LXXI", target := "32/g", actPos := 1943, provPos := 229 },
-  { site := "136/(1)", targetAct := "2024-LXXI", target := "alcim:72", actPos := 1943, provPos := 229 },
 ]
 
 def faults_a_2024_LXXI : Array Ref :=
@@ -3505,7 +3502,7 @@ def refs_a_2024_LXXIV_c0 : Array Ref :=
   { site := "247/(1)", targetAct := "2024-XC", target := "melleklet:2", actPos := 1951, provPos := 489 },
   { site := "247/(1)", targetAct := "2024-LXXIV", target := "melleklet:25", actPos := 1944, provPos := 444 },
   { site := "247/(1)", targetAct := "2024-XC", target := "act", actPos := 1951, provPos := 0 },
-  { site := "247/(3)", targetAct := "2011-CXCV", target := "108/(1)/b", actPos := 1092, provPos := 1456 },
+  { site := "247/(3)", targetAct := "2011-CXCV", target := "108/(1)/b", actPos := 1092, provPos := 1458 },
   { site := "247/(4)", targetAct := "2024-LXXIV", target := "melleklet:25", actPos := 1944, provPos := 444 },
   { site := "247/(4)", targetAct := "2024-LXXIV", target := "melleklet:25", actPos := 1944, provPos := 444 },
   { site := "248", targetAct := "2024-LXXIV", target := "247/(1)", actPos := 1944, provPos := 323 },
@@ -4279,7 +4276,7 @@ def refs_a_2024_LXXXII_c0 : Array Ref :=
   { site := "17/(2)", targetAct := "2024-LXXXII", target := "19", actPos := 1948, provPos := 77 },
   { site := "17/(3)", targetAct := "2024-LXXXII", target := "1/(2)", actPos := 1948, provPos := 5 },
   { site := "17/(3)", targetAct := "2024-LXXXII", target := "20", actPos := 1948, provPos := 78 },
-  { site := "17/(3)", targetAct := "2024-LXXXII", target := "alcim:4", actPos := 1948, provPos := 82 },
+  { site := "17/(3)", targetAct := "2024-LXXXII", target := "alcim:4", actPos := 1948, provPos := 42 },
   { site := "18/(1)", targetAct := "2024-LXXXII", target := "18/(2)", actPos := 1948, provPos := 73 },
   { site := "18/(3)", targetAct := "2024-LXXXII", target := "15/(2)/a", actPos := 1948, provPos := 54 },
   { site := "18/(4)", targetAct := "2024-LXXXII", target := "15/(2)/a", actPos := 1948, provPos := 54 },
@@ -4289,13 +4286,7 @@ def refs_a_2024_LXXXII_c0 : Array Ref :=
 def refs_a_2024_LXXXII : Array Ref :=
   refs_a_2024_LXXXII_c0
 
-def faults_a_2024_LXXXII_c0 : Array Ref :=
-#[
-  { site := "17/(3)", targetAct := "2024-LXXXII", target := "alcim:4", actPos := 1948, provPos := 82 },
-]
-
-def faults_a_2024_LXXXII : Array Ref :=
-  faults_a_2024_LXXXII_c0
+def faults_a_2024_LXXXII : Array Ref := #[]
 theorem a_2024_LXXXII_refs :
     unresolvedAt lookup_a_2024_LXXXII refs_a_2024_LXXXII = faults_a_2024_LXXXII := by
   native_decide
@@ -4503,7 +4494,7 @@ def refs_a_2024_LXXXIV_c2 : Array Ref :=
   { site := "41/(9)", targetAct := "2024-LXXXIV", target := "50", actPos := 1949, provPos := 599 },
   { site := "41/(9)", targetAct := "2024-LXXXIV", target := "52", actPos := 1949, provPos := 601 },
   { site := "41/(9)", targetAct := "2024-LXXXIV", target := "67", actPos := 1949, provPos := 623 },
-  { site := "41/(9)", targetAct := "2024-LXXXIV", target := "alcim:54", actPos := 1949, provPos := 732 },
+  { site := "41/(9)", targetAct := "2024-LXXXIV", target := "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:XI MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:54", actPos := 1949, provPos := 704 },
   { site := "41/(10)", targetAct := "2024-LXXXIV", target := "139", actPos := 1949, provPos := 713 },
   { site := "41/(11)", targetAct := "2024-LXXXIV", target := "139", actPos := 1949, provPos := 713 },
   { site := "42/(1)", targetAct := "2012-CLXVI", target := "act", actPos := 2048, provPos := 0 },
@@ -4574,8 +4565,8 @@ def refs_a_2024_LXXXIV_c3 : Array Ref :=
   { site := "45/b", targetAct := "2024-LXXXIV", target := "67", actPos := 1949, provPos := 623 },
   { site := "45/b", targetAct := "2024-LXXXIV", target := "152/e", actPos := 1949, provPos := 732 },
   { site := "45/b", targetAct := "2024-LXXXIV", target := "154/(2)", actPos := 1949, provPos := 732 },
-  { site := "45/b", targetAct := "2024-LXXXIV", target := "alcim:54", actPos := 1949, provPos := 732 },
-  { site := "45/b", targetAct := "2024-LXXXIV", target := "resz:4 ZÁRÓ RENDELKEZÉSEK/part:54/alcim:55 Az egyes törvényeknek a Magyarország minisztériumainak felsorolásáról szóló", actPos := 1949, provPos := 706 },
+  { site := "45/b", targetAct := "2024-LXXXIV", target := "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:XI MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:54", actPos := 1949, provPos := 704 },
+  { site := "45/b", targetAct := "2024-LXXXIV", target := "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:XI MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:55 Az egyes törvényeknek a Magyarország minisztériumainak felsorolásáról szóló", actPos := 1949, provPos := 706 },
   { site := "45/c", targetAct := "2024-LXXXIV", target := "51", actPos := 1949, provPos := 600 },
 ]
 
@@ -4602,7 +4593,6 @@ def faults_a_2024_LXXXIV_c0 : Array Ref :=
   { site := "41/(3)", targetAct := "2024-LXXXIV", target := "106/(3)", actPos := 1949, provPos := 732 },
   { site := "41/(8)", targetAct := "2024-LXXXIV", target := "78/(2)", actPos := 1949, provPos := 732 },
   { site := "41/(8)", targetAct := "2024-LXXXIV", target := "152/c", actPos := 1949, provPos := 732 },
-  { site := "41/(9)", targetAct := "2024-LXXXIV", target := "alcim:54", actPos := 1949, provPos := 732 },
   { site := "42/(1)", targetAct := "2012-CLXVI", target := "act", actPos := 2048, provPos := 0 },
   { site := "42/(2)", targetAct := "2012-CLXVI", target := "act", actPos := 2048, provPos := 0 },
   { site := "42/(4)", targetAct := "2012-CLXVI", target := "act", actPos := 2048, provPos := 0 },
@@ -4613,7 +4603,6 @@ def faults_a_2024_LXXXIV_c0 : Array Ref :=
   { site := "44/c", targetAct := "2024-LXXXIV", target := "152/c", actPos := 1949, provPos := 732 },
   { site := "45/b", targetAct := "2024-LXXXIV", target := "152/e", actPos := 1949, provPos := 732 },
   { site := "45/b", targetAct := "2024-LXXXIV", target := "154/(2)", actPos := 1949, provPos := 732 },
-  { site := "45/b", targetAct := "2024-LXXXIV", target := "alcim:54", actPos := 1949, provPos := 732 },
   { site := "45/c", targetAct := "2024-LXXXIV", target := "55/c", actPos := 1949, provPos := 732 },
   { site := "45/c", targetAct := "2024-LXXXIV", target := "45/(1)/d", actPos := 1949, provPos := 732 },
   { site := "45/c", targetAct := "2024-LXXXIV", target := "45/(1)/e", actPos := 1949, provPos := 732 },
@@ -4911,7 +4900,7 @@ def refs_a_2024_XC_c0 : Array Ref :=
   { site := "4/(2)", targetAct := "2024-XC", target := "4/(1)", actPos := 1951, provPos := 28 },
   { site := "4/(3)", targetAct := "2024-XC", target := "fejezet:I/alcim:2 Az államadósság értéke", actPos := 1951, provPos := 21 },
   { site := "4/(4)", targetAct := "2024-XC", target := "fejezet:II A KÖZPONTI ALRENDSZER EGYES ELŐIRÁNYZATAINAK MEGÁLLAPÍTÁSÁVAL, TELJESÍTÉSÉVEL/alcim:4 Az állam vagyonával kapcsolatos rendelkezések", actPos := 1951, provPos := 42 },
-  { site := "4/(6)", targetAct := "2011-CXCV", target := "19/(3)", actPos := 1092, provPos := 339 },
+  { site := "4/(6)", targetAct := "2011-CXCV", target := "19/(3)", actPos := 1092, provPos := 340 },
   { site := "4/(6)", targetAct := "2011-CXCIV", target := "1/c", actPos := 1091, provPos := 6 },
   { site := "4/(6)", targetAct := "2024-XC", target := "fejezet:I/alcim:2 Az államadósság értéke", actPos := 1951, provPos := 21 },
   { site := "4/(7)", targetAct := "AT", target := "cikk:36/(5)", actPos := 1010, provPos := 570 },
@@ -5420,7 +5409,7 @@ def refs_a_2024_XCI_c0 : Array Ref :=
   { site := "9/(7)", targetAct := "2024-XCI", target := "4/(1)/c", actPos := 1952, provPos := 44 },
   { site := "9/(7)", targetAct := "2024-XCI", target := "4/(1)/d", actPos := 1952, provPos := 45 },
   { site := "9/(7)", targetAct := "2024-XCI", target := "4/(1)/e", actPos := 1952, provPos := 46 },
-  { site := "10/(1)", targetAct := "2012-XXXVI", target := "melleklet:1", actPos := 1118, provPos := 1668 },
+  { site := "10/(1)", targetAct := "2012-XXXVI", target := "melleklet:1", actPos := 1118, provPos := 1669 },
   { site := "10/(1)", targetAct := "2012-XXXVI", target := "act", actPos := 1118, provPos := 0 },
   { site := "10/(2)", targetAct := "2024-XCI", target := "10/(1)", actPos := 1952, provPos := 98 },
   { site := "10/(4)", targetAct := "2022-XXVII", target := "act", actPos := 1828, provPos := 0 },
@@ -5519,9 +5508,9 @@ def refs_a_2024_XCI_c2 : Array Ref :=
   { site := "28/(3)", targetAct := "2024-XCI", target := "76/n:1", actPos := 1952, provPos := 361 },
   { site := "28/(3)", targetAct := "2024-XCI", target := "77", actPos := 1952, provPos := 336 },
   { site := "28/(3)", targetAct := "2024-XCI", target := "fejezet:VI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:17 A helyi adókról szóló 1990. évi C. törvény módosítása", actPos := 1952, provPos := 277 },
-  { site := "28/(3)", targetAct := "2024-XCI", target := "part:19/alcim:20 A személyi jövedelemadóról szóló 1995. évi CXVII. törvény módosítása", actPos := 1952, provPos := 285 },
-  { site := "28/(3)", targetAct := "2024-XCI", target := "part:19/alcim:34 A mező- és erdőgazdasági földek forgalmáról szóló 2013. évi CXXII. törvény", actPos := 1952, provPos := 320 },
-  { site := "28/(3)", targetAct := "2024-XCI", target := "part:19/alcim:46 A nemzeti adatvagyon hasznosításának rendszeréről és az egyes", actPos := 1952, provPos := 357 },
+  { site := "28/(3)", targetAct := "2024-XCI", target := "fejezet:VI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:20 A személyi jövedelemadóról szóló 1995. évi CXVII. törvény módosítása", actPos := 1952, provPos := 285 },
+  { site := "28/(3)", targetAct := "2024-XCI", target := "fejezet:VI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:34 A mező- és erdőgazdasági földek forgalmáról szóló 2013. évi CXXII. törvény", actPos := 1952, provPos := 320 },
+  { site := "28/(3)", targetAct := "2024-XCI", target := "fejezet:VI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:46 A nemzeti adatvagyon hasznosításának rendszeréről és az egyes", actPos := 1952, provPos := 357 },
   { site := "28/(4)", targetAct := "2024-XCI", target := "30", actPos := 1952, provPos := 257 },
   { site := "28/(4)", targetAct := "2024-XCI", target := "39", actPos := 1952, provPos := 281 },
   { site := "28/(4)", targetAct := "2024-XCI", target := "77/n:17", actPos := 1952, provPos := 361 },
@@ -5539,9 +5528,9 @@ def refs_a_2024_XCI_c2 : Array Ref :=
   { site := "28/(5)", targetAct := "2024-XCI", target := "76/n:1", actPos := 1952, provPos := 361 },
   { site := "28/(5)", targetAct := "2024-XCI", target := "77", actPos := 1952, provPos := 336 },
   { site := "28/(5)", targetAct := "2024-XCI", target := "fejezet:VI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:17 A helyi adókról szóló 1990. évi C. törvény módosítása", actPos := 1952, provPos := 277 },
-  { site := "28/(5)", targetAct := "2024-XCI", target := "part:19/alcim:20 A személyi jövedelemadóról szóló 1995. évi CXVII. törvény módosítása", actPos := 1952, provPos := 285 },
-  { site := "28/(5)", targetAct := "2024-XCI", target := "part:19/alcim:34 A mező- és erdőgazdasági földek forgalmáról szóló 2013. évi CXXII. törvény", actPos := 1952, provPos := 320 },
-  { site := "28/(5)", targetAct := "2024-XCI", target := "part:19/alcim:46 A nemzeti adatvagyon hasznosításának rendszeréről és az egyes", actPos := 1952, provPos := 357 },
+  { site := "28/(5)", targetAct := "2024-XCI", target := "fejezet:VI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:20 A személyi jövedelemadóról szóló 1995. évi CXVII. törvény módosítása", actPos := 1952, provPos := 285 },
+  { site := "28/(5)", targetAct := "2024-XCI", target := "fejezet:VI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:34 A mező- és erdőgazdasági földek forgalmáról szóló 2013. évi CXXII. törvény", actPos := 1952, provPos := 320 },
+  { site := "28/(5)", targetAct := "2024-XCI", target := "fejezet:VI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:46 A nemzeti adatvagyon hasznosításának rendszeréről és az egyes", actPos := 1952, provPos := 357 },
   { site := "29/(2)", targetAct := "2024-XCI", target := "16", actPos := 1952, provPos := 149 },
   { site := "29/(2)", targetAct := "2024-XCI", target := "31/(1)", actPos := 1952, provPos := 259 },
   { site := "29/(2)", targetAct := "2013-V", target := "act", actPos := 1179, provPos := 0 },
@@ -5552,7 +5541,7 @@ def refs_a_2024_XCI_c2 : Array Ref :=
   { site := "31/(1)", targetAct := "2024-XCI", target := "28/(3)", actPos := 1952, provPos := 247 },
   { site := "31/(1)", targetAct := "2024-XCI", target := "29/(2)", actPos := 1952, provPos := 253 },
   { site := "31/(1)", targetAct := "2024-XCI", target := "29/(2)", actPos := 1952, provPos := 253 },
-  { site := "31/(2)", targetAct := "2014-LXXVI", target := "47/A/(1)", actPos := 1302, provPos := 499 },
+  { site := "31/(2)", targetAct := "2014-LXXVI", target := "47/A/(1)", actPos := 1302, provPos := 500 },
   { site := "31/(2)", targetAct := "1992-XXXIII", target := "act", actPos := 156, provPos := 0 },
   { site := "31/(2)", targetAct := "2024-XCI", target := "31/(1)", actPos := 1952, provPos := 259 },
   { site := "32", targetAct := "2024-XCI", target := "1/(2)", actPos := 1952, provPos := 9 },
@@ -5584,7 +5573,7 @@ def refs_a_2024_XCI_c3 : Array Ref :=
   { site := "33/(1)", targetAct := "2024-XCI", target := "melleklet:2", actPos := 1952, provPos := 360 },
   { site := "33/(2)", targetAct := "2024-XCI", target := "23/(2)", actPos := 1952, provPos := 207 },
   { site := "33/(2)", targetAct := "AT", target := "cikk:38/(1)", actPos := 1010, provPos := 582 },
-  { site := "33/(2)", targetAct := "2024-XCI", target := "part:19/alcim:28 A Nemzeti Földalapról szóló 2010. évi LXXXVII. törvény módosítása", actPos := 1952, provPos := 304 },
+  { site := "33/(2)", targetAct := "2024-XCI", target := "fejezet:VI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:28 A Nemzeti Földalapról szóló 2010. évi LXXXVII. törvény módosítása", actPos := 1952, provPos := 304 },
   { site := "33/(3)", targetAct := "2024-XCI", target := "23/(10)", actPos := 1952, provPos := 221 },
   { site := "33/(3)", targetAct := "AT", target := "cikk:38/(1)", actPos := 1010, provPos := 582 },
   { site := "33/(3)", targetAct := "AT", target := "cikk:38/(2)", actPos := 1010, provPos := 583 },

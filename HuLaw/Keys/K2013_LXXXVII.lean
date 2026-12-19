@@ -67,9 +67,9 @@ def p_2013_LXXXVII_c0 (j : Nat) : Option String :=
   if j == 58 then some "6/A/(2)/c" else
   if j == 59 then some "6/A/(3)" else
   if j == 60 then some "6/B" else
-  if j == 61 then some "part:2" else
+  if j == 61 then some "alcim:2" else
   if j == 62 then some "7" else
-  if j == 63 then some "part:2/alcim:3 A választási kampány költségeinek elszámolása és ellenőrzése" else
+  if j == 63 then some "alcim:3 A választási kampány költségeinek elszámolása és ellenőrzése" else
   none
 
 def p_2013_LXXXVII_c1 (j : Nat) : Option String :=
@@ -126,7 +126,7 @@ def p_2013_LXXXVII_c1 (j : Nat) : Option String :=
   if j == 50 then some "9/(4)" else
   if j == 51 then some "9/(5)" else
   if j == 52 then some "9/(6)" else
-  if j == 53 then some "part:2/alcim:4 Záró rendelkezések" else
+  if j == 53 then some "alcim:4 Záró rendelkezések" else
   if j == 54 then some "10" else
   if j == 55 then some "10/a" else
   if j == 56 then some "10/b" else

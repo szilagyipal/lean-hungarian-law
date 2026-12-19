@@ -217,18 +217,18 @@ def p_2024_LXXI_c3 (j : Nat) : Option String :=
   if j == 7 then some "126" else
   if j == 8 then some "alcim:71 A honvédelemről és a Magyar Honvédségről szóló 2021. évi CXL. törvény" else
   if j == 9 then some "127" else
-  if j == 10 then some "part:72" else
+  if j == 10 then some "alcim:72" else
   if j == 11 then some "128" else
-  if j == 12 then some "part:72/alcim:73 A honvédelmi adatkezelésekről szóló 2022. évi XXI. törvény módosítása" else
+  if j == 12 then some "alcim:73 A honvédelmi adatkezelésekről szóló 2022. évi XXI. törvény módosítása" else
   if j == 13 then some "129" else
-  if j == 14 then some "part:72/alcim:74 A pedagógusok új életpályájáról szóló 2023. évi LII. törvény módosítása" else
+  if j == 14 then some "alcim:74 A pedagógusok új életpályájáról szóló 2023. évi LII. törvény módosítása" else
   if j == 15 then some "130" else
   if j == 16 then some "131" else
-  if j == 17 then some "part:72/alcim:75 A harmadik országbeli állampolgárok beutazására és tartózkodására vonatkozó" else
+  if j == 17 then some "alcim:75 A harmadik országbeli állampolgárok beutazására és tartózkodására vonatkozó" else
   if j == 18 then some "132" else
   if j == 19 then some "133" else
   if j == 20 then some "134" else
-  if j == 21 then some "part:72/alcim:76 Záró rendelkezések" else
+  if j == 21 then some "alcim:76 Záró rendelkezések" else
   if j == 22 then some "135" else
   if j == 23 then some "135/(1)" else
   if j == 24 then some "135/(2)" else

@@ -68,13 +68,13 @@ def p_2017_CXXV_c0 (j : Nat) : Option String :=
   if j == 59 then some "6/(3)" else
   if j == 60 then some "6/(4)" else
   if j == 61 then some "6/(5)" else
-  if j == 62 then some "part:6" else
+  if j == 62 then some "fejezet:II AZ EGYES KÖZIGAZGATÁSI SZANKCIÓK KÜLÖNÖS SZABÁLYAI/alcim:6" else
   if j == 63 then some "7" else
   none
 
 def p_2017_CXXV_c1 (j : Nat) : Option String :=
   if j == 0 then some "8" else
-  if j == 1 then some "part:6/alcim:7 Közigazgatási bírság" else
+  if j == 1 then some "fejezet:II AZ EGYES KÖZIGAZGATÁSI SZANKCIÓK KÜLÖNÖS SZABÁLYAI/alcim:7 Közigazgatási bírság" else
   if j == 2 then some "9" else
   if j == 3 then some "9/(1)" else
   if j == 4 then some "9/(2)" else
@@ -108,7 +108,7 @@ def p_2017_CXXV_c1 (j : Nat) : Option String :=
   if j == 32 then some "11/(5)" else
   if j == 33 then some "11/(6)" else
   if j == 34 then some "12" else
-  if j == 35 then some "part:6/alcim:8 Tevékenység végzésétől történő eltiltás" else
+  if j == 35 then some "fejezet:II AZ EGYES KÖZIGAZGATÁSI SZANKCIÓK KÜLÖNÖS SZABÁLYAI/alcim:8 Tevékenység végzésétől történő eltiltás" else
   if j == 36 then some "13" else
   if j == 37 then some "13/(1)" else
   if j == 38 then some "13/(2)" else
@@ -118,7 +118,7 @@ def p_2017_CXXV_c1 (j : Nat) : Option String :=
   if j == 42 then some "13/(3)" else
   if j == 43 then some "13/(4)" else
   if j == 44 then some "13/(5)" else
-  if j == 45 then some "part:6/alcim:9 Elkobzás" else
+  if j == 45 then some "fejezet:II AZ EGYES KÖZIGAZGATÁSI SZANKCIÓK KÜLÖNÖS SZABÁLYAI/alcim:9 Elkobzás" else
   if j == 46 then some "14" else
   if j == 47 then some "14/(1)" else
   if j == 48 then some "14/(1)/a" else
@@ -130,7 +130,7 @@ def p_2017_CXXV_c1 (j : Nat) : Option String :=
   if j == 54 then some "14/(2)/a" else
   if j == 55 then some "14/(2)/b" else
   if j == 56 then some "14/(3)" else
-  if j == 57 then some "part:6/fejezet:III ZÁRÓ RENDELKEZÉSEK" else
+  if j == 57 then some "fejezet:III ZÁRÓ RENDELKEZÉSEK" else
   if j == 58 then some "15" else
   if j == 59 then some "15/(1)" else
   if j == 60 then some "15/(2)" else

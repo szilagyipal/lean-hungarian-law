@@ -383,9 +383,9 @@ def p_2026_XLIX_c5 (j : Nat) : Option String :=
   if j == 39 then some "182" else
   if j == 40 then some "alcim:177 Az Ukrajna területén fennálló fegyveres konfliktusra tekintettel kihirdetett" else
   if j == 41 then some "183" else
-  if j == 42 then some "part:178" else
+  if j == 42 then some "alcim:178" else
   if j == 43 then some "184" else
-  if j == 44 then some "part:178/alcim:179 Záró rendelkezések" else
+  if j == 44 then some "alcim:179 Záró rendelkezések" else
   if j == 45 then some "185" else
   if j == 46 then some "185/(1)" else
   if j == 47 then some "185/(2)" else

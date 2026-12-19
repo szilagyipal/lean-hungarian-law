@@ -714,76 +714,76 @@ def p_2022_XXII_c10 (j : Nat) : Option String :=
   if j == 35 then some "204" else
   if j == 36 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:167 A hivatalos statisztikáról szóló 2016. évi CLV. törvény módosítása" else
   if j == 37 then some "205" else
-  if j == 38 then some "part:168" else
+  if j == 38 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:168" else
   if j == 39 then some "206" else
-  if j == 40 then some "part:168/alcim:169 A közigazgatási perrendtartásról szóló 2017. évi I. törvény módosítása" else
+  if j == 40 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:169 A közigazgatási perrendtartásról szóló 2017. évi I. törvény módosítása" else
   if j == 41 then some "207" else
-  if j == 42 then some "part:168/alcim:170 Az ügyvédi tevékenységről szóló 2017. évi LXXVIII. törvény módosítása" else
+  if j == 42 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:170 Az ügyvédi tevékenységről szóló 2017. évi LXXVIII. törvény módosítása" else
   if j == 43 then some "208" else
-  if j == 44 then some "part:168/alcim:171 A büntetőeljárásról szóló 2017. évi XC. törvény módosítása" else
+  if j == 44 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:171 A büntetőeljárásról szóló 2017. évi XC. törvény módosítása" else
   if j == 45 then some "209" else
-  if j == 46 then some "part:168/alcim:172 Az adózás rendjéről szóló 2017. évi CL. törvény módosítása" else
+  if j == 46 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:172 Az adózás rendjéről szóló 2017. évi CL. törvény módosítása" else
   if j == 47 then some "210" else
-  if j == 48 then some "part:168/alcim:173 Az adóigazgatási rendtartásról szóló 2017. évi CLI. törvény módosítása" else
+  if j == 48 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:173 Az adóigazgatási rendtartásról szóló 2017. évi CLI. törvény módosítása" else
   if j == 49 then some "211" else
-  if j == 50 then some "part:168/alcim:174 Az uniós vámjog végrehajtásáról szóló 2017. évi CLII. törvény módosítása" else
+  if j == 50 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:174 Az uniós vámjog végrehajtásáról szóló 2017. évi CLII. törvény módosítása" else
   if j == 51 then some "212" else
-  if j == 52 then some "part:168/alcim:175 Az oktatási nyilvántartásról szóló 2018. évi LXXXIX. törvény módosítása" else
+  if j == 52 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:175 Az oktatási nyilvántartásról szóló 2018. évi LXXXIX. törvény módosítása" else
   if j == 53 then some "213" else
-  if j == 54 then some "part:168/alcim:176 A kormányzati igazgatásról szóló 2018. évi CXXV. törvény módosítása" else
+  if j == 54 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:176 A kormányzati igazgatásról szóló 2018. évi CXXV. törvény módosítása" else
   if j == 55 then some "214" else
-  if j == 56 then some "part:168/alcim:177 Magyarország és egyes kiemelt térségeinek területrendezési tervéről szóló" else
+  if j == 56 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:177 Magyarország és egyes kiemelt térségeinek területrendezési tervéről szóló" else
   if j == 57 then some "215" else
-  if j == 58 then some "part:168/alcim:178 A szakképzésről szóló 2019. évi LXXX. törvény módosítása" else
+  if j == 58 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:178 A szakképzésről szóló 2019. évi LXXX. törvény módosítása" else
   if j == 59 then some "216" else
-  if j == 60 then some "part:168/alcim:179 A fővárosi és megyei kormányhivatalok működésének egyszerűsítése érdekében" else
+  if j == 60 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:179 A fővárosi és megyei kormányhivatalok működésének egyszerűsítése érdekében" else
   if j == 61 then some "217" else
   if j == 62 then some "218" else
-  if j == 63 then some "part:168/alcim:180 A társadalombiztosítás ellátásaira jogosultakról, valamint ezen ellátások" else
+  if j == 63 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:180 A társadalombiztosítás ellátásaira jogosultakról, valamint ezen ellátások" else
   none
 
 def p_2022_XXII_c11 (j : Nat) : Option String :=
   if j == 0 then some "219" else
   if j == 1 then some "220" else
-  if j == 2 then some "part:168/alcim:182 Az Erzsébet-táborokról szóló 2020. évi LXIV. törvény módosítása" else
+  if j == 2 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:182 Az Erzsébet-táborokról szóló 2020. évi LXIV. törvény módosítása" else
   if j == 3 then some "221" else
-  if j == 4 then some "part:168/alcim:183 A Nemzeti Adó- és Vámhivatal személyi állományának jogállásáról szóló 2020." else
+  if j == 4 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:183 A Nemzeti Adó- és Vámhivatal személyi állományának jogállásáról szóló 2020." else
   if j == 5 then some "222" else
-  if j == 6 then some "part:168/alcim:184 Az ügyfelek számára adminisztratív terheket tartalmazó egyes törvények" else
+  if j == 6 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:184 Az ügyfelek számára adminisztratív terheket tartalmazó egyes törvények" else
   if j == 7 then some "223" else
-  if j == 8 then some "part:168/alcim:185 A közfeladatot ellátó közérdekű vagyonkezelő alapítványokról szóló 2021. évi" else
+  if j == 8 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:185 A közfeladatot ellátó közérdekű vagyonkezelő alapítványokról szóló 2021. évi" else
   if j == 9 then some "224" else
-  if j == 10 then some "part:168/alcim:186 A Szabályozott Tevékenységek Felügyeleti Hatóságáról szóló 2021. évi XXXII." else
+  if j == 10 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:186 A Szabályozott Tevékenységek Felügyeleti Hatóságáról szóló 2021. évi XXXII." else
   if j == 11 then some "225" else
-  if j == 12 then some "part:168/alcim:187 A szülői felelősséget érintő nemzetközi igazságügyi együttműködésről szóló" else
+  if j == 12 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:187 A szülői felelősséget érintő nemzetközi igazságügyi együttműködésről szóló" else
   if j == 13 then some "226" else
-  if j == 14 then some "part:168/alcim:188 A szerkezetátalakításról és egyes törvények jogharmonizációs célú" else
+  if j == 14 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:188 A szerkezetátalakításról és egyes törvények jogharmonizációs célú" else
   if j == 15 then some "227" else
-  if j == 16 then some "part:168/alcim:189 A Budapest Diákváros megvalósításáról szóló 2021. évi LXXX. törvény módosítása" else
+  if j == 16 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:189 A Budapest Diákváros megvalósításáról szóló 2021. évi LXXX. törvény módosítása" else
   if j == 17 then some "228" else
   if j == 18 then some "229" else
   if j == 19 then some "230" else
-  if j == 20 then some "part:190" else
+  if j == 20 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:190" else
   if j == 21 then some "231" else
-  if j == 22 then some "part:190/alcim:191 A védelmi és biztonsági tevékenységek összehangolásáról szóló 2021. évi" else
+  if j == 22 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:191 A védelmi és biztonsági tevékenységek összehangolásáról szóló 2021. évi" else
   if j == 23 then some "232" else
-  if j == 24 then some "part:190/alcim:192 Az ingatlan-nyilvántartásról szóló 2021. évi C. törvény eltérő szöveggel" else
+  if j == 24 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:192 Az ingatlan-nyilvántartásról szóló 2021. évi C. törvény eltérő szöveggel" else
   if j == 25 then some "233" else
-  if j == 26 then some "part:190/alcim:193 A tőkeegyesítő társaságok határokon átnyúló átalakulásáról, egyesüléséről," else
+  if j == 26 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:193 A tőkeegyesítő társaságok határokon átnyúló átalakulásáról, egyesüléséről," else
   if j == 27 then some "234" else
-  if j == 28 then some "part:190/alcim:194 A veszélyhelyzettel összefüggő egyes szabályozási kérdésekről szóló 2021. évi" else
+  if j == 28 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:194 A veszélyhelyzettel összefüggő egyes szabályozási kérdésekről szóló 2021. évi" else
   if j == 29 then some "235" else
-  if j == 30 then some "part:190/alcim:195 A honvédelemről és a Magyar Honvédségről szóló 2021. évi CXL. törvény" else
+  if j == 30 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:195 A honvédelemről és a Magyar Honvédségről szóló 2021. évi CXL. törvény" else
   if j == 31 then some "236" else
-  if j == 32 then some "part:190/alcim:196 Az egykori Rozmaring Mezőgazdasági Termelőszövetkezet működési területén" else
+  if j == 32 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:196 Az egykori Rozmaring Mezőgazdasági Termelőszövetkezet működési területén" else
   if j == 33 then some "237" else
-  if j == 34 then some "part:190/alcim:197 Az ingatlan-nyilvántartásról szóló 2021. évi C. törvény hatálybalépésével" else
+  if j == 34 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:197 Az ingatlan-nyilvántartásról szóló 2021. évi C. törvény hatálybalépésével" else
   if j == 35 then some "238" else
-  if j == 36 then some "part:190/alcim:198 A honvédelmi adatkezelésekről szóló 2022. évi XXI. törvény módosítása" else
+  if j == 36 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:198 A honvédelmi adatkezelésekről szóló 2022. évi XXI. törvény módosítása" else
   if j == 37 then some "239" else
-  if j == 38 then some "part:190/alcim:199 A társadalombiztosítás pénzügyi alapjainak 1996. évi költségvetéséről szóló" else
+  if j == 38 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:199 A társadalombiztosítás pénzügyi alapjainak 1996. évi költségvetéséről szóló" else
   if j == 39 then some "240" else
-  if j == 40 then some "part:190/alcim:200 A fővárosi és megyei kormányhivatalokról, valamint a fővárosi és megyei" else
+  if j == 40 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:200 A fővárosi és megyei kormányhivatalokról, valamint a fővárosi és megyei" else
   if j == 41 then some "241" else
   if j == 42 then some "melleklet:1" else
   if j == 43 then some "melleklet:2" else

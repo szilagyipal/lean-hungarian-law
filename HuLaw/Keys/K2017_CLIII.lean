@@ -253,7 +253,7 @@ def p_2017_CLIII_c3 (j : Nat) : Option String :=
   if j == 43 then some "31/(2)" else
   if j == 44 then some "31/(3)" else
   if j == 45 then some "31/(4)" else
-  if j == 46 then some "part:19" else
+  if j == 46 then some "fejezet:IV A VÉGREHAJTÁS MEGINDÍTÁSA/alcim:19" else
   if j == 47 then some "32" else
   if j == 48 then some "33" else
   if j == 49 then some "33/(1)" else
@@ -282,35 +282,35 @@ def p_2017_CLIII_c4 (j : Nat) : Option String :=
   if j == 5 then some "34/(5)/f/fb" else
   if j == 6 then some "34/(5)/f/fc" else
   if j == 7 then some "34/(6)" else
-  if j == 8 then some "part:19/fejezet:V A VÉGREHAJTÁS FOGANATOSÍTÁSÁNAK KÖZÖS SZABÁLYAI" else
-  if j == 9 then some "part:19/fejezet:V A VÉGREHAJTÁS FOGANATOSÍTÁSÁNAK KÖZÖS SZABÁLYAI/alcim:21 A végrehajtási kényszer alkalmazása" else
+  if j == 8 then some "fejezet:V A VÉGREHAJTÁS FOGANATOSÍTÁSÁNAK KÖZÖS SZABÁLYAI" else
+  if j == 9 then some "fejezet:V A VÉGREHAJTÁS FOGANATOSÍTÁSÁNAK KÖZÖS SZABÁLYAI/alcim:21 A végrehajtási kényszer alkalmazása" else
   if j == 10 then some "35" else
   if j == 11 then some "35/(1)" else
   if j == 12 then some "35/(2)" else
   if j == 13 then some "35/(3)" else
-  if j == 14 then some "part:19/fejezet:V A VÉGREHAJTÁS FOGANATOSÍTÁSÁNAK KÖZÖS SZABÁLYAI/alcim:22 A végrehajtás önálló bírósági végrehajtó útján történő foganatosítása" else
+  if j == 14 then some "fejezet:V A VÉGREHAJTÁS FOGANATOSÍTÁSÁNAK KÖZÖS SZABÁLYAI/alcim:22 A végrehajtás önálló bírósági végrehajtó útján történő foganatosítása" else
   if j == 15 then some "36" else
-  if j == 16 then some "part:19/fejezet:V A VÉGREHAJTÁS FOGANATOSÍTÁSÁNAK KÖZÖS SZABÁLYAI/alcim:23 Tartozás külföldön történő érvényesítése során követendő eljárás" else
+  if j == 16 then some "fejezet:V A VÉGREHAJTÁS FOGANATOSÍTÁSÁNAK KÖZÖS SZABÁLYAI/alcim:23 Tartozás külföldön történő érvényesítése során követendő eljárás" else
   if j == 17 then some "37" else
   if j == 18 then some "37/(1)" else
   if j == 19 then some "37/(2)" else
   if j == 20 then some "37/(3)" else
   if j == 21 then some "37/(4)" else
   if j == 22 then some "37/(5)" else
-  if j == 23 then some "part:19/fejezet:V A VÉGREHAJTÁS FOGANATOSÍTÁSÁNAK KÖZÖS SZABÁLYAI/alcim:24 Megkeresés a végrehajtási eljárásban" else
+  if j == 23 then some "fejezet:V A VÉGREHAJTÁS FOGANATOSÍTÁSÁNAK KÖZÖS SZABÁLYAI/alcim:24 Megkeresés a végrehajtási eljárásban" else
   if j == 24 then some "38" else
   if j == 25 then some "38/(1)" else
   if j == 26 then some "38/(2)" else
   if j == 27 then some "38/(3)" else
   if j == 28 then some "38/(4)" else
   if j == 29 then some "38/(5)" else
-  if j == 30 then some "part:19/fejezet:V A VÉGREHAJTÁS FOGANATOSÍTÁSÁNAK KÖZÖS SZABÁLYAI/alcim:25 Az eljárás időpontja" else
+  if j == 30 then some "fejezet:V A VÉGREHAJTÁS FOGANATOSÍTÁSÁNAK KÖZÖS SZABÁLYAI/alcim:25 Az eljárás időpontja" else
   if j == 31 then some "39" else
   if j == 32 then some "39/(1)" else
   if j == 33 then some "39/(2)" else
   if j == 34 then some "39/(3)" else
   if j == 35 then some "39/(4)" else
-  if j == 36 then some "part:19/fejezet:V A VÉGREHAJTÁS FOGANATOSÍTÁSÁNAK KÖZÖS SZABÁLYAI/alcim:26 Helyszíni kényszercselekmények" else
+  if j == 36 then some "fejezet:V A VÉGREHAJTÁS FOGANATOSÍTÁSÁNAK KÖZÖS SZABÁLYAI/alcim:26 Helyszíni kényszercselekmények" else
   if j == 37 then some "40" else
   if j == 38 then some "40/(1)" else
   if j == 39 then some "40/(1)/a" else
@@ -320,8 +320,8 @@ def p_2017_CLIII_c4 (j : Nat) : Option String :=
   if j == 43 then some "40/(3)" else
   if j == 44 then some "40/(4)" else
   if j == 45 then some "40/(5)" else
-  if j == 46 then some "part:19/fejezet:VI JÖVEDELEMLETILTÁS ÉS PÉNZÜGYI INTÉZMÉNYNÉL KEZELT ÖSSZEGEKRE VEZETETT" else
-  if j == 47 then some "part:19/fejezet:VI JÖVEDELEMLETILTÁS ÉS PÉNZÜGYI INTÉZMÉNYNÉL KEZELT ÖSSZEGEKRE VEZETETT/alcim:27 Végrehajtás jövedelemre, fizetési számlára" else
+  if j == 46 then some "fejezet:VI JÖVEDELEMLETILTÁS ÉS PÉNZÜGYI INTÉZMÉNYNÉL KEZELT ÖSSZEGEKRE VEZETETT" else
+  if j == 47 then some "fejezet:VI JÖVEDELEMLETILTÁS ÉS PÉNZÜGYI INTÉZMÉNYNÉL KEZELT ÖSSZEGEKRE VEZETETT/alcim:27 Végrehajtás jövedelemre, fizetési számlára" else
   if j == 48 then some "41" else
   if j == 49 then some "41/(1)" else
   if j == 50 then some "41/(2)" else
@@ -331,8 +331,8 @@ def p_2017_CLIII_c4 (j : Nat) : Option String :=
   if j == 54 then some "42/(2)" else
   if j == 55 then some "42/(3)" else
   if j == 56 then some "42/(4)" else
-  if j == 57 then some "part:19/fejezet:VII INGÓFOGLALÁS" else
-  if j == 58 then some "part:19/fejezet:VII INGÓFOGLALÁS/alcim:28 Az ingófoglalás általános szabályai" else
+  if j == 57 then some "fejezet:VII INGÓFOGLALÁS" else
+  if j == 58 then some "fejezet:VII INGÓFOGLALÁS/alcim:28 Az ingófoglalás általános szabályai" else
   if j == 59 then some "43" else
   if j == 60 then some "43/(1)" else
   if j == 61 then some "43/(2)" else
@@ -351,31 +351,31 @@ def p_2017_CLIII_c5 (j : Nat) : Option String :=
   if j == 7 then some "46" else
   if j == 8 then some "46/(1)" else
   if j == 9 then some "46/(2)" else
-  if j == 10 then some "part:19/fejezet:VII INGÓFOGLALÁS/alcim:29 A járműfoglalás speciális szabályai" else
+  if j == 10 then some "fejezet:VII INGÓFOGLALÁS/alcim:29 A járműfoglalás speciális szabályai" else
   if j == 11 then some "47" else
   if j == 12 then some "47/(1)" else
   if j == 13 then some "47/(2)" else
   if j == 14 then some "47/(3)" else
   if j == 15 then some "47/(4)" else
-  if j == 16 then some "part:19/fejezet:VII INGÓFOGLALÁS/alcim:30 Követelés lefoglalása" else
+  if j == 16 then some "fejezet:VII INGÓFOGLALÁS/alcim:30 Követelés lefoglalása" else
   if j == 17 then some "48" else
   if j == 18 then some "48/(1)" else
   if j == 19 then some "48/(2)" else
   if j == 20 then some "48/(3)" else
   if j == 21 then some "48/(4)" else
-  if j == 22 then some "part:19/fejezet:VII INGÓFOGLALÁS/alcim:31 Zálogjoggal terhelt ingóság lefoglalása" else
+  if j == 22 then some "fejezet:VII INGÓFOGLALÁS/alcim:31 Zálogjoggal terhelt ingóság lefoglalása" else
   if j == 23 then some "49" else
   if j == 24 then some "49/(1)" else
   if j == 25 then some "49/(2)" else
   if j == 26 then some "49/(3)" else
-  if j == 27 then some "part:19/fejezet:VII INGÓFOGLALÁS/alcim:32 Fedezetcsere a végrehajtási eljárásban" else
+  if j == 27 then some "fejezet:VII INGÓFOGLALÁS/alcim:32 Fedezetcsere a végrehajtási eljárásban" else
   if j == 28 then some "50" else
   if j == 29 then some "50/(1)" else
   if j == 30 then some "50/(2)" else
   if j == 31 then some "50/(3)" else
   if j == 32 then some "50/(4)" else
-  if j == 33 then some "part:19/fejezet:VIII INGATLANFOGLALÁS" else
-  if j == 34 then some "part:19/fejezet:VIII INGATLANFOGLALÁS/alcim:33 Az ingatlan-végrehajtás általános szabályai" else
+  if j == 33 then some "fejezet:VIII INGATLANFOGLALÁS" else
+  if j == 34 then some "fejezet:VIII INGATLANFOGLALÁS/alcim:33 Az ingatlan-végrehajtás általános szabályai" else
   if j == 35 then some "51" else
   if j == 36 then some "52" else
   if j == 37 then some "52/(1)" else
@@ -396,13 +396,13 @@ def p_2017_CLIII_c5 (j : Nat) : Option String :=
   if j == 52 then some "53/(4)" else
   if j == 53 then some "54" else
   if j == 54 then some "55" else
-  if j == 55 then some "part:19/fejezet:VIII INGATLANFOGLALÁS/alcim:34 A zálogjoggal terhelt ingatlan lefoglalása" else
+  if j == 55 then some "fejezet:VIII INGATLANFOGLALÁS/alcim:34 A zálogjoggal terhelt ingatlan lefoglalása" else
   if j == 56 then some "56" else
   if j == 57 then some "56/(1)" else
   if j == 58 then some "56/(2)" else
   if j == 59 then some "56/(3)" else
-  if j == 60 then some "part:19/fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE" else
-  if j == 61 then some "part:19/fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:35 Az értékesítés módjai" else
+  if j == 60 then some "fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE" else
+  if j == 61 then some "fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:35 Az értékesítés módjai" else
   if j == 62 then some "57" else
   if j == 63 then some "57/(1)" else
   none
@@ -422,13 +422,13 @@ def p_2017_CLIII_c6 (j : Nat) : Option String :=
   if j == 11 then some "57/(3)/e" else
   if j == 12 then some "57/(3a)" else
   if j == 13 then some "57/(4)" else
-  if j == 14 then some "part:19/fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:36 Az ingóság értékesítésének időpontja" else
+  if j == 14 then some "fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:36 Az ingóság értékesítésének időpontja" else
   if j == 15 then some "58" else
   if j == 16 then some "58/(1)" else
   if j == 17 then some "58/(2)" else
   if j == 18 then some "58/(3)" else
   if j == 19 then some "58/(4)" else
-  if j == 20 then some "part:19/fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:37 Az ingatlan értékesítésének feltétele és időpontja" else
+  if j == 20 then some "fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:37 Az ingatlan értékesítésének feltétele és időpontja" else
   if j == 21 then some "59" else
   if j == 22 then some "59/(1)" else
   if j == 23 then some "59/(2)" else
@@ -438,7 +438,7 @@ def p_2017_CLIII_c6 (j : Nat) : Option String :=
   if j == 27 then some "59/(6)" else
   if j == 28 then some "59/(7)" else
   if j == 29 then some "59/(8)" else
-  if j == 30 then some "part:19/fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:38 Ingóárverés" else
+  if j == 30 then some "fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:38 Ingóárverés" else
   if j == 31 then some "60" else
   if j == 32 then some "60/a" else
   if j == 33 then some "60/b" else
@@ -504,7 +504,7 @@ def p_2017_CLIII_c7 (j : Nat) : Option String :=
   if j == 26 then some "68/(1)" else
   if j == 27 then some "68/(2)" else
   if j == 28 then some "68/(3)" else
-  if j == 29 then some "part:19/fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:39 Egyes ingóságok értékesítésének eltérő szabályai" else
+  if j == 29 then some "fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:39 Egyes ingóságok értékesítésének eltérő szabályai" else
   if j == 30 then some "69" else
   if j == 31 then some "69/A" else
   if j == 32 then some "70" else
@@ -521,12 +521,12 @@ def p_2017_CLIII_c7 (j : Nat) : Option String :=
   if j == 43 then some "70/(11)" else
   if j == 44 then some "70/(12)" else
   if j == 45 then some "71" else
-  if j == 46 then some "part:19/fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:39/A A bizományi szerződés alapján történő értékesítés szabályai" else
+  if j == 46 then some "fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:39/A A bizományi szerződés alapján történő értékesítés szabályai" else
   if j == 47 then some "71/A" else
   if j == 48 then some "71/A/(1)" else
   if j == 49 then some "71/A/(2)" else
   if j == 50 then some "71/A/(3)" else
-  if j == 51 then some "part:19/fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:40 Ingatlanárverés" else
+  if j == 51 then some "fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:40 Ingatlanárverés" else
   if j == 52 then some "72" else
   if j == 53 then some "73" else
   if j == 54 then some "73/a" else
@@ -581,7 +581,7 @@ def p_2017_CLIII_c8 (j : Nat) : Option String :=
   if j == 36 then some "82/(6)" else
   if j == 37 then some "82/(7)" else
   if j == 38 then some "82/(8)" else
-  if j == 39 then some "part:19/fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:41 Lakóingatlan értékesítésének eltérő szabályai" else
+  if j == 39 then some "fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:41 Lakóingatlan értékesítésének eltérő szabályai" else
   if j == 40 then some "83" else
   if j == 41 then some "83/(1)" else
   if j == 42 then some "83/(2)" else
@@ -597,14 +597,14 @@ def p_2017_CLIII_c8 (j : Nat) : Option String :=
   if j == 52 then some "87/(2)" else
   if j == 53 then some "87/(3)" else
   if j == 54 then some "87/(4)" else
-  if j == 55 then some "part:19/fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:42 Ingó és ingatlan vagyontárgy árverésen kívüli értékesítése" else
+  if j == 55 then some "fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:42 Ingó és ingatlan vagyontárgy árverésen kívüli értékesítése" else
   if j == 56 then some "88" else
   if j == 57 then some "88/(1)" else
   if j == 58 then some "88/(2)" else
   if j == 59 then some "88/(3)" else
   if j == 60 then some "88/(4)" else
   if j == 61 then some "88/(5)" else
-  if j == 62 then some "part:19/fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:43 Az elektronikus árverés általános szabályai" else
+  if j == 62 then some "fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:43 Az elektronikus árverés általános szabályai" else
   if j == 63 then some "89" else
   none
 
@@ -619,14 +619,14 @@ def p_2017_CLIII_c9 (j : Nat) : Option String :=
   if j == 7 then some "89/(8)" else
   if j == 8 then some "89/(9)" else
   if j == 9 then some "89/(10)" else
-  if j == 10 then some "part:19/fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:44 Az elektronikus ingóárverésre vonatkozó speciális szabályok" else
+  if j == 10 then some "fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:44 Az elektronikus ingóárverésre vonatkozó speciális szabályok" else
   if j == 11 then some "90" else
   if j == 12 then some "90/(1)" else
   if j == 13 then some "90/(2)" else
   if j == 14 then some "90/(3)" else
   if j == 15 then some "90/(4)" else
   if j == 16 then some "90/(5)" else
-  if j == 17 then some "part:19/fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:45 Az elektronikus ingatlanárverés speciális szabályai" else
+  if j == 17 then some "fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:45 Az elektronikus ingatlanárverés speciális szabályai" else
   if j == 18 then some "91" else
   if j == 19 then some "91/(1)" else
   if j == 20 then some "91/(2)" else
@@ -635,12 +635,12 @@ def p_2017_CLIII_c9 (j : Nat) : Option String :=
   if j == 23 then some "91/(5)" else
   if j == 24 then some "91/(6)" else
   if j == 25 then some "91/(7)" else
-  if j == 26 then some "part:19/fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:46 A sikertelen árverés" else
+  if j == 26 then some "fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:46 A sikertelen árverés" else
   if j == 27 then some "92" else
   if j == 28 then some "92/a" else
   if j == 29 then some "92/b" else
   if j == 30 then some "92/c" else
-  if j == 31 then some "part:19/fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:47 A meghiúsult árverés" else
+  if j == 31 then some "fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:47 A meghiúsult árverés" else
   if j == 32 then some "93" else
   if j == 33 then some "93/(1)" else
   if j == 34 then some "93/(1)/a" else
@@ -648,13 +648,13 @@ def p_2017_CLIII_c9 (j : Nat) : Option String :=
   if j == 36 then some "93/(1)/c" else
   if j == 37 then some "93/(1)/d" else
   if j == 38 then some "93/(2)" else
-  if j == 39 then some "part:19/fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:48 Ingóság, ingatlan visszaadása az adósnak" else
+  if j == 39 then some "fejezet:IX A VÉGREHAJTÁS SORÁN LEFOGLALT VAGYONTÁRGYAK ÉRTÉKESÍTÉSE/alcim:48 Ingóság, ingatlan visszaadása az adósnak" else
   if j == 40 then some "94" else
   if j == 41 then some "94/(1)" else
   if j == 42 then some "94/(2)" else
   if j == 43 then some "94/(3)" else
-  if j == 44 then some "part:19/fejezet:X A BIZTOSÍTÁSI ÉS IDEIGLENES BIZTOSÍTÁSI INTÉZKEDÉS KERETÉBEN FOGANATOSÍTOTT" else
-  if j == 45 then some "part:19/fejezet:X A BIZTOSÍTÁSI ÉS IDEIGLENES BIZTOSÍTÁSI INTÉZKEDÉS KERETÉBEN FOGANATOSÍTOTT/alcim:49 Az érvényesítés közös szabályai" else
+  if j == 44 then some "fejezet:X A BIZTOSÍTÁSI ÉS IDEIGLENES BIZTOSÍTÁSI INTÉZKEDÉS KERETÉBEN FOGANATOSÍTOTT" else
+  if j == 45 then some "fejezet:X A BIZTOSÍTÁSI ÉS IDEIGLENES BIZTOSÍTÁSI INTÉZKEDÉS KERETÉBEN FOGANATOSÍTOTT/alcim:49 Az érvényesítés közös szabályai" else
   if j == 46 then some "95" else
   if j == 47 then some "95/(1)" else
   if j == 48 then some "95/(2)" else
@@ -676,24 +676,24 @@ def p_2017_CLIII_c9 (j : Nat) : Option String :=
   none
 
 def p_2017_CLIII_c10 (j : Nat) : Option String :=
-  if j == 0 then some "part:19/fejezet:X A BIZTOSÍTÁSI ÉS IDEIGLENES BIZTOSÍTÁSI INTÉZKEDÉS KERETÉBEN FOGANATOSÍTOTT/alcim:50 A biztosítási intézkedés hatálya" else
+  if j == 0 then some "fejezet:X A BIZTOSÍTÁSI ÉS IDEIGLENES BIZTOSÍTÁSI INTÉZKEDÉS KERETÉBEN FOGANATOSÍTOTT/alcim:50 A biztosítási intézkedés hatálya" else
   if j == 1 then some "98" else
   if j == 2 then some "98/(1)" else
   if j == 3 then some "98/(2)" else
-  if j == 4 then some "part:19/fejezet:X A BIZTOSÍTÁSI ÉS IDEIGLENES BIZTOSÍTÁSI INTÉZKEDÉS KERETÉBEN FOGANATOSÍTOTT/alcim:51 A biztosítási intézkedés megszüntetése" else
+  if j == 4 then some "fejezet:X A BIZTOSÍTÁSI ÉS IDEIGLENES BIZTOSÍTÁSI INTÉZKEDÉS KERETÉBEN FOGANATOSÍTOTT/alcim:51 A biztosítási intézkedés megszüntetése" else
   if j == 5 then some "99" else
   if j == 6 then some "99/(1)" else
   if j == 7 then some "99/(2)" else
   if j == 8 then some "100" else
   if j == 9 then some "101" else
-  if j == 10 then some "part:19/fejezet:XI HELYTÁLLÁSI KÖTELEZETTSÉG A TARTOZÁS MEGFIZETÉSÉÉRT" else
-  if j == 11 then some "part:19/fejezet:XI HELYTÁLLÁSI KÖTELEZETTSÉG A TARTOZÁS MEGFIZETÉSÉÉRT/alcim:52 Kötelezettségét elmulasztó személy fizetésre kötelezése" else
+  if j == 10 then some "fejezet:XI HELYTÁLLÁSI KÖTELEZETTSÉG A TARTOZÁS MEGFIZETÉSÉÉRT" else
+  if j == 11 then some "fejezet:XI HELYTÁLLÁSI KÖTELEZETTSÉG A TARTOZÁS MEGFIZETÉSÉÉRT/alcim:52 Kötelezettségét elmulasztó személy fizetésre kötelezése" else
   if j == 12 then some "102" else
   if j == 13 then some "102/(1)" else
   if j == 14 then some "102/(2)" else
   if j == 15 then some "103" else
-  if j == 16 then some "part:19/fejezet:XII MEGKERESÉS ALAPJÁN FOLYTATOTT VÉGREHAJTÁS" else
-  if j == 17 then some "part:19/fejezet:XII MEGKERESÉS ALAPJÁN FOLYTATOTT VÉGREHAJTÁS/alcim:53 Adók módjára behajtandó köztartozás végrehajtása" else
+  if j == 16 then some "fejezet:XII MEGKERESÉS ALAPJÁN FOLYTATOTT VÉGREHAJTÁS" else
+  if j == 17 then some "fejezet:XII MEGKERESÉS ALAPJÁN FOLYTATOTT VÉGREHAJTÁS/alcim:53 Adók módjára behajtandó köztartozás végrehajtása" else
   if j == 18 then some "104" else
   if j == 19 then some "105" else
   if j == 20 then some "105/(1)" else
@@ -757,7 +757,7 @@ def p_2017_CLIII_c11 (j : Nat) : Option String :=
   if j == 11 then some "116/(3)" else
   if j == 12 then some "116/(4)" else
   if j == 13 then some "116/(5)" else
-  if j == 14 then some "part:19/fejezet:XII MEGKERESÉS ALAPJÁN FOLYTATOTT VÉGREHAJTÁS/alcim:54 Végrehajtás az önkormányzati adóhatóság megkeresésére" else
+  if j == 14 then some "fejezet:XII MEGKERESÉS ALAPJÁN FOLYTATOTT VÉGREHAJTÁS/alcim:54 Végrehajtás az önkormányzati adóhatóság megkeresésére" else
   if j == 15 then some "117" else
   if j == 16 then some "117/(1)" else
   if j == 17 then some "117/(2)" else
@@ -765,13 +765,13 @@ def p_2017_CLIII_c11 (j : Nat) : Option String :=
   if j == 19 then some "117/(4)" else
   if j == 20 then some "117/(5)" else
   if j == 21 then some "117/(6)" else
-  if j == 22 then some "part:19/fejezet:XII MEGKERESÉS ALAPJÁN FOLYTATOTT VÉGREHAJTÁS/alcim:55 A hallgatói hiteltartozások behajtása" else
+  if j == 22 then some "fejezet:XII MEGKERESÉS ALAPJÁN FOLYTATOTT VÉGREHAJTÁS/alcim:55 A hallgatói hiteltartozások behajtása" else
   if j == 23 then some "118" else
   if j == 24 then some "118/(1)" else
   if j == 25 then some "118/(2)" else
   if j == 26 then some "118/(3)" else
   if j == 27 then some "118/(4)" else
-  if j == 28 then some "part:19/fejezet:XII MEGKERESÉS ALAPJÁN FOLYTATOTT VÉGREHAJTÁS/alcim:56 Végrehajtás az általános közigazgatási rendtartás alapján átadott fizetési" else
+  if j == 28 then some "fejezet:XII MEGKERESÉS ALAPJÁN FOLYTATOTT VÉGREHAJTÁS/alcim:56 Végrehajtás az általános közigazgatási rendtartás alapján átadott fizetési" else
   if j == 29 then some "119" else
   if j == 30 then some "119/(1)" else
   if j == 31 then some "119/(2)" else
@@ -939,8 +939,8 @@ def p_2017_CLIII_c13 (j : Nat) : Option String :=
   if j == 59 then some "125/I" else
   if j == 60 then some "125/I/(1)" else
   if j == 61 then some "125/I/(2)" else
-  if j == 62 then some "part:19/fejezet:XIII ZÁRÓ RENDELKEZÉSEK" else
-  if j == 63 then some "part:19/fejezet:XIII ZÁRÓ RENDELKEZÉSEK/alcim:58 Felhatalmazó rendelkezések" else
+  if j == 62 then some "fejezet:XIII ZÁRÓ RENDELKEZÉSEK" else
+  if j == 63 then some "fejezet:XIII ZÁRÓ RENDELKEZÉSEK/alcim:58 Felhatalmazó rendelkezések" else
   none
 
 def p_2017_CLIII_c14 (j : Nat) : Option String :=
@@ -948,11 +948,11 @@ def p_2017_CLIII_c14 (j : Nat) : Option String :=
   if j == 1 then some "126/(1)" else
   if j == 2 then some "126/(2)" else
   if j == 3 then some "126/(3)" else
-  if j == 4 then some "part:19/fejezet:XIII ZÁRÓ RENDELKEZÉSEK/alcim:59 Hatálybalépés" else
+  if j == 4 then some "fejezet:XIII ZÁRÓ RENDELKEZÉSEK/alcim:59 Hatálybalépés" else
   if j == 5 then some "127" else
   if j == 6 then some "127/(1)" else
   if j == 7 then some "127/(2)" else
-  if j == 8 then some "part:19/fejezet:XIII ZÁRÓ RENDELKEZÉSEK/alcim:60 Átmeneti rendelkezések" else
+  if j == 8 then some "fejezet:XIII ZÁRÓ RENDELKEZÉSEK/alcim:60 Átmeneti rendelkezések" else
   if j == 9 then some "128" else
   if j == 10 then some "128/(1)" else
   if j == 11 then some "128/(2)" else
@@ -997,9 +997,9 @@ def p_2017_CLIII_c14 (j : Nat) : Option String :=
   if j == 50 then some "131/I/(7)" else
   if j == 51 then some "131/I/(8)" else
   if j == 52 then some "131/J" else
-  if j == 53 then some "part:19/fejezet:XIII ZÁRÓ RENDELKEZÉSEK/alcim:61 A törvény hivatalos rövid megjelölése" else
+  if j == 53 then some "fejezet:XIII ZÁRÓ RENDELKEZÉSEK/alcim:61 A törvény hivatalos rövid megjelölése" else
   if j == 54 then some "132" else
-  if j == 55 then some "part:19/fejezet:XIII ZÁRÓ RENDELKEZÉSEK/alcim:61/A Az Európai Unió jogának való megfelelés" else
+  if j == 55 then some "fejezet:XIII ZÁRÓ RENDELKEZÉSEK/alcim:61/A Az Európai Unió jogának való megfelelés" else
   if j == 56 then some "132/A" else
   if j == 57 then some "132/A/a" else
   if j == 58 then some "132/A/b" else

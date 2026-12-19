@@ -1106,14 +1106,14 @@ def p_2021_XCIII_c16 (j : Nat) : Option String :=
   if j == 25 then some "83/A/(1)" else
   if j == 26 then some "83/A/(2)" else
   if j == 27 then some "83/B" else
-  if j == 28 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/part:44" else
+  if j == 28 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/fejezet:XIV A TÖRVÉNY HATÁLYBALÉPÉSE ÉS VÉGREHAJTÁSA/alcim:44" else
   if j == 29 then some "84" else
-  if j == 30 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/part:44/alcim:44/A Átmeneti rendelkezések" else
+  if j == 30 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/fejezet:XIV A TÖRVÉNY HATÁLYBALÉPÉSE ÉS VÉGREHAJTÁSA/alcim:44/A Átmeneti rendelkezések" else
   if j == 31 then some "84/A" else
   if j == 32 then some "84/A/(1)" else
   if j == 33 then some "84/A/(2)" else
   if j == 34 then some "84/A/(3)" else
-  if j == 35 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/part:44/alcim:45 Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés" else
+  if j == 35 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/fejezet:XIV A TÖRVÉNY HATÁLYBALÉPÉSE ÉS VÉGREHAJTÁSA/alcim:45 Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés" else
   if j == 36 then some "85" else
   if j == 37 then some "85/(1)" else
   if j == 38 then some "85/(1)/a" else
@@ -1128,9 +1128,9 @@ def p_2021_XCIII_c16 (j : Nat) : Option String :=
   if j == 47 then some "85/(1)/j" else
   if j == 48 then some "85/(1a)" else
   if j == 49 then some "85/(2)" else
-  if j == 50 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/part:44/alcim:45/A Az Európai Unió jogának való megfelelés" else
+  if j == 50 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/fejezet:XIV A TÖRVÉNY HATÁLYBALÉPÉSE ÉS VÉGREHAJTÁSA/alcim:45/A Az Európai Unió jogának való megfelelés" else
   if j == 51 then some "85/A" else
-  if j == 52 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/part:44/alcim:46 Az Európai Unió jogának való megfelelés" else
+  if j == 52 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/fejezet:XIV A TÖRVÉNY HATÁLYBALÉPÉSE ÉS VÉGREHAJTÁSA/alcim:46 Az Európai Unió jogának való megfelelés" else
   if j == 53 then some "86" else
   if j == 54 then some "87" else
   if j == 55 then some "88" else

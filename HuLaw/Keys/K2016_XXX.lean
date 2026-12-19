@@ -1646,12 +1646,12 @@ def p_2016_XXX_c24 (j : Nat) : Option String :=
   if j == 29 then some "163/(5)" else
   if j == 30 then some "163/(6)" else
   if j == 31 then some "163/(7)" else
-  if j == 32 then some "resz:VII JOGORVOSLAT/part:86" else
+  if j == 32 then some "resz:VII JOGORVOSLAT/alcim:86" else
   if j == 33 then some "164" else
   if j == 34 then some "165" else
-  if j == 35 then some "resz:VII JOGORVOSLAT/part:87" else
+  if j == 35 then some "resz:VII JOGORVOSLAT/alcim:87" else
   if j == 36 then some "166" else
-  if j == 37 then some "resz:VII JOGORVOSLAT/part:87/alcim:88 A beszerzésekkel kapcsolatos egyéb polgári perek" else
+  if j == 37 then some "resz:VII JOGORVOSLAT/alcim:88 A beszerzésekkel kapcsolatos egyéb polgári perek" else
   if j == 38 then some "167" else
   if j == 39 then some "167/(1)" else
   if j == 40 then some "167/(2)" else
@@ -1669,7 +1669,7 @@ def p_2016_XXX_c24 (j : Nat) : Option String :=
   if j == 52 then some "168" else
   if j == 53 then some "168/(1)" else
   if j == 54 then some "168/(2)" else
-  if j == 55 then some "resz:VII JOGORVOSLAT/part:87/alcim:90 Az Európai Bizottság eljárása" else
+  if j == 55 then some "resz:VII JOGORVOSLAT/alcim:90 Az Európai Bizottság eljárása" else
   if j == 56 then some "169" else
   if j == 57 then some "169/(1)" else
   if j == 58 then some "169/(2)" else
@@ -1683,7 +1683,7 @@ def p_2016_XXX_c24 (j : Nat) : Option String :=
 def p_2016_XXX_c25 (j : Nat) : Option String :=
   if j == 0 then some "169/(5)" else
   if j == 1 then some "169/(6)" else
-  if j == 2 then some "resz:VII JOGORVOSLAT/part:87/alcim:91 Az igazgatási szolgáltatási díjakkal kapcsolatos rendelkezések" else
+  if j == 2 then some "resz:VII JOGORVOSLAT/alcim:91 Az igazgatási szolgáltatási díjakkal kapcsolatos rendelkezések" else
   if j == 3 then some "170" else
   if j == 4 then some "170/(1)" else
   if j == 5 then some "170/(2)" else
@@ -1691,7 +1691,7 @@ def p_2016_XXX_c25 (j : Nat) : Option String :=
   if j == 7 then some "170/(3)/a" else
   if j == 8 then some "170/(3)/b" else
   if j == 9 then some "170/(3)/c" else
-  if j == 10 then some "resz:VII JOGORVOSLAT/part:87/alcim:92 Statisztikai kötelezettségek" else
+  if j == 10 then some "resz:VII JOGORVOSLAT/alcim:92 Statisztikai kötelezettségek" else
   if j == 11 then some "171" else
   if j == 12 then some "171/(1)" else
   if j == 13 then some "171/(2)" else

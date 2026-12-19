@@ -946,11 +946,11 @@ def p_2026_XXXIV_c13 (j : Nat) : Option String :=
 def p_2026_XXXIV_c14 (j : Nat) : Option String :=
   if j == 0 then some "fejezet:V Záró rendelkezések/alcim:195 A nemteljesítő hitelmegállapodások hitelgondozóiról és a nemteljesítő" else
   if j == 1 then some "352" else
-  if j == 2 then some "part:196" else
+  if j == 2 then some "fejezet:V Záró rendelkezések/alcim:196" else
   if j == 3 then some "353" else
-  if j == 4 then some "part:197" else
+  if j == 4 then some "fejezet:V Záró rendelkezések/alcim:197" else
   if j == 5 then some "354" else
-  if j == 6 then some "part:197/alcim:198 A Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatalról szóló 2026. évi" else
+  if j == 6 then some "fejezet:V Záró rendelkezések/alcim:198 A Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatalról szóló 2026. évi" else
   if j == 7 then some "355" else
   if j == 8 then some "melleklet:1" else
   if j == 9 then some "melleklet:2" else

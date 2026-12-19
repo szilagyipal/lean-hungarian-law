@@ -381,11 +381,11 @@ def p_2011_CXCIV_c5 (j : Nat) : Option String :=
   if j == 37 then some "38/B/(6)" else
   if j == 38 then some "38/B/(7)" else
   if j == 39 then some "39" else
-  if j == 40 then some "part:8/C" else
+  if j == 40 then some "fejezet:V/alcim:8/C" else
   if j == 41 then some "39/A" else
   if j == 42 then some "39/B" else
   if j == 43 then some "39/C" else
-  if j == 44 then some "part:8/C/alcim:8/D Utólagos adófizetés" else
+  if j == 44 then some "fejezet:V/alcim:8/D Utólagos adófizetés" else
   if j == 45 then some "39/D" else
   if j == 46 then some "39/D/(1)" else
   if j == 47 then some "39/D/(2)" else
@@ -409,7 +409,7 @@ def p_2011_CXCIV_c5 (j : Nat) : Option String :=
 
 def p_2011_CXCIV_c6 (j : Nat) : Option String :=
   if j == 0 then some "39/D/(9)" else
-  if j == 1 then some "part:8/C/alcim:8/E Részesedés kedvezményes megszerzése" else
+  if j == 1 then some "fejezet:V/alcim:8/E Részesedés kedvezményes megszerzése" else
   if j == 2 then some "39/E" else
   if j == 3 then some "39/E/(1)" else
   if j == 4 then some "39/E/(1)/a" else
@@ -424,13 +424,13 @@ def p_2011_CXCIV_c6 (j : Nat) : Option String :=
   if j == 13 then some "39/E/(2)/c" else
   if j == 14 then some "39/E/(3)" else
   if j == 15 then some "39/E/(4)" else
-  if j == 16 then some "part:8/C/fejezet:VI A NYUGDÍJRENDSZER ALAPVETŐ SZABÁLYAI" else
-  if j == 17 then some "part:8/C/fejezet:VI A NYUGDÍJRENDSZER ALAPVETŐ SZABÁLYAI/alcim:9 A nyugdíjrendszer alapelvei" else
+  if j == 16 then some "fejezet:VI A NYUGDÍJRENDSZER ALAPVETŐ SZABÁLYAI" else
+  if j == 17 then some "fejezet:VI A NYUGDÍJRENDSZER ALAPVETŐ SZABÁLYAI/alcim:9 A nyugdíjrendszer alapelvei" else
   if j == 18 then some "40" else
   if j == 19 then some "40/(1)" else
   if j == 20 then some "40/(2)" else
   if j == 21 then some "40/(3)" else
-  if j == 22 then some "part:8/C/fejezet:VI A NYUGDÍJRENDSZER ALAPVETŐ SZABÁLYAI/alcim:10 Az állami nyugdíjak és fedezetük" else
+  if j == 22 then some "fejezet:VI A NYUGDÍJRENDSZER ALAPVETŐ SZABÁLYAI/alcim:10 Az állami nyugdíjak és fedezetük" else
   if j == 23 then some "41" else
   if j == 24 then some "41/(1)" else
   if j == 25 then some "41/(1)/a" else
@@ -440,9 +440,9 @@ def p_2011_CXCIV_c6 (j : Nat) : Option String :=
   if j == 29 then some "42" else
   if j == 30 then some "42/(1)" else
   if j == 31 then some "42/(2)" else
-  if j == 32 then some "part:8/C/fejezet:VI A NYUGDÍJRENDSZER ALAPVETŐ SZABÁLYAI/alcim:11 Kiegészítő nyugdíjintézmények" else
+  if j == 32 then some "fejezet:VI A NYUGDÍJRENDSZER ALAPVETŐ SZABÁLYAI/alcim:11 Kiegészítő nyugdíjintézmények" else
   if j == 33 then some "43" else
-  if j == 34 then some "part:8/C/fejezet:VII" else
+  if j == 34 then some "fejezet:VII" else
   if j == 35 then some "44" else
   if j == 36 then some "44/(1)" else
   if j == 37 then some "44/(1)/a" else
@@ -466,8 +466,8 @@ def p_2011_CXCIV_c6 (j : Nat) : Option String :=
   if j == 55 then some "44/(6)/b" else
   if j == 56 then some "44/(7)" else
   if j == 57 then some "44/(8)" else
-  if j == 58 then some "part:8/C/fejezet:VIII ZÁRÓ RENDELKEZÉSEK" else
-  if j == 59 then some "part:8/C/fejezet:VIII ZÁRÓ RENDELKEZÉSEK/alcim:12 Felhatalmazó rendelkezések" else
+  if j == 58 then some "fejezet:VIII ZÁRÓ RENDELKEZÉSEK" else
+  if j == 59 then some "fejezet:VIII ZÁRÓ RENDELKEZÉSEK/alcim:12 Felhatalmazó rendelkezések" else
   if j == 60 then some "45" else
   if j == 61 then some "45/(1)" else
   if j == 62 then some "45/(1)/a" else
@@ -483,14 +483,14 @@ def p_2011_CXCIV_c7 (j : Nat) : Option String :=
   if j == 5 then some "45/(3)" else
   if j == 6 then some "45/(4)" else
   if j == 7 then some "45/(5)" else
-  if j == 8 then some "part:8/C/fejezet:VIII ZÁRÓ RENDELKEZÉSEK/alcim:13 Hatályba léptető rendelkezések" else
+  if j == 8 then some "fejezet:VIII ZÁRÓ RENDELKEZÉSEK/alcim:13 Hatályba léptető rendelkezések" else
   if j == 9 then some "46" else
   if j == 10 then some "46/(1)" else
   if j == 11 then some "46/(2)" else
   if j == 12 then some "46/(3)" else
   if j == 13 then some "46/(4)" else
   if j == 14 then some "46/(5)" else
-  if j == 15 then some "part:8/C/fejezet:VIII ZÁRÓ RENDELKEZÉSEK/alcim:14 Átmeneti rendelkezések" else
+  if j == 15 then some "fejezet:VIII ZÁRÓ RENDELKEZÉSEK/alcim:14 Átmeneti rendelkezések" else
   if j == 16 then some "47" else
   if j == 17 then some "48" else
   if j == 18 then some "48/(1)" else
@@ -512,11 +512,11 @@ def p_2011_CXCIV_c7 (j : Nat) : Option String :=
   if j == 34 then some "52/B" else
   if j == 35 then some "52/C" else
   if j == 36 then some "52/D" else
-  if j == 37 then some "part:8/C/fejezet:VIII ZÁRÓ RENDELKEZÉSEK/alcim:15 Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés" else
+  if j == 37 then some "fejezet:VIII ZÁRÓ RENDELKEZÉSEK/alcim:15 Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés" else
   if j == 38 then some "53" else
-  if j == 39 then some "part:8/C/fejezet:VIII ZÁRÓ RENDELKEZÉSEK/alcim:16 Hatályon kívül helyező rendelkezések" else
+  if j == 39 then some "fejezet:VIII ZÁRÓ RENDELKEZÉSEK/alcim:16 Hatályon kívül helyező rendelkezések" else
   if j == 40 then some "54" else
-  if j == 41 then some "part:8/C/fejezet:VIII ZÁRÓ RENDELKEZÉSEK/alcim:16 Az Európai Unió jogának való megfelelés" else
+  if j == 41 then some "fejezet:VIII ZÁRÓ RENDELKEZÉSEK/alcim:16 Az Európai Unió jogának való megfelelés" else
   if j == 42 then some "55" else
   none
 

@@ -362,7 +362,7 @@ def p_1991_XXXIV_c5 (j : Nat) : Option String :=
   if j == 18 then some "13/(5)" else
   if j == 19 then some "13/(6)" else
   if j == 20 then some "13/(7)" else
-  if j == 21 then some "part:3" else
+  if j == 21 then some "alcim:3" else
   if j == 22 then some "13/A" else
   if j == 23 then some "13/A/(1)" else
   if j == 24 then some "13/A/(2)" else
@@ -970,7 +970,7 @@ def p_1991_XXXIV_c14 (j : Nat) : Option String :=
   if j == 23 then some "37" else
   if j == 24 then some "37/n:1" else
   if j == 25 then some "37/n:2" else
-  if j == 26 then some "part:31" else
+  if j == 26 then some "part:KÜLÖNÖS RENDELKEZÉSEK/cim:1 A szerencsejáték szervező adózása/fejezet:V Értelmező rendelkezések/alcim:31" else
   if j == 27 then some "38" else
   if j == 28 then some "38/(1)" else
   if j == 29 then some "38/(1a)" else

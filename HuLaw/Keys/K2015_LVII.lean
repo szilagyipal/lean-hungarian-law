@@ -51,9 +51,9 @@ def p_2015_LVII_c0 (j : Nat) : Option String :=
   if j == 42 then some "2/(2)" else
   if j == 43 then some "2/(3)" else
   if j == 44 then some "2/(4)" else
-  if j == 45 then some "part:3" else
+  if j == 45 then some "fejezet:II AZ ENERGIAHATÉKONYSÁGI CÉLKITŰZÉS MEGVALÓSÍTÁSÁNAK KÖZPONTI FELADATAI ÉS/alcim:3" else
   if j == 46 then some "3" else
-  if j == 47 then some "part:3/alcim:4 Hosszú Távú Felújítási Stratégia" else
+  if j == 47 then some "fejezet:II AZ ENERGIAHATÉKONYSÁGI CÉLKITŰZÉS MEGVALÓSÍTÁSÁNAK KÖZPONTI FELADATAI ÉS/alcim:4 Hosszú Távú Felújítási Stratégia" else
   if j == 48 then some "4" else
   if j == 49 then some "4/(1)" else
   if j == 50 then some "4/(2)" else
@@ -68,7 +68,7 @@ def p_2015_LVII_c0 (j : Nat) : Option String :=
   if j == 59 then some "4/(2)/i" else
   if j == 60 then some "4/(3)" else
   if j == 61 then some "4/(4)" else
-  if j == 62 then some "part:3/alcim:5 Az energiaellátás hatékonysága" else
+  if j == 62 then some "fejezet:II AZ ENERGIAHATÉKONYSÁGI CÉLKITŰZÉS MEGVALÓSÍTÁSÁNAK KÖZPONTI FELADATAI ÉS/alcim:5 Az energiaellátás hatékonysága" else
   if j == 63 then some "5" else
   none
 
@@ -77,8 +77,8 @@ def p_2015_LVII_c1 (j : Nat) : Option String :=
   if j == 1 then some "5/(2)" else
   if j == 2 then some "5/(3)" else
   if j == 3 then some "5/(4)" else
-  if j == 4 then some "part:3/fejezet:III A KÖZPONTI ÁLLAMIGAZGATÁS ENERGIAHATÉKONYSÁGI FELADATAI" else
-  if j == 5 then some "part:3/fejezet:III A KÖZPONTI ÁLLAMIGAZGATÁS ENERGIAHATÉKONYSÁGI FELADATAI/alcim:6 A Kormány energiahatékonysági feladatai" else
+  if j == 4 then some "fejezet:III A KÖZPONTI ÁLLAMIGAZGATÁS ENERGIAHATÉKONYSÁGI FELADATAI" else
+  if j == 5 then some "fejezet:III A KÖZPONTI ÁLLAMIGAZGATÁS ENERGIAHATÉKONYSÁGI FELADATAI/alcim:6 A Kormány energiahatékonysági feladatai" else
   if j == 6 then some "6" else
   if j == 7 then some "6/n:1" else
   if j == 8 then some "6/n:2" else
@@ -99,7 +99,7 @@ def p_2015_LVII_c1 (j : Nat) : Option String :=
   if j == 23 then some "6/n:17" else
   if j == 24 then some "6/n:18" else
   if j == 25 then some "6/n:19" else
-  if j == 26 then some "part:3/fejezet:III A KÖZPONTI ÁLLAMIGAZGATÁS ENERGIAHATÉKONYSÁGI FELADATAI/alcim:7 A Hivatal energiahatékonysági feladatai" else
+  if j == 26 then some "fejezet:III A KÖZPONTI ÁLLAMIGAZGATÁS ENERGIAHATÉKONYSÁGI FELADATAI/alcim:7 A Hivatal energiahatékonysági feladatai" else
   if j == 27 then some "7" else
   if j == 28 then some "7/a" else
   if j == 29 then some "7/b" else
@@ -117,8 +117,8 @@ def p_2015_LVII_c1 (j : Nat) : Option String :=
   if j == 41 then some "7/j" else
   if j == 42 then some "7/k" else
   if j == 43 then some "7/A" else
-  if j == 44 then some "part:3/fejezet:IV KÖZINTÉZMÉNYEK ENERGIAHATÉKONYSÁGI FELADATAI" else
-  if j == 45 then some "part:3/fejezet:IV KÖZINTÉZMÉNYEK ENERGIAHATÉKONYSÁGI FELADATAI/alcim:8 A központi kormányzati épületek energiahatékonysági jellemzőinek javítása" else
+  if j == 44 then some "fejezet:IV KÖZINTÉZMÉNYEK ENERGIAHATÉKONYSÁGI FELADATAI" else
+  if j == 45 then some "fejezet:IV KÖZINTÉZMÉNYEK ENERGIAHATÉKONYSÁGI FELADATAI/alcim:8 A központi kormányzati épületek energiahatékonysági jellemzőinek javítása" else
   if j == 46 then some "8" else
   if j == 47 then some "8/(1)" else
   if j == 48 then some "8/(1)/a" else
@@ -132,7 +132,7 @@ def p_2015_LVII_c1 (j : Nat) : Option String :=
   if j == 56 then some "8/(3)/b" else
   if j == 57 then some "8/(3)/c" else
   if j == 58 then some "9" else
-  if j == 59 then some "part:3/fejezet:IV KÖZINTÉZMÉNYEK ENERGIAHATÉKONYSÁGI FELADATAI/alcim:9 Energiahatékonysági célú beszerzés" else
+  if j == 59 then some "fejezet:IV KÖZINTÉZMÉNYEK ENERGIAHATÉKONYSÁGI FELADATAI/alcim:9 Energiahatékonysági célú beszerzés" else
   if j == 60 then some "10" else
   if j == 61 then some "10/(1)" else
   if j == 62 then some "10/(2)" else
@@ -152,7 +152,7 @@ def p_2015_LVII_c2 (j : Nat) : Option String :=
   if j == 9 then some "10/A/b" else
   if j == 10 then some "10/A/c" else
   if j == 11 then some "11" else
-  if j == 12 then some "part:3/fejezet:IV KÖZINTÉZMÉNYEK ENERGIAHATÉKONYSÁGI FELADATAI/alcim:9/A A közintézményi tulajdonban és használatban álló épületekkel kapcsolatos" else
+  if j == 12 then some "fejezet:IV KÖZINTÉZMÉNYEK ENERGIAHATÉKONYSÁGI FELADATAI/alcim:9/A A közintézményi tulajdonban és használatban álló épületekkel kapcsolatos" else
   if j == 13 then some "11/A" else
   if j == 14 then some "11/A/a" else
   if j == 15 then some "11/A/b" else
@@ -167,8 +167,8 @@ def p_2015_LVII_c2 (j : Nat) : Option String :=
   if j == 24 then some "11/B" else
   if j == 25 then some "11/B/(1)" else
   if j == 26 then some "11/B/(2)" else
-  if j == 27 then some "part:3/fejezet:V ENERGIAHATÉKONYSÁG-JAVÍTÓ INTÉZKEDÉSEK A VÉGFELHASZNÁLÁSI ENERGIAMEGTAKARÍTÁS" else
-  if j == 28 then some "part:3/fejezet:V ENERGIAHATÉKONYSÁG-JAVÍTÓ INTÉZKEDÉSEK A VÉGFELHASZNÁLÁSI ENERGIAMEGTAKARÍTÁS/alcim:10 A végfelhasználási energiamegtakarítás mértéke" else
+  if j == 27 then some "fejezet:V ENERGIAHATÉKONYSÁG-JAVÍTÓ INTÉZKEDÉSEK A VÉGFELHASZNÁLÁSI ENERGIAMEGTAKARÍTÁS" else
+  if j == 28 then some "fejezet:V ENERGIAHATÉKONYSÁG-JAVÍTÓ INTÉZKEDÉSEK A VÉGFELHASZNÁLÁSI ENERGIAMEGTAKARÍTÁS/alcim:10 A végfelhasználási energiamegtakarítás mértéke" else
   if j == 29 then some "12" else
   if j == 30 then some "12/(1)" else
   if j == 31 then some "12/(2)" else
@@ -176,7 +176,7 @@ def p_2015_LVII_c2 (j : Nat) : Option String :=
   if j == 33 then some "12/(4)" else
   if j == 34 then some "12/(5)" else
   if j == 35 then some "12/(6)" else
-  if j == 36 then some "part:3/fejezet:V ENERGIAHATÉKONYSÁG-JAVÍTÓ INTÉZKEDÉSEK A VÉGFELHASZNÁLÁSI ENERGIAMEGTAKARÍTÁS/alcim:11 A végfelhasználási energiamegtakarítást megvalósító intézkedések" else
+  if j == 36 then some "fejezet:V ENERGIAHATÉKONYSÁG-JAVÍTÓ INTÉZKEDÉSEK A VÉGFELHASZNÁLÁSI ENERGIAMEGTAKARÍTÁS/alcim:11 A végfelhasználási energiamegtakarítást megvalósító intézkedések" else
   if j == 37 then some "13" else
   if j == 38 then some "13/(1)" else
   if j == 39 then some "13/(1)/a" else
@@ -202,7 +202,7 @@ def p_2015_LVII_c2 (j : Nat) : Option String :=
   if j == 59 then some "13/(7)/b" else
   if j == 60 then some "13/(7)/c" else
   if j == 61 then some "13/(8)" else
-  if j == 62 then some "part:3/fejezet:V ENERGIAHATÉKONYSÁG-JAVÍTÓ INTÉZKEDÉSEK A VÉGFELHASZNÁLÁSI ENERGIAMEGTAKARÍTÁS/alcim:12 Az energiahatékonyság-javító szakpolitikai intézkedések végrehajtása" else
+  if j == 62 then some "fejezet:V ENERGIAHATÉKONYSÁG-JAVÍTÓ INTÉZKEDÉSEK A VÉGFELHASZNÁLÁSI ENERGIAMEGTAKARÍTÁS/alcim:12 Az energiahatékonyság-javító szakpolitikai intézkedések végrehajtása" else
   if j == 63 then some "14" else
   none
 
@@ -227,7 +227,7 @@ def p_2015_LVII_c3 (j : Nat) : Option String :=
   if j == 17 then some "14/(5)" else
   if j == 18 then some "14/(6)" else
   if j == 19 then some "14/(7)" else
-  if j == 20 then some "part:3/fejezet:V ENERGIAHATÉKONYSÁG-JAVÍTÓ INTÉZKEDÉSEK A VÉGFELHASZNÁLÁSI ENERGIAMEGTAKARÍTÁS/alcim:12/A Energiahatékonysági kötelezettségi rendszer" else
+  if j == 20 then some "fejezet:V ENERGIAHATÉKONYSÁG-JAVÍTÓ INTÉZKEDÉSEK A VÉGFELHASZNÁLÁSI ENERGIAMEGTAKARÍTÁS/alcim:12/A Energiahatékonysági kötelezettségi rendszer" else
   if j == 21 then some "15" else
   if j == 22 then some "15/(1)" else
   if j == 23 then some "15/(1)/a" else
@@ -354,26 +354,26 @@ def p_2015_LVII_c5 (j : Nat) : Option String :=
   if j == 10 then some "15/F/(1a)" else
   if j == 11 then some "15/F/(2)" else
   if j == 12 then some "15/F/(3)" else
-  if j == 13 then some "part:3/fejezet:VI" else
-  if j == 14 then some "part:3/fejezet:VI/alcim:13 Költség-haszon elemzés készítése" else
+  if j == 13 then some "fejezet:VI" else
+  if j == 14 then some "fejezet:VI/alcim:13 Költség-haszon elemzés készítése" else
   if j == 15 then some "16" else
   if j == 16 then some "17" else
   if j == 17 then some "17/(1)" else
   if j == 18 then some "17/(2)" else
   if j == 19 then some "17/(3)" else
-  if j == 20 then some "part:3/fejezet:VI/alcim:14 A költség-haszon elemzés módszertanához szükséges adatok bekérése" else
+  if j == 20 then some "fejezet:VI/alcim:14 A költség-haszon elemzés módszertanához szükséges adatok bekérése" else
   if j == 21 then some "18" else
-  if j == 22 then some "part:3/fejezet:VI/alcim:15 Mentesítés a költség-haszon elemzésben foglaltak megvalósítása alól" else
+  if j == 22 then some "fejezet:VI/alcim:15 Mentesítés a költség-haszon elemzésben foglaltak megvalósítása alól" else
   if j == 23 then some "19" else
   if j == 24 then some "19/(1)" else
   if j == 25 then some "19/(2)" else
-  if j == 26 then some "part:3/fejezet:VII" else
-  if j == 27 then some "part:3/fejezet:VII/alcim:16 Energiahatékonysági tájékoztató honlap" else
+  if j == 26 then some "fejezet:VII" else
+  if j == 27 then some "fejezet:VII/alcim:16 Energiahatékonysági tájékoztató honlap" else
   if j == 28 then some "20" else
   if j == 29 then some "20/(1)" else
   if j == 30 then some "20/(2)" else
   if j == 31 then some "20/(3)" else
-  if j == 32 then some "part:3/fejezet:VII/alcim:17 Nagyvállalatok és a Magyar Mérnöki Kamara tájékoztatási feladatai" else
+  if j == 32 then some "fejezet:VII/alcim:17 Nagyvállalatok és a Magyar Mérnöki Kamara tájékoztatási feladatai" else
   if j == 33 then some "21" else
   if j == 34 then some "21/(1)" else
   if j == 35 then some "21/(2)" else
@@ -386,13 +386,13 @@ def p_2015_LVII_c5 (j : Nat) : Option String :=
   if j == 42 then some "21/(4)/e" else
   if j == 43 then some "21/(5)" else
   if j == 44 then some "21/(6)" else
-  if j == 45 then some "part:3/fejezet:VII/alcim:17/A Fogyasztóvédelmi feladatok a távhűtés terén" else
+  if j == 45 then some "fejezet:VII/alcim:17/A Fogyasztóvédelmi feladatok a távhűtés terén" else
   if j == 46 then some "21/A" else
   if j == 47 then some "21/A/(1)" else
   if j == 48 then some "21/A/(2)" else
   if j == 49 then some "21/A/(3)" else
   if j == 50 then some "21/A/(4)" else
-  if j == 51 then some "part:3/fejezet:VII/alcim:17/B Az energetikai szakreferens" else
+  if j == 51 then some "fejezet:VII/alcim:17/B Az energetikai szakreferens" else
   if j == 52 then some "21/B" else
   if j == 53 then some "21/B/(1)" else
   if j == 54 then some "21/B/(1)/a" else
@@ -506,7 +506,7 @@ def p_2015_LVII_c7 (j : Nat) : Option String :=
   if j == 28 then some "21/C/(13)" else
   if j == 29 then some "21/C/(14)" else
   if j == 30 then some "21/C/(15)" else
-  if j == 31 then some "part:3/fejezet:VII/alcim:17/C A Nemzeti Energetikusi Hálózat" else
+  if j == 31 then some "fejezet:VII/alcim:17/C A Nemzeti Energetikusi Hálózat" else
   if j == 32 then some "21/D" else
   if j == 33 then some "21/D/(1)" else
   if j == 34 then some "21/D/(2)" else
