@@ -584,32 +584,34 @@ def p_2022_XXVII_c8 (j : Nat) : Option String :=
   if j == 39 then some "77/A/(1)/j" else
   if j == 40 then some "77/A/(2)" else
   if j == 41 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:IX MÓDOSÍTÓ RENDELKEZÉSEK" else
-  if j == 42 then some "78" else
-  if j == 43 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:IX MÓDOSÍTÓ RENDELKEZÉSEK/alcim:33 Az államháztartásról szóló 2011. évi CXCV. törvény módosítása" else
-  if j == 44 then some "79" else
-  if j == 45 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:IX MÓDOSÍTÓ RENDELKEZÉSEK/alcim:34 Az Országgyűlésről szóló 2012. évi XXXVI. törvény módosítása" else
-  if j == 46 then some "80" else
-  if j == 47 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:IX MÓDOSÍTÓ RENDELKEZÉSEK/alcim:35 A közbeszerzésekről szóló 2015. évi CXLIII. törvény módosítása" else
-  if j == 48 then some "81" else
-  if j == 49 then some "82" else
-  if j == 50 then some "83" else
-  if j == 51 then some "84" else
-  if j == 52 then some "85" else
-  if j == 53 then some "86" else
-  if j == 54 then some "87" else
-  if j == 55 then some "88" else
-  if j == 56 then some "89" else
-  if j == 57 then some "90" else
-  if j == 58 then some "91" else
-  if j == 59 then some "92" else
-  if j == 60 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:IX MÓDOSÍTÓ RENDELKEZÉSEK/alcim:36 A közigazgatási perrendtartásról szóló 2017. évi I. törvény módosítása" else
-  if j == 61 then some "93" else
-  if j == 62 then some "94" else
-  if j == 63 then some "95" else
+  if j == 42 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:IX MÓDOSÍTÓ RENDELKEZÉSEK/alcim:32 A központi államigazgatási szervekről, valamint a Kormány tagjai és az" else
+  if j == 43 then some "78" else
+  if j == 44 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:IX MÓDOSÍTÓ RENDELKEZÉSEK/alcim:33 Az államháztartásról szóló 2011. évi CXCV. törvény módosítása" else
+  if j == 45 then some "79" else
+  if j == 46 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:IX MÓDOSÍTÓ RENDELKEZÉSEK/alcim:34 Az Országgyűlésről szóló 2012. évi XXXVI. törvény módosítása" else
+  if j == 47 then some "80" else
+  if j == 48 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:IX MÓDOSÍTÓ RENDELKEZÉSEK/alcim:35 A közbeszerzésekről szóló 2015. évi CXLIII. törvény módosítása" else
+  if j == 49 then some "81" else
+  if j == 50 then some "82" else
+  if j == 51 then some "83" else
+  if j == 52 then some "84" else
+  if j == 53 then some "85" else
+  if j == 54 then some "86" else
+  if j == 55 then some "87" else
+  if j == 56 then some "88" else
+  if j == 57 then some "89" else
+  if j == 58 then some "90" else
+  if j == 59 then some "91" else
+  if j == 60 then some "92" else
+  if j == 61 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:IX MÓDOSÍTÓ RENDELKEZÉSEK/alcim:36 A közigazgatási perrendtartásról szóló 2017. évi I. törvény módosítása" else
+  if j == 62 then some "93" else
+  if j == 63 then some "94" else
   none
 
 def p_2022_XXVII_c9 (j : Nat) : Option String :=
-  if j == 0 then some "96" else
+  if j == 0 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:IX MÓDOSÍTÓ RENDELKEZÉSEK/alcim:37 A különleges jogállású szervekről és az általuk foglalkoztatottak" else
+  if j == 1 then some "95" else
+  if j == 2 then some "96" else
   none
 
 def p_2022_XXVII (i : Nat) : Option String :=

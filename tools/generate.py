@@ -203,6 +203,48 @@ def golden() -> None:
         ("5. A felek kitalálják, hogy mi legyen a próba", "aside"),
         ("6. A kitalált példákról szóló 2099. évi I. törvény módosítása", "alcim"),
         ("2001. évi XC. törvény módosítása", "aside"),
+        # The amended Act's title makes an amendment heading twelve words or more.
+        (
+            "33. A kitalált példákról, a próbaesetekről és a mintaszövegek kezeléséről "
+            "szóló 2099. évi I. törvény módosítása",
+            "alcim",
+        ),
+        (
+            "14. A kitalált minták kezeléséről és a próbaadatok nyilvántartásáról "
+            "szóló 2099. évi II. törvény egyes rendelkezéseinek hatályon kívül helyezése",
+            "alcim",
+        ),
+        (
+            "15. A kitalált próbaeljárás részletes szabályairól és a mintaszámítás módjáról "
+            "szóló 999/2099. (I. 1.) Korm. rendelet hatályon kívül helyezése",
+            "alcim",
+        ),
+        (
+            "16. A kitalált mintaügyekben alkalmazandó szabályokról és eljárásokról "
+            "szóló 2099. évi III. törvény rendelkezéseinek eltérő alkalmazásával összefüggő átmeneti szabályok",
+            "alcim",
+        ),
+        # The same citation inside prose: a full stop, a comma after it, a long predicate.
+        (
+            "7. A kitalált hatóság rendeletben állapítja meg a kitalált díjakról "
+            "szóló 2099. évi I. törvény szerinti díj mértékét.",
+            "aside",
+        ),
+        (
+            "8. A kitalált hatóság a próbaeljárásban a kitalált díjakról "
+            "szóló 2099. évi I. törvény szerint, a felek kérésére jár el",
+            "aside",
+        ),
+        (
+            "9. A kitalált hatóság a kitalált díjakról szóló 2099. évi I. törvény "
+            "alapján a próbaeljárás minden egyes szakaszában köteles eljárni",
+            "aside",
+        ),
+        (
+            "10. a kitalált minták kezeléséről és a próbaadatok nyilvántartásáról "
+            "szóló 2099. évi II. törvény módosítása",
+            "aside",
+        ),
     ]
     failed = 0
     for text, expected in chapter_cases:
@@ -244,6 +286,44 @@ def golden() -> None:
         if got != expected:
             failed += 1
             print("FAIL heading lookup", label, got, expected)
+    # An amending Act: each long amendment heading is its own alcím, the sections
+    # under it belong to it, and the Act's own citation of the alcím resolves.
+    amending = build_provisions(
+        read_units(
+            normalize(
+                "## 1. A kitalált példákról szóló 2099. évi II. törvény módosítása\n"
+                "1. § Kitalált szöveg.\n"
+                "## 2. A kitalált példákról, a próbaesetekről és a mintaszövegek kezeléséről "
+                "szóló 2099. évi III. törvény módosítása\n"
+                "2. § Kitalált szöveg.\n"
+                "3. § Ez a törvény – a 2. alcím kivételével – a kihirdetését követő napon lép hatályba.\n"
+            ),
+            False,
+        ),
+        "2099-I",
+        False,
+    )
+    second = "alcim:2 A kitalált példákról, a próbaesetekről és a mintaszövegek kezeléséről szóló"
+    parents = {prov.key: prov.parent for prov in amending if prov.kind == "szakasz"}
+    amending_act = Act(
+        key="2099-I", title="", year=2099, roman="I", edition_date="", edition_njt="",
+        amended_by="", njt_url="", path="", provs=amending,
+    )
+    cite_act(amending_act, {})
+    resolved = [
+        classify_ref(ref, {amending_act.key: amending_act}, {})
+        for ref in amending_act.refs if ref.target.startswith("alcim:")
+    ]
+    instrument_checks = [
+        ("alcím lookup", structural_hits(amending, "alcim:2"), [second]),
+        ("section parents", parents, {"1": "alcim:1 A kitalált példákról szóló 2099. évi II. törvény módosítása",
+                                      "2": second, "3": second}),
+        ("alcím citation", resolved, [("hit", second)]),
+    ]
+    for label, got, expected in instrument_checks:
+        if got != expected:
+            failed += 1
+            print("FAIL instrument heading", label, got, "expected", expected)
     units = read_units(
         normalize(
             "5. § Az 1. §-ban emlitett egyezmények szövege a következő:\n"
@@ -541,7 +621,7 @@ def golden() -> None:
     print(
         f"golden ok ({len(cases)} citation cases, {len(resolution_cases)} resolution cases, "
         f"{len(numbering_cases)} numbering cases, {len(chapter_cases)} chapter cases, "
-        f"{len(heading_cases)} heading cases, "
+        f"{len(heading_cases) + len(instrument_checks)} heading cases, "
         f"{len(decree_cases) + len(lists) + len(stops)} decree cases, "
         f"{len(avt_cases) + 1} Avt cases, {len(expected_inline_tree)} inline point cases)"
     )

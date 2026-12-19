@@ -58,40 +58,42 @@ def p_2025_LV_c0 (j : Nat) : Option String :=
   if j == 49 then some "29" else
   if j == 50 then some "30" else
   if j == 51 then some "31" else
-  if j == 52 then some "32" else
-  if j == 53 then some "resz:2 ZÁRÓ RENDELKEZÉSEK/fejezet:II MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:6 A közúti közlekedési nyilvántartásról szóló 1999. évi LXXXIV. törvény módosítása" else
-  if j == 54 then some "33" else
-  if j == 55 then some "resz:2 ZÁRÓ RENDELKEZÉSEK/fejezet:II MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:7 A vasúti közlekedésről szóló 2005. évi CLXXXIII. törvény módosítása" else
-  if j == 56 then some "34" else
-  if j == 57 then some "35" else
-  if j == 58 then some "36" else
-  if j == 59 then some "37" else
-  if j == 60 then some "38" else
-  if j == 61 then some "39" else
-  if j == 62 then some "40" else
-  if j == 63 then some "41" else
+  if j == 52 then some "resz:2 ZÁRÓ RENDELKEZÉSEK/fejezet:II MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:5 A tűz elleni védekezésről, a műszaki mentésről és a tűzoltóságról szóló" else
+  if j == 53 then some "32" else
+  if j == 54 then some "resz:2 ZÁRÓ RENDELKEZÉSEK/fejezet:II MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:6 A közúti közlekedési nyilvántartásról szóló 1999. évi LXXXIV. törvény módosítása" else
+  if j == 55 then some "33" else
+  if j == 56 then some "resz:2 ZÁRÓ RENDELKEZÉSEK/fejezet:II MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:7 A vasúti közlekedésről szóló 2005. évi CLXXXIII. törvény módosítása" else
+  if j == 57 then some "34" else
+  if j == 58 then some "35" else
+  if j == 59 then some "36" else
+  if j == 60 then some "37" else
+  if j == 61 then some "38" else
+  if j == 62 then some "39" else
+  if j == 63 then some "40" else
   none
 
 def p_2025_LV_c1 (j : Nat) : Option String :=
-  if j == 0 then some "42" else
-  if j == 1 then some "43" else
-  if j == 2 then some "44" else
-  if j == 3 then some "45" else
-  if j == 4 then some "46" else
-  if j == 5 then some "47" else
-  if j == 6 then some "48" else
-  if j == 7 then some "49" else
-  if j == 8 then some "50" else
-  if j == 9 then some "resz:2 ZÁRÓ RENDELKEZÉSEK/fejezet:II MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:8 A személyszállítási szolgáltatásokról szóló 2012. évi XLI. törvény módosítása" else
-  if j == 10 then some "51" else
-  if j == 11 then some "52" else
-  if j == 12 then some "53" else
-  if j == 13 then some "54" else
-  if j == 14 then some "55" else
-  if j == 15 then some "56" else
-  if j == 16 then some "57" else
-  if j == 17 then some "58" else
-  if j == 18 then some "melleklet:1" else
+  if j == 0 then some "41" else
+  if j == 1 then some "42" else
+  if j == 2 then some "43" else
+  if j == 3 then some "44" else
+  if j == 4 then some "45" else
+  if j == 5 then some "46" else
+  if j == 6 then some "47" else
+  if j == 7 then some "48" else
+  if j == 8 then some "49" else
+  if j == 9 then some "50" else
+  if j == 10 then some "resz:2 ZÁRÓ RENDELKEZÉSEK/fejezet:II MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:8 A személyszállítási szolgáltatásokról szóló 2012. évi XLI. törvény módosítása" else
+  if j == 11 then some "51" else
+  if j == 12 then some "52" else
+  if j == 13 then some "53" else
+  if j == 14 then some "54" else
+  if j == 15 then some "55" else
+  if j == 16 then some "resz:2 ZÁRÓ RENDELKEZÉSEK/fejezet:II MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:9 A Budapest-Belgrád vasútvonal újjáépítési beruházás magyarországi szakaszának" else
+  if j == 17 then some "56" else
+  if j == 18 then some "57" else
+  if j == 19 then some "58" else
+  if j == 20 then some "melleklet:1" else
   none
 
 def p_2025_LV (i : Nat) : Option String :=

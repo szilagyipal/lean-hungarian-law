@@ -913,107 +913,128 @@ def p_2019_CXXII_c13 (j : Nat) : Option String :=
   if j == 33 then some "106/(3)/a" else
   if j == 34 then some "106/(3)/b" else
   if j == 35 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK" else
-  if j == 36 then some "107" else
-  if j == 37 then some "108" else
-  if j == 38 then some "109" else
-  if j == 39 then some "110" else
-  if j == 40 then some "111" else
-  if j == 41 then some "112" else
-  if j == 42 then some "113" else
-  if j == 43 then some "114" else
-  if j == 44 then some "115" else
-  if j == 45 then some "116" else
-  if j == 46 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:39 A bányászatról szóló 1993. évi XLVIII. törvény módosítása" else
-  if j == 47 then some "117" else
-  if j == 48 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:40 A bírósági végrehajtásról szóló 1994. évi LIII. törvény módosítása" else
-  if j == 49 then some "118" else
-  if j == 50 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:41 A Bérgarancia Alapról szóló 1994. évi LXVI. törvény módosítása" else
-  if j == 51 then some "119" else
-  if j == 52 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:42 A személyi jövedelemadóról szóló 1995. évi CXVII. törvény módosítása" else
-  if j == 53 then some "120" else
-  if j == 54 then some "121" else
-  if j == 55 then some "122" else
-  if j == 56 then some "123" else
-  if j == 57 then some "124" else
-  if j == 58 then some "125" else
-  if j == 59 then some "126" else
-  if j == 60 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:46 A társadalombiztosítási nyugellátásról szóló 1997. évi LXXXI. törvény módosítása" else
-  if j == 61 then some "127" else
-  if j == 62 then some "128" else
-  if j == 63 then some "129" else
+  if j == 36 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:35 A foglalkoztatás elősegítéséről és a munkanélküliek ellátásáról szóló 1991." else
+  if j == 37 then some "107" else
+  if j == 38 then some "108" else
+  if j == 39 then some "109" else
+  if j == 40 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:36 A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi" else
+  if j == 41 then some "110" else
+  if j == 42 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:37 A társadalombiztosítás pénzügyi alapjairól és azok 1993. évi költségvetéséről" else
+  if j == 43 then some "111" else
+  if j == 44 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:38 A szociális igazgatásról és szociális ellátásokról szóló 1993. évi III." else
+  if j == 45 then some "112" else
+  if j == 46 then some "113" else
+  if j == 47 then some "114" else
+  if j == 48 then some "115" else
+  if j == 49 then some "116" else
+  if j == 50 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:39 A bányászatról szóló 1993. évi XLVIII. törvény módosítása" else
+  if j == 51 then some "117" else
+  if j == 52 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:40 A bírósági végrehajtásról szóló 1994. évi LIII. törvény módosítása" else
+  if j == 53 then some "118" else
+  if j == 54 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:41 A Bérgarancia Alapról szóló 1994. évi LXVI. törvény módosítása" else
+  if j == 55 then some "119" else
+  if j == 56 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:42 A személyi jövedelemadóról szóló 1995. évi CXVII. törvény módosítása" else
+  if j == 57 then some "120" else
+  if j == 58 then some "121" else
+  if j == 59 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:43 A személyazonosító jel helyébe lépő azonosítási módokról és az azonosító" else
+  if j == 60 then some "122" else
+  if j == 61 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:44 A társasági adóról és az osztalékadóról szóló 1996. évi LXXXI. törvény" else
+  if j == 62 then some "123" else
+  if j == 63 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:45 A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI." else
   none
 
 def p_2019_CXXII_c14 (j : Nat) : Option String :=
-  if j == 0 then some "130" else
-  if j == 1 then some "131" else
-  if j == 2 then some "132" else
-  if j == 3 then some "133" else
-  if j == 4 then some "134" else
-  if j == 5 then some "135" else
-  if j == 6 then some "136" else
-  if j == 7 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:48 A kötelező egészségbiztosítás ellátásairól szóló 1997. évi LXXXIII. törvény" else
-  if j == 8 then some "137" else
-  if j == 9 then some "138" else
-  if j == 10 then some "139" else
-  if j == 11 then some "140" else
-  if j == 12 then some "141" else
-  if j == 13 then some "142" else
-  if j == 14 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:50 Az egyszerűsített közteherviselési hozzájárulásról szóló 2005. évi CXX." else
-  if j == 15 then some "143" else
-  if j == 16 then some "144" else
-  if j == 17 then some "145" else
-  if j == 18 then some "146" else
-  if j == 19 then some "147" else
-  if j == 20 then some "148" else
-  if j == 21 then some "149" else
-  if j == 22 then some "150" else
-  if j == 23 then some "151" else
-  if j == 24 then some "152" else
-  if j == 25 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:54 Az egyszerűsített foglalkoztatásról szóló 2010. évi LXXV. törvény módosítása" else
-  if j == 26 then some "153" else
-  if j == 27 then some "154" else
-  if j == 28 then some "155" else
-  if j == 29 then some "156" else
-  if j == 30 then some "157" else
-  if j == 31 then some "158" else
-  if j == 32 then some "159" else
-  if j == 33 then some "160" else
-  if j == 34 then some "161" else
-  if j == 35 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:58 A nemzeti felsőoktatásról szóló 2011. évi CCIV. törvény módosítása" else
-  if j == 36 then some "162" else
-  if j == 37 then some "163" else
-  if j == 38 then some "164" else
-  if j == 39 then some "165" else
-  if j == 40 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:62 A természetes személyek adósságrendezéséről szóló 2015. évi CV. törvény" else
-  if j == 41 then some "166" else
-  if j == 42 then some "167" else
-  if j == 43 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:64 A büntetőeljárásról szóló 2017. évi XC. törvény módosítása" else
-  if j == 44 then some "168" else
-  if j == 45 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:65 Az adózás rendjéről szóló 2017. évi CL. törvény módosítása" else
-  if j == 46 then some "169" else
-  if j == 47 then some "170" else
-  if j == 48 then some "171" else
-  if j == 49 then some "172" else
-  if j == 50 then some "173" else
-  if j == 51 then some "174" else
-  if j == 52 then some "175" else
-  if j == 53 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:67 A szociális hozzájárulási adóról szóló 2018. évi LII. törvény módosítása" else
-  if j == 54 then some "176" else
-  if j == 55 then some "177" else
-  if j == 56 then some "178" else
-  if j == 57 then some "179" else
-  if j == 58 then some "180" else
-  if j == 59 then some "181" else
-  if j == 60 then some "melleklet:1" else
-  if j == 61 then some "melleklet:2" else
-  if j == 62 then some "melleklet:3" else
-  if j == 63 then some "melleklet:4" else
+  if j == 0 then some "124" else
+  if j == 1 then some "125" else
+  if j == 2 then some "126" else
+  if j == 3 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:46 A társadalombiztosítási nyugellátásról szóló 1997. évi LXXXI. törvény módosítása" else
+  if j == 4 then some "127" else
+  if j == 5 then some "128" else
+  if j == 6 then some "129" else
+  if j == 7 then some "130" else
+  if j == 8 then some "131" else
+  if j == 9 then some "132" else
+  if j == 10 then some "133" else
+  if j == 11 then some "134" else
+  if j == 12 then some "135" else
+  if j == 13 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:47 A magánnyugdíjról és a magánnyugdíjpénztárakról szóló 1997. évi LXXXII." else
+  if j == 14 then some "136" else
+  if j == 15 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:48 A kötelező egészségbiztosítás ellátásairól szóló 1997. évi LXXXIII. törvény" else
+  if j == 16 then some "137" else
+  if j == 17 then some "138" else
+  if j == 18 then some "139" else
+  if j == 19 then some "140" else
+  if j == 20 then some "141" else
+  if j == 21 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:49 Az Európai Parlament magyarországi képviselőinek jogállásáról szóló 2004. évi" else
+  if j == 22 then some "142" else
+  if j == 23 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:50 Az egyszerűsített közteherviselési hozzájárulásról szóló 2005. évi CXX." else
+  if j == 24 then some "143" else
+  if j == 25 then some "144" else
+  if j == 26 then some "145" else
+  if j == 27 then some "146" else
+  if j == 28 then some "147" else
+  if j == 29 then some "148" else
+  if j == 30 then some "149" else
+  if j == 31 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:51 A biztonságos és gazdaságos gyógyszer- és gyógyászatisegédeszköz-ellátás," else
+  if j == 32 then some "150" else
+  if j == 33 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:52 A foglalkoztatói nyugdíjról és intézményeiről szóló 2007. évi CXVII. törvény" else
+  if j == 34 then some "151" else
+  if j == 35 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:53 Az előadó-művészeti szervezetek támogatásáról és sajátos foglalkoztatási" else
+  if j == 36 then some "152" else
+  if j == 37 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:54 Az egyszerűsített foglalkoztatásról szóló 2010. évi LXXV. törvény módosítása" else
+  if j == 38 then some "153" else
+  if j == 39 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:55 Az egyes gazdasági és pénzügyi tárgyú törvények megalkotásáról, illetve" else
+  if j == 40 then some "154" else
+  if j == 41 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:56 A korhatár előtti öregségi nyugdíjak megszüntetéséről, a korhatár előtti" else
+  if j == 42 then some "155" else
+  if j == 43 then some "156" else
+  if j == 44 then some "157" else
+  if j == 45 then some "158" else
+  if j == 46 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:57 A megváltozott munkaképességű személyek ellátásairól és egyes törvények" else
+  if j == 47 then some "159" else
+  if j == 48 then some "160" else
+  if j == 49 then some "161" else
+  if j == 50 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:58 A nemzeti felsőoktatásról szóló 2011. évi CCIV. törvény módosítása" else
+  if j == 51 then some "162" else
+  if j == 52 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:59 Az Európai Unió tisztviselőinek és más alkalmazottainak nyugdíjbiztosítási" else
+  if j == 53 then some "163" else
+  if j == 54 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:60 A kisadózó vállalkozások tételes adójáról és a kisvállalati adóról szóló" else
+  if j == 55 then some "164" else
+  if j == 56 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:61 A rendvédelmi feladatokat ellátó szervek hivatásos állományának szolgálati" else
+  if j == 57 then some "165" else
+  if j == 58 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:62 A természetes személyek adósságrendezéséről szóló 2015. évi CV. törvény" else
+  if j == 59 then some "166" else
+  if j == 60 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:63 A külképviseletekről és a tartós külszolgálatról szóló 2016. évi LXXIII." else
+  if j == 61 then some "167" else
+  if j == 62 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:64 A büntetőeljárásról szóló 2017. évi XC. törvény módosítása" else
+  if j == 63 then some "168" else
   none
 
 def p_2019_CXXII_c15 (j : Nat) : Option String :=
-  if j == 0 then some "melleklet:5" else
-  if j == 1 then some "melleklet:6" else
-  if j == 2 then some "melleklet:7" else
+  if j == 0 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:65 Az adózás rendjéről szóló 2017. évi CL. törvény módosítása" else
+  if j == 1 then some "169" else
+  if j == 2 then some "170" else
+  if j == 3 then some "171" else
+  if j == 4 then some "172" else
+  if j == 5 then some "173" else
+  if j == 6 then some "174" else
+  if j == 7 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:66 Az adóhatóság által foganatosítandó végrehajtási eljárásokról szóló 2017. évi" else
+  if j == 8 then some "175" else
+  if j == 9 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:67 A szociális hozzájárulási adóról szóló 2018. évi LII. törvény módosítása" else
+  if j == 10 then some "176" else
+  if j == 11 then some "177" else
+  if j == 12 then some "178" else
+  if j == 13 then some "179" else
+  if j == 14 then some "180" else
+  if j == 15 then some "fejezet:XI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:68 Az egyes adótörvények uniós kötelezettségekhez kapcsolódó, valamint egyes" else
+  if j == 16 then some "181" else
+  if j == 17 then some "melleklet:1" else
+  if j == 18 then some "melleklet:2" else
+  if j == 19 then some "melleklet:3" else
+  if j == 20 then some "melleklet:4" else
+  if j == 21 then some "melleklet:5" else
+  if j == 22 then some "melleklet:6" else
+  if j == 23 then some "melleklet:7" else
   none
 
 def p_2019_CXXII (i : Nat) : Option String :=

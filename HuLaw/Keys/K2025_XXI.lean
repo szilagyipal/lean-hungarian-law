@@ -39,26 +39,27 @@ def p_2025_XXI_c0 (j : Nat) : Option String :=
   if j == 30 then some "24" else
   if j == 31 then some "alcim:6 A pénzügyi tranzakciós illetékről szóló 2012. évi CXVI. törvény módosítása" else
   if j == 32 then some "25" else
-  if j == 33 then some "26" else
-  if j == 34 then some "27" else
-  if j == 35 then some "28" else
-  if j == 36 then some "29" else
-  if j == 37 then some "30" else
-  if j == 38 then some "alcim:8 Hatályba léptető rendelkezések" else
-  if j == 39 then some "31" else
-  if j == 40 then some "31/(1)" else
-  if j == 41 then some "31/(2)" else
-  if j == 42 then some "31/(3)" else
-  if j == 43 then some "31/(4)" else
-  if j == 44 then some "31/(5)" else
-  if j == 45 then some "31/(6)" else
-  if j == 46 then some "31/(7)" else
-  if j == 47 then some "alcim:9 Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés" else
-  if j == 48 then some "32" else
-  if j == 49 then some "alcim:10 Az Európai Unió jogának való megfelelés" else
-  if j == 50 then some "33" else
-  if j == 51 then some "melleklet:1" else
-  if j == 52 then some "melleklet:2" else
+  if j == 33 then some "alcim:7 A Magyarország 2025. évi központi költségvetésének megalapozásáról szóló" else
+  if j == 34 then some "26" else
+  if j == 35 then some "27" else
+  if j == 36 then some "28" else
+  if j == 37 then some "29" else
+  if j == 38 then some "30" else
+  if j == 39 then some "alcim:8 Hatályba léptető rendelkezések" else
+  if j == 40 then some "31" else
+  if j == 41 then some "31/(1)" else
+  if j == 42 then some "31/(2)" else
+  if j == 43 then some "31/(3)" else
+  if j == 44 then some "31/(4)" else
+  if j == 45 then some "31/(5)" else
+  if j == 46 then some "31/(6)" else
+  if j == 47 then some "31/(7)" else
+  if j == 48 then some "alcim:9 Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés" else
+  if j == 49 then some "32" else
+  if j == 50 then some "alcim:10 Az Európai Unió jogának való megfelelés" else
+  if j == 51 then some "33" else
+  if j == 52 then some "melleklet:1" else
+  if j == 53 then some "melleklet:2" else
   none
 
 def p_2025_XXI (i : Nat) : Option String :=

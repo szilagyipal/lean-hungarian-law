@@ -85,7 +85,8 @@ def p_2015_LXXI_c1 (j : Nat) : Option String :=
   if j == 9 then some "24" else
   if j == 10 then some "part:15-16. §/alcim:12 Az ügyészségről szóló 2011. évi CLXIII. törvény módosítása" else
   if j == 11 then some "25" else
-  if j == 12 then some "26" else
+  if j == 12 then some "part:15-16. §/alcim:13 A Polgári Törvénykönyvről szóló 2013. évi V. törvény hatálybalépésével" else
+  if j == 13 then some "26" else
   none
 
 def p_2015_LXXI (i : Nat) : Option String :=

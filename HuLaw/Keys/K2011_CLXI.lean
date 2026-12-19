@@ -1287,23 +1287,26 @@ def p_2011_CLXI_c19 (j : Nat) : Option String :=
   if j == 5 then some "197/F/(8)" else
   if j == 6 then some "197/F/(9)" else
   if j == 7 then some "resz:6 ZÁRÓ RENDELKEZÉSEK/fejezet:XVI MÓDOSULÓ JOGSZABÁLYOK" else
-  if j == 8 then some "198" else
-  if j == 9 then some "199" else
-  if j == 10 then some "200" else
-  if j == 11 then some "201" else
-  if j == 12 then some "resz:6 ZÁRÓ RENDELKEZÉSEK/fejezet:XVI MÓDOSULÓ JOGSZABÁLYOK/alcim:65 A büntetőeljárásról szóló 1998. évi XIX. törvény módosítása" else
-  if j == 13 then some "202" else
-  if j == 14 then some "203" else
-  if j == 15 then some "resz:6 ZÁRÓ RENDELKEZÉSEK/fejezet:XVI MÓDOSULÓ JOGSZABÁLYOK/alcim:66 A Polgári perrendtartásról szóló 1952. évi III. törvény módosítása" else
-  if j == 16 then some "204" else
-  if j == 17 then some "205" else
-  if j == 18 then some "206" else
-  if j == 19 then some "resz:6 ZÁRÓ RENDELKEZÉSEK/fejezet:XVII HATÁLYUKAT VESZTŐ JOGSZABÁLYOK ÉS RENDELKEZÉSEK" else
-  if j == 20 then some "resz:6 ZÁRÓ RENDELKEZÉSEK/fejezet:XVII HATÁLYUKAT VESZTŐ JOGSZABÁLYOK ÉS RENDELKEZÉSEK/alcim:69 Hatályát vesztő jogszabály" else
-  if j == 21 then some "207" else
-  if j == 22 then some "resz:6 ZÁRÓ RENDELKEZÉSEK/fejezet:XVII HATÁLYUKAT VESZTŐ JOGSZABÁLYOK ÉS RENDELKEZÉSEK/alcim:70 Hatályukat vesztő rendelkezések" else
-  if j == 23 then some "208" else
-  if j == 24 then some "209" else
+  if j == 8 then some "resz:6 ZÁRÓ RENDELKEZÉSEK/fejezet:XVI MÓDOSULÓ JOGSZABÁLYOK/alcim:64 Az igazságügyi alkalmazottak szolgálati jogviszonyáról szóló 1997. évi" else
+  if j == 9 then some "198" else
+  if j == 10 then some "199" else
+  if j == 11 then some "200" else
+  if j == 12 then some "201" else
+  if j == 13 then some "resz:6 ZÁRÓ RENDELKEZÉSEK/fejezet:XVI MÓDOSULÓ JOGSZABÁLYOK/alcim:65 A büntetőeljárásról szóló 1998. évi XIX. törvény módosítása" else
+  if j == 14 then some "202" else
+  if j == 15 then some "203" else
+  if j == 16 then some "resz:6 ZÁRÓ RENDELKEZÉSEK/fejezet:XVI MÓDOSULÓ JOGSZABÁLYOK/alcim:66 A Polgári perrendtartásról szóló 1952. évi III. törvény módosítása" else
+  if j == 17 then some "204" else
+  if j == 18 then some "resz:6 ZÁRÓ RENDELKEZÉSEK/fejezet:XVI MÓDOSULÓ JOGSZABÁLYOK/alcim:67 A bíróságok elnevezéséről, székhelyéről és illetékességi területének" else
+  if j == 19 then some "205" else
+  if j == 20 then some "resz:6 ZÁRÓ RENDELKEZÉSEK/fejezet:XVI MÓDOSULÓ JOGSZABÁLYOK/alcim:68 Az egyes büntető vonatkozású törvények módosításáról szóló 2011. évi CL." else
+  if j == 21 then some "206" else
+  if j == 22 then some "resz:6 ZÁRÓ RENDELKEZÉSEK/fejezet:XVII HATÁLYUKAT VESZTŐ JOGSZABÁLYOK ÉS RENDELKEZÉSEK" else
+  if j == 23 then some "resz:6 ZÁRÓ RENDELKEZÉSEK/fejezet:XVII HATÁLYUKAT VESZTŐ JOGSZABÁLYOK ÉS RENDELKEZÉSEK/alcim:69 Hatályát vesztő jogszabály" else
+  if j == 24 then some "207" else
+  if j == 25 then some "resz:6 ZÁRÓ RENDELKEZÉSEK/fejezet:XVII HATÁLYUKAT VESZTŐ JOGSZABÁLYOK ÉS RENDELKEZÉSEK/alcim:70 Hatályukat vesztő rendelkezések" else
+  if j == 26 then some "208" else
+  if j == 27 then some "209" else
   none
 
 def p_2011_CLXI (i : Nat) : Option String :=

@@ -56,27 +56,32 @@ def p_2024_LVII_c0 (j : Nat) : Option String :=
   if j == 47 then some "10" else
   if j == 48 then some "11" else
   if j == 49 then some "12" else
-  if j == 50 then some "13" else
-  if j == 51 then some "14" else
-  if j == 52 then some "15" else
-  if j == 53 then some "resz:2 ZÁRÓ RENDELKEZÉSEK/fejezet:III MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:9 A munka törvénykönyvéről szóló 2012. évi I. törvény módosítása" else
-  if j == 54 then some "16" else
-  if j == 55 then some "17" else
-  if j == 56 then some "18" else
-  if j == 57 then some "19" else
-  if j == 58 then some "20" else
-  if j == 59 then some "21" else
-  if j == 60 then some "resz:2 ZÁRÓ RENDELKEZÉSEK/fejezet:III MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:10 A választási eljárásról szóló 2013. évi XXXVI. törvény módosítása" else
-  if j == 61 then some "22" else
-  if j == 62 then some "resz:2 ZÁRÓ RENDELKEZÉSEK/fejezet:III MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:11 A honvédelmi alkalmazottak jogállásáról szóló 2018. évi CXIV. törvény módosítása" else
-  if j == 63 then some "23" else
+  if j == 50 then some "resz:2 ZÁRÓ RENDELKEZÉSEK/fejezet:III MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:6 Az igazságügyi alkalmazottak szolgálati jogviszonyáról szóló 1997. évi" else
+  if j == 51 then some "13" else
+  if j == 52 then some "resz:2 ZÁRÓ RENDELKEZÉSEK/fejezet:III MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:7 A bírák jogállásáról és javadalmazásáról szóló 2011. évi CLXII. törvény" else
+  if j == 53 then some "14" else
+  if j == 54 then some "resz:2 ZÁRÓ RENDELKEZÉSEK/fejezet:III MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:8 A legfőbb ügyész, az ügyészek és más ügyészségi alkalmazottak jogállásáról és" else
+  if j == 55 then some "15" else
+  if j == 56 then some "resz:2 ZÁRÓ RENDELKEZÉSEK/fejezet:III MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:9 A munka törvénykönyvéről szóló 2012. évi I. törvény módosítása" else
+  if j == 57 then some "16" else
+  if j == 58 then some "17" else
+  if j == 59 then some "18" else
+  if j == 60 then some "19" else
+  if j == 61 then some "20" else
+  if j == 62 then some "21" else
+  if j == 63 then some "resz:2 ZÁRÓ RENDELKEZÉSEK/fejezet:III MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:10 A választási eljárásról szóló 2013. évi XXXVI. törvény módosítása" else
   none
 
 def p_2024_LVII_c1 (j : Nat) : Option String :=
-  if j == 0 then some "24" else
-  if j == 1 then some "25" else
-  if j == 2 then some "resz:2 ZÁRÓ RENDELKEZÉSEK/fejezet:III MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:14 A pedagógusok új életpályájáról szóló 2023. évi LII. törvény módosítása" else
-  if j == 3 then some "26" else
+  if j == 0 then some "22" else
+  if j == 1 then some "resz:2 ZÁRÓ RENDELKEZÉSEK/fejezet:III MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:11 A honvédelmi alkalmazottak jogállásáról szóló 2018. évi CXIV. törvény módosítása" else
+  if j == 2 then some "23" else
+  if j == 3 then some "resz:2 ZÁRÓ RENDELKEZÉSEK/fejezet:III MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:12 A Nemzeti Adó- és Vámhivatal személyi állományának jogállásáról szóló 2020." else
+  if j == 4 then some "24" else
+  if j == 5 then some "resz:2 ZÁRÓ RENDELKEZÉSEK/fejezet:III MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:13 Az egyes felsőoktatással, szakképzéssel és felnőttképzéssel összefüggő" else
+  if j == 6 then some "25" else
+  if j == 7 then some "resz:2 ZÁRÓ RENDELKEZÉSEK/fejezet:III MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:14 A pedagógusok új életpályájáról szóló 2023. évi LII. törvény módosítása" else
+  if j == 8 then some "26" else
   none
 
 def p_2024_LVII (i : Nat) : Option String :=

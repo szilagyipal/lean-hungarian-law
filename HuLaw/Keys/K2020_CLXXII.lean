@@ -69,16 +69,17 @@ def p_2020_CLXXII_c0 (j : Nat) : Option String :=
   if j == 60 then some "25" else
   if j == 61 then some "26" else
   if j == 62 then some "27" else
-  if j == 63 then some "28" else
+  if j == 63 then some "alcim:9 A Közép-európai Épített Örökség Megőrző Alapítványról és a Közép-európai" else
   none
 
 def p_2020_CLXXII_c1 (j : Nat) : Option String :=
-  if j == 0 then some "29" else
-  if j == 1 then some "melleklet:1" else
-  if j == 2 then some "melleklet:2" else
-  if j == 3 then some "melleklet:3" else
-  if j == 4 then some "melleklet:4" else
-  if j == 5 then some "melleklet:5" else
+  if j == 0 then some "28" else
+  if j == 1 then some "29" else
+  if j == 2 then some "melleklet:1" else
+  if j == 3 then some "melleklet:2" else
+  if j == 4 then some "melleklet:3" else
+  if j == 5 then some "melleklet:4" else
+  if j == 6 then some "melleklet:5" else
   none
 
 def p_2020_CLXXII (i : Nat) : Option String :=

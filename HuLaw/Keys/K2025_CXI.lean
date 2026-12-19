@@ -27,14 +27,15 @@ def p_2025_CXI_c0 (j : Nat) : Option String :=
   if j == 18 then some "14/a" else
   if j == 19 then some "14/b" else
   if j == 20 then some "14/c" else
-  if j == 21 then some "15" else
-  if j == 22 then some "16" else
-  if j == 23 then some "17" else
-  if j == 24 then some "alcim:4 Záró rendelkezések" else
-  if j == 25 then some "18" else
-  if j == 26 then some "18/(1)" else
-  if j == 27 then some "18/(2)" else
-  if j == 28 then some "19" else
+  if j == 21 then some "alcim:3 A különleges jogállású szervekről és az általuk foglalkoztatottak" else
+  if j == 22 then some "15" else
+  if j == 23 then some "16" else
+  if j == 24 then some "17" else
+  if j == 25 then some "alcim:4 Záró rendelkezések" else
+  if j == 26 then some "18" else
+  if j == 27 then some "18/(1)" else
+  if j == 28 then some "18/(2)" else
+  if j == 29 then some "19" else
   none
 
 def p_2025_CXI (i : Nat) : Option String :=

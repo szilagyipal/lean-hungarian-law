@@ -75,6 +75,34 @@ matches stay separate so the resolver can report ambiguity. On the pinned
 snapshot, 40 references from 38 sites now resolve to 27 distinct headings.
 The provision keys and the number of references are unchanged.
 
+## Amendment headings with a long Act title
+
+An amending Act numbers its subtitles and names the amended Act in each one:
+`33. A … szóló 1996. évi XX. törvény módosítása`. The amended Act's official
+title often makes that line twelve words or more, and the heading test read
+it as prose. The alcím was dropped, the sections under it were filed under
+the previous alcím, and the amending Act's own citations of its subtitles
+missed. Act `2024-LXXXIV`, § 41, lists the alcím numbers that enter into
+force on each date; ten of the cited labels were missing from the index.
+[Pinned § 41](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/2024/2024-evi-lxxxiv-torveny/41-paragrafus.md)
+
+A numbered heading is now an alcím when it is built around `szóló` and the
+citation of an Act, a law-decree or a decree, and at most six words without
+punctuation follow the last citation: `módosítása`, `hatályon kívül
+helyezése`, `rendelkezéseinek eltérő alkalmazása`, `eltérő szöveggel történő
+hatályba léptetése`. List rows and numbered paragraphs are set aside first,
+as before. The title is cut at 80 characters and to fewer than twelve words,
+so `tools/check_keys.py` does not read it as a sentence.
+
+On the pinned snapshot, 2,531 headings in 165 Acts are now alcím headings.
+2,492 of them have sections under them and become provision keys, in 160
+Acts. No key was removed, and no existing key changed its order. 363
+references from 191 sites in 54 Acts move from `miss_prov` to `hit`; 358 of
+them are an Act's citation of its own alcím. Every other reference keeps its
+target, and the ambiguous and vacant counts are unchanged. In `2024-LXXXIV`,
+nine of the ten labels now resolve. Alcím 54 is printed as a bare `## 54.`
+and still misses (see the limits below).
+
 ## A point on the same line as its paragraph
 
 A paragraph line can carry its first lettered point directly after the paragraph
@@ -112,6 +140,8 @@ Nobody is being told of a defect in the live text on the strength of this pass. 
 - An annex printed after the last § of a section file is not a provision (there is no `melleklet:` node for it), and a Rész or row inside it does not resolve.
 - Chapters of an Act absent from the snapshot, including chapters XVII and XVIII of `1978-IV` cited by Tpvt. § 34/A(a).
 - A záró pont of the Fundamental Law is one node. `(2)` of closing point 19 is not a separate provision, so `(2)–(5) bekezdés` inside that point does not resolve.
+- A heading printed as a bare number (`## 54.`) is read as a part label, not as an alcím, and it clears the Fejezet above it from the path. The snapshot has 334 such headings in 108 Acts; 81 alcím citations to them miss.
+- A heading directly above a collapsed range of repealed sections (`### 140–142. §`) has no section under it, so it is not a provision. 39 amendment headings are in that position.
 - A quoted treaty printed as the body of a section (`hiteles … nyelvű szövege`, `hivatalos fordítás`, or `egyezmény szövege`) has its citations set aside (`quoted` in the summary), on the same idea as lean-canadian-law's quoted-text class. Its internal Cím and Czikk lines are not provisions of the Act.
 
 ## What would change the counts

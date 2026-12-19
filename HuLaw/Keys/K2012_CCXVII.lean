@@ -509,13 +509,14 @@ def p_2012_CCXVII_c7 (j : Nat) : Option String :=
   if j == 31 then some "125" else
   if j == 32 then some "126" else
   if j == 33 then some "127" else
-  if j == 34 then some "128" else
-  if j == 35 then some "128/(1)" else
-  if j == 36 then some "128/(2)" else
-  if j == 37 then some "part:14/alcim:24 A közbeszerzésekről szóló 2011. évi CVIII. törvény módosítása" else
-  if j == 38 then some "129" else
-  if j == 39 then some "melleklet:1" else
-  if j == 40 then some "melleklet:2" else
+  if j == 34 then some "part:14/alcim:23 Az energetikai tárgyú törvények módosításáról szóló 2011. évi XXIX. törvény" else
+  if j == 35 then some "128" else
+  if j == 36 then some "128/(1)" else
+  if j == 37 then some "128/(2)" else
+  if j == 38 then some "part:14/alcim:24 A közbeszerzésekről szóló 2011. évi CVIII. törvény módosítása" else
+  if j == 39 then some "129" else
+  if j == 40 then some "melleklet:1" else
+  if j == 41 then some "melleklet:2" else
   none
 
 def p_2012_CCXVII (i : Nat) : Option String :=

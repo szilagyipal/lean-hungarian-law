@@ -135,6 +135,8 @@ TREATY_INTRO_RE = re.compile(
 # `## Melléklet a ... törvényhez`, `## 2. számú melléklet`: an annex printed inside a section file.
 ANNEX_HEADING_RE = re.compile(r"^(?:\d+\.\s*(?:számú\s+)?)?melléklet\w*", re.IGNORECASE)
 TITLE_CAP = 80
+# A heading of this many words, with no citation in it, reads as prose.
+SENTENCE_WORDS = 12
 ACT_TITLE_CAP = 200
 KEY_CAP = 480
 FIELD_CAP = 180
@@ -524,7 +526,7 @@ def looks_like_sentence(text: str) -> bool:
     if re.search(r"[a-záéíóöőúüű]{4,}[.!?]\s+[A-ZÁÉÍÓÖŐÚÜŰ]", folded):
         return True
     words = folded.split()
-    if not citation and len(words) >= 12:
+    if not citation and len(words) >= SENTENCE_WORDS:
         return True
     if re.search(r"\bhogy\b", folded, re.IGNORECASE) and len(words) >= 6 and not citation:
         return True
@@ -565,6 +567,48 @@ def reads_as_paragraph(title: str) -> bool:
     return folded.endswith(".") or bool(HOGY_RE.search(folded))
 
 
+# The official title of an Act or a decree ends in "szóló" and its citation:
+# `... szóló 2012. évi C. törvény`, `... szóló 1979. évi 13. törvényerejű rendelet`,
+# `... szóló 253/2022. (VII. 15.) Korm. rendelet`.
+NAMED_INSTRUMENT_RE = re.compile(
+    r"\bszóló\s+(?:az?\s+)?(?:"
+    r"\d{4}\.\s*évi\s+[IVXLCDM]+\.\s*törvény(?:erejű\s+rendelet)?"
+    r"|\d{4}\.\s*évi\s+\d+\.\s*(?:számú\s+)?törvényerejű\s+rendelet"
+    r"|\d+/\d{4}\.\s*\([IVXLCDM]+\.\s*\d+\.\)\s*(?:\S+\s+){0,3}?rendelet"
+    r")\w*",
+    re.IGNORECASE,
+)
+INSTRUMENT_TAIL_WORDS = 6
+CAPITAL_START_RE = re.compile(r"^[A-ZÁÉÍÓÖŐÚÜŰ]")
+
+
+def names_instrument(title: str) -> bool:
+    """A numbered heading built around the official title of an Act or decree.
+
+    `33. A ... szóló 1996. évi XX. törvény módosítása`, and the same shape with
+    `hatályon kívül helyezése`, `eltérő szöveggel történő hatályba léptetése`,
+    `rendelkezéseinek eltérő alkalmazása` or `alkalmazására vonatkozó átmeneti
+    szabályok`. The amended Act's own title makes these lines long, so the word
+    count in looks_like_sentence reads them as prose. They are alcím headings,
+    and an amending Act cites them (`a 26. alcím`).
+
+    The line starts with a capital letter, has no `;` or `:`, and after the last
+    citation of an instrument carries at most a few words and no punctuation.
+    """
+    folded = re.sub(r"\s+", " ", title).strip()
+    if not CAPITAL_START_RE.match(folded) or re.search(r"[;:]", folded):
+        return False
+    last = None
+    for last in NAMED_INSTRUMENT_RE.finditer(folded):
+        pass
+    if last is None:
+        return False
+    tail = folded[last.end():].strip()
+    if re.search(r"[.,;:!?()\[\]„”\"]", tail):
+        return False
+    return len(tail.split()) <= INSTRUMENT_TAIL_WORDS
+
+
 def cap_text(text: str, limit: int) -> str:
     text = re.sub(r"\s+", " ", text).strip()
     if len(text) <= limit:
@@ -587,6 +631,24 @@ def clean_title(text: str) -> str:
         text = text.rstrip("…").strip()
         if not text or looks_like_sentence(text):
             return ""
+    return text
+
+
+def instrument_title(text: str) -> str:
+    """The short title of a heading that names an instrument (see names_instrument).
+
+    The whole line is not tested as a sentence: its length is the amended Act's
+    title. The title is cut at TITLE_CAP, then to fewer than SENTENCE_WORDS
+    words, and the cut must not read as a sentence. If it does, the heading
+    keeps its number and no title.
+    """
+    text = re.sub(r"\s+", " ", text).strip(" \t.:-")
+    text = cap_text(text, TITLE_CAP).rstrip("…").strip()
+    words = text.split()
+    if len(words) >= SENTENCE_WORDS:
+        text = " ".join(words[: SENTENCE_WORDS - 1])
+    if not text or looks_like_sentence(text) or reads_as_list_item(text):
+        return ""
     return text
 
 
@@ -615,9 +677,16 @@ def classify_heading(body: str) -> tuple[str, str, str]:
         if not number:
             return ("aside", "", "")
         return (kind, number, clean_title(match.group("title") or ""))
+    numbered = re.match(r"^(\d+(?:/[A-Z])?)\.\s+(\S.*)$", text)
+    if (
+        numbered
+        and names_instrument(numbered.group(2))
+        and not reads_as_list_item(numbered.group(2))
+        and not reads_as_paragraph(numbered.group(2))
+    ):
+        return ("alcim", numbered.group(1).upper(), instrument_title(numbered.group(2)))
     if looks_like_sentence(text):
         return ("aside", "", "")
-    numbered = re.match(r"^(\d+(?:/[A-Z])?)\.\s+(\S.*)$", text)
     if numbered:
         if reads_as_list_item(numbered.group(2)) or reads_as_paragraph(numbered.group(2)):
             return ("aside", "", "")

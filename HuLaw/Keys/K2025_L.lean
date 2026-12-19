@@ -661,165 +661,182 @@ def p_2025_L_c9 (j : Nat) : Option String :=
   if j == 49 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:20 A közúti közlekedésről szóló 1988. évi I. törvény módosítása" else
   if j == 50 then some "127" else
   if j == 51 then some "128" else
-  if j == 52 then some "129" else
-  if j == 53 then some "130" else
-  if j == 54 then some "131" else
-  if j == 55 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:22 A bírósági végrehajtásról szóló 1994. évi LIII. törvény módosítása" else
-  if j == 56 then some "132" else
-  if j == 57 then some "133" else
-  if j == 58 then some "134" else
-  if j == 59 then some "135" else
-  if j == 60 then some "136" else
-  if j == 61 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:26 A fogyasztóvédelemről szóló 1997. évi CLV. törvény módosítása" else
-  if j == 62 then some "137" else
-  if j == 63 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:27 A közterület-felügyeletről szóló 1999. évi LXIII. törvény módosítása" else
+  if j == 52 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:21 A Magyar Export-Import Bank Részvénytársaságról és a Magyar Exporthitel" else
+  if j == 53 then some "129" else
+  if j == 54 then some "130" else
+  if j == 55 then some "131" else
+  if j == 56 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:22 A bírósági végrehajtásról szóló 1994. évi LIII. törvény módosítása" else
+  if j == 57 then some "132" else
+  if j == 58 then some "133" else
+  if j == 59 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:23 A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI." else
+  if j == 60 then some "134" else
+  if j == 61 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:24 Az egészségügyi és a hozzájuk kapcsolódó személyes adatok kezeléséről és" else
+  if j == 62 then some "135" else
+  if j == 63 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:25 Az egyházak hitéleti és közcélú tevékenységének anyagi feltételeiről szóló" else
   none
 
 def p_2025_L_c10 (j : Nat) : Option String :=
-  if j == 0 then some "138" else
-  if j == 1 then some "139" else
-  if j == 2 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:28 A víziközlekedésről szóló 2000. évi XLII. törvény módosítása" else
-  if j == 3 then some "140" else
-  if j == 4 then some "141" else
-  if j == 5 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:29 A kulturális örökség védelméről szóló 2001. évi LXIV. törvény módosítása" else
-  if j == 6 then some "142" else
-  if j == 7 then some "143" else
-  if j == 8 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:30 A társasházakról szóló 2003. évi CXXXIII. törvény módosítása" else
-  if j == 9 then some "144" else
-  if j == 10 then some "145" else
-  if j == 11 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:31 A kereskedelemről szóló 2005. évi CLXIV. törvény módosítása" else
-  if j == 12 then some "146" else
-  if j == 13 then some "147" else
-  if j == 14 then some "148" else
-  if j == 15 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:32 A vasúti közlekedésről szóló 2005. évi CLXXXIII. törvény módosítása" else
-  if j == 16 then some "149" else
-  if j == 17 then some "150" else
-  if j == 18 then some "151" else
-  if j == 19 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:34 A villamos energiáról szóló 2007. évi LXXXVI. törvény módosítása" else
-  if j == 20 then some "152" else
-  if j == 21 then some "153" else
-  if j == 22 then some "154" else
-  if j == 23 then some "155" else
-  if j == 24 then some "156" else
-  if j == 25 then some "157" else
-  if j == 26 then some "158" else
-  if j == 27 then some "159" else
-  if j == 28 then some "160" else
-  if j == 29 then some "161" else
-  if j == 30 then some "162" else
-  if j == 31 then some "163" else
-  if j == 32 then some "164" else
-  if j == 33 then some "165" else
-  if j == 34 then some "166" else
-  if j == 35 then some "167" else
-  if j == 36 then some "168" else
-  if j == 37 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:35 A földgázellátásról szóló 2008. évi XL. törvény módosítása" else
-  if j == 38 then some "169" else
-  if j == 39 then some "170" else
-  if j == 40 then some "171" else
-  if j == 41 then some "172" else
-  if j == 42 then some "173" else
-  if j == 43 then some "174" else
-  if j == 44 then some "175" else
-  if j == 45 then some "176" else
-  if j == 46 then some "177" else
-  if j == 47 then some "178" else
-  if j == 48 then some "179" else
-  if j == 49 then some "180" else
-  if j == 50 then some "181" else
-  if j == 51 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:36 A távhőszolgáltatás versenyképesebbé tételéről szóló 2008. évi LXVII. törvény" else
-  if j == 52 then some "182" else
-  if j == 53 then some "183" else
-  if j == 54 then some "184" else
-  if j == 55 then some "185" else
-  if j == 56 then some "186" else
-  if j == 57 then some "187" else
-  if j == 58 then some "188" else
-  if j == 59 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:39 A Bethlen Gábor Alapról szóló 2010. évi CLXXXII. törvény módosítása" else
-  if j == 60 then some "189" else
-  if j == 61 then some "190" else
-  if j == 62 then some "191" else
-  if j == 63 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:40 A nemzetiségek jogairól szóló 2011. évi CLXXIX. törvény módosítása" else
+  if j == 0 then some "136" else
+  if j == 1 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:26 A fogyasztóvédelemről szóló 1997. évi CLV. törvény módosítása" else
+  if j == 2 then some "137" else
+  if j == 3 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:27 A közterület-felügyeletről szóló 1999. évi LXIII. törvény módosítása" else
+  if j == 4 then some "138" else
+  if j == 5 then some "139" else
+  if j == 6 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:28 A víziközlekedésről szóló 2000. évi XLII. törvény módosítása" else
+  if j == 7 then some "140" else
+  if j == 8 then some "141" else
+  if j == 9 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:29 A kulturális örökség védelméről szóló 2001. évi LXIV. törvény módosítása" else
+  if j == 10 then some "142" else
+  if j == 11 then some "143" else
+  if j == 12 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:30 A társasházakról szóló 2003. évi CXXXIII. törvény módosítása" else
+  if j == 13 then some "144" else
+  if j == 14 then some "145" else
+  if j == 15 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:31 A kereskedelemről szóló 2005. évi CLXIV. törvény módosítása" else
+  if j == 16 then some "146" else
+  if j == 17 then some "147" else
+  if j == 18 then some "148" else
+  if j == 19 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:32 A vasúti közlekedésről szóló 2005. évi CLXXXIII. törvény módosítása" else
+  if j == 20 then some "149" else
+  if j == 21 then some "150" else
+  if j == 22 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:33 A szabad mozgás és tartózkodás jogával rendelkező személyek beutazásáról és" else
+  if j == 23 then some "151" else
+  if j == 24 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:34 A villamos energiáról szóló 2007. évi LXXXVI. törvény módosítása" else
+  if j == 25 then some "152" else
+  if j == 26 then some "153" else
+  if j == 27 then some "154" else
+  if j == 28 then some "155" else
+  if j == 29 then some "156" else
+  if j == 30 then some "157" else
+  if j == 31 then some "158" else
+  if j == 32 then some "159" else
+  if j == 33 then some "160" else
+  if j == 34 then some "161" else
+  if j == 35 then some "162" else
+  if j == 36 then some "163" else
+  if j == 37 then some "164" else
+  if j == 38 then some "165" else
+  if j == 39 then some "166" else
+  if j == 40 then some "167" else
+  if j == 41 then some "168" else
+  if j == 42 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:35 A földgázellátásról szóló 2008. évi XL. törvény módosítása" else
+  if j == 43 then some "169" else
+  if j == 44 then some "170" else
+  if j == 45 then some "171" else
+  if j == 46 then some "172" else
+  if j == 47 then some "173" else
+  if j == 48 then some "174" else
+  if j == 49 then some "175" else
+  if j == 50 then some "176" else
+  if j == 51 then some "177" else
+  if j == 52 then some "178" else
+  if j == 53 then some "179" else
+  if j == 54 then some "180" else
+  if j == 55 then some "181" else
+  if j == 56 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:36 A távhőszolgáltatás versenyképesebbé tételéről szóló 2008. évi LXVII. törvény" else
+  if j == 57 then some "182" else
+  if j == 58 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:37 Az erdőről, az erdő védelméről és az erdőgazdálkodásról szóló 2009. évi" else
+  if j == 59 then some "183" else
+  if j == 60 then some "184" else
+  if j == 61 then some "185" else
+  if j == 62 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:38 A központi államigazgatási szervekről, valamint a Kormány tagjai és az" else
+  if j == 63 then some "186" else
   none
 
 def p_2025_L_c11 (j : Nat) : Option String :=
-  if j == 0 then some "192" else
-  if j == 1 then some "193" else
-  if j == 2 then some "194" else
-  if j == 3 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:41 A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosítása" else
-  if j == 4 then some "195" else
-  if j == 5 then some "196" else
-  if j == 6 then some "197" else
-  if j == 7 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:42 A Magyarország gazdasági stabilitásáról szóló 2011. évi CXCIV. törvény" else
-  if j == 8 then some "198" else
-  if j == 9 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:43 Az államháztartásról szóló 2011. évi CXCV. törvény módosítása" else
-  if j == 10 then some "199" else
-  if j == 11 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:44 A víziközmű-szolgáltatásról szóló 2011. évi CCIX. törvény módosítása" else
-  if j == 12 then some "200" else
-  if j == 13 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:45 A Büntető Törvénykönyvről szóló 2012. évi C. törvény módosítása" else
-  if j == 14 then some "201" else
-  if j == 15 then some "202" else
-  if j == 16 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:47 A rezsicsökkentések végrehajtásáról szóló 2013. évi LIV. törvény módosítása" else
-  if j == 17 then some "203" else
-  if j == 18 then some "204" else
-  if j == 19 then some "205" else
-  if j == 20 then some "206" else
-  if j == 21 then some "207" else
-  if j == 22 then some "208" else
-  if j == 23 then some "209" else
-  if j == 24 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:49 A közbeszerzésekről szóló 2015. évi CXLIII. törvény módosítása" else
-  if j == 25 then some "210" else
-  if j == 26 then some "211" else
-  if j == 27 then some "212" else
-  if j == 28 then some "213" else
-  if j == 29 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:52 A büntetőeljárásról szóló 2017. évi XC. törvény módosítása" else
-  if j == 30 then some "214" else
-  if j == 31 then some "215" else
-  if j == 32 then some "216" else
-  if j == 33 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:53 A kormányzati igazgatásról szóló 2018. évi CXXV. törvény módosítása" else
-  if j == 34 then some "217" else
-  if j == 35 then some "218" else
-  if j == 36 then some "219" else
-  if j == 37 then some "220" else
-  if j == 38 then some "221" else
-  if j == 39 then some "222" else
-  if j == 40 then some "223" else
-  if j == 41 then some "224" else
-  if j == 42 then some "225" else
-  if j == 43 then some "226" else
-  if j == 44 then some "227" else
-  if j == 45 then some "228" else
-  if j == 46 then some "229" else
-  if j == 47 then some "230" else
-  if j == 48 then some "231" else
-  if j == 49 then some "232" else
-  if j == 50 then some "233" else
-  if j == 51 then some "234" else
-  if j == 52 then some "235" else
-  if j == 53 then some "236" else
-  if j == 54 then some "237" else
-  if j == 55 then some "238" else
-  if j == 56 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:60 A magyar építészetről szóló 2023. évi C. törvény módosítása" else
-  if j == 57 then some "239" else
-  if j == 58 then some "240" else
-  if j == 59 then some "241" else
-  if j == 60 then some "242" else
-  if j == 61 then some "243" else
-  if j == 62 then some "244" else
-  if j == 63 then some "245" else
+  if j == 0 then some "187" else
+  if j == 1 then some "188" else
+  if j == 2 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:39 A Bethlen Gábor Alapról szóló 2010. évi CLXXXII. törvény módosítása" else
+  if j == 3 then some "189" else
+  if j == 4 then some "190" else
+  if j == 5 then some "191" else
+  if j == 6 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:40 A nemzetiségek jogairól szóló 2011. évi CLXXIX. törvény módosítása" else
+  if j == 7 then some "192" else
+  if j == 8 then some "193" else
+  if j == 9 then some "194" else
+  if j == 10 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:41 A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosítása" else
+  if j == 11 then some "195" else
+  if j == 12 then some "196" else
+  if j == 13 then some "197" else
+  if j == 14 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:42 A Magyarország gazdasági stabilitásáról szóló 2011. évi CXCIV. törvény" else
+  if j == 15 then some "198" else
+  if j == 16 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:43 Az államháztartásról szóló 2011. évi CXCV. törvény módosítása" else
+  if j == 17 then some "199" else
+  if j == 18 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:44 A víziközmű-szolgáltatásról szóló 2011. évi CCIX. törvény módosítása" else
+  if j == 19 then some "200" else
+  if j == 20 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:45 A Büntető Törvénykönyvről szóló 2012. évi C. törvény módosítása" else
+  if j == 21 then some "201" else
+  if j == 22 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:46 Az üvegházhatású gázok közösségi kereskedelmi rendszerében és az" else
+  if j == 23 then some "202" else
+  if j == 24 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:47 A rezsicsökkentések végrehajtásáról szóló 2013. évi LIV. törvény módosítása" else
+  if j == 25 then some "203" else
+  if j == 26 then some "204" else
+  if j == 27 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:48 A büntetések, az intézkedések, egyes kényszerintézkedések és a szabálysértési" else
+  if j == 28 then some "205" else
+  if j == 29 then some "206" else
+  if j == 30 then some "207" else
+  if j == 31 then some "208" else
+  if j == 32 then some "209" else
+  if j == 33 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:49 A közbeszerzésekről szóló 2015. évi CXLIII. törvény módosítása" else
+  if j == 34 then some "210" else
+  if j == 35 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:50 A külképviseletekről és a tartós külszolgálatról szóló 2016. évi LXXIII." else
+  if j == 36 then some "211" else
+  if j == 37 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:51 A turisztikai térségek fejlesztésének állami feladatairól szóló 2016. évi" else
+  if j == 38 then some "212" else
+  if j == 39 then some "213" else
+  if j == 40 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:52 A büntetőeljárásról szóló 2017. évi XC. törvény módosítása" else
+  if j == 41 then some "214" else
+  if j == 42 then some "215" else
+  if j == 43 then some "216" else
+  if j == 44 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:53 A kormányzati igazgatásról szóló 2018. évi CXXV. törvény módosítása" else
+  if j == 45 then some "217" else
+  if j == 46 then some "218" else
+  if j == 47 then some "219" else
+  if j == 48 then some "220" else
+  if j == 49 then some "221" else
+  if j == 50 then some "222" else
+  if j == 51 then some "223" else
+  if j == 52 then some "224" else
+  if j == 53 then some "225" else
+  if j == 54 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:54 A Magyarország és egyes kiemelt térségeinek területrendezési tervéről szóló" else
+  if j == 55 then some "226" else
+  if j == 56 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:55 A védelmi és biztonsági tevékenységek összehangolásáról szóló 2021. évi" else
+  if j == 57 then some "227" else
+  if j == 58 then some "228" else
+  if j == 59 then some "229" else
+  if j == 60 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:56 A honvédelemről és a Magyar Honvédségről szóló 2021. évi CXL. törvény" else
+  if j == 61 then some "230" else
+  if j == 62 then some "231" else
+  if j == 63 then some "232" else
   none
 
 def p_2025_L_c12 (j : Nat) : Option String :=
-  if j == 0 then some "246" else
-  if j == 1 then some "247" else
-  if j == 2 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:61 Egyes törvényi rendelkezések hatályon kívül helyezése" else
-  if j == 3 then some "248" else
-  if j == 4 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:62 Egyes veszélyhelyzeti kormányrendeletek hatályon kívül helyezése" else
-  if j == 5 then some "249" else
-  if j == 6 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:63 Egyéb kormányrendeletek hatályon kívül helyezése" else
-  if j == 7 then some "250" else
-  if j == 8 then some "melleklet:1" else
-  if j == 9 then some "melleklet:2" else
+  if j == 0 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:57 Az egykori Rozmaring Mezőgazdasági Termelőszövetkezet működési területén" else
+  if j == 1 then some "233" else
+  if j == 2 then some "234" else
+  if j == 3 then some "235" else
+  if j == 4 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:58 A veszélyhelyzet megszűnésével összefüggő szabályozási kérdésekről szóló" else
+  if j == 5 then some "236" else
+  if j == 6 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:59 A harmadik országbeli állampolgárok beutazására és tartózkodására vonatkozó" else
+  if j == 7 then some "237" else
+  if j == 8 then some "238" else
+  if j == 9 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:60 A magyar építészetről szóló 2023. évi C. törvény módosítása" else
+  if j == 10 then some "239" else
+  if j == 11 then some "240" else
+  if j == 12 then some "241" else
+  if j == 13 then some "242" else
+  if j == 14 then some "243" else
+  if j == 15 then some "244" else
+  if j == 16 then some "245" else
+  if j == 17 then some "246" else
+  if j == 18 then some "247" else
+  if j == 19 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:61 Egyes törvényi rendelkezések hatályon kívül helyezése" else
+  if j == 20 then some "248" else
+  if j == 21 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:62 Egyes veszélyhelyzeti kormányrendeletek hatályon kívül helyezése" else
+  if j == 22 then some "249" else
+  if j == 23 then some "fejezet:XIX ZÁRÓ RENDELKEZÉSEK/alcim:63 Egyéb kormányrendeletek hatályon kívül helyezése" else
+  if j == 24 then some "250" else
+  if j == 25 then some "melleklet:1" else
+  if j == 26 then some "melleklet:2" else
   none
 
 def p_2025_L (i : Nat) : Option String :=

@@ -124,21 +124,28 @@ def p_2023_XLIX_c1 (j : Nat) : Option String :=
   if j == 48 then some "19/(2)" else
   if j == 49 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:8 Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés" else
   if j == 50 then some "20" else
-  if j == 51 then some "21" else
-  if j == 52 then some "22" else
-  if j == 53 then some "23" else
-  if j == 54 then some "24" else
-  if j == 55 then some "25" else
-  if j == 56 then some "26" else
-  if j == 57 then some "27" else
-  if j == 58 then some "28" else
-  if j == 59 then some "29" else
-  if j == 60 then some "30" else
-  if j == 61 then some "melleklet:1" else
-  if j == 62 then some "melleklet:2" else
+  if j == 51 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:9 A Kossuth-díjról és a Széchenyi-díjról szóló 1990. évi XII. törvény módosítása" else
+  if j == 52 then some "21" else
+  if j == 53 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:10 A Magyarország címerének és zászlajának használatáról, valamint állami" else
+  if j == 54 then some "22" else
+  if j == 55 then some "23" else
+  if j == 56 then some "24" else
+  if j == 57 then some "25" else
+  if j == 58 then some "26" else
+  if j == 59 then some "27" else
+  if j == 60 then some "28" else
+  if j == 61 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:11 A Magyar Corvin-lánc Testületről szóló 2016. évi CXLI. törvény hatályon kívül" else
+  if j == 62 then some "29" else
+  if j == 63 then some "fejezet:II ZÁRÓ RENDELKEZÉSEK/alcim:12 A Magyar Corvin-láncról és a Magyar Corvin-lánc Testületről szóló 86/2012." else
+  none
+
+def p_2023_XLIX_c2 (j : Nat) : Option String :=
+  if j == 0 then some "30" else
+  if j == 1 then some "melleklet:1" else
+  if j == 2 then some "melleklet:2" else
   none
 
 def p_2023_XLIX (i : Nat) : Option String :=
-  if i < 64 then p_2023_XLIX_c0 i else p_2023_XLIX_c1 (i - 64)
+  if i < 64 then p_2023_XLIX_c0 i else if i < 128 then p_2023_XLIX_c1 (i - 64) else p_2023_XLIX_c2 (i - 128)
 
 end HuLaw.Keys
