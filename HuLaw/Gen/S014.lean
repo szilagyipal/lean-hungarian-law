@@ -2385,7 +2385,7 @@ def refs_a_2001_CXX_c16 : Array Ref :=
   { site := "450/E", targetAct := "2001-CXX", target := "310/A/(1)", actPos := 565, provPos := 1674 },
   { site := "450/F", targetAct := "2001-CXX", target := "resz:2 AZ ÉRTÉKPAPÍROK ELŐÁLLÍTÁSA ÉS FORGALOMBA HOZATALA/fejezet:IV AZ ÉRTÉKPAPÍROK FORGALOMBA HOZATALA, SZABÁLYOZOTT PIACRA TÖRTÉNŐ BEVEZETÉSE", actPos := 565, provPos := 321 },
   { site := "450/G", targetAct := "2001-CXX", target := "450/G/(2)/c", actPos := 565, provPos := 2777 },
-  { site := "450/H/(1)", targetAct := "2025-C", target := "12/B/(11)", actPos := 1998, provPos := 327 },
+  { site := "450/H/(1)", targetAct := "2025-C", target := "12/B/(11)", actPos := 1998, provPos := 342 },
   { site := "450/H/(1)", targetAct := "2001-CXX", target := "450/H", actPos := 565, provPos := 2707 },
   { site := "450/H/(1)", targetAct := "2001-CXX", target := "450/H", actPos := 565, provPos := 2707 },
   { site := "450/H/(2)", targetAct := "2001-CXX", target := "12/C", actPos := 565, provPos := 257 },
@@ -2650,7 +2650,7 @@ def faults_a_2001_CXX_c3 : Array Ref :=
   { site := "450/D/(1)", targetAct := "2016-XLIV", target := "62/(3a)", actPos := 2048, provPos := 0 },
   { site := "450/D/(1)", targetAct := "2016-XLIV", target := "62/(3b)", actPos := 2048, provPos := 0 },
   { site := "450/G", targetAct := "2001-CXX", target := "450/G/(2)/c", actPos := 565, provPos := 2777 },
-  { site := "450/H/(1)", targetAct := "2025-C", target := "12/B/(11)", actPos := 1998, provPos := 327 },
+  { site := "450/H/(1)", targetAct := "2025-C", target := "12/B/(11)", actPos := 1998, provPos := 342 },
 ]
 
 def faults_a_2001_CXX : Array Ref :=

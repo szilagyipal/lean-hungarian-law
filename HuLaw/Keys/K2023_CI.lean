@@ -842,27 +842,34 @@ def p_2023_CI_c12 (j : Nat) : Option String :=
   if j == 29 then some "105/(3)" else
   if j == 30 then some "105/(4)" else
   if j == 31 then some "fejezet:XVI MÓDOSÍTÓ RENDELKEZÉSEK" else
-  if j == 32 then some "106" else
-  if j == 33 then some "107" else
-  if j == 34 then some "108" else
-  if j == 35 then some "109" else
-  if j == 36 then some "110" else
-  if j == 37 then some "111" else
-  if j == 38 then some "112" else
-  if j == 39 then some "113" else
-  if j == 40 then some "114" else
-  if j == 41 then some "115" else
-  if j == 42 then some "116" else
-  if j == 43 then some "117" else
-  if j == 44 then some "118" else
-  if j == 45 then some "119" else
-  if j == 46 then some "120" else
-  if j == 47 then some "121" else
-  if j == 48 then some "fejezet:XVI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:55 Az egységes elektronikuskártya-kibocsátási keretrendszerről szóló 2014. évi" else
-  if j == 49 then some "122" else
-  if j == 50 then some "123" else
-  if j == 51 then some "124" else
-  if j == 52 then some "125" else
+  if j == 32 then some "fejezet:XVI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:50 A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi" else
+  if j == 33 then some "106" else
+  if j == 34 then some "fejezet:XVI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:51 A személyazonosító jel helyébe lépő azonosítási módokról és az azonosító" else
+  if j == 35 then some "107" else
+  if j == 36 then some "fejezet:XVI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:52 A köztulajdonban álló gazdasági társaságok takarékosabb működéséről szóló" else
+  if j == 37 then some "108" else
+  if j == 38 then some "fejezet:XVI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:53 Az információs önrendelkezési jogról és az információszabadságról szóló 2011." else
+  if j == 39 then some "109" else
+  if j == 40 then some "110" else
+  if j == 41 then some "111" else
+  if j == 42 then some "112" else
+  if j == 43 then some "113" else
+  if j == 44 then some "114" else
+  if j == 45 then some "115" else
+  if j == 46 then some "116" else
+  if j == 47 then some "117" else
+  if j == 48 then some "118" else
+  if j == 49 then some "119" else
+  if j == 50 then some "120" else
+  if j == 51 then some "fejezet:XVI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:54 Az állami és önkormányzati szervek elektronikus információbiztonságáról szóló" else
+  if j == 52 then some "121" else
+  if j == 53 then some "fejezet:XVI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:55 Az egységes elektronikuskártya-kibocsátási keretrendszerről szóló 2014. évi" else
+  if j == 54 then some "122" else
+  if j == 55 then some "fejezet:XVI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:56 Az elektronikus ügyintézés és a bizalmi szolgáltatások általános szabályairól" else
+  if j == 56 then some "123" else
+  if j == 57 then some "124" else
+  if j == 58 then some "fejezet:XVI MÓDOSÍTÓ RENDELKEZÉSEK/alcim:57 Az állam működésének további egyszerűsítésével összefüggő rendelkezésekről" else
+  if j == 59 then some "125" else
   none
 
 def p_2023_CI (i : Nat) : Option String :=

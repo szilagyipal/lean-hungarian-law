@@ -92,25 +92,27 @@ def p_2021_CXXXII_c1 (j : Nat) : Option String :=
   if j == 16 then some "5/(2)" else
   if j == 17 then some "alcim:4 A bírósági végrehajtásról szóló 1994. évi LIII. törvény módosítása" else
   if j == 18 then some "6" else
-  if j == 19 then some "7" else
-  if j == 20 then some "alcim:6 A távhőszolgáltatásról szóló 2005. évi XVIII. törvény módosítása" else
-  if j == 21 then some "8" else
-  if j == 22 then some "9" else
-  if j == 23 then some "alcim:7 A Nemzeti Földalapról szóló 2010. évi LXXXVII. törvény módosítása" else
-  if j == 24 then some "10" else
-  if j == 25 then some "alcim:8 A víziközmű-szolgáltatásról szóló 2011. évi CCIX. törvény módosítása" else
-  if j == 26 then some "11" else
-  if j == 27 then some "12" else
-  if j == 28 then some "13" else
-  if j == 29 then some "14" else
-  if j == 30 then some "15" else
-  if j == 31 then some "16" else
-  if j == 32 then some "17" else
-  if j == 33 then some "18" else
-  if j == 34 then some "19" else
-  if j == 35 then some "20" else
-  if j == 36 then some "21" else
-  if j == 37 then some "22" else
+  if j == 19 then some "alcim:5 Az illetékekről szóló 1990. évi XCIII. törvény módosításáról, valamint a" else
+  if j == 20 then some "7" else
+  if j == 21 then some "alcim:6 A távhőszolgáltatásról szóló 2005. évi XVIII. törvény módosítása" else
+  if j == 22 then some "8" else
+  if j == 23 then some "9" else
+  if j == 24 then some "alcim:7 A Nemzeti Földalapról szóló 2010. évi LXXXVII. törvény módosítása" else
+  if j == 25 then some "10" else
+  if j == 26 then some "alcim:8 A víziközmű-szolgáltatásról szóló 2011. évi CCIX. törvény módosítása" else
+  if j == 27 then some "11" else
+  if j == 28 then some "alcim:9 Az egyes otthonteremtési állami feladatok karitatív szervezetek általi" else
+  if j == 29 then some "12" else
+  if j == 30 then some "13" else
+  if j == 31 then some "14" else
+  if j == 32 then some "15" else
+  if j == 33 then some "16" else
+  if j == 34 then some "17" else
+  if j == 35 then some "18" else
+  if j == 36 then some "19" else
+  if j == 37 then some "20" else
+  if j == 38 then some "21" else
+  if j == 39 then some "22" else
   none
 
 def p_2021_CXXXII (i : Nat) : Option String :=

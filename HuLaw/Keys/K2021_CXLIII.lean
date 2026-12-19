@@ -212,16 +212,19 @@ def p_2021_CXLIII_c3 (j : Nat) : Option String :=
   if j == 2 then some "18" else
   if j == 3 then some "fejezet:III ZÁRÓ RENDELKEZÉSEK/alcim:13 Az ingatlan-nyilvántartásról szóló 1997. évi CXLI. törvény módosítása" else
   if j == 4 then some "19" else
-  if j == 5 then some "20" else
-  if j == 6 then some "21" else
-  if j == 7 then some "22" else
-  if j == 8 then some "23" else
-  if j == 9 then some "24" else
-  if j == 10 then some "25" else
-  if j == 11 then some "26" else
-  if j == 12 then some "27" else
-  if j == 13 then some "28" else
-  if j == 14 then some "29" else
+  if j == 5 then some "fejezet:III ZÁRÓ RENDELKEZÉSEK/alcim:14 Az élelmiszerláncról és hatósági felügyeletéről szóló 2008. évi XLVI. törvény" else
+  if j == 6 then some "20" else
+  if j == 7 then some "fejezet:III ZÁRÓ RENDELKEZÉSEK/alcim:15 A mező- és erdőgazdasági földek forgalmáról szóló 2013. évi CXXII. törvény" else
+  if j == 8 then some "21" else
+  if j == 9 then some "22" else
+  if j == 10 then some "23" else
+  if j == 11 then some "24" else
+  if j == 12 then some "25" else
+  if j == 13 then some "26" else
+  if j == 14 then some "27" else
+  if j == 15 then some "28" else
+  if j == 16 then some "fejezet:III ZÁRÓ RENDELKEZÉSEK/alcim:16 A földeken fennálló osztatlan közös tulajdon felszámolásáról és a földnek" else
+  if j == 17 then some "29" else
   none
 
 def p_2021_CXLIII (i : Nat) : Option String :=

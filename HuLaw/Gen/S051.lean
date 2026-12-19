@@ -130,34 +130,28 @@ def lookup_a_2026_LXII (act : String) : Nat → Option String :=
 def refs_a_2026_LXII_c0 : Array Ref :=
 #[
   { site := "preambulum", targetAct := "AT", target := "cikk:XVI/(1)", actPos := 1010, provPos := 165 },
-  { site := "18/(1)", targetAct := "2026-LXII", target := "18/(2)", actPos := 2043, provPos := 25 },
-  { site := "18/(2)", targetAct := "2026-LXII", target := "4", actPos := 2043, provPos := 5 },
+  { site := "18/(1)", targetAct := "2026-LXII", target := "18/(2)", actPos := 2043, provPos := 29 },
+  { site := "18/(2)", targetAct := "2026-LXII", target := "4", actPos := 2043, provPos := 6 },
   { site := "19/(1)", targetAct := "AT", target := "cikk:IX/(6)", actPos := 1010, provPos := 137 },
-  { site := "19/(1)", targetAct := "2026-LXII", target := "alcim:4", actPos := 2043, provPos := 31 },
+  { site := "19/(1)", targetAct := "2026-LXII", target := "alcim:4 A médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXXV.", actPos := 2043, provPos := 14 },
   { site := "19/(2)", targetAct := "AT", target := "cikk:L)/(3)", actPos := 1010, provPos := 46 },
-  { site := "19/(2)", targetAct := "2026-LXII", target := "alcim:6 A családok védelméről szóló 2011. évi CCXI. törvény módosítása", actPos := 2043, provPos := 16 },
-  { site := "19/(3)", targetAct := "2026-LXII", target := "15", actPos := 2043, provPos := 19 },
-  { site := "19/(3)", targetAct := "2026-LXII", target := "17", actPos := 2043, provPos := 21 },
+  { site := "19/(2)", targetAct := "2026-LXII", target := "alcim:6 A családok védelméről szóló 2011. évi CCXI. törvény módosítása", actPos := 2043, provPos := 20 },
+  { site := "19/(3)", targetAct := "2026-LXII", target := "15", actPos := 2043, provPos := 23 },
+  { site := "19/(3)", targetAct := "2026-LXII", target := "17", actPos := 2043, provPos := 25 },
   { site := "19/(3)", targetAct := "AT", target := "cikk:XXIX/(3)", actPos := 1010, provPos := 226 },
-  { site := "19/(3)", targetAct := "2026-LXII", target := "19/(1)", actPos := 2043, provPos := 27 },
-  { site := "19/(3)", targetAct := "2026-LXII", target := "19/(1)", actPos := 2043, provPos := 27 },
-  { site := "19/(4)", targetAct := "2026-LXII", target := "16", actPos := 2043, provPos := 20 },
+  { site := "19/(3)", targetAct := "2026-LXII", target := "19/(1)", actPos := 2043, provPos := 31 },
+  { site := "19/(3)", targetAct := "2026-LXII", target := "19/(1)", actPos := 2043, provPos := 31 },
+  { site := "19/(4)", targetAct := "2026-LXII", target := "16", actPos := 2043, provPos := 24 },
   { site := "19/(4)", targetAct := "AT", target := "cikk:IX/(3)", actPos := 1010, provPos := 134 },
-  { site := "19/(4)", targetAct := "2026-LXII", target := "19/(3)", actPos := 2043, provPos := 29 },
-  { site := "19/(4)", targetAct := "2026-LXII", target := "19/(1)", actPos := 2043, provPos := 27 },
-  { site := "19/(4)", targetAct := "2026-LXII", target := "19/(1)", actPos := 2043, provPos := 27 },
+  { site := "19/(4)", targetAct := "2026-LXII", target := "19/(3)", actPos := 2043, provPos := 33 },
+  { site := "19/(4)", targetAct := "2026-LXII", target := "19/(1)", actPos := 2043, provPos := 31 },
+  { site := "19/(4)", targetAct := "2026-LXII", target := "19/(1)", actPos := 2043, provPos := 31 },
 ]
 
 def refs_a_2026_LXII : Array Ref :=
   refs_a_2026_LXII_c0
 
-def faults_a_2026_LXII_c0 : Array Ref :=
-#[
-  { site := "19/(1)", targetAct := "2026-LXII", target := "alcim:4", actPos := 2043, provPos := 31 },
-]
-
-def faults_a_2026_LXII : Array Ref :=
-  faults_a_2026_LXII_c0
+def faults_a_2026_LXII : Array Ref := #[]
 theorem a_2026_LXII_refs :
     unresolvedAt lookup_a_2026_LXII refs_a_2026_LXII = faults_a_2026_LXII := by
   native_decide
@@ -171,36 +165,36 @@ def lookup_a_2026_LXVI (act : String) : Nat → Option String :=
 def refs_a_2026_LXVI_c0 : Array Ref :=
 #[
   { site := "preambulum", targetAct := "AT", target := "cikk:IX/(6)", actPos := 1010, provPos := 137 },
-  { site := "38/(1)", targetAct := "2026-LXVI", target := "38/(2)", actPos := 2044, provPos := 50 },
-  { site := "38/(2)", targetAct := "2026-LXVI", target := "34", actPos := 2044, provPos := 43 },
-  { site := "38/(2)", targetAct := "2026-LXVI", target := "37", actPos := 2044, provPos := 46 },
-  { site := "39/a", targetAct := "2026-LXVI", target := "13", actPos := 2044, provPos := 20 },
+  { site := "38/(1)", targetAct := "2026-LXVI", target := "38/(2)", actPos := 2044, provPos := 56 },
+  { site := "38/(2)", targetAct := "2026-LXVI", target := "34", actPos := 2044, provPos := 49 },
+  { site := "38/(2)", targetAct := "2026-LXVI", target := "37", actPos := 2044, provPos := 52 },
+  { site := "39/a", targetAct := "2026-LXVI", target := "13", actPos := 2044, provPos := 23 },
   { site := "39/a", targetAct := "AT", target := "cikk:IX/(6)", actPos := 1010, provPos := 137 },
-  { site := "39/b", targetAct := "2026-LXVI", target := "16", actPos := 2044, provPos := 23 },
+  { site := "39/b", targetAct := "2026-LXVI", target := "16", actPos := 2044, provPos := 27 },
   { site := "39/b", targetAct := "AT", target := "cikk:IX/(6)", actPos := 1010, provPos := 137 },
-  { site := "40/a", targetAct := "2026-LXVI", target := "18/(2)", actPos := 2044, provPos := 63 },
-  { site := "40/a", targetAct := "2026-LXVI", target := "18/(3)", actPos := 2044, provPos := 63 },
-  { site := "40/a", targetAct := "2026-LXVI", target := "33", actPos := 2044, provPos := 42 },
-  { site := "40/a", targetAct := "2026-LXVI", target := "alcim:5 A víziközlekedésről szóló 2000. évi XLII. törvény módosítása", actPos := 2044, provPos := 10 },
-  { site := "40/b", targetAct := "2026-LXVI", target := "19", actPos := 2044, provPos := 27 },
-  { site := "40/b", targetAct := "2026-LXVI", target := "20", actPos := 2044, provPos := 28 },
-  { site := "40/b", targetAct := "2026-LXVI", target := "21", actPos := 2044, provPos := 29 },
-  { site := "40/b", targetAct := "2026-LXVI", target := "22", actPos := 2044, provPos := 30 },
-  { site := "40/b", targetAct := "2026-LXVI", target := "23", actPos := 2044, provPos := 31 },
-  { site := "40/b", targetAct := "2026-LXVI", target := "24", actPos := 2044, provPos := 32 },
-  { site := "40/b", targetAct := "2026-LXVI", target := "25/a", actPos := 2044, provPos := 63 },
-  { site := "40/b", targetAct := "2026-LXVI", target := "25/b", actPos := 2044, provPos := 63 },
-  { site := "40/b", targetAct := "2026-LXVI", target := "29", actPos := 2044, provPos := 37 },
-  { site := "40/b", targetAct := "2026-LXVI", target := "35", actPos := 2044, provPos := 44 },
-  { site := "40/b", targetAct := "2026-LXVI", target := "alcim:6", actPos := 2044, provPos := 63 },
-  { site := "40/c", targetAct := "2026-LXVI", target := "alcim:7", actPos := 2044, provPos := 63 },
-  { site := "40/c", targetAct := "2026-LXVI", target := "alcim:9 Az elektronikus hírközlésről szóló 2003. évi C. törvény módosítása", actPos := 2044, provPos := 19 },
-  { site := "40/c", targetAct := "2026-LXVI", target := "alcim:10", actPos := 2044, provPos := 63 },
-  { site := "40/d", targetAct := "2026-LXVI", target := "31", actPos := 2044, provPos := 40 },
-  { site := "40/d", targetAct := "2026-LXVI", target := "32", actPos := 2044, provPos := 41 },
-  { site := "40/d", targetAct := "2026-LXVI", target := "36", actPos := 2044, provPos := 45 },
-  { site := "40/d", targetAct := "2026-LXVI", target := "alcim:8 A jogi segítségnyújtásról szóló 2003. évi LXXX. törvény módosítása", actPos := 2044, provPos := 16 },
-  { site := "40/e", targetAct := "2026-LXVI", target := "23", actPos := 2044, provPos := 31 },
+  { site := "40/a", targetAct := "2026-LXVI", target := "18/(2)", actPos := 2044, provPos := 69 },
+  { site := "40/a", targetAct := "2026-LXVI", target := "18/(3)", actPos := 2044, provPos := 69 },
+  { site := "40/a", targetAct := "2026-LXVI", target := "33", actPos := 2044, provPos := 48 },
+  { site := "40/a", targetAct := "2026-LXVI", target := "alcim:5 A víziközlekedésről szóló 2000. évi XLII. törvény módosítása", actPos := 2044, provPos := 11 },
+  { site := "40/b", targetAct := "2026-LXVI", target := "19", actPos := 2044, provPos := 31 },
+  { site := "40/b", targetAct := "2026-LXVI", target := "20", actPos := 2044, provPos := 32 },
+  { site := "40/b", targetAct := "2026-LXVI", target := "21", actPos := 2044, provPos := 33 },
+  { site := "40/b", targetAct := "2026-LXVI", target := "22", actPos := 2044, provPos := 34 },
+  { site := "40/b", targetAct := "2026-LXVI", target := "23", actPos := 2044, provPos := 35 },
+  { site := "40/b", targetAct := "2026-LXVI", target := "24", actPos := 2044, provPos := 36 },
+  { site := "40/b", targetAct := "2026-LXVI", target := "25/a", actPos := 2044, provPos := 69 },
+  { site := "40/b", targetAct := "2026-LXVI", target := "25/b", actPos := 2044, provPos := 69 },
+  { site := "40/b", targetAct := "2026-LXVI", target := "29", actPos := 2044, provPos := 43 },
+  { site := "40/b", targetAct := "2026-LXVI", target := "35", actPos := 2044, provPos := 50 },
+  { site := "40/b", targetAct := "2026-LXVI", target := "alcim:6 A jogi személlyel szemben alkalmazható büntetőjogi intézkedésekről szóló", actPos := 2044, provPos := 14 },
+  { site := "40/c", targetAct := "2026-LXVI", target := "alcim:7 Az elektronikus kereskedelmi szolgáltatások, valamint az információs", actPos := 2044, provPos := 16 },
+  { site := "40/c", targetAct := "2026-LXVI", target := "alcim:9 Az elektronikus hírközlésről szóló 2003. évi C. törvény módosítása", actPos := 2044, provPos := 22 },
+  { site := "40/c", targetAct := "2026-LXVI", target := "alcim:10 A médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXXV.", actPos := 2044, provPos := 26 },
+  { site := "40/d", targetAct := "2026-LXVI", target := "31", actPos := 2044, provPos := 46 },
+  { site := "40/d", targetAct := "2026-LXVI", target := "32", actPos := 2044, provPos := 47 },
+  { site := "40/d", targetAct := "2026-LXVI", target := "36", actPos := 2044, provPos := 51 },
+  { site := "40/d", targetAct := "2026-LXVI", target := "alcim:8 A jogi segítségnyújtásról szóló 2003. évi LXXX. törvény módosítása", actPos := 2044, provPos := 19 },
+  { site := "40/e", targetAct := "2026-LXVI", target := "23", actPos := 2044, provPos := 35 },
 ]
 
 def refs_a_2026_LXVI : Array Ref :=
@@ -208,13 +202,10 @@ def refs_a_2026_LXVI : Array Ref :=
 
 def faults_a_2026_LXVI_c0 : Array Ref :=
 #[
-  { site := "40/a", targetAct := "2026-LXVI", target := "18/(2)", actPos := 2044, provPos := 63 },
-  { site := "40/a", targetAct := "2026-LXVI", target := "18/(3)", actPos := 2044, provPos := 63 },
-  { site := "40/b", targetAct := "2026-LXVI", target := "25/a", actPos := 2044, provPos := 63 },
-  { site := "40/b", targetAct := "2026-LXVI", target := "25/b", actPos := 2044, provPos := 63 },
-  { site := "40/b", targetAct := "2026-LXVI", target := "alcim:6", actPos := 2044, provPos := 63 },
-  { site := "40/c", targetAct := "2026-LXVI", target := "alcim:7", actPos := 2044, provPos := 63 },
-  { site := "40/c", targetAct := "2026-LXVI", target := "alcim:10", actPos := 2044, provPos := 63 },
+  { site := "40/a", targetAct := "2026-LXVI", target := "18/(2)", actPos := 2044, provPos := 69 },
+  { site := "40/a", targetAct := "2026-LXVI", target := "18/(3)", actPos := 2044, provPos := 69 },
+  { site := "40/b", targetAct := "2026-LXVI", target := "25/a", actPos := 2044, provPos := 69 },
+  { site := "40/b", targetAct := "2026-LXVI", target := "25/b", actPos := 2044, provPos := 69 },
 ]
 
 def faults_a_2026_LXVI : Array Ref :=
@@ -230,12 +221,12 @@ def lookup_a_2026_LXVIII (act : String) : Nat → Option String :=
 
 def refs_a_2026_LXVIII_c0 : Array Ref :=
 #[
-  { site := "16/(1)", targetAct := "2026-LXVIII", target := "16/(2)", actPos := 2045, provPos := 22 },
-  { site := "16/(2)", targetAct := "2026-LXVIII", target := "8", actPos := 2045, provPos := 9 },
-  { site := "16/(2)", targetAct := "2026-LXVIII", target := "9", actPos := 2045, provPos := 10 },
-  { site := "16/(2)", targetAct := "2026-LXVIII", target := "13", actPos := 2045, provPos := 14 },
-  { site := "16/(2)", targetAct := "2026-LXVIII", target := "14", actPos := 2045, provPos := 15 },
-  { site := "16/(2)", targetAct := "2026-LXVIII", target := "15/(2)", actPos := 2045, provPos := 18 },
+  { site := "16/(1)", targetAct := "2026-LXVIII", target := "16/(2)", actPos := 2045, provPos := 25 },
+  { site := "16/(2)", targetAct := "2026-LXVIII", target := "8", actPos := 2045, provPos := 11 },
+  { site := "16/(2)", targetAct := "2026-LXVIII", target := "9", actPos := 2045, provPos := 12 },
+  { site := "16/(2)", targetAct := "2026-LXVIII", target := "13", actPos := 2045, provPos := 17 },
+  { site := "16/(2)", targetAct := "2026-LXVIII", target := "14", actPos := 2045, provPos := 18 },
+  { site := "16/(2)", targetAct := "2026-LXVIII", target := "15/(2)", actPos := 2045, provPos := 21 },
 ]
 
 def refs_a_2026_LXVIII : Array Ref :=

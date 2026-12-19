@@ -131,46 +131,47 @@ def p_2014_XXXVIII_c1 (j : Nat) : Option String :=
   if j == 55 then some "16" else
   if j == 56 then some "16/(1)" else
   if j == 57 then some "16/(2)" else
-  if j == 58 then some "17" else
-  if j == 59 then some "17/(1)" else
-  if j == 60 then some "17/(2)" else
-  if j == 61 then some "17/(2a)" else
-  if j == 62 then some "17/(3)" else
-  if j == 63 then some "17/(4)" else
+  if j == 58 then some "alcim:8 A bírósági végrehajtásról szóló 1994. évi LIII. törvény szabályainak eltérő" else
+  if j == 59 then some "17" else
+  if j == 60 then some "17/(1)" else
+  if j == 61 then some "17/(2)" else
+  if j == 62 then some "17/(2a)" else
+  if j == 63 then some "17/(3)" else
   none
 
 def p_2014_XXXVIII_c2 (j : Nat) : Option String :=
-  if j == 0 then some "17/(4)/a" else
-  if j == 1 then some "17/(4)/b" else
-  if j == 2 then some "17/(5)" else
-  if j == 3 then some "17/(6)" else
-  if j == 4 then some "17/(6)/a" else
-  if j == 5 then some "17/(6)/b" else
-  if j == 6 then some "17/(7)" else
-  if j == 7 then some "17/(8)" else
-  if j == 8 then some "17/(9)" else
-  if j == 9 then some "17/(9)/a" else
-  if j == 10 then some "17/(9)/b" else
-  if j == 11 then some "17/(10)" else
-  if j == 12 then some "17/(10)/a" else
-  if j == 13 then some "17/(10)/b" else
-  if j == 14 then some "17/(10)/c" else
-  if j == 15 then some "18" else
-  if j == 16 then some "18/(1)" else
-  if j == 17 then some "18/(2)" else
-  if j == 18 then some "alcim:10 Záró és átmeneti rendelkezések" else
-  if j == 19 then some "19" else
-  if j == 20 then some "19/(1)" else
-  if j == 21 then some "19/(2)" else
-  if j == 22 then some "20" else
-  if j == 23 then some "21" else
-  if j == 24 then some "21/a" else
-  if j == 25 then some "21/b" else
-  if j == 26 then some "22" else
-  if j == 27 then some "22/(1)" else
-  if j == 28 then some "22/(2)" else
-  if j == 29 then some "22/(3)" else
-  if j == 30 then some "22/(4)" else
+  if j == 0 then some "17/(4)" else
+  if j == 1 then some "17/(4)/a" else
+  if j == 2 then some "17/(4)/b" else
+  if j == 3 then some "17/(5)" else
+  if j == 4 then some "17/(6)" else
+  if j == 5 then some "17/(6)/a" else
+  if j == 6 then some "17/(6)/b" else
+  if j == 7 then some "17/(7)" else
+  if j == 8 then some "17/(8)" else
+  if j == 9 then some "17/(9)" else
+  if j == 10 then some "17/(9)/a" else
+  if j == 11 then some "17/(9)/b" else
+  if j == 12 then some "17/(10)" else
+  if j == 13 then some "17/(10)/a" else
+  if j == 14 then some "17/(10)/b" else
+  if j == 15 then some "17/(10)/c" else
+  if j == 16 then some "18" else
+  if j == 17 then some "18/(1)" else
+  if j == 18 then some "18/(2)" else
+  if j == 19 then some "alcim:10 Záró és átmeneti rendelkezések" else
+  if j == 20 then some "19" else
+  if j == 21 then some "19/(1)" else
+  if j == 22 then some "19/(2)" else
+  if j == 23 then some "20" else
+  if j == 24 then some "21" else
+  if j == 25 then some "21/a" else
+  if j == 26 then some "21/b" else
+  if j == 27 then some "22" else
+  if j == 28 then some "22/(1)" else
+  if j == 29 then some "22/(2)" else
+  if j == 30 then some "22/(3)" else
+  if j == 31 then some "22/(4)" else
   none
 
 def p_2014_XXXVIII (i : Nat) : Option String :=
