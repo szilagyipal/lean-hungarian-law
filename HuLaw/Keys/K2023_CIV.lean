@@ -219,16 +219,19 @@ def p_2023_CIV_c3 (j : Nat) : Option String :=
   if j == 9 then some "25/b" else
   if j == 10 then some "alcim:9 A szerzői jogról szóló 1999. évi LXXVI. törvény módosítása" else
   if j == 11 then some "26" else
-  if j == 12 then some "27" else
-  if j == 13 then some "28" else
-  if j == 14 then some "29" else
-  if j == 15 then some "30" else
-  if j == 16 then some "31" else
-  if j == 17 then some "32" else
-  if j == 18 then some "33" else
-  if j == 19 then some "alcim:12 A Magyarország gazdasági stabilitásáról szóló 2011. évi CXCIV. törvény" else
-  if j == 20 then some "34" else
-  if j == 21 then some "35" else
+  if j == 12 then some "alcim:10 Az elektronikus kereskedelmi szolgáltatások, valamint az információs" else
+  if j == 13 then some "27" else
+  if j == 14 then some "28" else
+  if j == 15 then some "29" else
+  if j == 16 then some "30" else
+  if j == 17 then some "31" else
+  if j == 18 then some "32" else
+  if j == 19 then some "alcim:11 A médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXXV." else
+  if j == 20 then some "33" else
+  if j == 21 then some "alcim:12 A Magyarország gazdasági stabilitásáról szóló 2011. évi CXCIV. törvény" else
+  if j == 22 then some "34" else
+  if j == 23 then some "alcim:13 A kiberbiztonsági tanúsításról és a kiberbiztonsági felügyeletről szóló 2023." else
+  if j == 24 then some "35" else
   none
 
 def p_2023_CIV (i : Nat) : Option String :=

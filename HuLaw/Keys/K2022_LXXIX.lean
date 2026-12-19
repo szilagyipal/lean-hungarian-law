@@ -36,15 +36,16 @@ def p_2022_LXXIX_c0 (j : Nat) : Option String :=
   if j == 27 then some "24/(1)" else
   if j == 28 then some "24/(2)" else
   if j == 29 then some "24/(3)" else
-  if j == 30 then some "25" else
-  if j == 31 then some "alcim:4 Záró rendelkezések" else
-  if j == 32 then some "26" else
-  if j == 33 then some "26/(1)" else
-  if j == 34 then some "26/(2)" else
-  if j == 35 then some "26/(3)" else
-  if j == 36 then some "27" else
-  if j == 37 then some "27/(1)" else
-  if j == 38 then some "27/(2)" else
+  if j == 30 then some "alcim:3 A területi közigazgatás működésével kapcsolatos egyes kérdésekről, valamint" else
+  if j == 31 then some "25" else
+  if j == 32 then some "alcim:4 Záró rendelkezések" else
+  if j == 33 then some "26" else
+  if j == 34 then some "26/(1)" else
+  if j == 35 then some "26/(2)" else
+  if j == 36 then some "26/(3)" else
+  if j == 37 then some "27" else
+  if j == 38 then some "27/(1)" else
+  if j == 39 then some "27/(2)" else
   none
 
 def p_2022_LXXIX (i : Nat) : Option String :=

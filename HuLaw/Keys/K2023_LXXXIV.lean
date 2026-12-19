@@ -756,43 +756,44 @@ def p_2023_LXXXIV_c11 (j : Nat) : Option String :=
   if j == 10 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:XVII MÓDOSÍTÓ RENDELKEZÉSEK" else
   if j == 11 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:XVII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:42 A helyi adókról szóló 1990. évi C. törvény módosítása" else
   if j == 12 then some "55" else
-  if j == 13 then some "56" else
-  if j == 14 then some "57" else
-  if j == 15 then some "58" else
-  if j == 16 then some "59" else
-  if j == 17 then some "60" else
-  if j == 18 then some "61" else
-  if j == 19 then some "62" else
-  if j == 20 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:XVII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:44 A számvitelről szóló 2000. évi C. törvény módosítása" else
-  if j == 21 then some "63" else
-  if j == 22 then some "64" else
-  if j == 23 then some "65" else
-  if j == 24 then some "66" else
-  if j == 25 then some "67" else
-  if j == 26 then some "68" else
-  if j == 27 then some "69" else
-  if j == 28 then some "70" else
-  if j == 29 then some "71" else
-  if j == 30 then some "72" else
-  if j == 31 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:XVII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:45 Az adózás rendjéről szóló 2017. évi CL. törvény módosítása" else
-  if j == 32 then some "73" else
-  if j == 33 then some "74" else
-  if j == 34 then some "75" else
-  if j == 35 then some "76" else
-  if j == 36 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:XVII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:46 A szociális hozzájárulási adóról szóló 2018. évi LII. törvény módosítása" else
-  if j == 37 then some "77" else
-  if j == 38 then some "melleklet:1" else
-  if j == 39 then some "melleklet:10" else
-  if j == 40 then some "melleklet:11" else
-  if j == 41 then some "melleklet:12" else
-  if j == 42 then some "melleklet:2" else
-  if j == 43 then some "melleklet:3" else
-  if j == 44 then some "melleklet:4" else
-  if j == 45 then some "melleklet:5" else
-  if j == 46 then some "melleklet:6" else
-  if j == 47 then some "melleklet:7" else
-  if j == 48 then some "melleklet:8" else
-  if j == 49 then some "melleklet:9" else
+  if j == 13 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:XVII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:43 A társasági adóról és az osztalékadóról szóló 1996. évi LXXXI. törvény" else
+  if j == 14 then some "56" else
+  if j == 15 then some "57" else
+  if j == 16 then some "58" else
+  if j == 17 then some "59" else
+  if j == 18 then some "60" else
+  if j == 19 then some "61" else
+  if j == 20 then some "62" else
+  if j == 21 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:XVII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:44 A számvitelről szóló 2000. évi C. törvény módosítása" else
+  if j == 22 then some "63" else
+  if j == 23 then some "64" else
+  if j == 24 then some "65" else
+  if j == 25 then some "66" else
+  if j == 26 then some "67" else
+  if j == 27 then some "68" else
+  if j == 28 then some "69" else
+  if j == 29 then some "70" else
+  if j == 30 then some "71" else
+  if j == 31 then some "72" else
+  if j == 32 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:XVII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:45 Az adózás rendjéről szóló 2017. évi CL. törvény módosítása" else
+  if j == 33 then some "73" else
+  if j == 34 then some "74" else
+  if j == 35 then some "75" else
+  if j == 36 then some "76" else
+  if j == 37 then some "resz:4 ZÁRÓ RENDELKEZÉSEK/fejezet:XVII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:46 A szociális hozzájárulási adóról szóló 2018. évi LII. törvény módosítása" else
+  if j == 38 then some "77" else
+  if j == 39 then some "melleklet:1" else
+  if j == 40 then some "melleklet:10" else
+  if j == 41 then some "melleklet:11" else
+  if j == 42 then some "melleklet:12" else
+  if j == 43 then some "melleklet:2" else
+  if j == 44 then some "melleklet:3" else
+  if j == 45 then some "melleklet:4" else
+  if j == 46 then some "melleklet:5" else
+  if j == 47 then some "melleklet:6" else
+  if j == 48 then some "melleklet:7" else
+  if j == 49 then some "melleklet:8" else
+  if j == 50 then some "melleklet:9" else
   none
 
 def p_2023_LXXXIV (i : Nat) : Option String :=

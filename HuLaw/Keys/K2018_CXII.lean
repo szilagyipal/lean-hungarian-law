@@ -41,29 +41,31 @@ def p_2018_CXII_c0 (j : Nat) : Option String :=
   if j == 32 then some "26/e" else
   if j == 33 then some "26/f" else
   if j == 34 then some "27" else
-  if j == 35 then some "28" else
-  if j == 36 then some "28/(1)" else
-  if j == 37 then some "28/(2)" else
-  if j == 38 then some "28/(3)" else
-  if j == 39 then some "28/(4)" else
-  if j == 40 then some "28/(5)" else
-  if j == 41 then some "29" else
-  if j == 42 then some "30" else
-  if j == 43 then some "31" else
-  if j == 44 then some "32" else
-  if j == 45 then some "33" else
-  if j == 46 then some "34" else
-  if j == 47 then some "35" else
-  if j == 48 then some "36" else
-  if j == 49 then some "37" else
-  if j == 50 then some "alcim:4 Záró rendelkezések" else
-  if j == 51 then some "38" else
-  if j == 52 then some "38/(1)" else
-  if j == 53 then some "38/(2)" else
-  if j == 54 then some "38/(3)" else
-  if j == 55 then some "39" else
-  if j == 56 then some "40" else
-  if j == 57 then some "41" else
+  if j == 35 then some "alcim:2 A műsorterjesztés és a digitális átállás szabályairól szóló 2007. évi LXXIV." else
+  if j == 36 then some "28" else
+  if j == 37 then some "28/(1)" else
+  if j == 38 then some "28/(2)" else
+  if j == 39 then some "28/(3)" else
+  if j == 40 then some "28/(4)" else
+  if j == 41 then some "28/(5)" else
+  if j == 42 then some "29" else
+  if j == 43 then some "30" else
+  if j == 44 then some "alcim:3 A médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXXV." else
+  if j == 45 then some "31" else
+  if j == 46 then some "32" else
+  if j == 47 then some "33" else
+  if j == 48 then some "34" else
+  if j == 49 then some "35" else
+  if j == 50 then some "36" else
+  if j == 51 then some "37" else
+  if j == 52 then some "alcim:4 Záró rendelkezések" else
+  if j == 53 then some "38" else
+  if j == 54 then some "38/(1)" else
+  if j == 55 then some "38/(2)" else
+  if j == 56 then some "38/(3)" else
+  if j == 57 then some "39" else
+  if j == 58 then some "40" else
+  if j == 59 then some "41" else
   none
 
 def p_2018_CXII (i : Nat) : Option String :=

@@ -661,156 +661,171 @@ def p_2011_CXCI_c9 (j : Nat) : Option String :=
   if j == 49 then some "41" else
   if j == 50 then some "alcim:12 A helyi adókról szóló 1990. évi C. törvény módosítása" else
   if j == 51 then some "42" else
-  if j == 52 then some "43" else
-  if j == 53 then some "44" else
-  if j == 54 then some "45" else
-  if j == 55 then some "46" else
-  if j == 56 then some "alcim:15 A köztisztviselők jogállásáról szóló 1992. évi XXIII. törvény módosítása" else
-  if j == 57 then some "66" else
-  if j == 58 then some "72" else
-  if j == 59 then some "alcim:19 A hadigondozásról szóló 1994. évi XLV. törvény módosítása" else
-  if j == 60 then some "73" else
-  if j == 61 then some "alcim:20 A bírósági végrehajtásról szóló 1994. évi LIII. törvény módosítása" else
-  if j == 62 then some "74" else
-  if j == 63 then some "75" else
+  if j == 52 then some "alcim:13 A foglalkoztatás elősegítéséről és a munkanélküliek ellátásáról szóló 1991." else
+  if j == 53 then some "43" else
+  if j == 54 then some "44" else
+  if j == 55 then some "45" else
+  if j == 56 then some "46" else
+  if j == 57 then some "alcim:15 A köztisztviselők jogállásáról szóló 1992. évi XXIII. törvény módosítása" else
+  if j == 58 then some "66" else
+  if j == 59 then some "alcim:18 Az Önkéntes Kölcsönös Biztosító Pénztárakról szóló 1993. évi XCVI. törvény" else
+  if j == 60 then some "72" else
+  if j == 61 then some "alcim:19 A hadigondozásról szóló 1994. évi XLV. törvény módosítása" else
+  if j == 62 then some "73" else
+  if j == 63 then some "alcim:20 A bírósági végrehajtásról szóló 1994. évi LIII. törvény módosítása" else
   none
 
 def p_2011_CXCI_c10 (j : Nat) : Option String :=
-  if j == 0 then some "alcim:22 A személyi jövedelemadóról szóló 1995. évi CXVII. törvény módosítása" else
-  if j == 1 then some "76" else
-  if j == 2 then some "77" else
-  if j == 3 then some "83" else
-  if j == 4 then some "90" else
-  if j == 5 then some "90/(1)" else
-  if j == 6 then some "90/(2)" else
-  if j == 7 then some "91" else
-  if j == 8 then some "92" else
-  if j == 9 then some "93" else
-  if j == 10 then some "104" else
-  if j == 11 then some "alcim:32 A kötelező egészségbiztosítás ellátásairól szóló 1997. évi LXXXIII. törvény" else
-  if j == 12 then some "105" else
-  if j == 13 then some "alcim:33 Az egészségügyről szóló 1997. évi CLIV. törvény módosítása" else
-  if j == 14 then some "106" else
-  if j == 15 then some "alcim:35 Az adózás rendjéről szóló 2003. évi XCII. törvény módosítása" else
-  if j == 16 then some "112" else
-  if j == 17 then some "113" else
-  if j == 18 then some "alcim:37 A lakásszövetkezetekről szóló 2004. évi CXV. törvény módosítása" else
-  if j == 19 then some "114" else
-  if j == 20 then some "115" else
-  if j == 21 then some "116" else
-  if j == 22 then some "117" else
-  if j == 23 then some "alcim:39 A vasúti közlekedésről szóló 2005. évi CLXXXIII. törvény módosítása" else
-  if j == 24 then some "118" else
-  if j == 25 then some "alcim:40 A kormánytisztviselők jogállásáról szóló 2010. évi LVIII. törvény módosítása" else
-  if j == 26 then some "119" else
-  if j == 27 then some "part:41" else
-  if j == 28 then some "120" else
-  if j == 29 then some "121" else
-  if j == 30 then some "122" else
-  if j == 31 then some "123" else
-  if j == 32 then some "124" else
-  if j == 33 then some "125" else
-  if j == 34 then some "126" else
-  if j == 35 then some "127" else
-  if j == 36 then some "128" else
-  if j == 37 then some "129" else
-  if j == 38 then some "130" else
-  if j == 39 then some "131" else
-  if j == 40 then some "132" else
-  if j == 41 then some "133" else
-  if j == 42 then some "134" else
-  if j == 43 then some "135" else
-  if j == 44 then some "136" else
-  if j == 45 then some "137" else
-  if j == 46 then some "138" else
-  if j == 47 then some "139" else
-  if j == 48 then some "140" else
-  if j == 49 then some "141" else
-  if j == 50 then some "142" else
-  if j == 51 then some "143" else
-  if j == 52 then some "144" else
-  if j == 53 then some "145" else
-  if j == 54 then some "146" else
-  if j == 55 then some "147" else
-  if j == 56 then some "148" else
-  if j == 57 then some "149" else
-  if j == 58 then some "150" else
-  if j == 59 then some "151" else
-  if j == 60 then some "152" else
-  if j == 61 then some "153" else
-  if j == 62 then some "154" else
-  if j == 63 then some "155" else
+  if j == 0 then some "74" else
+  if j == 1 then some "alcim:21 A polgármesteri tisztség ellátásának egyes kérdéseiről és az önkormányzati" else
+  if j == 2 then some "75" else
+  if j == 3 then some "alcim:22 A személyi jövedelemadóról szóló 1995. évi CXVII. törvény módosítása" else
+  if j == 4 then some "76" else
+  if j == 5 then some "alcim:23 A személyazonosító jel helyébe lépő azonosítási módokról és az azonosító" else
+  if j == 6 then some "77" else
+  if j == 7 then some "alcim:25 A katonai és rendvédelmi felsőoktatási intézmények vezetőinek, oktatóinak és" else
+  if j == 8 then some "83" else
+  if j == 9 then some "90" else
+  if j == 10 then some "90/(1)" else
+  if j == 11 then some "90/(2)" else
+  if j == 12 then some "alcim:27 Az egészségügyi és a hozzájuk kapcsolódó személyes adatok kezeléséről és" else
+  if j == 13 then some "91" else
+  if j == 14 then some "alcim:28 Az igazságügyi alkalmazottak szolgálati jogviszonyáról szóló 1997. évi" else
+  if j == 15 then some "92" else
+  if j == 16 then some "alcim:29 A társadalombiztosítás ellátásaira és a magánnyugdíjra jogosultakról," else
+  if j == 17 then some "93" else
+  if j == 18 then some "alcim:31 A magánnyugdíjról és a magánnyugdíjpénztárakról szóló 1997. évi LXXXII." else
+  if j == 19 then some "104" else
+  if j == 20 then some "alcim:32 A kötelező egészségbiztosítás ellátásairól szóló 1997. évi LXXXIII. törvény" else
+  if j == 21 then some "105" else
+  if j == 22 then some "alcim:33 Az egészségügyről szóló 1997. évi CLIV. törvény módosítása" else
+  if j == 23 then some "106" else
+  if j == 24 then some "alcim:35 Az adózás rendjéről szóló 2003. évi XCII. törvény módosítása" else
+  if j == 25 then some "112" else
+  if j == 26 then some "alcim:36 A Kiváló Művész, az Érdemes Művész és a Népművészet Mestere járadékáról" else
+  if j == 27 then some "113" else
+  if j == 28 then some "alcim:37 A lakásszövetkezetekről szóló 2004. évi CXV. törvény módosítása" else
+  if j == 29 then some "114" else
+  if j == 30 then some "alcim:38 A pályakezdő fiatalok, az ötven év feletti munkanélküliek, valamint a gyermek" else
+  if j == 31 then some "115" else
+  if j == 32 then some "116" else
+  if j == 33 then some "117" else
+  if j == 34 then some "alcim:39 A vasúti közlekedésről szóló 2005. évi CLXXXIII. törvény módosítása" else
+  if j == 35 then some "118" else
+  if j == 36 then some "alcim:40 A kormánytisztviselők jogállásáról szóló 2010. évi LVIII. törvény módosítása" else
+  if j == 37 then some "119" else
+  if j == 38 then some "part:41" else
+  if j == 39 then some "120" else
+  if j == 40 then some "part:41/alcim:42 A szociális igazgatásról és szociális ellátásokról szóló 1993. évi III." else
+  if j == 41 then some "121" else
+  if j == 42 then some "122" else
+  if j == 43 then some "123" else
+  if j == 44 then some "124" else
+  if j == 45 then some "125" else
+  if j == 46 then some "126" else
+  if j == 47 then some "127" else
+  if j == 48 then some "128" else
+  if j == 49 then some "129" else
+  if j == 50 then some "130" else
+  if j == 51 then some "131" else
+  if j == 52 then some "132" else
+  if j == 53 then some "133" else
+  if j == 54 then some "134" else
+  if j == 55 then some "135" else
+  if j == 56 then some "136" else
+  if j == 57 then some "137" else
+  if j == 58 then some "138" else
+  if j == 59 then some "139" else
+  if j == 60 then some "140" else
+  if j == 61 then some "141" else
+  if j == 62 then some "142" else
+  if j == 63 then some "part:41/alcim:43 A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI." else
   none
 
 def p_2011_CXCI_c11 (j : Nat) : Option String :=
-  if j == 0 then some "156" else
-  if j == 1 then some "157" else
-  if j == 2 then some "158" else
-  if j == 3 then some "159" else
-  if j == 4 then some "part:41/alcim:44 A családok támogatásáról szóló 1998. évi LXXXIV. törvény módosítása" else
-  if j == 5 then some "160" else
-  if j == 6 then some "161" else
-  if j == 7 then some "162" else
-  if j == 8 then some "163" else
-  if j == 9 then some "164" else
-  if j == 10 then some "165" else
-  if j == 11 then some "166" else
-  if j == 12 then some "167" else
-  if j == 13 then some "168" else
-  if j == 14 then some "169" else
-  if j == 15 then some "part:41/alcim:46 A munkavédelemről szóló 1993. évi XCIII. törvény módosítása" else
-  if j == 16 then some "170" else
-  if j == 17 then some "171" else
-  if j == 18 then some "172" else
-  if j == 19 then some "173" else
-  if j == 20 then some "174" else
-  if j == 21 then some "175" else
-  if j == 22 then some "176" else
-  if j == 23 then some "177" else
-  if j == 24 then some "178" else
-  if j == 25 then some "179" else
-  if j == 26 then some "180" else
-  if j == 27 then some "181" else
-  if j == 28 then some "182" else
-  if j == 29 then some "183" else
-  if j == 30 then some "184" else
-  if j == 31 then some "185" else
-  if j == 32 then some "186" else
-  if j == 33 then some "part:41/alcim:47 A szabálysértésekről szóló 1999. évi LXIX. törvény módosítása" else
-  if j == 34 then some "187" else
-  if j == 35 then some "part:41/alcim:48 A felnőttképzésről szóló 2001. évi CI. törvény módosítása" else
-  if j == 36 then some "188" else
-  if j == 37 then some "part:41/alcim:49 Az egyszerűsített foglalkoztatásról szóló 2010. évi LXXV. törvény módosítása" else
-  if j == 38 then some "189" else
-  if j == 39 then some "part:50" else
-  if j == 40 then some "190" else
-  if j == 41 then some "part:51" else
-  if j == 42 then some "191" else
-  if j == 43 then some "192" else
-  if j == 44 then some "193" else
-  if j == 45 then some "194" else
-  if j == 46 then some "195" else
-  if j == 47 then some "196" else
-  if j == 48 then some "197" else
-  if j == 49 then some "part:53" else
-  if j == 50 then some "198" else
-  if j == 51 then some "part:54" else
-  if j == 52 then some "199" else
-  if j == 53 then some "199/(1)" else
-  if j == 54 then some "199/(2)" else
-  if j == 55 then some "200" else
-  if j == 56 then some "part:55" else
-  if j == 57 then some "201" else
-  if j == 58 then some "part:### 55-65. §" else
-  if j == 59 then some "part:### 67-69. §" else
-  if j == 60 then some "part:### 70-71. §" else
-  if j == 61 then some "part:### 78-82. §" else
-  if j == 62 then some "part:### 84-89. §" else
-  if j == 63 then some "part:### 94-103. §" else
+  if j == 0 then some "143" else
+  if j == 1 then some "144" else
+  if j == 2 then some "145" else
+  if j == 3 then some "146" else
+  if j == 4 then some "147" else
+  if j == 5 then some "148" else
+  if j == 6 then some "149" else
+  if j == 7 then some "150" else
+  if j == 8 then some "151" else
+  if j == 9 then some "152" else
+  if j == 10 then some "153" else
+  if j == 11 then some "154" else
+  if j == 12 then some "155" else
+  if j == 13 then some "156" else
+  if j == 14 then some "157" else
+  if j == 15 then some "158" else
+  if j == 16 then some "159" else
+  if j == 17 then some "part:41/alcim:44 A családok támogatásáról szóló 1998. évi LXXXIV. törvény módosítása" else
+  if j == 18 then some "160" else
+  if j == 19 then some "161" else
+  if j == 20 then some "162" else
+  if j == 21 then some "163" else
+  if j == 22 then some "164" else
+  if j == 23 then some "165" else
+  if j == 24 then some "166" else
+  if j == 25 then some "167" else
+  if j == 26 then some "168" else
+  if j == 27 then some "part:41/alcim:45 A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi" else
+  if j == 28 then some "169" else
+  if j == 29 then some "part:41/alcim:46 A munkavédelemről szóló 1993. évi XCIII. törvény módosítása" else
+  if j == 30 then some "170" else
+  if j == 31 then some "171" else
+  if j == 32 then some "172" else
+  if j == 33 then some "173" else
+  if j == 34 then some "174" else
+  if j == 35 then some "175" else
+  if j == 36 then some "176" else
+  if j == 37 then some "177" else
+  if j == 38 then some "178" else
+  if j == 39 then some "179" else
+  if j == 40 then some "180" else
+  if j == 41 then some "181" else
+  if j == 42 then some "182" else
+  if j == 43 then some "183" else
+  if j == 44 then some "184" else
+  if j == 45 then some "185" else
+  if j == 46 then some "186" else
+  if j == 47 then some "part:41/alcim:47 A szabálysértésekről szóló 1999. évi LXIX. törvény módosítása" else
+  if j == 48 then some "187" else
+  if j == 49 then some "part:41/alcim:48 A felnőttképzésről szóló 2001. évi CI. törvény módosítása" else
+  if j == 50 then some "188" else
+  if j == 51 then some "part:41/alcim:49 Az egyszerűsített foglalkoztatásról szóló 2010. évi LXXV. törvény módosítása" else
+  if j == 52 then some "189" else
+  if j == 53 then some "part:50" else
+  if j == 54 then some "190" else
+  if j == 55 then some "part:51" else
+  if j == 56 then some "191" else
+  if j == 57 then some "192" else
+  if j == 58 then some "193" else
+  if j == 59 then some "part:51/alcim:52 Az ágazati párbeszéd bizottságokról és a középszintű szociális párbeszéd" else
+  if j == 60 then some "194" else
+  if j == 61 then some "195" else
+  if j == 62 then some "196" else
+  if j == 63 then some "197" else
   none
 
 def p_2011_CXCI_c12 (j : Nat) : Option String :=
-  if j == 0 then some "part:### 107-111. §" else
+  if j == 0 then some "part:53" else
+  if j == 1 then some "198" else
+  if j == 2 then some "part:54" else
+  if j == 3 then some "199" else
+  if j == 4 then some "199/(1)" else
+  if j == 5 then some "199/(2)" else
+  if j == 6 then some "200" else
+  if j == 7 then some "part:55" else
+  if j == 8 then some "201" else
+  if j == 9 then some "part:### 55-65. §" else
+  if j == 10 then some "part:### 67-69. §" else
+  if j == 11 then some "part:### 70-71. §" else
+  if j == 12 then some "part:### 78-82. §" else
+  if j == 13 then some "part:### 84-89. §" else
+  if j == 14 then some "part:### 94-103. §" else
+  if j == 15 then some "part:### 107-111. §" else
   none
 
 def p_2011_CXCI (i : Nat) : Option String :=

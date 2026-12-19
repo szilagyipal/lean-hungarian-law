@@ -75,19 +75,21 @@ def p_2019_CXXIV_c0 (j : Nat) : Option String :=
 def p_2019_CXXIV_c1 (j : Nat) : Option String :=
   if j == 0 then some "7" else
   if j == 1 then some "fejezet:V MÓDOSÍTÓ RENDELKEZÉSEK" else
-  if j == 2 then some "8" else
-  if j == 3 then some "9" else
-  if j == 4 then some "10" else
-  if j == 5 then some "11" else
-  if j == 6 then some "12" else
-  if j == 7 then some "13" else
-  if j == 8 then some "14" else
-  if j == 9 then some "15" else
-  if j == 10 then some "16" else
-  if j == 11 then some "17" else
-  if j == 12 then some "18" else
-  if j == 13 then some "19" else
-  if j == 14 then some "20" else
+  if j == 2 then some "fejezet:V MÓDOSÍTÓ RENDELKEZÉSEK/alcim:1 A társasági adóról és az osztalékadóról szóló 1996. évi LXXXI. törvény" else
+  if j == 3 then some "8" else
+  if j == 4 then some "9" else
+  if j == 5 then some "10" else
+  if j == 6 then some "11" else
+  if j == 7 then some "12" else
+  if j == 8 then some "13" else
+  if j == 9 then some "fejezet:V MÓDOSÍTÓ RENDELKEZÉSEK/alcim:2 Az előadó-művészeti szervezetek támogatásáról és sajátos foglalkoztatási" else
+  if j == 10 then some "14" else
+  if j == 11 then some "15" else
+  if j == 12 then some "16" else
+  if j == 13 then some "17" else
+  if j == 14 then some "18" else
+  if j == 15 then some "19" else
+  if j == 16 then some "20" else
   none
 
 def p_2019_CXXIV (i : Nat) : Option String :=

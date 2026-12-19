@@ -167,63 +167,67 @@ def p_2020_CLXII_c2 (j : Nat) : Option String :=
   if j == 24 then some "alcim:6 A Rendőrségről szóló 1994. évi XXXIV. törvény módosítása" else
   if j == 25 then some "20" else
   if j == 26 then some "21" else
-  if j == 27 then some "22" else
-  if j == 28 then some "23" else
-  if j == 29 then some "24" else
-  if j == 30 then some "alcim:9 A nemzetiségek jogairól szóló 2011. évi CLXXIX. törvény módosítása" else
-  if j == 31 then some "25" else
-  if j == 32 then some "alcim:10 A Magyarország helyi önkormányzatairól szóló 2011. évi CLXXXIX. törvény" else
-  if j == 33 then some "26" else
-  if j == 34 then some "alcim:11 Az államháztartásról szóló 2011. évi CXCV. törvény módosítása" else
-  if j == 35 then some "27" else
-  if j == 36 then some "28" else
-  if j == 37 then some "alcim:12 A közszolgálati tisztviselőkről szóló 2011. évi CXCIX. törvény módosítása" else
-  if j == 38 then some "29" else
-  if j == 39 then some "30" else
-  if j == 40 then some "31" else
-  if j == 41 then some "32" else
-  if j == 42 then some "33" else
-  if j == 43 then some "34" else
-  if j == 44 then some "35" else
-  if j == 45 then some "36" else
-  if j == 46 then some "37" else
-  if j == 47 then some "38" else
-  if j == 48 then some "39" else
-  if j == 49 then some "40" else
-  if j == 50 then some "41" else
-  if j == 51 then some "42" else
-  if j == 52 then some "43" else
-  if j == 53 then some "44" else
-  if j == 54 then some "45" else
-  if j == 55 then some "46" else
-  if j == 56 then some "46/(1)" else
-  if j == 57 then some "46/(2)" else
-  if j == 58 then some "alcim:14 A kormányzati igazgatásról szóló 2018. évi CXXV. törvény módosítása" else
-  if j == 59 then some "47" else
-  if j == 60 then some "48" else
-  if j == 61 then some "49" else
-  if j == 62 then some "50" else
-  if j == 63 then some "51" else
+  if j == 27 then some "alcim:7 A személyazonosító jel helyébe lépő azonosítási módokról és az azonosító" else
+  if j == 28 then some "22" else
+  if j == 29 then some "alcim:8 A katasztrófavédelemről és a hozzá kapcsolódó egyes törvények módosításáról" else
+  if j == 30 then some "23" else
+  if j == 31 then some "24" else
+  if j == 32 then some "alcim:9 A nemzetiségek jogairól szóló 2011. évi CLXXIX. törvény módosítása" else
+  if j == 33 then some "25" else
+  if j == 34 then some "alcim:10 A Magyarország helyi önkormányzatairól szóló 2011. évi CLXXXIX. törvény" else
+  if j == 35 then some "26" else
+  if j == 36 then some "alcim:11 Az államháztartásról szóló 2011. évi CXCV. törvény módosítása" else
+  if j == 37 then some "27" else
+  if j == 38 then some "28" else
+  if j == 39 then some "alcim:12 A közszolgálati tisztviselőkről szóló 2011. évi CXCIX. törvény módosítása" else
+  if j == 40 then some "29" else
+  if j == 41 then some "30" else
+  if j == 42 then some "31" else
+  if j == 43 then some "32" else
+  if j == 44 then some "33" else
+  if j == 45 then some "alcim:13 A rendvédelmi feladatokat ellátó szervek hivatásos állományának szolgálati" else
+  if j == 46 then some "34" else
+  if j == 47 then some "35" else
+  if j == 48 then some "36" else
+  if j == 49 then some "37" else
+  if j == 50 then some "38" else
+  if j == 51 then some "39" else
+  if j == 52 then some "40" else
+  if j == 53 then some "41" else
+  if j == 54 then some "42" else
+  if j == 55 then some "43" else
+  if j == 56 then some "44" else
+  if j == 57 then some "45" else
+  if j == 58 then some "46" else
+  if j == 59 then some "46/(1)" else
+  if j == 60 then some "46/(2)" else
+  if j == 61 then some "alcim:14 A kormányzati igazgatásról szóló 2018. évi CXXV. törvény módosítása" else
+  if j == 62 then some "47" else
+  if j == 63 then some "48" else
   none
 
 def p_2020_CLXII_c3 (j : Nat) : Option String :=
-  if j == 0 then some "52" else
-  if j == 1 then some "53" else
-  if j == 2 then some "54" else
-  if j == 3 then some "55" else
-  if j == 4 then some "56" else
-  if j == 5 then some "alcim:16 Az egészségügyi szolgálati jogviszonyról szóló 2020. évi C. törvény módosítása" else
-  if j == 6 then some "57" else
-  if j == 7 then some "melleklet:1" else
-  if j == 8 then some "melleklet:2" else
-  if j == 9 then some "melleklet:3" else
-  if j == 10 then some "melleklet:4" else
-  if j == 11 then some "melleklet:5" else
-  if j == 12 then some "melleklet:6" else
-  if j == 13 then some "melleklet:7-a" else
-  if j == 14 then some "melleklet:7" else
-  if j == 15 then some "melleklet:8" else
-  if j == 16 then some "melleklet:9" else
+  if j == 0 then some "49" else
+  if j == 1 then some "50" else
+  if j == 2 then some "51" else
+  if j == 3 then some "52" else
+  if j == 4 then some "53" else
+  if j == 5 then some "alcim:15 A veszélyhelyzet megszűnésével összefüggő átmeneti szabályokról és a" else
+  if j == 6 then some "54" else
+  if j == 7 then some "55" else
+  if j == 8 then some "56" else
+  if j == 9 then some "alcim:16 Az egészségügyi szolgálati jogviszonyról szóló 2020. évi C. törvény módosítása" else
+  if j == 10 then some "57" else
+  if j == 11 then some "melleklet:1" else
+  if j == 12 then some "melleklet:2" else
+  if j == 13 then some "melleklet:3" else
+  if j == 14 then some "melleklet:4" else
+  if j == 15 then some "melleklet:5" else
+  if j == 16 then some "melleklet:6" else
+  if j == 17 then some "melleklet:7-a" else
+  if j == 18 then some "melleklet:7" else
+  if j == 19 then some "melleklet:8" else
+  if j == 20 then some "melleklet:9" else
   none
 
 def p_2020_CLXII (i : Nat) : Option String :=

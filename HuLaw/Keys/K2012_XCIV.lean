@@ -39,16 +39,17 @@ def p_2012_XCIV_c0 (j : Nat) : Option String :=
   if j == 30 then some "10/(2)/a" else
   if j == 31 then some "10/(2)/b" else
   if j == 32 then some "part:11-12. §" else
-  if j == 33 then some "13" else
-  if j == 34 then some "13/a" else
-  if j == 35 then some "13/b" else
-  if j == 36 then some "13/c" else
-  if j == 37 then some "part:11-12. §/alcim:4 Záró rendelkezések" else
-  if j == 38 then some "14" else
-  if j == 39 then some "14/(1)" else
-  if j == 40 then some "14/(2)" else
-  if j == 41 then some "14/(3)" else
-  if j == 42 then some "14/(4)" else
+  if j == 33 then some "part:11-12. §/alcim:3 A szabálysértésekről, a szabálysértési eljárásról és a szabálysértési" else
+  if j == 34 then some "13" else
+  if j == 35 then some "13/a" else
+  if j == 36 then some "13/b" else
+  if j == 37 then some "13/c" else
+  if j == 38 then some "part:11-12. §/alcim:4 Záró rendelkezések" else
+  if j == 39 then some "14" else
+  if j == 40 then some "14/(1)" else
+  if j == 41 then some "14/(2)" else
+  if j == 42 then some "14/(3)" else
+  if j == 43 then some "14/(4)" else
   none
 
 def p_2012_XCIV (i : Nat) : Option String :=

@@ -180,26 +180,27 @@ def p_2013_CCXLI_c2 (j : Nat) : Option String :=
   if j == 37 then some "31" else
   if j == 38 then some "fejezet:IV MÓDOSÍTÓ RENDELKEZÉSEK/alcim:5 A közszolgálati tisztviselőkről szóló 2011. évi CXCIX. törvény módosítása" else
   if j == 39 then some "32" else
-  if j == 40 then some "33" else
-  if j == 41 then some "34" else
-  if j == 42 then some "35" else
-  if j == 43 then some "36" else
-  if j == 44 then some "37" else
-  if j == 45 then some "38" else
-  if j == 46 then some "39" else
-  if j == 47 then some "fejezet:V ZÁRÓ RENDELKEZÉSEK" else
-  if j == 48 then some "40" else
-  if j == 49 then some "40/A" else
-  if j == 50 then some "40/A/(1)" else
-  if j == 51 then some "40/A/(2)" else
-  if j == 52 then some "40/A/(3)" else
-  if j == 53 then some "40/B" else
-  if j == 54 then some "40/B/(1)" else
-  if j == 55 then some "40/B/(2)" else
-  if j == 56 then some "40/C" else
-  if j == 57 then some "40/C/(1)" else
-  if j == 58 then some "40/C/(2)" else
-  if j == 59 then some "41" else
+  if j == 40 then some "fejezet:IV MÓDOSÍTÓ RENDELKEZÉSEK/alcim:6 Az elmúlt rendszer titkosszolgálati tevékenységének feltárásáról és az" else
+  if j == 41 then some "33" else
+  if j == 42 then some "34" else
+  if j == 43 then some "35" else
+  if j == 44 then some "36" else
+  if j == 45 then some "37" else
+  if j == 46 then some "38" else
+  if j == 47 then some "39" else
+  if j == 48 then some "fejezet:V ZÁRÓ RENDELKEZÉSEK" else
+  if j == 49 then some "40" else
+  if j == 50 then some "40/A" else
+  if j == 51 then some "40/A/(1)" else
+  if j == 52 then some "40/A/(2)" else
+  if j == 53 then some "40/A/(3)" else
+  if j == 54 then some "40/B" else
+  if j == 55 then some "40/B/(1)" else
+  if j == 56 then some "40/B/(2)" else
+  if j == 57 then some "40/C" else
+  if j == 58 then some "40/C/(1)" else
+  if j == 59 then some "40/C/(2)" else
+  if j == 60 then some "41" else
   none
 
 def p_2013_CCXLI (i : Nat) : Option String :=
