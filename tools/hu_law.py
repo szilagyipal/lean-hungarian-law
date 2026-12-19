@@ -677,6 +677,13 @@ def classify_heading(body: str) -> tuple[str, str, str]:
         if not number:
             return ("aside", "", "")
         return (kind, number, clean_title(match.group("title") or ""))
+    bare = re.fullmatch(r"(\d{1,3}(?:/[A-Z])?)\.", text)
+    if bare:
+        # `## 54.`: an alcím whose title the snapshot leaves out (a year such as
+        # `2001.` has four digits and is not one). Without this it
+        # fell through to the capitals test below, since digits are their own
+        # upper case, and became a part label that cleared the Fejezet above it.
+        return ("alcim", bare.group(1).upper(), "")
     numbered = re.match(r"^(\d+(?:/[A-Z])?)\.\s+(\S.*)$", text)
     if (
         numbered

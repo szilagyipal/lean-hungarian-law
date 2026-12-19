@@ -244,7 +244,9 @@ def golden() -> None:
             "10. a kitalált minták kezeléséről és a próbaadatok nyilvántartásáról "
             "szóló 2099. évi II. törvény módosítása",
             "aside",
-        ),
+        ),        # A heading printed as its number alone is an alcím with no title.
+        ("54.", "alcim"),
+        ("8/C.", "alcim"),
     ]
     failed = 0
     for text, expected in chapter_cases:
@@ -319,6 +321,53 @@ def golden() -> None:
         ("section parents", parents, {"1": "alcim:1 A kitalált példákról szóló 2099. évi II. törvény módosítása",
                                       "2": second, "3": second}),
         ("alcím citation", resolved, [("hit", second)]),
+    ]
+    # A bare `## 2.` under a Fejezet is alcím 2: the Fejezet stays on the path of
+    # the sections below it, and the Act's own citation of the alcím resolves.
+    # A titled alcím printed again as its bare number keeps its title.
+    bare_act = build_provisions(
+        read_units(
+            normalize(
+                "## I. Fejezet\n"
+                "## KITALÁLT RENDELKEZÉSEK\n"
+                "## 1. Kitalált alcím\n"
+                "1. § Kitalált szöveg.\n"
+                "## 2.\n"
+                "2. § Kitalált szöveg.\n"
+                "## 2.\n"
+                "3. § Ez a törvény – a 2. alcím kivételével – a kihirdetését követő napon lép hatályba.\n"
+                "## 3. Másik kitalált alcím\n"
+                "4. § Kitalált szöveg.\n"
+                "## 3.\n"
+                "5. § Kitalált szöveg.\n"
+            ),
+            False,
+        ),
+        "2099-II",
+        False,
+    )
+    bare_alcim = "fejezet:I KITALÁLT RENDELKEZÉSEK/alcim:2"
+    bare_heads = [prov.key for prov in bare_act if prov.kind not in {"act", "szakasz"}]
+    bare_parents = {prov.key: prov.parent for prov in bare_act if prov.kind == "szakasz"}
+    bare_host = Act(
+        key="2099-II", title="", year=2099, roman="II", edition_date="", edition_njt="",
+        amended_by="", njt_url="", path="", provs=bare_act,
+    )
+    cite_act(bare_host, {})
+    bare_resolved = [
+        classify_ref(ref, {bare_host.key: bare_host}, {})
+        for ref in bare_host.refs if ref.target.startswith("alcim:")
+    ]
+    third = "fejezet:I KITALÁLT RENDELKEZÉSEK/alcim:3 Másik kitalált alcím"
+    instrument_checks += [
+        ("bare alcím keys", bare_heads, [
+            "fejezet:I KITALÁLT RENDELKEZÉSEK",
+            "fejezet:I KITALÁLT RENDELKEZÉSEK/alcim:1 Kitalált alcím",
+            bare_alcim,
+            third,
+        ]),
+        ("bare alcím parents", [bare_parents[key] for key in ("2", "3", "5")], [bare_alcim, bare_alcim, third]),
+        ("bare alcím citation", bare_resolved, [("hit", bare_alcim)]),
     ]
     for label, got, expected in instrument_checks:
         if got != expected:
