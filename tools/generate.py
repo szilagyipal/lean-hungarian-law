@@ -449,12 +449,38 @@ def golden() -> None:
             "b) Második példa.\n"
             "(2) a) Harmadik példa.\n"
             "aa) Alpont példa.\n"
-            "(3) Bevezető szöveg a) nélkül.\n",
+            "(3) Bevezető szöveg a) nélkül.\n"
+            "(4) a) [Hatályon kívül helyezte: kitalált törvény.]\n"
+            "b) [Hatályon kívül helyezte: kitalált törvény.]\n",
             False,
         ),
         "2099-I",
         False,
     )
+    # The paragraph's words are in its points: (1) and (2) are not vacant, and
+    # (4), whose points are all repeal notes, is.
+    inline_vacant = sorted(
+        prov.key for prov in inline if prov.kind in {"bekezdes", "pont", "alpont"} and prov.vacant
+    )
+    if inline_vacant != ["7/(4)", "7/(4)/a", "7/(4)/b"]:
+        failed += 1
+        print("FAIL inline first point vacancy", inline_vacant)
+    # A quoted treaty repeats `(1)` under each Article. Each point makes only the
+    # paragraph just above it live; the index keeps the first of a repeated key.
+    repeated = build_provisions(
+        read_units(
+            "8. § Kitalált szerződés.\n"
+            "(1) a) Első cikk szövege.\n"
+            "(1) a) [Hatályon kívül helyezte: kitalált törvény.]\n",
+            False,
+        ),
+        "2099-I",
+        False,
+    )
+    repeated_vacancy = [(prov.key, prov.vacant) for prov in repeated if prov.kind in {"bekezdes", "pont"}]
+    if repeated_vacancy != [("8/(1)", False), ("8/(1)/a", False)]:
+        failed += 1
+        print("FAIL repeated paragraph vacancy", repeated_vacancy)
     inline_tree = {
         prov.key: (prov.kind, prov.parent)
         for prov in inline
@@ -468,6 +494,9 @@ def golden() -> None:
         "7/(2)/a": ("pont", "7/(2)"),
         "7/(2)/a/aa": ("alpont", "7/(2)/a"),
         "7/(3)": ("bekezdes", "7"),
+        "7/(4)": ("bekezdes", "7"),
+        "7/(4)/a": ("pont", "7/(4)"),
+        "7/(4)/b": ("pont", "7/(4)"),
     }
     if inline_tree != expected_inline_tree:
         failed += 1
@@ -500,6 +529,11 @@ def golden() -> None:
     if got != [("hit", "7/(1)/a")]:
         failed += 1
         print("FAIL inline first point resolution", got)
+    refs = cite_text("a 7. § (1) bekezdése", "2099-I", "9", "9", {}, False, False)
+    got = [classify_ref(ref, {"2099-I": inline_act}, {}) for ref in refs]
+    if got != [("hit", "7/(1)")]:
+        failed += 1
+        print("FAIL inline paragraph is not vacant", got)
     hits = structural_hits(titled, "fejezet:XI")
     if hits != ["fejezet:XI A FIATALKORÚAKRA VONATKOZÓ RENDELKEZÉSEK"]:
         failed += 1
