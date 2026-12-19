@@ -113,12 +113,26 @@ point from that line. For example, in Act `1999-LXXXII`, site `2/(8)/b` cites
 `a) pontban`; the target is now `2/(8)/a`. All six previously unresolved rows
 in that Act resolve after the change.
 
-On the pinned snapshot, this adds 50 point keys. References the parser kept rise
-from 247,707 to 247,741, resolved references from 216,495 to 216,525, and
-missing-provision rows fall from 22,632 to 22,617. Citations inside quoted
-treaty text rise from 1,885 to 1,904 as the point text is classified with its
-new node. `tools/generate.py golden` covers the inline form, its nested
-subpoint, and resolution to the new point key.
+The paragraph opened this way has no words of its own: they are in its
+points. A paragraph or point was vacant when its own text was empty, so these
+paragraphs would have been reported as vacant or a repeal placeholder. In
+`1999-LXXXII`, 2. § (1)–(4) would have been: 19 citations of them would have
+moved from `hit` to `hit_vacant`, and 8 new ones would have been counted as
+vacant. A paragraph or point is now
+vacant only when its own text is empty and every point under it is vacant, as
+a section already was. A quoted treaty can repeat `(1)` under each Article, so
+each point counts for the nearest paragraph above it. The same rule corrects
+seven citations on `main` that named a paragraph or point printed as a bare
+label on its own line with its points below it, such as `1998-XC` 47. § (4).
+
+Against `main` after the alcím change, on the pinned snapshot: 50 point keys
+are added. References the parser kept rise from 247,707 to 247,741, resolved
+references from 216,858 to 216,888, and missing-provision rows fall from
+22,269 to 22,254. Vacant hits fall from 11,834 to 11,827. Citations inside
+quoted treaty text rise from 1,885 to 1,904 as the point text is classified
+with its new node. `tools/generate.py golden` covers the inline form, its
+nested subpoint, resolution to the new point key, a paragraph whose points
+are all repeal notes, and a repeated paragraph number.
 
 ## Read by hand, and what they were
 
