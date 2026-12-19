@@ -12,11 +12,12 @@ def p_2009_XXVI_c0 (j : Nat) : Option String :=
   if j == 3 then some "2" else
   if j == 4 then some "2/(1)" else
   if j == 5 then some "2/(2)" else
-  if j == 6 then some "2/(1)/b" else
-  if j == 7 then some "3" else
-  if j == 8 then some "3/(1)" else
-  if j == 9 then some "3/(2)" else
-  if j == 10 then some "3/(3)" else
+  if j == 6 then some "2/(1)/a" else
+  if j == 7 then some "2/(1)/b" else
+  if j == 8 then some "3" else
+  if j == 9 then some "3/(1)" else
+  if j == 10 then some "3/(2)" else
+  if j == 11 then some "3/(3)" else
   none
 
 def p_2009_XXVI (i : Nat) : Option String :=

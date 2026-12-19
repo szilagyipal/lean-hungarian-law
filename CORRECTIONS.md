@@ -103,6 +103,37 @@ target, and the ambiguous and vacant counts are unchanged. In `2024-LXXXIV`,
 nine of the ten labels now resolve. Alcím 54 is printed as a bare `## 54.`
 and still misses (see the limits below).
 
+## A point on the same line as its paragraph
+
+A paragraph line can carry its first lettered point directly after the paragraph
+number, as in `(1) a)`. The parser previously kept the whole remainder as the
+paragraph text, so the point key was absent and later points or subpoints could
+be attached to the wrong parent. It now creates the paragraph and its first
+point from that line. For example, in Act `1999-LXXXII`, site `2/(8)/b` cites
+`a) pontban`; the target is now `2/(8)/a`. All six previously unresolved rows
+in that Act resolve after the change.
+
+The paragraph opened this way has no words of its own: they are in its
+points. A paragraph or point was vacant when its own text was empty, so these
+paragraphs would have been reported as vacant or a repeal placeholder. In
+`1999-LXXXII`, 2. § (1)–(4) would have been: 19 citations of them would have
+moved from `hit` to `hit_vacant`, and 8 new ones would have been counted as
+vacant. A paragraph or point is now
+vacant only when its own text is empty and every point under it is vacant, as
+a section already was. A quoted treaty can repeat `(1)` under each Article, so
+each point counts for the nearest paragraph above it. The same rule corrects
+seven citations on `main` that named a paragraph or point printed as a bare
+label on its own line with its points below it, such as `1998-XC` 47. § (4).
+
+Against `main` after the alcím change, on the pinned snapshot: 50 point keys
+are added. References the parser kept rise from 247,707 to 247,741, resolved
+references from 216,858 to 216,888, and missing-provision rows fall from
+22,269 to 22,254. Vacant hits fall from 11,834 to 11,827. Citations inside
+quoted treaty text rise from 1,885 to 1,904 as the point text is classified
+with its new node. `tools/generate.py golden` covers the inline form, its
+nested subpoint, resolution to the new point key, a paragraph whose points
+are all repeal notes, and a repeated paragraph number.
+
 ## Read by hand, and what they were
 
 The samples below were read in the snapshot. Two of them were also read on the NJT page named. They are not counted as defects in the Acts.

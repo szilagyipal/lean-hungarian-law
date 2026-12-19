@@ -2802,14 +2802,15 @@ def lookup_a_2000_V (act : String) : Nat → Option String :=
 
 def refs_a_2000_V_c0 : Array Ref :=
 #[
-  { site := "2", targetAct := "2000-V", target := "resz:I", actPos := 458, provPos := 50 },
+  { site := "2", targetAct := "2000-V", target := "resz:I", actPos := 458, provPos := 51 },
   { site := "2/(4)", targetAct := "2000-V", target := "2/(3)", actPos := 458, provPos := 7 },
-  { site := "2/(4)/b", targetAct := "2000-V", target := "2/(4)/a", actPos := 458, provPos := 50 },
+  { site := "2/(4)/a", targetAct := "2000-V", target := "2/(2)/d", actPos := 458, provPos := 18 },
+  { site := "2/(4)/b", targetAct := "2000-V", target := "2/(4)/a", actPos := 458, provPos := 19 },
   { site := "2/(5)", targetAct := "2000-V", target := "2/(4)", actPos := 458, provPos := 8 },
   { site := "2/(5)", targetAct := "2000-V", target := "2/(2)/d", actPos := 458, provPos := 18 },
   { site := "2/(1)/b", targetAct := "2000-V", target := "2/(4)", actPos := 458, provPos := 8 },
   { site := "2/(1)/c", targetAct := "2000-V", target := "2/(3)", actPos := 458, provPos := 7 },
-  { site := "2/(7)", targetAct := "2000-V", target := "resz:II", actPos := 458, provPos := 50 },
+  { site := "2/(7)", targetAct := "2000-V", target := "resz:II", actPos := 458, provPos := 51 },
 ]
 
 def refs_a_2000_V : Array Ref :=
@@ -2817,9 +2818,8 @@ def refs_a_2000_V : Array Ref :=
 
 def faults_a_2000_V_c0 : Array Ref :=
 #[
-  { site := "2", targetAct := "2000-V", target := "resz:I", actPos := 458, provPos := 50 },
-  { site := "2/(4)/b", targetAct := "2000-V", target := "2/(4)/a", actPos := 458, provPos := 50 },
-  { site := "2/(7)", targetAct := "2000-V", target := "resz:II", actPos := 458, provPos := 50 },
+  { site := "2", targetAct := "2000-V", target := "resz:I", actPos := 458, provPos := 51 },
+  { site := "2/(7)", targetAct := "2000-V", target := "resz:II", actPos := 458, provPos := 51 },
 ]
 
 def faults_a_2000_V : Array Ref :=

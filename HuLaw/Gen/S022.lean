@@ -676,17 +676,17 @@ def lookup_a_2008_LXXVII (act : String) : Nat → Option String :=
 
 def refs_a_2008_LXXVII_c0 : Array Ref :=
 #[
-  { site := "5/(1)", targetAct := "2008-LXXVII", target := "5/(2)", actPos := 888, provPos := 29 },
+  { site := "5/(1)", targetAct := "2008-LXXVII", target := "5/(2)", actPos := 888, provPos := 31 },
   { site := "5/(2)", targetAct := "2008-LXXVII", target := "2", actPos := 888, provPos := 2 },
   { site := "5/(2)", targetAct := "2008-LXXVII", target := "3", actPos := 888, provPos := 3 },
-  { site := "5/(2)", targetAct := "2008-LXXVII", target := "5/(1)", actPos := 888, provPos := 28 },
+  { site := "5/(2)", targetAct := "2008-LXXVII", target := "5/(1)", actPos := 888, provPos := 30 },
   { site := "5/(3)", targetAct := "2008-LXXVII", target := "2", actPos := 888, provPos := 2 },
   { site := "5/(3)", targetAct := "2008-LXXVII", target := "3", actPos := 888, provPos := 3 },
-  { site := "5/(3)", targetAct := "2008-LXXVII", target := "5/(4)", actPos := 888, provPos := 31 },
-  { site := "5/(3)", targetAct := "2008-LXXVII", target := "5/(5)", actPos := 888, provPos := 32 },
-  { site := "5/(5)", targetAct := "2008-LXXVII", target := "4", actPos := 888, provPos := 26 },
-  { site := "5/(5)", targetAct := "2008-LXXVII", target := "5/(4)", actPos := 888, provPos := 31 },
-  { site := "5/(5)", targetAct := "2008-LXXVII", target := "5/(1)", actPos := 888, provPos := 28 },
+  { site := "5/(3)", targetAct := "2008-LXXVII", target := "5/(4)", actPos := 888, provPos := 33 },
+  { site := "5/(3)", targetAct := "2008-LXXVII", target := "5/(5)", actPos := 888, provPos := 34 },
+  { site := "5/(5)", targetAct := "2008-LXXVII", target := "4", actPos := 888, provPos := 28 },
+  { site := "5/(5)", targetAct := "2008-LXXVII", target := "5/(4)", actPos := 888, provPos := 33 },
+  { site := "5/(5)", targetAct := "2008-LXXVII", target := "5/(1)", actPos := 888, provPos := 30 },
   { site := "5/(6)", targetAct := "2003-CXXX", target := "fejezet:III", actPos := 2048, provPos := 0 },
   { site := "5/(6)", targetAct := "2003-CXXX", target := "act", actPos := 2048, provPos := 0 },
 ]
@@ -2671,10 +2671,10 @@ def lookup_a_2009_XXVI (act : String) : Nat → Option String :=
 
 def refs_a_2009_XXVI_c0 : Array Ref :=
 #[
-  { site := "2/(1)/b", targetAct := "2009-XXVI", target := "2/(2)/b", actPos := 913, provPos := 11 },
-  { site := "2/(1)/b", targetAct := "2009-XXVI", target := "2/(2)/c", actPos := 913, provPos := 11 },
-  { site := "2/(1)/b", targetAct := "2009-XXVI", target := "2/(7)", actPos := 913, provPos := 11 },
-  { site := "2/(1)/b", targetAct := "2009-XXVI", target := "2/(1)/a", actPos := 913, provPos := 11 },
+  { site := "2/(1)/b", targetAct := "2009-XXVI", target := "2/(2)/b", actPos := 913, provPos := 12 },
+  { site := "2/(1)/b", targetAct := "2009-XXVI", target := "2/(2)/c", actPos := 913, provPos := 12 },
+  { site := "2/(1)/b", targetAct := "2009-XXVI", target := "2/(7)", actPos := 913, provPos := 12 },
+  { site := "2/(1)/b", targetAct := "2009-XXVI", target := "2/(1)/a", actPos := 913, provPos := 6 },
 ]
 
 def refs_a_2009_XXVI : Array Ref :=
@@ -2682,10 +2682,9 @@ def refs_a_2009_XXVI : Array Ref :=
 
 def faults_a_2009_XXVI_c0 : Array Ref :=
 #[
-  { site := "2/(1)/b", targetAct := "2009-XXVI", target := "2/(2)/b", actPos := 913, provPos := 11 },
-  { site := "2/(1)/b", targetAct := "2009-XXVI", target := "2/(2)/c", actPos := 913, provPos := 11 },
-  { site := "2/(1)/b", targetAct := "2009-XXVI", target := "2/(7)", actPos := 913, provPos := 11 },
-  { site := "2/(1)/b", targetAct := "2009-XXVI", target := "2/(1)/a", actPos := 913, provPos := 11 },
+  { site := "2/(1)/b", targetAct := "2009-XXVI", target := "2/(2)/b", actPos := 913, provPos := 12 },
+  { site := "2/(1)/b", targetAct := "2009-XXVI", target := "2/(2)/c", actPos := 913, provPos := 12 },
+  { site := "2/(1)/b", targetAct := "2009-XXVI", target := "2/(7)", actPos := 913, provPos := 12 },
 ]
 
 def faults_a_2009_XXVI : Array Ref :=

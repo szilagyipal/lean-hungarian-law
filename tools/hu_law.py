@@ -1029,7 +1029,17 @@ def body_provs(sec: str, lines: list[str], quoted: bool) -> tuple[list[Prov], st
             pont = ""
             paragraph_key = f"{sec}/({bek})"
             numbered_parent = paragraph_key if bek.lower() in unique_paragraphs else sec
-            current = (paragraph_key, "bekezdes", bek, [bek_m.group(2)])
+            rest = bek_m.group(2)
+            inline = PONT_LINE_RE.match(rest)
+            if inline:
+                # `(1) a) ...` opens the paragraph and its first lettered point.
+                current = (paragraph_key, "bekezdes", bek, [""])
+                close_child()
+                pont = inline.group(1).lower()
+                key = f"{paragraph_key}/{pont}"
+                current = (key, "pont", pont, [inline.group(2)])
+            else:
+                current = (paragraph_key, "bekezdes", bek, [rest])
             continue
         if al_m and pont:
             close_child()
@@ -1068,6 +1078,18 @@ def body_provs(sec: str, lines: list[str], quoted: bool) -> tuple[list[Prov], st
             parent = key.rsplit("/", 1)[0]
         vacant = operative_text(text) == ""
         provs.append(Prov(key=key, kind=kind, parent=parent, vacant=vacant, quoted=quoted, text=text, label=label))
+    # A paragraph or point with no words of its own is vacant only if everything
+    # under it is: `(1) a) ...` puts the paragraph's whole text in its points.
+    # Children follow their parents, so a reverse pass carries a live alpont up
+    # to its point and then to its paragraph. A quoted treaty can repeat a key
+    # (`(1)` in each Article): the parent is the nearest one above the child.
+    live_parents: set[str] = set()
+    for prov in reversed(provs):
+        if prov.key in live_parents:
+            prov.vacant = False
+            live_parents.discard(prov.key)
+        if not prov.vacant:
+            live_parents.add(prov.parent)
     return provs, "\n".join(intro).strip()
 
 

@@ -32,22 +32,23 @@ def p_1997_XLIV_c0 (j : Nat) : Option String :=
   if j == 23 then some "2/n:13" else
   if j == 24 then some "2/n:14" else
   if j == 25 then some "2/n:15" else
-  if j == 26 then some "2/(1)/b" else
-  if j == 27 then some "2/(9)" else
-  if j == 28 then some "2/(10)" else
-  if j == 29 then some "2/(11)" else
-  if j == 30 then some "2/(12)" else
-  if j == 31 then some "2/n:16" else
-  if j == 32 then some "2/n:17" else
-  if j == 33 then some "2/n:18" else
-  if j == 34 then some "2/n:19" else
-  if j == 35 then some "2/n:20" else
-  if j == 36 then some "2/n:21" else
-  if j == 37 then some "2/n:22" else
-  if j == 38 then some "2/n:23" else
-  if j == 39 then some "2/n:24" else
-  if j == 40 then some "2/n:25" else
-  if j == 41 then some "3" else
+  if j == 26 then some "2/(1)/a" else
+  if j == 27 then some "2/(1)/b" else
+  if j == 28 then some "2/(9)" else
+  if j == 29 then some "2/(10)" else
+  if j == 30 then some "2/(11)" else
+  if j == 31 then some "2/(12)" else
+  if j == 32 then some "2/n:16" else
+  if j == 33 then some "2/n:17" else
+  if j == 34 then some "2/n:18" else
+  if j == 35 then some "2/n:19" else
+  if j == 36 then some "2/n:20" else
+  if j == 37 then some "2/n:21" else
+  if j == 38 then some "2/n:22" else
+  if j == 39 then some "2/n:23" else
+  if j == 40 then some "2/n:24" else
+  if j == 41 then some "2/n:25" else
+  if j == 42 then some "3" else
   none
 
 def p_1997_XLIV (i : Nat) : Option String :=
