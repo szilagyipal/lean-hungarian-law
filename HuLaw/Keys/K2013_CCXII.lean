@@ -1183,78 +1183,94 @@ def p_2013_CCXII_c17 (j : Nat) : Option String :=
   if j == 35 then some "120/(1)" else
   if j == 36 then some "120/(3)" else
   if j == 37 then some "120/(4)" else
-  if j == 38 then some "121" else
-  if j == 39 then some "122" else
-  if j == 40 then some "123" else
-  if j == 41 then some "124" else
-  if j == 42 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:26 A bírósági végrehajtásról szóló 1994. évi LIII. törvény módosítása" else
-  if j == 43 then some "125" else
-  if j == 44 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:27 A termőföldről szóló 1994. évi LV. törvény hatályon kívül helyezése" else
-  if j == 45 then some "126" else
-  if j == 46 then some "126/(1)" else
-  if j == 47 then some "126/(1)/a" else
-  if j == 48 then some "126/(1)/b" else
-  if j == 49 then some "126/(1)/c" else
-  if j == 50 then some "126/(1)/d" else
-  if j == 51 then some "126/(1)/e" else
-  if j == 52 then some "126/(1)/f" else
-  if j == 53 then some "126/(1)/g" else
-  if j == 54 then some "126/(1)/h" else
-  if j == 55 then some "126/(1)/i" else
-  if j == 56 then some "126/(1)/j" else
-  if j == 57 then some "126/(1)/k" else
-  if j == 58 then some "126/(1)/l" else
-  if j == 59 then some "126/(1)/m" else
-  if j == 60 then some "126/(1)/n" else
-  if j == 61 then some "126/(1)/o" else
-  if j == 62 then some "126/(2)" else
-  if j == 63 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:28 Az erdőbirtokossági társulatról szóló 1994. évi XLIX. törvény módosítása" else
+  if j == 38 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:22 A tulajdonviszonyok rendezése érdekében, az állam által az állampolgárok" else
+  if j == 39 then some "121" else
+  if j == 40 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:23 A csődeljárásról és a felszámolási eljárásról szóló 1991. évi XLIX. törvény" else
+  if j == 41 then some "122" else
+  if j == 42 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:24 A földrendező és a földkiadó bizottságokról szóló 1993. évi II. törvény" else
+  if j == 43 then some "123" else
+  if j == 44 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:25 A lakások és helyiségek bérletére, valamint az elidegenítésükre vonatkozó" else
+  if j == 45 then some "124" else
+  if j == 46 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:26 A bírósági végrehajtásról szóló 1994. évi LIII. törvény módosítása" else
+  if j == 47 then some "125" else
+  if j == 48 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:27 A termőföldről szóló 1994. évi LV. törvény hatályon kívül helyezése" else
+  if j == 49 then some "126" else
+  if j == 50 then some "126/(1)" else
+  if j == 51 then some "126/(1)/a" else
+  if j == 52 then some "126/(1)/b" else
+  if j == 53 then some "126/(1)/c" else
+  if j == 54 then some "126/(1)/d" else
+  if j == 55 then some "126/(1)/e" else
+  if j == 56 then some "126/(1)/f" else
+  if j == 57 then some "126/(1)/g" else
+  if j == 58 then some "126/(1)/h" else
+  if j == 59 then some "126/(1)/i" else
+  if j == 60 then some "126/(1)/j" else
+  if j == 61 then some "126/(1)/k" else
+  if j == 62 then some "126/(1)/l" else
+  if j == 63 then some "126/(1)/m" else
   none
 
 def p_2013_CCXII_c18 (j : Nat) : Option String :=
-  if j == 0 then some "127" else
-  if j == 1 then some "128" else
-  if j == 2 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:30 A vízgazdálkodásról szóló 1995. évi LVII. törvény módosítása" else
-  if j == 3 then some "129" else
-  if j == 4 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:31 A személyi jövedelemadóról szóló 1995. évi CXVII. törvény módosítása" else
-  if j == 5 then some "130" else
-  if j == 6 then some "130/A" else
-  if j == 7 then some "131" else
-  if j == 8 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:33 A természet védelméről szóló 1996. évi LIII. törvény módosítása" else
-  if j == 9 then some "132" else
-  if j == 10 then some "133" else
-  if j == 11 then some "133/(1)" else
-  if j == 12 then some "133/(2)" else
-  if j == 13 then some "134" else
-  if j == 14 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:36 Az ingatlan-nyilvántartásról szóló 1997. évi CXLI. törvény módosítása" else
-  if j == 15 then some "135" else
-  if j == 16 then some "135/(1)" else
-  if j == 17 then some "135/(4)" else
-  if j == 18 then some "135/(5)" else
-  if j == 19 then some "135/(6)" else
-  if j == 20 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:37 Az adózás rendjéről szóló 2003. évi XCII. törvény módosítása" else
-  if j == 21 then some "136" else
-  if j == 22 then some "137" else
-  if j == 23 then some "138" else
-  if j == 24 then some "139" else
-  if j == 25 then some "140" else
-  if j == 26 then some "140/(1)" else
-  if j == 27 then some "140/(2)" else
-  if j == 28 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:42 A hagyatéki eljárásról szóló 2010. évi XXXVIII. törvény módosítása" else
-  if j == 29 then some "141" else
-  if j == 30 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:43 A Nemzeti Földalapról szóló 2010. évi LXXXVII. törvény módosítása" else
-  if j == 31 then some "142" else
-  if j == 32 then some "142/(1)" else
-  if j == 33 then some "142/(4)" else
-  if j == 34 then some "142/(5)" else
-  if j == 35 then some "143" else
-  if j == 36 then some "144" else
-  if j == 37 then some "145" else
-  if j == 38 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:47 A Büntető Törvénykönyvről szóló 2012. évi C. törvény módosítása" else
-  if j == 39 then some "146" else
-  if j == 40 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:48 A hegyközségekről szóló 2012. évi CCXIX. törvény módosítása" else
-  if j == 41 then some "147" else
-  if j == 42 then some "148" else
+  if j == 0 then some "126/(1)/n" else
+  if j == 1 then some "126/(1)/o" else
+  if j == 2 then some "126/(2)" else
+  if j == 3 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:28 Az erdőbirtokossági társulatról szóló 1994. évi XLIX. törvény módosítása" else
+  if j == 4 then some "127" else
+  if j == 5 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:29 A környezet védelmének általános szabályairól szóló 1995. évi LIII. törvény" else
+  if j == 6 then some "128" else
+  if j == 7 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:30 A vízgazdálkodásról szóló 1995. évi LVII. törvény módosítása" else
+  if j == 8 then some "129" else
+  if j == 9 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:31 A személyi jövedelemadóról szóló 1995. évi CXVII. törvény módosítása" else
+  if j == 10 then some "130" else
+  if j == 11 then some "130/A" else
+  if j == 12 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:32 A személyazonosító jel helyébe lépő azonosítási módokról és az azonosító" else
+  if j == 13 then some "131" else
+  if j == 14 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:33 A természet védelméről szóló 1996. évi LIII. törvény módosítása" else
+  if j == 15 then some "132" else
+  if j == 16 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:34 Az illetékekről szóló 1990. évi XCIII. törvény módosításáról, valamint a" else
+  if j == 17 then some "133" else
+  if j == 18 then some "133/(1)" else
+  if j == 19 then some "133/(2)" else
+  if j == 20 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:35 A jelzálog-hitelintézetről és a jelzáloglevélről szóló 1997. évi XXX. törvény" else
+  if j == 21 then some "134" else
+  if j == 22 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:36 Az ingatlan-nyilvántartásról szóló 1997. évi CXLI. törvény módosítása" else
+  if j == 23 then some "135" else
+  if j == 24 then some "135/(1)" else
+  if j == 25 then some "135/(4)" else
+  if j == 26 then some "135/(5)" else
+  if j == 27 then some "135/(6)" else
+  if j == 28 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:37 Az adózás rendjéről szóló 2003. évi XCII. törvény módosítása" else
+  if j == 29 then some "136" else
+  if j == 30 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:38 A Magyar Köztársaság gyorsforgalmi közúthálózatának közérdekűségéről és" else
+  if j == 31 then some "137" else
+  if j == 32 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:39 A közigazgatási hatósági eljárás és szolgáltatás általános szabályairól szóló" else
+  if j == 33 then some "138" else
+  if j == 34 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:40 Az élelmiszerláncról és hatósági felügyeletéről szóló 2008. évi XLVI. törvény" else
+  if j == 35 then some "139" else
+  if j == 36 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:41 Az erdőről, az erdő védelméről és az erdőgazdálkodásról szóló 2009. évi" else
+  if j == 37 then some "140" else
+  if j == 38 then some "140/(1)" else
+  if j == 39 then some "140/(2)" else
+  if j == 40 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:42 A hagyatéki eljárásról szóló 2010. évi XXXVIII. törvény módosítása" else
+  if j == 41 then some "141" else
+  if j == 42 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:43 A Nemzeti Földalapról szóló 2010. évi LXXXVII. törvény módosítása" else
+  if j == 43 then some "142" else
+  if j == 44 then some "142/(1)" else
+  if j == 45 then some "142/(4)" else
+  if j == 46 then some "142/(5)" else
+  if j == 47 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:44 A mezőgazdasági termelést érintő időjárási és más természeti kockázatok" else
+  if j == 48 then some "143" else
+  if j == 49 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:45 Az igazságügyi és közigazgatási tárgyú törvények módosításáról szóló 2012." else
+  if j == 50 then some "144" else
+  if j == 51 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:46 A Magyar Agrár-, Élelmiszergazdasági és Vidékfejlesztési Kamaráról szóló" else
+  if j == 52 then some "145" else
+  if j == 53 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:47 A Büntető Törvénykönyvről szóló 2012. évi C. törvény módosítása" else
+  if j == 54 then some "146" else
+  if j == 55 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:48 A hegyközségekről szóló 2012. évi CCXIX. törvény módosítása" else
+  if j == 56 then some "147" else
+  if j == 57 then some "part:A RIZSTELEPEKRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK/fejezet:XX MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/alcim:49 A mező- és erdőgazdasági földek forgalmáról szóló 2013. évi CXXII. törvény" else
+  if j == 58 then some "148" else
   none
 
 def p_2013_CCXII (i : Nat) : Option String :=

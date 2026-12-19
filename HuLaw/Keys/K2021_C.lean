@@ -783,36 +783,40 @@ def p_2021_C_c11 (j : Nat) : Option String :=
   if j == 37 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/fejezet:XVIII JOGHARMONIZÁCIÓS ZÁRADÉK" else
   if j == 38 then some "95" else
   if j == 39 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/fejezet:XIX MÓDOSÍTÓ RENDELKEZÉSEK" else
-  if j == 40 then some "96" else
-  if j == 41 then some "96/(1)" else
-  if j == 42 then some "96/(2)" else
-  if j == 43 then some "96/(3)" else
-  if j == 44 then some "97" else
-  if j == 45 then some "97/(1)" else
-  if j == 46 then some "97/(2)" else
-  if j == 47 then some "97/(3)" else
-  if j == 48 then some "98" else
-  if j == 49 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/fejezet:XIX MÓDOSÍTÓ RENDELKEZÉSEK/alcim:52 A kulturális örökség védelméről szóló 2001. évi LXIV. törvény módosítása" else
-  if j == 50 then some "99" else
-  if j == 51 then some "100" else
-  if j == 52 then some "101" else
-  if j == 53 then some "102" else
-  if j == 54 then some "103" else
-  if j == 55 then some "104" else
-  if j == 56 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/fejezet:XIX MÓDOSÍTÓ RENDELKEZÉSEK/alcim:54 A Polgári Törvénykönyvről szóló 2013. évi V. törvény módosítása" else
-  if j == 57 then some "105" else
-  if j == 58 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/fejezet:XX HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK" else
-  if j == 59 then some "106" else
-  if j == 60 then some "106/(1)" else
-  if j == 61 then some "106/(2)" else
-  if j == 62 then some "106/(3)" else
-  if j == 63 then some "106/(3)/a" else
+  if j == 40 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/fejezet:XIX MÓDOSÍTÓ RENDELKEZÉSEK/alcim:49 A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi" else
+  if j == 41 then some "96" else
+  if j == 42 then some "96/(1)" else
+  if j == 43 then some "96/(2)" else
+  if j == 44 then some "96/(3)" else
+  if j == 45 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/fejezet:XIX MÓDOSÍTÓ RENDELKEZÉSEK/alcim:50 A személyazonosító jel helyébe lépő azonosítási módokról és az azonosító" else
+  if j == 46 then some "97" else
+  if j == 47 then some "97/(1)" else
+  if j == 48 then some "97/(2)" else
+  if j == 49 then some "97/(3)" else
+  if j == 50 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/fejezet:XIX MÓDOSÍTÓ RENDELKEZÉSEK/alcim:51 Az illetékekről szóló 1990. évi XCIII. törvény módosításáról, valamint a" else
+  if j == 51 then some "98" else
+  if j == 52 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/fejezet:XIX MÓDOSÍTÓ RENDELKEZÉSEK/alcim:52 A kulturális örökség védelméről szóló 2001. évi LXIV. törvény módosítása" else
+  if j == 53 then some "99" else
+  if j == 54 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/fejezet:XIX MÓDOSÍTÓ RENDELKEZÉSEK/alcim:53 A földmérési és térképészeti tevékenységről szóló 2012. évi XLVI. törvény" else
+  if j == 55 then some "100" else
+  if j == 56 then some "101" else
+  if j == 57 then some "102" else
+  if j == 58 then some "103" else
+  if j == 59 then some "104" else
+  if j == 60 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/fejezet:XIX MÓDOSÍTÓ RENDELKEZÉSEK/alcim:54 A Polgári Törvénykönyvről szóló 2013. évi V. törvény módosítása" else
+  if j == 61 then some "105" else
+  if j == 62 then some "resz:5 ZÁRÓ RENDELKEZÉSEK/fejezet:XX HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK" else
+  if j == 63 then some "106" else
   none
 
 def p_2021_C_c12 (j : Nat) : Option String :=
-  if j == 0 then some "106/(3)/b" else
-  if j == 1 then some "106/(3)/c" else
-  if j == 2 then some "melleklet:1" else
+  if j == 0 then some "106/(1)" else
+  if j == 1 then some "106/(2)" else
+  if j == 2 then some "106/(3)" else
+  if j == 3 then some "106/(3)/a" else
+  if j == 4 then some "106/(3)/b" else
+  if j == 5 then some "106/(3)/c" else
+  if j == 6 then some "melleklet:1" else
   none
 
 def p_2021_C (i : Nat) : Option String :=

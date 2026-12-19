@@ -1259,40 +1259,52 @@ def p_2015_CV_c18 (j : Nat) : Option String :=
   if j == 44 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK" else
   if j == 45 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:45 Az illetékekről szóló 1990. évi XCIII. törvény módosítása" else
   if j == 46 then some "107" else
-  if j == 47 then some "108" else
-  if j == 48 then some "109" else
-  if j == 49 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:48 A bírósági végrehajtásról szóló 1994. évi LIII. törvény módosítása" else
-  if j == 50 then some "110" else
-  if j == 51 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:49 A személyi jövedelemadóról szóló 1995. évi CXVII. törvény módosítása" else
-  if j == 52 then some "111" else
-  if j == 53 then some "112" else
-  if j == 54 then some "113" else
-  if j == 55 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:52 Az ingatlan-nyilvántartásról szóló 1997. évi CXLI. törvény módosítása" else
-  if j == 56 then some "114" else
-  if j == 57 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:53 A közúti közlekedési nyilvántartásról szóló 1999. évi LXXXIV. törvény módosítása" else
-  if j == 58 then some "115" else
-  if j == 59 then some "116" else
-  if j == 60 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:55 Az adózás rendjéről szóló 2003. évi XCII. törvény módosítása" else
-  if j == 61 then some "117" else
-  if j == 62 then some "118" else
-  if j == 63 then some "119" else
+  if j == 47 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:46 A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi" else
+  if j == 48 then some "108" else
+  if j == 49 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:47 Az Önkéntes Kölcsönös Biztosító Pénztárakról szóló 1993. évi XCVI. törvény" else
+  if j == 50 then some "109" else
+  if j == 51 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:48 A bírósági végrehajtásról szóló 1994. évi LIII. törvény módosítása" else
+  if j == 52 then some "110" else
+  if j == 53 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:49 A személyi jövedelemadóról szóló 1995. évi CXVII. törvény módosítása" else
+  if j == 54 then some "111" else
+  if j == 55 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:50 A személyazonosító jel helyébe lépő azonosítási módokról és az azonosító" else
+  if j == 56 then some "112" else
+  if j == 57 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:51 A magánnyugdíjról és a magánnyugdíjpénztárakról szóló 1997. évi LXXXII." else
+  if j == 58 then some "113" else
+  if j == 59 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:52 Az ingatlan-nyilvántartásról szóló 1997. évi CXLI. törvény módosítása" else
+  if j == 60 then some "114" else
+  if j == 61 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:53 A közúti közlekedési nyilvántartásról szóló 1999. évi LXXXIV. törvény módosítása" else
+  if j == 62 then some "115" else
+  if j == 63 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:54 A biztosítókról és a biztosítási tevékenységről szóló 2003. évi LX. törvény" else
   none
 
 def p_2015_CV_c19 (j : Nat) : Option String :=
-  if j == 0 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:58 A központi hitelinformációs rendszerről szóló 2011. évi CXXII. törvény" else
-  if j == 1 then some "120" else
-  if j == 2 then some "121" else
-  if j == 3 then some "122" else
-  if j == 4 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:61 A hitelbiztosítéki nyilvántartásról szóló 2013. évi CCXXI. törvény módosítása" else
-  if j == 5 then some "123" else
-  if j == 6 then some "124" else
-  if j == 7 then some "125" else
-  if j == 8 then some "126" else
-  if j == 9 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:65 A biztosítási tevékenységről szóló 2014. évi LXXXVIII. törvény módosítása" else
-  if j == 10 then some "127" else
-  if j == 11 then some "melleklet:1" else
-  if j == 12 then some "melleklet:2" else
-  if j == 13 then some "melleklet:3" else
+  if j == 0 then some "116" else
+  if j == 1 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:55 Az adózás rendjéről szóló 2003. évi XCII. törvény módosítása" else
+  if j == 2 then some "117" else
+  if j == 3 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:56 A befektetési vállalkozásokról és az árutőzsdei szolgáltatókról, valamint az" else
+  if j == 4 then some "118" else
+  if j == 5 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:57 Az egyéni vállalkozóról és az egyéni cégről szóló 2009. évi CXV." else
+  if j == 6 then some "119" else
+  if j == 7 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:58 A központi hitelinformációs rendszerről szóló 2011. évi CXXII. törvény" else
+  if j == 8 then some "120" else
+  if j == 9 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:59 A hitelszerződésből eredő kötelezettségeiknek eleget tenni nem tudó" else
+  if j == 10 then some "121" else
+  if j == 11 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:60 A gondnokoltak és az előzetes jognyilatkozatok nyilvántartásáról szóló 2013." else
+  if j == 12 then some "122" else
+  if j == 13 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:61 A hitelbiztosítéki nyilvántartásról szóló 2013. évi CCXXI. törvény módosítása" else
+  if j == 14 then some "123" else
+  if j == 15 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:62 A hitelintézetekről és a pénzügyi vállalkozásokról szóló 2013. évi CCXXXVII." else
+  if j == 16 then some "124" else
+  if j == 17 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:63 A bizalmi vagyonkezelőkről és tevékenységük szabályairól szóló 2014. évi XV." else
+  if j == 18 then some "125" else
+  if j == 19 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:64 A Kúriának a pénzügyi intézmények fogyasztói kölcsönszerződéseire vonatkozó" else
+  if j == 20 then some "126" else
+  if j == 21 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:65 A biztosítási tevékenységről szóló 2014. évi LXXXVIII. törvény módosítása" else
+  if j == 22 then some "127" else
+  if j == 23 then some "melleklet:1" else
+  if j == 24 then some "melleklet:2" else
+  if j == 25 then some "melleklet:3" else
   none
 
 def p_2015_CV (i : Nat) : Option String :=

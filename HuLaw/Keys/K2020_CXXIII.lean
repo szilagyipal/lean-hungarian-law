@@ -241,82 +241,94 @@ def p_2020_CXXIII_c3 (j : Nat) : Option String :=
   if j == 31 then some "22" else
   if j == 32 then some "23" else
   if j == 33 then some "24" else
-  if j == 34 then some "25" else
-  if j == 35 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:20 A személyi jövedelemadóról szóló 1995. évi CXVII. törvény módosítása" else
-  if j == 36 then some "26" else
-  if j == 37 then some "27" else
-  if j == 38 then some "28" else
-  if j == 39 then some "29" else
-  if j == 40 then some "30" else
-  if j == 41 then some "31" else
-  if j == 42 then some "32" else
-  if j == 43 then some "33" else
-  if j == 44 then some "34" else
-  if j == 45 then some "35" else
-  if j == 46 then some "36" else
-  if j == 47 then some "37" else
-  if j == 48 then some "38" else
-  if j == 49 then some "39" else
-  if j == 50 then some "40" else
-  if j == 51 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:21 A társadalombiztosítási nyugellátásról szóló 1997. évi LXXXI. törvény módosítása" else
-  if j == 52 then some "41" else
-  if j == 53 then some "42" else
-  if j == 54 then some "43" else
-  if j == 55 then some "44" else
-  if j == 56 then some "45" else
-  if j == 57 then some "46" else
-  if j == 58 then some "47" else
-  if j == 59 then some "48" else
-  if j == 60 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:27 A Nemzeti Földalapról szóló 2010. évi LXXXVII. törvény módosítása" else
-  if j == 61 then some "49" else
-  if j == 62 then some "50" else
-  if j == 63 then some "51" else
+  if j == 34 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:19 A foglalkoztatás elősegítéséről és a munkanélküliek ellátásáról szóló 1991." else
+  if j == 35 then some "25" else
+  if j == 36 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:20 A személyi jövedelemadóról szóló 1995. évi CXVII. törvény módosítása" else
+  if j == 37 then some "26" else
+  if j == 38 then some "27" else
+  if j == 39 then some "28" else
+  if j == 40 then some "29" else
+  if j == 41 then some "30" else
+  if j == 42 then some "31" else
+  if j == 43 then some "32" else
+  if j == 44 then some "33" else
+  if j == 45 then some "34" else
+  if j == 46 then some "35" else
+  if j == 47 then some "36" else
+  if j == 48 then some "37" else
+  if j == 49 then some "38" else
+  if j == 50 then some "39" else
+  if j == 51 then some "40" else
+  if j == 52 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:21 A társadalombiztosítási nyugellátásról szóló 1997. évi LXXXI. törvény módosítása" else
+  if j == 53 then some "41" else
+  if j == 54 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:22 A Magyar Fejlesztési Bank Részvénytársaságról szóló 2001. évi XX. törvény" else
+  if j == 55 then some "42" else
+  if j == 56 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:23 A mezőgazdasági, agrár-vidékfejlesztési, valamint halászati támogatásokhoz és" else
+  if j == 57 then some "43" else
+  if j == 58 then some "44" else
+  if j == 59 then some "45" else
+  if j == 60 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:24 Az élelmiszerláncról és hatósági felügyeletéről szóló 2008. évi XLVI. törvény" else
+  if j == 61 then some "46" else
+  if j == 62 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:25 A mezőgazdasági és élelmiszeripari termékek vonatkozásában a beszállítókkal" else
+  if j == 63 then some "47" else
   none
 
 def p_2020_CXXIII_c4 (j : Nat) : Option String :=
-  if j == 0 then some "52" else
-  if j == 1 then some "53" else
-  if j == 2 then some "54" else
-  if j == 3 then some "55" else
-  if j == 4 then some "56" else
-  if j == 5 then some "57" else
-  if j == 6 then some "58" else
-  if j == 7 then some "59" else
-  if j == 8 then some "60" else
-  if j == 9 then some "61" else
-  if j == 10 then some "62" else
-  if j == 11 then some "63" else
-  if j == 12 then some "64" else
-  if j == 13 then some "65" else
-  if j == 14 then some "66" else
-  if j == 15 then some "67" else
-  if j == 16 then some "68" else
-  if j == 17 then some "69" else
-  if j == 18 then some "70" else
-  if j == 19 then some "71" else
-  if j == 20 then some "72" else
-  if j == 21 then some "73" else
-  if j == 22 then some "74" else
-  if j == 23 then some "75" else
-  if j == 24 then some "76" else
-  if j == 25 then some "77" else
-  if j == 26 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:33 A jövedéki adóról szóló 2016. évi LXVIII. törvény módosítása" else
-  if j == 27 then some "78" else
-  if j == 28 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:34 A szociális hozzájárulási adóról szóló 2018. évi LII. törvény módosítása" else
-  if j == 29 then some "79" else
-  if j == 30 then some "80" else
-  if j == 31 then some "81" else
-  if j == 32 then some "82" else
-  if j == 33 then some "83" else
-  if j == 34 then some "84" else
-  if j == 35 then some "85" else
-  if j == 36 then some "86" else
-  if j == 37 then some "87" else
-  if j == 38 then some "melleklet:1" else
-  if j == 39 then some "melleklet:2" else
-  if j == 40 then some "melleklet:3" else
-  if j == 41 then some "melleklet:4" else
-  if j == 42 then some "melleklet:5" else
+  if j == 0 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:26 Az egyéni vállalkozóról és az egyéni cégről szóló 2009. évi CXV." else
+  if j == 1 then some "48" else
+  if j == 2 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:27 A Nemzeti Földalapról szóló 2010. évi LXXXVII. törvény módosítása" else
+  if j == 3 then some "49" else
+  if j == 4 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:28 A Magyar Agrár-, Élelmiszergazdasági és Vidékfejlesztési Kamaráról szóló" else
+  if j == 5 then some "50" else
+  if j == 6 then some "51" else
+  if j == 7 then some "52" else
+  if j == 8 then some "53" else
+  if j == 9 then some "54" else
+  if j == 10 then some "55" else
+  if j == 11 then some "56" else
+  if j == 12 then some "57" else
+  if j == 13 then some "58" else
+  if j == 14 then some "59" else
+  if j == 15 then some "60" else
+  if j == 16 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:29 A kisadózó vállalkozások tételes adójáról és a kisvállalati adóról szóló" else
+  if j == 17 then some "61" else
+  if j == 18 then some "62" else
+  if j == 19 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:30 A mező- és erdőgazdasági földek forgalmáról szóló 2013. évi CXXII. törvény" else
+  if j == 20 then some "63" else
+  if j == 21 then some "64" else
+  if j == 22 then some "65" else
+  if j == 23 then some "66" else
+  if j == 24 then some "67" else
+  if j == 25 then some "68" else
+  if j == 26 then some "69" else
+  if j == 27 then some "70" else
+  if j == 28 then some "71" else
+  if j == 29 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:31 A mező- és erdőgazdasági földek forgalmáról szóló 2013. évi CXXII. törvénnyel" else
+  if j == 30 then some "72" else
+  if j == 31 then some "73" else
+  if j == 32 then some "74" else
+  if j == 33 then some "75" else
+  if j == 34 then some "76" else
+  if j == 35 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:32 A mezőgazdasági termékpiacok szervezésének egyes kérdéseiről, a termelői és a" else
+  if j == 36 then some "77" else
+  if j == 37 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:33 A jövedéki adóról szóló 2016. évi LXVIII. törvény módosítása" else
+  if j == 38 then some "78" else
+  if j == 39 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:34 A szociális hozzájárulási adóról szóló 2018. évi LII. törvény módosítása" else
+  if j == 40 then some "79" else
+  if j == 41 then some "80" else
+  if j == 42 then some "81" else
+  if j == 43 then some "fejezet:VII MÓDOSÍTÓ RENDELKEZÉSEK/alcim:35 A társadalombiztosítás ellátásaira jogosultakról, valamint ezen ellátások" else
+  if j == 44 then some "82" else
+  if j == 45 then some "83" else
+  if j == 46 then some "84" else
+  if j == 47 then some "85" else
+  if j == 48 then some "86" else
+  if j == 49 then some "87" else
+  if j == 50 then some "melleklet:1" else
+  if j == 51 then some "melleklet:2" else
+  if j == 52 then some "melleklet:3" else
+  if j == 53 then some "melleklet:4" else
+  if j == 54 then some "melleklet:5" else
   none
 
 def p_2020_CXXIII (i : Nat) : Option String :=

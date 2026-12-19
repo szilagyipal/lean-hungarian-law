@@ -27,25 +27,26 @@ def p_2012_CXC_c0 (j : Nat) : Option String :=
   if j == 18 then some "2/(4)" else
   if j == 19 then some "alcim:3 A helyi önkormányzatokról szóló 1990. évi LXV. törvény módosítása" else
   if j == 20 then some "3" else
-  if j == 21 then some "4" else
-  if j == 22 then some "alcim:5 A víziközlekedésről szóló 2000. évi XLII. törvény módosítása" else
-  if j == 23 then some "5" else
-  if j == 24 then some "part:6" else
-  if j == 25 then some "6" else
-  if j == 26 then some "part:7" else
-  if j == 27 then some "7" else
-  if j == 28 then some "part:7/alcim:8 Záró rendelkezések" else
-  if j == 29 then some "8" else
-  if j == 30 then some "8/(1)" else
-  if j == 31 then some "8/(2)" else
-  if j == 32 then some "8/(3)" else
-  if j == 33 then some "9" else
-  if j == 34 then some "9/a" else
-  if j == 35 then some "9/b" else
-  if j == 36 then some "10" else
-  if j == 37 then some "10/(1)" else
-  if j == 38 then some "10/(2)" else
-  if j == 39 then some "melleklet:1" else
+  if j == 21 then some "alcim:4 Az épített környezet alakításáról és védelméről szóló 1997. évi LXXVIII." else
+  if j == 22 then some "4" else
+  if j == 23 then some "alcim:5 A víziközlekedésről szóló 2000. évi XLII. törvény módosítása" else
+  if j == 24 then some "5" else
+  if j == 25 then some "part:6" else
+  if j == 26 then some "6" else
+  if j == 27 then some "part:7" else
+  if j == 28 then some "7" else
+  if j == 29 then some "part:7/alcim:8 Záró rendelkezések" else
+  if j == 30 then some "8" else
+  if j == 31 then some "8/(1)" else
+  if j == 32 then some "8/(2)" else
+  if j == 33 then some "8/(3)" else
+  if j == 34 then some "9" else
+  if j == 35 then some "9/a" else
+  if j == 36 then some "9/b" else
+  if j == 37 then some "10" else
+  if j == 38 then some "10/(1)" else
+  if j == 39 then some "10/(2)" else
+  if j == 40 then some "melleklet:1" else
   none
 
 def p_2012_CXC (i : Nat) : Option String :=
