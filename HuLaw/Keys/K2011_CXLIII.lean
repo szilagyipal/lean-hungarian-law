@@ -61,9 +61,12 @@ def p_2011_CXLIII_c0 (j : Nat) : Option String :=
   if j == 52 then some "5/(4)" else
   if j == 53 then some "5/(5)" else
   if j == 54 then some "5/(6)" else
-  if j == 55 then some "part:6-7. §" else
-  if j == 56 then some "part:8-10. §" else
-  if j == 57 then some "11" else
+  if j == 55 then some "6" else
+  if j == 56 then some "7" else
+  if j == 57 then some "8" else
+  if j == 58 then some "9" else
+  if j == 59 then some "10" else
+  if j == 60 then some "11" else
   none
 
 def p_2011_CXLIII (i : Nat) : Option String :=

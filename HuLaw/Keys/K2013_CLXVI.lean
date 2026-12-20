@@ -16,7 +16,8 @@ def p_2013_CLXVI_c0 (j : Nat) : Option String :=
   if j == 7 then some "2" else
   if j == 8 then some "2/(1)" else
   if j == 9 then some "2/(2)" else
-  if j == 10 then some "part:3-4. §" else
+  if j == 10 then some "3" else
+  if j == 11 then some "4" else
   none
 
 def p_2013_CLXVI (i : Nat) : Option String :=

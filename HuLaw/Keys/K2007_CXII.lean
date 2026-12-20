@@ -92,12 +92,15 @@ def p_2007_CXII_c1 (j : Nat) : Option String :=
   if j == 16 then some "7" else
   if j == 17 then some "7/(1)" else
   if j == 18 then some "7/(2)" else
-  if j == 19 then some "part:8-11. §" else
-  if j == 20 then some "12" else
-  if j == 21 then some "13" else
-  if j == 22 then some "13/(1)" else
-  if j == 23 then some "13/(2)" else
-  if j == 24 then some "13/(3)" else
+  if j == 19 then some "8" else
+  if j == 20 then some "9" else
+  if j == 21 then some "10" else
+  if j == 22 then some "11" else
+  if j == 23 then some "12" else
+  if j == 24 then some "13" else
+  if j == 25 then some "13/(1)" else
+  if j == 26 then some "13/(2)" else
+  if j == 27 then some "13/(3)" else
   none
 
 def p_2007_CXII (i : Nat) : Option String :=

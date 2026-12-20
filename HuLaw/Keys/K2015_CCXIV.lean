@@ -154,7 +154,11 @@ def p_2015_CCXIV_c2 (j : Nat) : Option String :=
   if j == 11 then some "22/a" else
   if j == 12 then some "22/b" else
   if j == 13 then some "22/c" else
-  if j == 14 then some "part:### 23-27. §" else
+  if j == 14 then some "23" else
+  if j == 15 then some "24" else
+  if j == 16 then some "25" else
+  if j == 17 then some "26" else
+  if j == 18 then some "27" else
   none
 
 def p_2015_CCXIV (i : Nat) : Option String :=

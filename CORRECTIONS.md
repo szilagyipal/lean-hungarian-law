@@ -150,18 +150,70 @@ capital suffix and a full stop (`54.`, `8/C.`), is now an alcím with no title.
 A year (`2001.`) has four digits and is not one. A titled alcím printed again as
 its bare number keeps its title, as before.
 
-On the pinned snapshot, 309 headings outside annex files change from part to
-alcím, and no other heading changes. Annex files are read as one node and are
+On the pinned snapshot, 309 markdown headings outside annex files change from
+part to alcím, and no other markdown heading changes. A plain line before the
+first § of a file also reaches the heading test; two such lines changed as
+well (see the limits below). Annex files are read as one node and are
 not affected. 99 Acts have changed keys: 1,815 keys are rewritten and 1,831
 written. Every rewritten key ran through a false `part:N` segment or was a
 Fejezet that had taken a bare number as its title, except one: in
-`2011-CXCI`, alcím 26 stands above a collapsed range and now takes the range
-line as its title (see the limits below). The provision count
+`2011-CXCI`, alcím 26 stands above a collapsed range and took the range line
+as its title until the range change below. The provision count
 rises by 16. 86 references from 70 sites in 36 Acts move from `miss_prov` to
 `hit` (80 alcím, 6 Fejezet); 82 of them are an Act's citation of itself, and
 all of `2024-LXXXIV`'s alcím citations now resolve. 156 other references keep
 their label and site, and their target path loses the false part. No reference
 became a miss, and the ambiguous, vacant and quoted counts are unchanged.
+
+## Collapsed ranges of repealed sections
+
+NJT prints a run of repealed sections as one line, alone in its file:
+`### 84–89. §`, or `88–89. §` without the heading marks. The line is not a
+heading, because its body has a `§`, and not a section line, because it names
+a range. So the reader kept it as a pending heading, and the heading test made
+it a part label. Three things followed. The sections in the run had no key,
+so a citation of one read as missing from the Act. The part cleared the
+Fejezet and alcím above every section after it. And a heading just above the
+range, such as alcím 26 of `2011-CXCI`, had no section under it or took the
+range line as its title (`resz:2 2-55. §` in `1999-CX`). Where the line came
+after a section in the same file, it was read as that section's text, and it
+cited the run.
+
+A file named for a range had a second problem. `84-89-paragrafus.md` matches
+the Ptk's `6-229-paragrafus.md` (6:229), so it sorted as book 84 and came after
+every other section of the Act. In the Ptk, `6-573-6-578-paragrafus.md`
+matched no pattern and sorted after Book 8. It holds the heading of the Sixth
+Part of Book 6, so that Part was filed under Book 8, and Titles XXXIII–XXXVI
+under the Fifth Part, *Az értékpapír*.
+
+A range line, plain, as a heading or numbered by book (`### 6:573–6:578. §`), is
+now one section per number, with no text. Each is vacant, like a single
+repealed section file, and headings before the line go to its first section. A
+line with words after the `§`, or a run that goes down, is left as before. A
+range file sorts as its first section, except in an Act numbered by book (only
+the Ptk), where the four-number name sorts as its first section too.
+
+On the pinned snapshot, 215 range lines in 79 Acts expand to 1,980 sections.
+Three of them collide with quoted amendment text in `1999-CX` that was read as
+a section (`11. §,, (1) …` in 126. §, and the same in 135. § and 141. §). The
+real, repealed section now comes first, so 1,977 section keys are added.
+287 keys are rewritten and 2,145 written in 79 Acts. Every rewritten key ran
+through a range label or had taken a range line as its title, or is one of the
+six Ptk headings above.
+
+Against `main` after the bare-number change: references the parser kept rise
+from 247,741 to 247,945. 213 are new: a cited range is expanded into the
+sections that exist between its ends, and those now exist. 9 are gone: 7 were
+range lines in `1945-VII` read as citations, and 2 were inside the quoted text
+in `1999-CX`. 665 citations move from `miss_prov` to `hit_vacant`, at 104
+sites in 42 Acts; 658 are an Act's citation of itself. 11 move from `hit` to
+`hit_vacant`. In `2009-XXIII`, 12. § (2) cites its own 2–11. §; sections 4–10
+are repealed, and the 7 citations of them had fallen back to the promulgated
+treaty's articles 4–10. In `1999-CX`, 4 citations had landed on the quoted
+amendment text. One citation moves from `miss_prov` to `hit`: alcím 3 of
+`2018-XXXVIII`, a heading in a range file. Resolved references rise from
+216,974 to 217,852, vacant hits from 11,827 to 12,716, and missing-provision
+rows fall from 22,168 to 21,494. The ambiguous and quoted counts are unchanged.
 
 ## Read by hand, and what they were
 
@@ -183,8 +235,7 @@ Nobody is being told of a defect in the live text on the strength of this pass. 
 - An annex printed after the last § of a section file is not a provision (there is no `melleklet:` node for it), and a Rész or row inside it does not resolve.
 - Chapters of an Act absent from the snapshot, including chapters XVII and XVIII of `1978-IV` cited by Tpvt. § 34/A(a).
 - A záró pont of the Fundamental Law is one node. `(2)` of closing point 19 is not a separate provision, so `(2)–(5) bekezdés` inside that point does not resolve.
-- A file that holds only a collapsed range of repealed sections (`### 84–89. §`) is read as headings, and the range line becomes a part label. The index has 99 such keys in 17 Acts. Nothing cites them, but a part clears the Fejezet and alcím above it from the path of the sections that follow.
-- A heading directly above a collapsed range of repealed sections (`### 140–142. §`) has no section under it, so it is not a provision. 39 amendment headings are in that position.
+- `1991-XXXIV`, 37. §, prints definitions 2.1 and 2.2 as `##` headings. They end the section, and the repealed definition numbers `23.` and `31.` after them are read as headings: part labels before the bare-number change, alcím 23 and 31 since. Both readings are wrong.
 - A quoted treaty printed as the body of a section (`hiteles … nyelvű szövege`, `hivatalos fordítás`, or `egyezmény szövege`) has its citations set aside (`quoted` in the summary), on the same idea as lean-canadian-law's quoted-text class. Its internal Cím and Czikk lines are not provisions of the Act.
 
 ## What would change the counts

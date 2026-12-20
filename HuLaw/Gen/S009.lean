@@ -1936,7 +1936,7 @@ def refs_a_1998_XC_c9 : Array Ref :=
   { site := "121/A/(49)", targetAct := "1998-XC", target := "121/A/(49)/g", actPos := 382, provPos := 551 },
   { site := "121/A/(49)/g", targetAct := "1998-XC", target := "40", actPos := 382, provPos := 230 },
   { site := "81", targetAct := "1992-LII", target := "2/(2)", actPos := 160, provPos := 17 },
-  { site := "81", targetAct := "1997-XXIX", target := "2", actPos := 309, provPos := 47 },
+  { site := "81", targetAct := "1997-XXIX", target := "2", actPos := 309, provPos := 3 },
   { site := "81", targetAct := "1992-XXXII", target := "act", actPos := 155, provPos := 0 },
   { site := "81", targetAct := "1998-XC", target := "81/(1)", actPos := 382, provPos := 803 },
   { site := "83/(1)", targetAct := "1992-LXXIV", target := "13/(1)/n:18", actPos := 2048, provPos := 0 },
@@ -2611,18 +2611,17 @@ def faults_a_1998_XC_c3 : Array Ref :=
   { site := "121/A/(47)", targetAct := "1998-XC", target := "121/(5)", actPos := 382, provPos := 803 },
   { site := "121/A/(47)", targetAct := "1998-XC", target := "121/(6)", actPos := 382, provPos := 803 },
   { site := "121/A/(49)", targetAct := "1998-XC", target := "124/(4)", actPos := 382, provPos := 803 },
-  { site := "81", targetAct := "1997-XXIX", target := "2", actPos := 309, provPos := 47 },
   { site := "81", targetAct := "1998-XC", target := "81/(1)", actPos := 382, provPos := 803 },
   { site := "83/(1)", targetAct := "1992-LXXIV", target := "13/(1)/n:18", actPos := 2048, provPos := 0 },
   { site := "83/(2)", targetAct := "1998-XC", target := "36/(1)/b", actPos := 382, provPos := 803 },
   { site := "83/(2)", targetAct := "1998-XC", target := "32/(1)/b", actPos := 382, provPos := 803 },
   { site := "83/(3)", targetAct := "1998-XC", target := "83/(6)", actPos := 382, provPos := 803 },
   { site := "84", targetAct := "1992-LXXXIX", target := "9/(2)", actPos := 2048, provPos := 0 },
+  { site := "84", targetAct := "1998-XC", target := "14/(7)", actPos := 382, provPos := 803 },
 ]
 
 def faults_a_1998_XC_c4 : Array Ref :=
 #[
-  { site := "84", targetAct := "1998-XC", target := "14/(7)", actPos := 382, provPos := 803 },
   { site := "84", targetAct := "1998-XC", target := "14/(9)", actPos := 382, provPos := 803 },
   { site := "84", targetAct := "1998-XC", target := "14/(8)", actPos := 382, provPos := 803 },
   { site := "62/B/(1)", targetAct := "1998-XC", target := "62/(1)", actPos := 382, provPos := 803 },
@@ -2686,11 +2685,11 @@ def faults_a_1998_XC_c4 : Array Ref :=
   { site := "104/(2)", targetAct := "1998-XC", target := "104/(1)/f", actPos := 382, provPos := 803 },
   { site := "104/(2)", targetAct := "1998-XC", target := "104/(1)/g", actPos := 382, provPos := 803 },
   { site := "106/(1)", targetAct := "1996-CXII", target := "2/(1)", actPos := 2048, provPos := 0 },
+  { site := "106/(1)", targetAct := "1998-XC", target := "106/(1)/g", actPos := 382, provPos := 803 },
 ]
 
 def faults_a_1998_XC_c5 : Array Ref :=
 #[
-  { site := "106/(1)", targetAct := "1998-XC", target := "106/(1)/g", actPos := 382, provPos := 803 },
   { site := "106/(4)", targetAct := "1998-XC", target := "73/(1)", actPos := 382, provPos := 803 },
   { site := "106/(4)", targetAct := "1998-XC", target := "76/(2)", actPos := 382, provPos := 803 },
   { site := "106/(5)", targetAct := "1998-XC", target := "76/(2)", actPos := 382, provPos := 803 },
@@ -2754,11 +2753,11 @@ def faults_a_1998_XC_c5 : Array Ref :=
   { site := "120/(4)", targetAct := "1998-XC", target := "114/(9)", actPos := 382, provPos := 803 },
   { site := "120/(4)", targetAct := "1998-XC", target := "114/(10)", actPos := 382, provPos := 803 },
   { site := "120/(4)", targetAct := "1998-XC", target := "114/(11)", actPos := 382, provPos := 803 },
+  { site := "120/(4)", targetAct := "1997-CLVIII", target := "61/(2)", actPos := 2048, provPos := 0 },
 ]
 
 def faults_a_1998_XC_c6 : Array Ref :=
 #[
-  { site := "120/(4)", targetAct := "1997-CLVIII", target := "61/(2)", actPos := 2048, provPos := 0 },
   { site := "120/(4)", targetAct := "1997-CLVIII", target := "61/(3)", actPos := 2048, provPos := 0 },
   { site := "120/(4)", targetAct := "1998-XC", target := "80/(31)", actPos := 382, provPos := 803 },
   { site := "120/(4)", targetAct := "1992-XXXVIII", target := "102/(12)", actPos := 2048, provPos := 0 },

@@ -29,17 +29,17 @@ Two public pipelines were the models:
 | | Count |
 |---|---:|
 | Acts, including the Fundamental Law | 2,048 |
-| Provisions (sections, articles, paragraphs, points, chapters, annexes as one node) | 436,745 |
-| References the parser kept | 247,741 |
-| Resolved to a provision | 216,974 |
-| of which the provision is vacant or only a repeal placeholder | 11,827 |
-| Named provision is not in that Act | 22,168 |
+| Provisions (sections, articles, paragraphs, points, chapters, annexes as one node) | 438,603 |
+| References the parser kept | 247,945 |
+| Resolved to a provision | 217,852 |
+| of which the provision is vacant or only a repeal placeholder | 12,716 |
+| Named provision is not in that Act | 21,494 |
 | Named Act is not in the snapshot | 6,355 |
 | References in section groups of a government decree (outside the Act snapshot) | 305 |
 | Structural label that matches more than one provision (set aside) | 35 |
 | Citations inside a quoted treaty text (set aside) | 1,904 |
 
-Lean checks the 245,497 references that are in scope (resolved, vacant, missing provision, missing Act). Each Act's theorem states the unresolved ones exactly. The build fails if that list disagrees with the index. The summary counts the references in directly named or coordinated decree sections under `outside`, and records 35 ambiguous labels and 1,904 quoted-treaty citations.
+Lean checks the 245,701 references that are in scope (resolved, vacant, missing provision, missing Act). Each Act's theorem states the unresolved ones exactly. The build fails if that list disagrees with the index. The summary counts the references in directly named or coordinated decree sections under `outside`, and records 35 ambiguous labels and 1,904 quoted-treaty citations.
 
 Each shard also checks every stored Act position against the ordered Act identifiers in `HuLaw/Index.lean`. A reference to an absent Act must use the catalog size as its position and name an Act outside the catalog. This check covers references to missing provisions too. It tests agreement with the generated catalog. The choice of Acts and their order still come from the generator.
 
