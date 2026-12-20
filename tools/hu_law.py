@@ -157,6 +157,30 @@ KIND_NAME = {
 SEC_LINE_RE = re.compile(
     r"^(?:#{1,6}\s*)?(?:(?P<book>\d+)\s*:\s*)?(?P<num>\d+)(?:\s*/\s*(?P<suf>[A-Z]))?\s*\.\s*§(?P<rest>.*)$"
 )
+# NJT prints a run of repealed sections as one line, `### 84–89. §` or
+# `88–89. §`, alone in its file. RANGE_SECTIONS caps the run; the longest in
+# the snapshot is 290 (`1875-XXXVII`, `1–290. §`).
+RANGE_LINE_RE = re.compile(
+    r"^(?:#{1,6}\s*)?(?:(?P<book>\d+)\s*:\s*)?(?P<first>\d+)\s*-\s*"
+    r"(?:(?P<book2>\d+)\s*:\s*)?(?P<last>\d+)\s*\.\s*§\s*$"
+)
+RANGE_SECTIONS = 500
+# A section numbered by book, `### 6:229. §`: only the Ptk in the snapshot.
+BOOK_SECTION_RE = re.compile(r"^(?:#{1,6}\s*)?\d+\s*:\s*\d+(?:\s*/\s*[A-Z])?\s*\.\s*§", re.M)
+
+
+def range_line_labels(line: str) -> list[str]:
+    """The section labels of a collapsed range line, or [] if it is not one."""
+    match = RANGE_LINE_RE.match(line)
+    if not match or match.group("book") != match.group("book2"):
+        return []
+    first, last = int(match.group("first")), int(match.group("last"))
+    if last <= first or last - first + 1 > RANGE_SECTIONS:
+        return []
+    book = int(match.group("book")) if match.group("book") else 0
+    return [format_sec(book, number, "") for number in range(first, last + 1)]
+
+
 CIKK_LINE_RE = re.compile(
     r"^(?:#{1,6}\s*)?(?:(?P<paren>[A-Z])\)|(?P<roman>[IVXLCDM]+)\.|(?P<arab>\d+)\.)\s*cikk\b\s*(?P<rest>.*)$"
 )
@@ -709,7 +733,13 @@ def classify_heading(body: str) -> tuple[str, str, str]:
     return ("name", text, "")
 
 
-def file_sort_key(path: Path) -> tuple:
+def file_sort_key(path: Path, book_numbered: bool = True) -> tuple:
+    """Reading order of an Act's files.
+
+    `6-229-paragrafus.md` is Ptk 6:229 in an Act numbered by book. In any other
+    Act, `84-89-paragrafus.md` holds the collapsed range 84–89 and sorts as 84.
+    Read as book 84, it came after every other section of the Act.
+    """
     name = path.name
     if name in {"preambulum.md", "nemzeti-hitvallas.md"}:
         return (0, 0, 0, "")
@@ -717,11 +747,17 @@ def file_sort_key(path: Path) -> tuple:
         return (9, 0, 0, "")
     if name.startswith("melleklet"):
         return (8, 0, 0, name)
+    match = re.match(r"(\d+)-(\d+)-\d+-\d+-paragrafus\.md$", name)
+    if match:
+        # A range numbered by book: `6-573-6-578-paragrafus.md` is 6:573–6:578.
+        return (1, int(match.group(1)), int(match.group(2)), "")
     match = re.match(r"(\d+)-(\d+)-([a-z]+)-paragrafus\.md$", name)
     if match:
         return (1, int(match.group(1)), int(match.group(2)), match.group(3))
     match = re.match(r"(\d+)-(\d+)-paragrafus\.md$", name)
     if match:
+        if not book_numbered:
+            return (1, 0, int(match.group(1)), "")
         return (1, int(match.group(1)), int(match.group(2)), "")
     match = re.match(r"(\d+)-([a-z]+)-paragrafus\.md$", name)
     if match:
@@ -803,6 +839,18 @@ def read_units(text: str, zaro: bool) -> list[dict]:
                 annex = True
                 continue
             pending.append(heading.group("body").strip())
+            continue
+        # A collapsed range of repealed sections is each of those sections, with
+        # no text. Kept as a line, it became a pending heading and then a part
+        # label, which cleared the Fejezet and alcím above the sections after it.
+        labels = range_line_labels(stripped)
+        if labels:
+            close()
+            for label in labels:
+                units.append(
+                    {"headings": pending, "kind": "section", "label": label, "title": "", "lines": [], "quoted": False}
+                )
+                pending = []
             continue
         sec = SEC_LINE_RE.match(stripped)
         if sec:
@@ -1657,7 +1705,9 @@ def load_act(directory: Path, abbrev_out: dict[str, list[str]]) -> Act | None:
         if path.name not in {"README.md", "preambulum.md", "nemzeti-hitvallas.md"}
         and not path.name.startswith("melleklet")
     ]
-    files.sort(key=file_sort_key)
+    texts = {path: path.read_text(encoding="utf-8") for path in files}
+    book_numbered = any(BOOK_SECTION_RE.search(text) for text in texts.values())
+    files.sort(key=lambda path: file_sort_key(path, book_numbered))
     units: list[dict] = []
     abbrev: dict[str, str] = {}
     hitvallas = directory / "nemzeti-hitvallas.md"
@@ -1683,7 +1733,7 @@ def load_act(directory: Path, abbrev_out: dict[str, list[str]]) -> Act | None:
             }
         )
     for path in files:
-        text = path.read_text(encoding="utf-8")
+        text = texts[path]
         for name, target in extract_abbrevs(text, key).items():
             abbrev.setdefault(name, target)
         is_zaro = path.name == "zaro-rendelkezesek.md"
