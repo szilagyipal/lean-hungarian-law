@@ -31,6 +31,7 @@ from tools.hu_law import (  # noqa: E402
     load_corpus,
     normalize,
     parse_roman,
+    quoted_amendment_section_line,
     read_units,
     structural_hits,
     ACT_TITLE_CAP,
@@ -416,6 +417,71 @@ def golden() -> None:
     if [prov.key for prov in annexed] != ["act", "9"]:
         failed += 1
         print("FAIL annex rows became provisions", [prov.key for prov in annexed])
+    # Quoted replacement text `N. §,, …` is not a section of the amending Act.
+    quoted_amendment_cases = [
+        "4. §,, (1) Kitalált pótszöveg.",
+        "4. § ,,(1) Kitalált pótszöveg.",
+        "4. §,, Kitalált pótszöveg.",
+        "12/A. § ,,A kitalált pótszöveg.",
+    ]
+    for line in quoted_amendment_cases:
+        if not quoted_amendment_section_line(line):
+            failed += 1
+            print("FAIL quoted amendment line", line)
+    for line in ("4. § Kitalált szöveg.", "4. § (1) Kitalált szöveg.", "4. §, (1) Kitalált szöveg."):
+        if quoted_amendment_section_line(line):
+            failed += 1
+            print("FAIL real section read as quoted amendment", line)
+    amending_quote = build_provisions(
+        read_units(
+            normalize(
+                "1. § A kitalált törvény 4. §-a helyébe a következő rendelkezés lép:\n"
+                "(1) A saját első bekezdés.\n"
+                "4. §,, (1) Kitalált pótszöveg.\n"
+                "(2) A kitalált második bekezdés.\n"
+                "2. § Ez a szakasz a saját 2. §.\n"
+                "3. § A 4. § (2) bekezdése szerint.\n"
+            ),
+            False,
+        ),
+        "2099-I",
+        False,
+    )
+    amending_keys = [prov.key for prov in amending_quote]
+    # The host keeps its own `(1)`. The quoted `(2)` is not a paragraph of § 1,
+    # and `4` is not a section of this Act.
+    if amending_keys != ["act", "1", "1/(1)", "2", "3"]:
+        failed += 1
+        print("FAIL quoted amendment became a section", amending_keys)
+    quote_act = Act(
+        key="2099-I", title="", year=2099, roman="I", edition_date="", edition_njt="",
+        amended_by="", njt_url="", path="", provs=amending_quote,
+    )
+    cite_act(quote_act, {})
+    quote_resolved = [
+        classify_ref(ref, {quote_act.key: quote_act}, {})
+        for ref in quote_act.refs if ref.site == "3" and ref.target.startswith("4")
+    ]
+    if quote_resolved != [("miss_prov", "4/(2)")]:
+        failed += 1
+        print("FAIL quoted amendment citation", quote_resolved)
+    # The same line inside an annex must not end annex mode or open a section.
+    annex_quote = build_provisions(
+        read_units(
+            normalize(
+                "9. § Kitalált szöveg.\n"
+                "## Melléklet a kitalált törvényhez\n"
+                "4. §,, (1) Kitalált mellékletszöveg.\n"
+                "5. § Kitalált saját szakasz a melléklet után.\n"
+            ),
+            False,
+        ),
+        "2099-I",
+        False,
+    )
+    if [prov.key for prov in annex_quote] != ["act", "9", "5"]:
+        failed += 1
+        print("FAIL annex quoted amendment", [prov.key for prov in annex_quote])
     numbered = build_provisions(
         read_units(
             "5. § Kitalált rendelkezés.\n"
@@ -706,7 +772,8 @@ def golden() -> None:
         f"{len(numbering_cases)} numbering cases, {len(chapter_cases)} chapter cases, "
         f"{len(heading_cases) + len(instrument_checks)} heading cases, "
         f"{len(decree_cases) + len(lists) + len(stops)} decree cases, "
-        f"{len(avt_cases) + 1} Avt cases, {len(expected_inline_tree)} inline point cases)"
+        f"{len(avt_cases) + 1} Avt cases, {len(expected_inline_tree)} inline point cases, "
+        f"{len(quoted_amendment_cases) + 6} quoted amendment cases)"
     )
 
 

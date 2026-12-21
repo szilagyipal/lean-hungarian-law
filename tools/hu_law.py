@@ -766,6 +766,21 @@ def _treaty_intro(text: str) -> bool:
     return bool(TREATY_INTRO_RE.search(text) or QUOTED_RE.search(text))
 
 
+def quoted_amendment_section_line(stripped: str) -> bool:
+    """A line `N. §,, …` is replacement text of another Act, not a section of this one.
+
+    NJT prints the new wording of an amended section after a double comma:
+    `11. §,, (1) …`, `38. § ,,(1) …`, `133. §,, …`. `SEC_LINE_RE` matches
+    those lines, so the parser opened a section of the amending Act under the
+    amended Act's number. A citation of that number then landed on the quoted
+    text. A real section line has no double comma after the section sign.
+    """
+    match = SEC_LINE_RE.match(stripped)
+    if not match:
+        return False
+    return bool(re.match(r"\s*,,", match.group("rest") or ""))
+
+
 def read_units(text: str, zaro: bool) -> list[dict]:
     pending: list[str] = []
     current: dict | None = None
@@ -787,10 +802,18 @@ def read_units(text: str, zaro: bool) -> list[dict]:
 
     for line in normalize(text).splitlines():
         stripped = line.strip()
+        quoted_amendment = bool(stripped) and quoted_amendment_section_line(stripped)
         if annex:
-            if not (stripped and (SEC_LINE_RE.match(stripped) or CIKK_LINE_RE.match(stripped))):
+            # A quoted `N. §,,` line is annex text, not the next section of the Act.
+            if quoted_amendment or not (stripped and (SEC_LINE_RE.match(stripped) or CIKK_LINE_RE.match(stripped))):
                 continue
             annex = False
+        if quoted_amendment:
+            if current is not None:
+                current["lines"].append(line)
+            elif stripped:
+                pending.append(stripped)
+            continue
         if bury and current is not None and not (stripped and SEC_LINE_RE.match(stripped)):
             current["lines"].append(stripped if stripped else line)
             continue
@@ -989,6 +1012,8 @@ def numbered_point_paragraphs(lines: list[str]) -> set[str]:
     first_article: dict[str, int] = {}
     for line in lines:
         stripped = line.strip()
+        if quoted_amendment_section_line(stripped):
+            break
         paragraph = BEK_LINE_RE.match(stripped)
         if paragraph:
             paragraphs[paragraph.group(1).lower()] += 1
@@ -1011,6 +1036,9 @@ def body_provs(sec: str, lines: list[str], quoted: bool) -> tuple[list[Prov], st
     pont = ""
     numbered_parent = sec
     unique_paragraphs = numbered_point_paragraphs(lines) if not quoted and parse_sec_label(sec) is not None else set()
+    # After `N. §,,` the rest of the unit is replacement text of another Act.
+    # Its paragraphs and points are not provisions of this section.
+    amend_quote = False
 
     def close_child() -> None:
         nonlocal current
@@ -1020,6 +1048,12 @@ def body_provs(sec: str, lines: list[str], quoted: bool) -> tuple[list[Prov], st
 
     for line in lines:
         stripped = line.strip()
+        if stripped and quoted_amendment_section_line(stripped):
+            close_child()
+            amend_quote = True
+        if amend_quote:
+            intro.append(line)
+            continue
         if not stripped:
             if current is not None:
                 current[3].append("")
