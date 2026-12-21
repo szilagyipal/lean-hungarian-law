@@ -28,6 +28,7 @@ from tools.hu_law import (  # noqa: E402
     classify_heading,
     classify_ref,
     explode_ranges,
+    file_sort_key,
     load_corpus,
     normalize,
     parse_roman,
@@ -368,6 +369,56 @@ def golden() -> None:
         ]),
         ("bare alcím parents", [bare_parents[key] for key in ("2", "3", "5")], [bare_alcim, bare_alcim, third]),
         ("bare alcím citation", bare_resolved, [("hit", bare_alcim)]),
+    ]
+    # A collapsed range of repealed sections is each of those sections, with no
+    # text: `### 84–89. §`, `88–89. §`, `### 6:573–6:578. §`. A line with words
+    # after the `§`, or a run that goes down, is not one.
+    def range_labels(text: str) -> list[tuple[str, str, list[str], list[str]]]:
+        return [(u["kind"], u["label"], u["headings"], u["lines"]) for u in read_units(normalize(text), False)]
+
+    range_act = build_provisions(
+        read_units(
+            normalize(
+                "## I. Fejezet\n"
+                "## KITALÁLT RENDELKEZÉSEK\n"
+                "## 1. Kitalált alcím\n"
+                "1. § Kitalált szöveg.\n"
+                "### 2–3. §\n"
+                "4. § Ez a törvény – a 3. § kivételével – a kihirdetését követő napon lép hatályba.\n"
+            ),
+            False,
+        ),
+        "2099-III",
+        False,
+    )
+    range_host = Act(
+        key="2099-III", title="", year=2099, roman="III", edition_date="", edition_njt="",
+        amended_by="", njt_url="", path="", provs=range_act,
+    )
+    cite_act(range_host, {})
+    range_alcim = "fejezet:I KITALÁLT RENDELKEZÉSEK/alcim:1 Kitalált alcím"
+    instrument_checks += [
+        ("markdown range", range_labels("## 26.\n\n### 84–89. §\n"),
+         [("section", "84", ["26."], [])] + [("section", str(n), [], []) for n in range(85, 90)]),
+        ("plain range", [label for _, label, _, _ in range_labels("88–89. §\n")], ["88", "89"]),
+        ("book range", [label for _, label, _, _ in range_labels("### 6:573–6:578. §\n")],
+         [f"6:{n}" for n in range(573, 579)]),
+        ("words after the range", [kind for kind, _, _, _ in range_labels("### 84–89. § [Kitalált cím]\n")], ["headings"]),
+        ("range going down", [kind for kind, _, _, _ in range_labels("89–84. §\n")], ["headings"]),
+        ("range sections", [(p.key, p.parent, p.vacant) for p in range_act if p.kind == "szakasz"], [
+            ("1", range_alcim, False), ("2", range_alcim, True), ("3", range_alcim, True), ("4", range_alcim, False),
+        ]),
+        ("range citation", [
+            classify_ref(ref, {range_host.key: range_host}, {}) for ref in range_host.refs if ref.target == "3"
+        ], [("hit_vacant", "3")]),
+        ("range file order", sorted(
+            ["90-paragrafus.md", "84-89-paragrafus.md", "83-paragrafus.md"],
+            key=lambda name: file_sort_key(Path(name), False),
+        ), ["83-paragrafus.md", "84-89-paragrafus.md", "90-paragrafus.md"]),
+        ("book file order", sorted(
+            ["7-1-paragrafus.md", "6-579-paragrafus.md", "6-573-6-578-paragrafus.md", "6-572-paragrafus.md"],
+            key=lambda name: file_sort_key(Path(name), True),
+        ), ["6-572-paragrafus.md", "6-573-6-578-paragrafus.md", "6-579-paragrafus.md", "7-1-paragrafus.md"]),
     ]
     for label, got, expected in instrument_checks:
         if got != expected:

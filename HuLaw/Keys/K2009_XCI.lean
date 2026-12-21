@@ -109,7 +109,9 @@ def p_2009_XCI_c1 (j : Nat) : Option String :=
   if j == 33 then some "3/(2)/d/db" else
   if j == 34 then some "3/(3)" else
   if j == 35 then some "3/(4)" else
-  if j == 36 then some "part:4-6. §" else
+  if j == 36 then some "4" else
+  if j == 37 then some "5" else
+  if j == 38 then some "6" else
   none
 
 def p_2009_XCI (i : Nat) : Option String :=

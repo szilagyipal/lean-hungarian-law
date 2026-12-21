@@ -58,14 +58,25 @@ def p_2013_CXVIII_c0 (j : Nat) : Option String :=
   if j == 49 then some "10/(1)/b" else
   if j == 50 then some "10/(2)" else
   if j == 51 then some "10/A" else
-  if j == 52 then some "part:11-18. §" else
-  if j == 53 then some "part:11-18. §/alcim:6 Záró rendelkezés" else
-  if j == 54 then some "19" else
-  if j == 55 then some "melleklet:1" else
-  if j == 56 then some "melleklet:2" else
+  if j == 52 then some "alcim:5 A hitelszerződésből eredő kötelezettségeiknek eleget tenni nem tudó" else
+  if j == 53 then some "11" else
+  if j == 54 then some "12" else
+  if j == 55 then some "13" else
+  if j == 56 then some "14" else
+  if j == 57 then some "15" else
+  if j == 58 then some "16" else
+  if j == 59 then some "17" else
+  if j == 60 then some "18" else
+  if j == 61 then some "alcim:6 Záró rendelkezés" else
+  if j == 62 then some "19" else
+  if j == 63 then some "melleklet:1" else
+  none
+
+def p_2013_CXVIII_c1 (j : Nat) : Option String :=
+  if j == 0 then some "melleklet:2" else
   none
 
 def p_2013_CXVIII (i : Nat) : Option String :=
-  p_2013_CXVIII_c0 i
+  if i < 64 then p_2013_CXVIII_c0 i else p_2013_CXVIII_c1 (i - 64)
 
 end HuLaw.Keys

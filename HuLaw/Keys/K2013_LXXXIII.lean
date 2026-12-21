@@ -215,8 +215,14 @@ def p_2013_LXXXIII_c3 (j : Nat) : Option String :=
   if j == 5 then some "19/a" else
   if j == 6 then some "19/b" else
   if j == 7 then some "20" else
-  if j == 8 then some "part:### 21-27. §" else
-  if j == 9 then some "melleklet:1-3" else
+  if j == 8 then some "21" else
+  if j == 9 then some "22" else
+  if j == 10 then some "23" else
+  if j == 11 then some "24" else
+  if j == 12 then some "25" else
+  if j == 13 then some "26" else
+  if j == 14 then some "27" else
+  if j == 15 then some "melleklet:1-3" else
   none
 
 def p_2013_LXXXIII (i : Nat) : Option String :=

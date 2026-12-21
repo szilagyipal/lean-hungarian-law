@@ -67,15 +67,16 @@ def p_2015_XCII_c0 (j : Nat) : Option String :=
   if j == 58 then some "4/(4)" else
   if j == 59 then some "4/(5)" else
   if j == 60 then some "4/(6)" else
-  if j == 61 then some "part:5-6. §" else
-  if j == 62 then some "7" else
-  if j == 63 then some "7/(1)" else
+  if j == 61 then some "5" else
+  if j == 62 then some "6" else
+  if j == 63 then some "7" else
   none
 
 def p_2015_XCII_c1 (j : Nat) : Option String :=
-  if j == 0 then some "7/(2)" else
-  if j == 1 then some "7/(3)" else
-  if j == 2 then some "7/(4)" else
+  if j == 0 then some "7/(1)" else
+  if j == 1 then some "7/(2)" else
+  if j == 2 then some "7/(3)" else
+  if j == 3 then some "7/(4)" else
   none
 
 def p_2015_XCII (i : Nat) : Option String :=

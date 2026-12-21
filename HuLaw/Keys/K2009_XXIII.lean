@@ -48,15 +48,20 @@ def p_2009_XXIII_c0 (j : Nat) : Option String :=
   if j == 39 then some "cikk:11/(2)/c" else
   if j == 40 then some "cikk:11/(2)/d" else
   if j == 41 then some "cikk:11/(3)" else
-  if j == 42 then some "part:4-8. §" else
-  if j == 43 then some "part:9-10. §" else
-  if j == 44 then some "11" else
-  if j == 45 then some "12" else
-  if j == 46 then some "12/(1)" else
-  if j == 47 then some "12/(2)" else
-  if j == 48 then some "12/(3)" else
-  if j == 49 then some "13" else
-  if j == 50 then some "14" else
+  if j == 42 then some "4" else
+  if j == 43 then some "5" else
+  if j == 44 then some "6" else
+  if j == 45 then some "7" else
+  if j == 46 then some "8" else
+  if j == 47 then some "9" else
+  if j == 48 then some "10" else
+  if j == 49 then some "11" else
+  if j == 50 then some "12" else
+  if j == 51 then some "12/(1)" else
+  if j == 52 then some "12/(2)" else
+  if j == 53 then some "12/(3)" else
+  if j == 54 then some "13" else
+  if j == 55 then some "14" else
   none
 
 def p_2009_XXIII (i : Nat) : Option String :=

@@ -18,10 +18,12 @@ def p_1994_II_c0 (j : Nat) : Option String :=
   if j == 9 then some "2" else
   if j == 10 then some "2/(1)" else
   if j == 11 then some "2/(2)" else
-  if j == 12 then some "part:3-5. §" else
-  if j == 13 then some "6" else
-  if j == 14 then some "6/(1)" else
-  if j == 15 then some "6/(2)" else
+  if j == 12 then some "3" else
+  if j == 13 then some "4" else
+  if j == 14 then some "5" else
+  if j == 15 then some "6" else
+  if j == 16 then some "6/(1)" else
+  if j == 17 then some "6/(2)" else
   none
 
 def p_1994_II (i : Nat) : Option String :=

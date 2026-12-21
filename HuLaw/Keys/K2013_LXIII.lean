@@ -40,7 +40,8 @@ def p_2013_LXIII_c0 (j : Nat) : Option String :=
   if j == 31 then some "5/(2)" else
   if j == 32 then some "5/(3)" else
   if j == 33 then some "5/(4)" else
-  if j == 34 then some "part:6-7. §" else
+  if j == 34 then some "6" else
+  if j == 35 then some "7" else
   none
 
 def p_2013_LXIII (i : Nat) : Option String :=

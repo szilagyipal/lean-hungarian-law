@@ -219,8 +219,8 @@ def lookup_a_2006_LXV (act : String) : Nat → Option String :=
 
 def refs_a_2006_LXV_c0 : Array Ref :=
 #[
-  { site := "1/(1)", targetAct := "2013-V", target := "74/G", actPos := 1179, provPos := 6391 },
-  { site := "1/(1)", targetAct := "2013-V", target := "74/G", actPos := 1179, provPos := 6391 },
+  { site := "1/(1)", targetAct := "2013-V", target := "74/G", actPos := 1179, provPos := 6398 },
+  { site := "1/(1)", targetAct := "2013-V", target := "74/G", actPos := 1179, provPos := 6398 },
   { site := "1/(1a)", targetAct := "2006-LXV", target := "1/(1)", actPos := 761, provPos := 3 },
   { site := "1/(2)/a", targetAct := "2006-LXV", target := "8:2", actPos := 761, provPos := 80 },
   { site := "1/(3)", targetAct := "2011-CLXXV", target := "act", actPos := 1084, provPos := 0 },
@@ -304,8 +304,8 @@ def refs_a_2006_LXV : Array Ref :=
 
 def faults_a_2006_LXV_c0 : Array Ref :=
 #[
-  { site := "1/(1)", targetAct := "2013-V", target := "74/G", actPos := 1179, provPos := 6391 },
-  { site := "1/(1)", targetAct := "2013-V", target := "74/G", actPos := 1179, provPos := 6391 },
+  { site := "1/(1)", targetAct := "2013-V", target := "74/G", actPos := 1179, provPos := 6398 },
+  { site := "1/(1)", targetAct := "2013-V", target := "74/G", actPos := 1179, provPos := 6398 },
   { site := "1/(2)/a", targetAct := "2006-LXV", target := "8:2", actPos := 761, provPos := 80 },
   { site := "13/(4)", targetAct := "2006-LXV", target := "121/(1)", actPos := 761, provPos := 80 },
 ]
@@ -334,7 +334,7 @@ def refs_a_2006_LXIX_c0 : Array Ref :=
   { site := "1/(4)", targetAct := "2006-LXIX", target := "52", actPos := 762, provPos := 264 },
   { site := "1/(4)", targetAct := "2006-LXIX", target := "resz:2 A MUNKAVÁLLALÓK BEVONÁSA AZ EURÓPAI SZÖVETKEZET DÖNTÉSHOZATALI RENDJÉBE", actPos := 762, provPos := 75 },
   { site := "1/(6)", targetAct := "2006-V", target := "act", actPos := 740, provPos := 0 },
-  { site := "3", targetAct := "2006-LXIX", target := "3/(2)", actPos := 762, provPos := 305 },
+  { site := "3", targetAct := "2006-LXIX", target := "3/(2)", actPos := 762, provPos := 309 },
   { site := "5/(3)", targetAct := "2000-C", target := "act", actPos := 516, provPos := 0 },
   { site := "5/(4)", targetAct := "2006-LXIX", target := "5/(3)", actPos := 762, provPos := 23 },
   { site := "8/(4)", targetAct := "2006-LXIX", target := "8/(5)", actPos := 762, provPos := 41 },
@@ -493,7 +493,7 @@ def refs_a_2006_LXIX_c2 : Array Ref :=
   { site := "17/(3)", targetAct := "2006-LXIX", target := "50", actPos := 762, provPos := 259 },
   { site := "17/(3)", targetAct := "2006-LXIX", target := "51", actPos := 762, provPos := 260 },
   { site := "17/(3)", targetAct := "2006-LXIX", target := "17/(2)", actPos := 762, provPos := 94 },
-  { site := "17/(3)", targetAct := "2006-LXIX", target := "17/(3)/c", actPos := 762, provPos := 305 },
+  { site := "17/(3)", targetAct := "2006-LXIX", target := "17/(3)/c", actPos := 762, provPos := 309 },
   { site := "17/(5)", targetAct := "2006-LXIX", target := "17", actPos := 762, provPos := 90 },
   { site := "18", targetAct := "2006-LXIX", target := "52/(4)", actPos := 762, provPos := 286 },
   { site := "18", targetAct := "2006-LXIX", target := "52/(5)", actPos := 762, provPos := 290 },
@@ -549,7 +549,7 @@ def refs_a_2006_LXIX_c3 : Array Ref :=
   { site := "32/(2)/c/cb", targetAct := "2006-LXIX", target := "17/(2)/b", actPos := 762, provPos := 96 },
   { site := "32/(2)/c/cb", targetAct := "2006-LXIX", target := "17/(2)/c", actPos := 762, provPos := 97 },
   { site := "32/(2)/c/cb", targetAct := "2006-LXIX", target := "resz:2 A MUNKAVÁLLALÓK BEVONÁSA AZ EURÓPAI SZÖVETKEZET DÖNTÉSHOZATALI RENDJÉBE/fejezet:VIII VÁLASZTHATÓ SZABÁLYOK", actPos := 762, provPos := 187 },
-  { site := "32/(2)/c/cb", targetAct := "2006-LXIX", target := "32/(3)", actPos := 762, provPos := 305 },
+  { site := "32/(2)/c/cb", targetAct := "2006-LXIX", target := "32/(3)", actPos := 762, provPos := 309 },
   { site := "33/(4)", targetAct := "2006-LXIX", target := "33/(3)", actPos := 762, provPos := 179 },
   { site := "34/(1)", targetAct := "2012-I", target := "act", actPos := 1102, provPos := 0 },
   { site := "34/(2)", targetAct := "2006-LXIX", target := "31", actPos := 762, provPos := 156 },
@@ -641,20 +641,20 @@ def refs_a_2006_LXIX_c4 : Array Ref :=
   { site := "52/(1)/j", targetAct := "2006-LXIX", target := "52/(8)", actPos := 762, provPos := 293 },
   { site := "52/(2)", targetAct := "2006-LXIX", target := "52/(1)/e", actPos := 762, provPos := 270 },
   { site := "52/(3)", targetAct := "2006-LXIX", target := "52/(1)/f", actPos := 762, provPos := 274 },
-  { site := "52/(3)", targetAct := "2006-LXIX", target := "52/(1)/ea", actPos := 762, provPos := 305 },
-  { site := "52/(3)", targetAct := "2006-LXIX", target := "52/(1)/eb", actPos := 762, provPos := 305 },
-  { site := "52/(3)", targetAct := "2006-LXIX", target := "52/(1)/ec", actPos := 762, provPos := 305 },
+  { site := "52/(3)", targetAct := "2006-LXIX", target := "52/(1)/ea", actPos := 762, provPos := 309 },
+  { site := "52/(3)", targetAct := "2006-LXIX", target := "52/(1)/eb", actPos := 762, provPos := 309 },
+  { site := "52/(3)", targetAct := "2006-LXIX", target := "52/(1)/ec", actPos := 762, provPos := 309 },
   { site := "52/(4)", targetAct := "2006-LXIX", target := "52/(1)/j", actPos := 762, provPos := 280 },
   { site := "52/(4)", targetAct := "2006-LXIX", target := "52/(5)", actPos := 762, provPos := 290 },
   { site := "52/(4)", targetAct := "2006-LXIX", target := "52/(6)", actPos := 762, provPos := 291 },
-  { site := "52/(6)", targetAct := "2006-LXIX", target := "52/(5)/a", actPos := 762, provPos := 305 },
-  { site := "52/(6)", targetAct := "2006-LXIX", target := "52/(5)/c", actPos := 762, provPos := 305 },
+  { site := "52/(6)", targetAct := "2006-LXIX", target := "52/(5)/a", actPos := 762, provPos := 309 },
+  { site := "52/(6)", targetAct := "2006-LXIX", target := "52/(5)/c", actPos := 762, provPos := 309 },
   { site := "52/(7)", targetAct := "2006-LXIX", target := "52/(4)/b", actPos := 762, provPos := 288 },
   { site := "52/(7)", targetAct := "2006-LXIX", target := "52/(4)/c", actPos := 762, provPos := 289 },
   { site := "52/(8)", targetAct := "2006-LXIX", target := "52/(4)", actPos := 762, provPos := 286 },
   { site := "52/(8)", targetAct := "2006-LXIX", target := "52/(4)/c", actPos := 762, provPos := 289 },
   { site := "53/(1)", targetAct := "2006-LXIX", target := "53/(2)", actPos := 762, provPos := 298 },
-  { site := "53/(1)", targetAct := "2006-LXIX", target := "53/(3)", actPos := 762, provPos := 305 },
+  { site := "53/(1)", targetAct := "2006-LXIX", target := "53/(3)", actPos := 762, provPos := 309 },
   { site := "55", targetAct := "2013-V", target := "act", actPos := 1179, provPos := 0 },
   { site := "55", targetAct := "2013-CLXXVII", target := "act", actPos := 1238, provPos := 0 },
 ]
@@ -664,15 +664,15 @@ def refs_a_2006_LXIX : Array Ref :=
 
 def faults_a_2006_LXIX_c0 : Array Ref :=
 #[
-  { site := "3", targetAct := "2006-LXIX", target := "3/(2)", actPos := 762, provPos := 305 },
-  { site := "17/(3)", targetAct := "2006-LXIX", target := "17/(3)/c", actPos := 762, provPos := 305 },
-  { site := "32/(2)/c/cb", targetAct := "2006-LXIX", target := "32/(3)", actPos := 762, provPos := 305 },
-  { site := "52/(3)", targetAct := "2006-LXIX", target := "52/(1)/ea", actPos := 762, provPos := 305 },
-  { site := "52/(3)", targetAct := "2006-LXIX", target := "52/(1)/eb", actPos := 762, provPos := 305 },
-  { site := "52/(3)", targetAct := "2006-LXIX", target := "52/(1)/ec", actPos := 762, provPos := 305 },
-  { site := "52/(6)", targetAct := "2006-LXIX", target := "52/(5)/a", actPos := 762, provPos := 305 },
-  { site := "52/(6)", targetAct := "2006-LXIX", target := "52/(5)/c", actPos := 762, provPos := 305 },
-  { site := "53/(1)", targetAct := "2006-LXIX", target := "53/(3)", actPos := 762, provPos := 305 },
+  { site := "3", targetAct := "2006-LXIX", target := "3/(2)", actPos := 762, provPos := 309 },
+  { site := "17/(3)", targetAct := "2006-LXIX", target := "17/(3)/c", actPos := 762, provPos := 309 },
+  { site := "32/(2)/c/cb", targetAct := "2006-LXIX", target := "32/(3)", actPos := 762, provPos := 309 },
+  { site := "52/(3)", targetAct := "2006-LXIX", target := "52/(1)/ea", actPos := 762, provPos := 309 },
+  { site := "52/(3)", targetAct := "2006-LXIX", target := "52/(1)/eb", actPos := 762, provPos := 309 },
+  { site := "52/(3)", targetAct := "2006-LXIX", target := "52/(1)/ec", actPos := 762, provPos := 309 },
+  { site := "52/(6)", targetAct := "2006-LXIX", target := "52/(5)/a", actPos := 762, provPos := 309 },
+  { site := "52/(6)", targetAct := "2006-LXIX", target := "52/(5)/c", actPos := 762, provPos := 309 },
+  { site := "53/(1)", targetAct := "2006-LXIX", target := "53/(3)", actPos := 762, provPos := 309 },
 ]
 
 def faults_a_2006_LXIX : Array Ref :=

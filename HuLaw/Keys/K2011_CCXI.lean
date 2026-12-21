@@ -109,7 +109,9 @@ def p_2011_CCXI_c1 (j : Nat) : Option String :=
   if j == 33 then some "26/(2)" else
   if j == 34 then some "fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:6 Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés" else
   if j == 35 then some "27" else
-  if j == 36 then some "part:### 28-29. §" else
+  if j == 36 then some "fejezet:V ZÁRÓ RENDELKEZÉSEK/alcim:7 Módosuló jogszabályok" else
+  if j == 37 then some "28" else
+  if j == 38 then some "29" else
   none
 
 def p_2011_CCXI (i : Nat) : Option String :=
