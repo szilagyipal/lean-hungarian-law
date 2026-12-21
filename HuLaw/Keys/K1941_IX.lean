@@ -10,11 +10,11 @@ def p_1941_IX_c0 (j : Nat) : Option String :=
   if j == 1 then some "preambulum" else
   if j == 2 then some "1" else
   if j == 3 then some "2" else
-  if j == 4 then some "cikk:1" else
-  if j == 5 then some "cikk:2" else
-  if j == 6 then some "cikk:3" else
-  if j == 7 then some "cikk:4" else
-  if j == 8 then some "cikk:5" else
+  if j == 4 then some "2/n:1" else
+  if j == 5 then some "2/n:2" else
+  if j == 6 then some "2/n:3" else
+  if j == 7 then some "2/n:4" else
+  if j == 8 then some "2/n:5" else
   if j == 9 then some "3" else
   none
 

@@ -176,6 +176,16 @@ The samples below were read in the snapshot. Two of them were also read on the N
 
 Nobody is being told of a defect in the live text on the strength of this pass. The unresolved file is still large (see the README). A miss there is a failure of this model to find a provision, which includes parser misses that were not in the sample. It is not, by itself, a report that the statute book is wrong.
 
+## Treaty announcements the first patterns missed
+
+A promulgating section prints the treaty and says so in one line. The first patterns recognised `hiteles magyar nyelvű szövege`, `hivatalos fordítás` and `egyezmény szövege`. The snapshot also writes two languages (`hiteles magyar és angol nyelvű szövege`), puts the language first (`angol nyelven hiteles szövege`), and announces a translation with words between `hivatalos` and `fordítása` (`hivatalos magyar nyelvű fordítása`). Those lines did not match, so each `N. cikk` of the treaty became a provision of the Act, and a citation of a missing section could land on the treaty article of the same number.
+
+Act `2009-XXIII`, site `12/(2)`, cites `2-11. §`. Sections 4 to 10 are not in the snapshot. On `main` the citation resolved to `cikk:4` … `cikk:10`, the articles of the promulgated agreement. Those keys are gone. The citation now misses the sections it names. [Pinned § 12](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/2009/2009-evi-xxiii-torveny/12-paragrafus.md)
+
+The announcement must end with `a következő`. A line that only points at an annex (`hiteles angol nyelvű szövegét az 1. melléklet tartalmazza`) is not an introduction, and the section keeps its own paragraphs.
+
+On the pinned snapshot, 192 Acts change. 16,312 keys are removed: 16,293 treaty-article keys, and 19 part or alcím labels that belonged to the treaty. 5,793 keys are written: paragraphs and points of the promulgating section that the treaty text had been split away from, now stored on that quoted section. References kept fall from 247,741 to 246,029. No reference newly resolves. Of the rows that changed: 2,262 stood on a treaty-article site and leave the list (1,345 hits, 902 misses, 15 already quoted); 549 citations of the promulgating section are new and quoted; 511 hits and 512 misses become quoted, because the citation sits in the promulgating section; 9 hits become misses, the citations that had landed on a treaty article, including the seven in `2009-XXIII`; 1 miss remains on a treaty article whose file continues the treaty with no new announcement. Quoted citations rise from 1,904 to 3,461.
+
 ## Known limits that still add misses
 
 - A paragraph cited as `(1)` of a section whose snapshot body is empty. Some of those files are repeal notes that the snapshot did not keep. The section key exists (`hit_vacant` when the citation names the section). A citation of `(1)` inside an empty file is `miss_prov`.
@@ -185,7 +195,7 @@ Nobody is being told of a defect in the live text on the strength of this pass. 
 - A záró pont of the Fundamental Law is one node. `(2)` of closing point 19 is not a separate provision, so `(2)–(5) bekezdés` inside that point does not resolve.
 - A file that holds only a collapsed range of repealed sections (`### 84–89. §`) is read as headings, and the range line becomes a part label. The index has 99 such keys in 17 Acts. Nothing cites them, but a part clears the Fejezet and alcím above it from the path of the sections that follow.
 - A heading directly above a collapsed range of repealed sections (`### 140–142. §`) has no section under it, so it is not a provision. 39 amendment headings are in that position.
-- A quoted treaty printed as the body of a section (`hiteles … nyelvű szövege`, `hivatalos fordítás`, or `egyezmény szövege`) has its citations set aside (`quoted` in the summary), on the same idea as lean-canadian-law's quoted-text class. Its internal Cím and Czikk lines are not provisions of the Act.
+- A quoted treaty printed as the body of a section has its citations set aside (`quoted` in the summary), on the same idea as lean-canadian-law's quoted-text class. Its internal Cím and Czikk lines are not provisions of the Act. A treaty continued in the following section file, with no new announcement, can still be read as articles of that file. A treaty printed inside an annex after the last § ends annex mode at the first `N. cikk` line, so those articles can still become keys.
 
 ## What would change the counts
 

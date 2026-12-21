@@ -212,7 +212,7 @@ def lookup_a_2011_LXXXIII (act : String) : Nat → Option String :=
 
 def refs_a_2011_LXXXIII_c0 : Array Ref :=
 #[
-  { site := "4/(1)", targetAct := "2011-LXXXIII", target := "4/(2)", actPos := 1042, provPos := 42 },
+  { site := "4/(1)", targetAct := "2011-LXXXIII", target := "4/(2)", actPos := 1042, provPos := 34 },
   { site := "4/(2)", targetAct := "2011-LXXXIII", target := "2", actPos := 1042, provPos := 2 },
   { site := "4/(2)", targetAct := "2011-LXXXIII", target := "3", actPos := 1042, provPos := 3 },
   { site := "4/(4)", targetAct := "2011-LXXXIII", target := "2", actPos := 1042, provPos := 2 },
@@ -234,11 +234,6 @@ def lookup_a_2011_LXXXIV (act : String) : Nat → Option String :=
 
 def refs_a_2011_LXXXIV_c0 : Array Ref :=
 #[
-  { site := "3/(4)/f", targetAct := "2011-LXXXIV", target := "3/(4)/a", actPos := 1043, provPos := 36 },
-  { site := "3/(4)/f", targetAct := "2011-LXXXIV", target := "3/(4)/b", actPos := 1043, provPos := 37 },
-  { site := "3/(4)/f", targetAct := "2011-LXXXIV", target := "3/(4)/c", actPos := 1043, provPos := 38 },
-  { site := "3/(4)/f", targetAct := "2011-LXXXIV", target := "3/(4)/d", actPos := 1043, provPos := 39 },
-  { site := "3/(4)/f", targetAct := "2011-LXXXIV", target := "3/(4)/e", actPos := 1043, provPos := 40 },
   { site := "4/(1)", targetAct := "2011-LXXXIV", target := "4/(2)", actPos := 1043, provPos := 90 },
   { site := "4/(2)", targetAct := "2011-LXXXIV", target := "2", actPos := 1043, provPos := 2 },
   { site := "4/(2)", targetAct := "2011-LXXXIV", target := "3", actPos := 1043, provPos := 3 },
@@ -2630,45 +2625,7 @@ def lookup_a_2011_CXVII (act : String) : Nat → Option String :=
 
 def refs_a_2011_CXVII_c0 : Array Ref :=
 #[
-  { site := "3", targetAct := "2011-CXVII", target := "resz:I", actPos := 1055, provPos := 109 },
-  { site := "cikk:1/(1)", targetAct := "2011-CXVII", target := "resz:II", actPos := 1055, provPos := 109 },
-  { site := "cikk:1/(1)", targetAct := "2011-CXVII", target := "cikk:1/(1)/b", actPos := 1055, provPos := 109 },
-  { site := "cikk:2/(1)", targetAct := "2011-CXVII", target := "resz:II", actPos := 1055, provPos := 109 },
-  { site := "cikk:2/(2)", targetAct := "2011-CXVII", target := "cikk:2/(4)", actPos := 1055, provPos := 11 },
-  { site := "cikk:2/(2)", targetAct := "2011-CXVII", target := "cikk:2/(1)", actPos := 1055, provPos := 8 },
-  { site := "cikk:3", targetAct := "2011-CXVII", target := "cikk:3/a", actPos := 1055, provPos := 109 },
-  { site := "cikk:5/(2)", targetAct := "2011-CXVII", target := "resz:II", actPos := 1055, provPos := 109 },
-  { site := "cikk:5/(2)", targetAct := "2011-CXVII", target := "cikk:5/(1)", actPos := 1055, provPos := 15 },
-  { site := "cikk:7/(2)", targetAct := "2011-CXVII", target := "cikk:7/(1)", actPos := 1055, provPos := 22 },
-  { site := "cikk:7/(3)", targetAct := "2011-CXVII", target := "cikk:7/(1)", actPos := 1055, provPos := 22 },
-  { site := "cikk:11", targetAct := "2011-CXVII", target := "resz:III", actPos := 1055, provPos := 109 },
-  { site := "cikk:13/(1)", targetAct := "2011-CXVII", target := "cikk:13/(4)", actPos := 1055, provPos := 34 },
-  { site := "cikk:13/(2)", targetAct := "2011-CXVII", target := "cikk:13/(1)", actPos := 1055, provPos := 31 },
-  { site := "cikk:13/(2)", targetAct := "2011-CXVII", target := "cikk:13/(2)/a", actPos := 1055, provPos := 109 },
-  { site := "cikk:13/(4)", targetAct := "2011-CXVII", target := "cikk:13/(1)", actPos := 1055, provPos := 31 },
-  { site := "cikk:14/(1)", targetAct := "2011-CXVII", target := "cikk:14/(2)", actPos := 1055, provPos := 38 },
-  { site := "cikk:14/(2)", targetAct := "2011-CXVII", target := "cikk:14/(1)", actPos := 1055, provPos := 37 },
-  { site := "cikk:14/(3)", targetAct := "2011-CXVII", target := "cikk:14/(4)", actPos := 1055, provPos := 40 },
-  { site := "cikk:14/(3)", targetAct := "2011-CXVII", target := "cikk:14/(3)/b", actPos := 1055, provPos := 109 },
-  { site := "cikk:14/(3)", targetAct := "2011-CXVII", target := "cikk:14/(3)/a", actPos := 1055, provPos := 109 },
-  { site := "cikk:14/(4)", targetAct := "2011-CXVII", target := "cikk:14/(3)", actPos := 1055, provPos := 39 },
-  { site := "cikk:14/(5)", targetAct := "2011-CXVII", target := "resz:IV", actPos := 1055, provPos := 109 },
-  { site := "cikk:15/(3)", targetAct := "2011-CXVII", target := "cikk:15/(1)", actPos := 1055, provPos := 43 },
-  { site := "cikk:15/(3)", targetAct := "2011-CXVII", target := "cikk:15/(2)", actPos := 1055, provPos := 44 },
-  { site := "cikk:19/(2)", targetAct := "2011-CXVII", target := "resz:V", actPos := 1055, provPos := 109 },
-  { site := "cikk:20/(2)", targetAct := "2011-CXVII", target := "cikk:20/(1)", actPos := 1055, provPos := 54 },
-  { site := "cikk:20/(5)", targetAct := "2011-CXVII", target := "cikk:20/(1)", actPos := 1055, provPos := 54 },
-  { site := "cikk:22/(3)", targetAct := "2011-CXVII", target := "cikk:22/(1)", actPos := 1055, provPos := 65 },
-  { site := "cikk:23/(4)", targetAct := "2011-CXVII", target := "cikk:23/(1)", actPos := 1055, provPos := 69 },
-  { site := "cikk:23/(4)", targetAct := "2011-CXVII", target := "cikk:23/(2)", actPos := 1055, provPos := 70 },
-  { site := "cikk:23/(4)", targetAct := "2011-CXVII", target := "cikk:23/(3)", actPos := 1055, provPos := 71 },
-  { site := "cikk:23/(5)", targetAct := "2011-CXVII", target := "cikk:23/(1)", actPos := 1055, provPos := 69 },
-  { site := "cikk:24", targetAct := "2011-CXVII", target := "cikk:24/(1)", actPos := 1055, provPos := 109 },
-  { site := "cikk:25/(2)", targetAct := "2011-CXVII", target := "cikk:25/(1)", actPos := 1055, provPos := 80 },
-  { site := "cikk:26/n:27", targetAct := "2011-CXVII", target := "resz:VI", actPos := 1055, provPos := 109 },
-  { site := "cikk:31/(1)", targetAct := "2011-CXVII", target := "cikk:31/(2)", actPos := 1055, provPos := 92 },
-  { site := "cikk:31/(2)", targetAct := "2011-CXVII", target := "resz:II", actPos := 1055, provPos := 109 },
-  { site := "4/(1)", targetAct := "2011-CXVII", target := "4/(2)", actPos := 1055, provPos := 106 },
+  { site := "4/(1)", targetAct := "2011-CXVII", target := "4/(2)", actPos := 1055, provPos := 48 },
   { site := "4/(2)", targetAct := "2011-CXVII", target := "2", actPos := 1055, provPos := 2 },
   { site := "4/(2)", targetAct := "2011-CXVII", target := "3", actPos := 1055, provPos := 3 },
   { site := "4/(3)", targetAct := "2011-CXVII", target := "2", actPos := 1055, provPos := 2 },
@@ -2678,27 +2635,7 @@ def refs_a_2011_CXVII_c0 : Array Ref :=
 def refs_a_2011_CXVII : Array Ref :=
   refs_a_2011_CXVII_c0
 
-def faults_a_2011_CXVII_c0 : Array Ref :=
-#[
-  { site := "3", targetAct := "2011-CXVII", target := "resz:I", actPos := 1055, provPos := 109 },
-  { site := "cikk:1/(1)", targetAct := "2011-CXVII", target := "resz:II", actPos := 1055, provPos := 109 },
-  { site := "cikk:1/(1)", targetAct := "2011-CXVII", target := "cikk:1/(1)/b", actPos := 1055, provPos := 109 },
-  { site := "cikk:2/(1)", targetAct := "2011-CXVII", target := "resz:II", actPos := 1055, provPos := 109 },
-  { site := "cikk:3", targetAct := "2011-CXVII", target := "cikk:3/a", actPos := 1055, provPos := 109 },
-  { site := "cikk:5/(2)", targetAct := "2011-CXVII", target := "resz:II", actPos := 1055, provPos := 109 },
-  { site := "cikk:11", targetAct := "2011-CXVII", target := "resz:III", actPos := 1055, provPos := 109 },
-  { site := "cikk:13/(2)", targetAct := "2011-CXVII", target := "cikk:13/(2)/a", actPos := 1055, provPos := 109 },
-  { site := "cikk:14/(3)", targetAct := "2011-CXVII", target := "cikk:14/(3)/b", actPos := 1055, provPos := 109 },
-  { site := "cikk:14/(3)", targetAct := "2011-CXVII", target := "cikk:14/(3)/a", actPos := 1055, provPos := 109 },
-  { site := "cikk:14/(5)", targetAct := "2011-CXVII", target := "resz:IV", actPos := 1055, provPos := 109 },
-  { site := "cikk:19/(2)", targetAct := "2011-CXVII", target := "resz:V", actPos := 1055, provPos := 109 },
-  { site := "cikk:24", targetAct := "2011-CXVII", target := "cikk:24/(1)", actPos := 1055, provPos := 109 },
-  { site := "cikk:26/n:27", targetAct := "2011-CXVII", target := "resz:VI", actPos := 1055, provPos := 109 },
-  { site := "cikk:31/(2)", targetAct := "2011-CXVII", target := "resz:II", actPos := 1055, provPos := 109 },
-]
-
-def faults_a_2011_CXVII : Array Ref :=
-  faults_a_2011_CXVII_c0
+def faults_a_2011_CXVII : Array Ref := #[]
 theorem a_2011_CXVII_refs :
     unresolvedAt lookup_a_2011_CXVII refs_a_2011_CXVII = faults_a_2011_CXVII := by
   native_decide
@@ -2710,11 +2647,6 @@ def lookup_a_2011_CXVIII (act : String) : Nat → Option String :=
 
 def refs_a_2011_CXVIII_c0 : Array Ref :=
 #[
-  { site := "3", targetAct := "2011-CXVIII", target := "resz:I", actPos := 1056, provPos := 69 },
-  { site := "3/(3)", targetAct := "2011-CXVIII", target := "3/(1)", actPos := 1056, provPos := 5 },
-  { site := "3/n:16", targetAct := "2011-CXVIII", target := "resz:IV", actPos := 1056, provPos := 69 },
-  { site := "3/n:31", targetAct := "2011-CXVIII", target := "resz:V", actPos := 1056, provPos := 69 },
-  { site := "3/(5)", targetAct := "2011-CXVIII", target := "3/(4)", actPos := 1056, provPos := 19 },
   { site := "4/(3)", targetAct := "2011-CXVIII", target := "4/(2)", actPos := 1056, provPos := 60 },
   { site := "5/(1)", targetAct := "2011-CXVIII", target := "5/(2)", actPos := 1056, provPos := 64 },
   { site := "5/(2)", targetAct := "2011-CXVIII", target := "2", actPos := 1056, provPos := 2 },
@@ -2726,15 +2658,7 @@ def refs_a_2011_CXVIII_c0 : Array Ref :=
 def refs_a_2011_CXVIII : Array Ref :=
   refs_a_2011_CXVIII_c0
 
-def faults_a_2011_CXVIII_c0 : Array Ref :=
-#[
-  { site := "3", targetAct := "2011-CXVIII", target := "resz:I", actPos := 1056, provPos := 69 },
-  { site := "3/n:16", targetAct := "2011-CXVIII", target := "resz:IV", actPos := 1056, provPos := 69 },
-  { site := "3/n:31", targetAct := "2011-CXVIII", target := "resz:V", actPos := 1056, provPos := 69 },
-]
-
-def faults_a_2011_CXVIII : Array Ref :=
-  faults_a_2011_CXVIII_c0
+def faults_a_2011_CXVIII : Array Ref := #[]
 theorem a_2011_CXVIII_refs :
     unresolvedAt lookup_a_2011_CXVIII refs_a_2011_CXVIII = faults_a_2011_CXVIII := by
   native_decide
@@ -2746,21 +2670,10 @@ def lookup_a_2011_CXIX (act : String) : Nat → Option String :=
 
 def refs_a_2011_CXIX_c0 : Array Ref :=
 #[
-  { site := "3", targetAct := "2011-CXIX", target := "fejezet:I", actPos := 1057, provPos := 48 },
-  { site := "cikk:1/b", targetAct := "2011-CXIX", target := "fejezet:II", actPos := 1057, provPos := 48 },
-  { site := "cikk:1/f", targetAct := "2011-CXIX", target := "cikk:1/c", actPos := 1057, provPos := 7 },
-  { site := "cikk:1/f", targetAct := "2011-CXIX", target := "cikk:1/d", actPos := 1057, provPos := 8 },
-  { site := "cikk:1/f", targetAct := "2011-CXIX", target := "cikk:1/e", actPos := 1057, provPos := 9 },
-  { site := "cikk:2/(1)", targetAct := "2011-CXIX", target := "fejezet:II", actPos := 1057, provPos := 48 },
-  { site := "cikk:4/(2)", targetAct := "2011-CXIX", target := "cikk:4/(1)", actPos := 1057, provPos := 19 },
-  { site := "cikk:7", targetAct := "2011-CXIX", target := "fejezet:II", actPos := 1057, provPos := 48 },
-  { site := "cikk:8/(2)", targetAct := "2011-CXIX", target := "fejezet:III", actPos := 1057, provPos := 48 },
-  { site := "cikk:8/(2)", targetAct := "2011-CXIX", target := "cikk:8/(1)", actPos := 1057, provPos := 26 },
-  { site := "cikk:9/(3)", targetAct := "2011-CXIX", target := "cikk:9/(1)", actPos := 1057, provPos := 31 },
-  { site := "4/(1)", targetAct := "2011-CXIX", target := "4/(2)", actPos := 1057, provPos := 45 },
+  { site := "4/(1)", targetAct := "2011-CXIX", target := "4/(2)", actPos := 1057, provPos := 34 },
   { site := "4/(2)", targetAct := "2011-CXIX", target := "2", actPos := 1057, provPos := 2 },
   { site := "4/(2)", targetAct := "2011-CXIX", target := "3", actPos := 1057, provPos := 3 },
-  { site := "4/(2)", targetAct := "2011-CXIX", target := "4/(1)", actPos := 1057, provPos := 44 },
+  { site := "4/(2)", targetAct := "2011-CXIX", target := "4/(1)", actPos := 1057, provPos := 33 },
   { site := "4/(3)", targetAct := "2011-CXIX", target := "2", actPos := 1057, provPos := 2 },
   { site := "4/(3)", targetAct := "2011-CXIX", target := "3", actPos := 1057, provPos := 3 },
 ]
@@ -2768,17 +2681,7 @@ def refs_a_2011_CXIX_c0 : Array Ref :=
 def refs_a_2011_CXIX : Array Ref :=
   refs_a_2011_CXIX_c0
 
-def faults_a_2011_CXIX_c0 : Array Ref :=
-#[
-  { site := "3", targetAct := "2011-CXIX", target := "fejezet:I", actPos := 1057, provPos := 48 },
-  { site := "cikk:1/b", targetAct := "2011-CXIX", target := "fejezet:II", actPos := 1057, provPos := 48 },
-  { site := "cikk:2/(1)", targetAct := "2011-CXIX", target := "fejezet:II", actPos := 1057, provPos := 48 },
-  { site := "cikk:7", targetAct := "2011-CXIX", target := "fejezet:II", actPos := 1057, provPos := 48 },
-  { site := "cikk:8/(2)", targetAct := "2011-CXIX", target := "fejezet:III", actPos := 1057, provPos := 48 },
-]
-
-def faults_a_2011_CXIX : Array Ref :=
-  faults_a_2011_CXIX_c0
+def faults_a_2011_CXIX : Array Ref := #[]
 theorem a_2011_CXIX_refs :
     unresolvedAt lookup_a_2011_CXIX refs_a_2011_CXIX = faults_a_2011_CXIX := by
   native_decide
@@ -3105,25 +3008,14 @@ def lookup_a_2011_CXXVII (act : String) : Nat → Option String :=
 
 def refs_a_2011_CXXVII_c0 : Array Ref :=
 #[
-  { site := "cikk:2", targetAct := "2011-CXXVII", target := "cikk:2/(5)", actPos := 1061, provPos := 43 },
-  { site := "cikk:4/(3)", targetAct := "2011-CXXVII", target := "cikk:4/(7)", actPos := 1061, provPos := 43 },
-  { site := "cikk:6/(1)", targetAct := "2011-CXXVII", target := "cikk:6/(2)", actPos := 1061, provPos := 30 },
-  { site := "cikk:6/(3)", targetAct := "2011-CXXVII", target := "cikk:6/(3)", actPos := 1061, provPos := 31 },
-  { site := "5/(2)", targetAct := "2011-CXXVII", target := "4", actPos := 1061, provPos := 37 },
-  { site := "5/(3)", targetAct := "2011-CXXVII", target := "5/(2)", actPos := 1061, provPos := 40 },
+  { site := "5/(2)", targetAct := "2011-CXXVII", target := "4", actPos := 1061, provPos := 19 },
+  { site := "5/(3)", targetAct := "2011-CXXVII", target := "5/(2)", actPos := 1061, provPos := 22 },
 ]
 
 def refs_a_2011_CXXVII : Array Ref :=
   refs_a_2011_CXXVII_c0
 
-def faults_a_2011_CXXVII_c0 : Array Ref :=
-#[
-  { site := "cikk:2", targetAct := "2011-CXXVII", target := "cikk:2/(5)", actPos := 1061, provPos := 43 },
-  { site := "cikk:4/(3)", targetAct := "2011-CXXVII", target := "cikk:4/(7)", actPos := 1061, provPos := 43 },
-]
-
-def faults_a_2011_CXXVII : Array Ref :=
-  faults_a_2011_CXXVII_c0
+def faults_a_2011_CXXVII : Array Ref := #[]
 theorem a_2011_CXXVII_refs :
     unresolvedAt lookup_a_2011_CXXVII refs_a_2011_CXXVII = faults_a_2011_CXXVII := by
   native_decide
@@ -3942,11 +3834,6 @@ def lookup_a_2011_CXLIV (act : String) : Nat → Option String :=
 
 def refs_a_2011_CXLIV_c0 : Array Ref :=
 #[
-  { site := "3/(5)", targetAct := "2011-CXLIV", target := "3/(1)", actPos := 1071, provPos := 6 },
-  { site := "3/(5)", targetAct := "2011-CXLIV", target := "3/(2)", actPos := 1071, provPos := 7 },
-  { site := "3/(5)", targetAct := "2011-CXLIV", target := "3/(6)", actPos := 1071, provPos := 42 },
-  { site := "3/(5)", targetAct := "2011-CXLIV", target := "3/(4)", actPos := 1071, provPos := 11 },
-  { site := "3/n:17", targetAct := "2011-CXLIV", target := "3/(2)", actPos := 1071, provPos := 7 },
   { site := "4/(1)", targetAct := "2011-CXLIV", target := "4/(2)", actPos := 1071, provPos := 72 },
   { site := "4/(2)", targetAct := "2011-CXLIV", target := "2", actPos := 1071, provPos := 2 },
   { site := "4/(2)", targetAct := "2011-CXLIV", target := "3", actPos := 1071, provPos := 3 },

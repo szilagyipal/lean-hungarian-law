@@ -1,5 +1,4 @@
 import HuLaw.Index
-import HuLaw.Keys.K1997_XLIV
 import HuLaw.Keys.K1997_XLVI
 import HuLaw.Keys.K2013_V
 import HuLaw.Keys.K1996_LV
@@ -59,9 +58,6 @@ import HuLaw.Keys.K2008_IV
 import HuLaw.Keys.K2017_I
 import HuLaw.Keys.K2018_CXVIII
 import HuLaw.Keys.KAT
-import HuLaw.Keys.K1997_LXXXV
-import HuLaw.Keys.K1997_LXXXVI
-import HuLaw.Keys.K1997_CIV
 import HuLaw.Keys.K1995_CXXI
 import HuLaw.Keys.K1997_CXI
 import HuLaw.Keys.K1996_CIX
@@ -130,7 +126,6 @@ import HuLaw.Keys.K2022_XXII
 import HuLaw.Keys.K1997_CLIX
 import HuLaw.Keys.K2012_CXXVI
 import HuLaw.Keys.K1998_VI
-import HuLaw.Keys.K1998_VIII
 import HuLaw.Keys.K1998_X
 import HuLaw.Keys.K1998_XII
 import HuLaw.Keys.K1999_LXXXIV
@@ -142,16 +137,9 @@ namespace HuLaw.Gen
 
 def lookup_a_1997_XLIV (act : String) : Nat → Option String :=
   match act with
-  | "1997-XLIV" => HuLaw.Keys.p_1997_XLIV
   | _ => fun _ => none
 
-def refs_a_1997_XLIV_c0 : Array Ref :=
-#[
-  { site := "2/(9)", targetAct := "1997-XLIV", target := "2/(1)", actPos := 320, provPos := 4 },
-]
-
-def refs_a_1997_XLIV : Array Ref :=
-  refs_a_1997_XLIV_c0
+def refs_a_1997_XLIV : Array Ref := #[]
 
 def faults_a_1997_XLIV : Array Ref := #[]
 theorem a_1997_XLIV_refs :
@@ -4087,43 +4075,20 @@ theorem a_1997_LXXXIV_refs :
 
 def lookup_a_1997_LXXXV (act : String) : Nat → Option String :=
   match act with
-  | "1997-LXXXV" => HuLaw.Keys.p_1997_LXXXV
   | _ => fun _ => none
 
-def refs_a_1997_LXXXV_c0 : Array Ref :=
-#[
-  { site := "2/n:12", targetAct := "1997-LXXXV", target := "fejezet:IV", actPos := 333, provPos := 30 },
-  { site := "2/n:21", targetAct := "1997-LXXXV", target := "2/a", actPos := 333, provPos := 5 },
-  { site := "2/n:21", targetAct := "1997-LXXXV", target := "2/b", actPos := 333, provPos := 6 },
-]
+def refs_a_1997_LXXXV : Array Ref := #[]
 
-def refs_a_1997_LXXXV : Array Ref :=
-  refs_a_1997_LXXXV_c0
-
-def faults_a_1997_LXXXV_c0 : Array Ref :=
-#[
-  { site := "2/n:12", targetAct := "1997-LXXXV", target := "fejezet:IV", actPos := 333, provPos := 30 },
-]
-
-def faults_a_1997_LXXXV : Array Ref :=
-  faults_a_1997_LXXXV_c0
+def faults_a_1997_LXXXV : Array Ref := #[]
 theorem a_1997_LXXXV_refs :
     unresolvedAt lookup_a_1997_LXXXV refs_a_1997_LXXXV = faults_a_1997_LXXXV := by
   native_decide
 
 def lookup_a_1997_LXXXVI (act : String) : Nat → Option String :=
   match act with
-  | "1997-LXXXVI" => HuLaw.Keys.p_1997_LXXXVI
   | _ => fun _ => none
 
-def refs_a_1997_LXXXVI_c0 : Array Ref :=
-#[
-  { site := "2/n:23", targetAct := "1997-LXXXVI", target := "2/a", actPos := 334, provPos := 4 },
-  { site := "2/n:23", targetAct := "1997-LXXXVI", target := "2/b", actPos := 334, provPos := 5 },
-]
-
-def refs_a_1997_LXXXVI : Array Ref :=
-  refs_a_1997_LXXXVI_c0
+def refs_a_1997_LXXXVI : Array Ref := #[]
 
 def faults_a_1997_LXXXVI : Array Ref := #[]
 theorem a_1997_LXXXVI_refs :
@@ -4176,48 +4141,11 @@ theorem a_1997_XCV_refs :
 
 def lookup_a_1997_CIV (act : String) : Nat → Option String :=
   match act with
-  | "1997-CIV" => HuLaw.Keys.p_1997_CIV
   | _ => fun _ => none
 
-def refs_a_1997_CIV_c0 : Array Ref :=
-#[
-  { site := "2/(2)", targetAct := "1997-CIV", target := "resz:VI", actPos := 339, provPos := 118 },
-  { site := "2/n:17", targetAct := "1997-CIV", target := "resz:IV", actPos := 339, provPos := 118 },
-  { site := "2/n:18", targetAct := "1997-CIV", target := "resz:V", actPos := 339, provPos := 118 },
-  { site := "2/n:39", targetAct := "1997-CIV", target := "2/i", actPos := 339, provPos := 118 },
-  { site := "2/n:50", targetAct := "1997-CIV", target := "2/i", actPos := 339, provPos := 118 },
-  { site := "2/n:51", targetAct := "1997-CIV", target := "resz:II", actPos := 339, provPos := 118 },
-  { site := "2/h", targetAct := "1997-CIV", target := "resz:III", actPos := 339, provPos := 118 },
-  { site := "2/n:56", targetAct := "1997-CIV", target := "2/i", actPos := 339, provPos := 118 },
-  { site := "2/n:66", targetAct := "1997-CIV", target := "resz:XI", actPos := 339, provPos := 118 },
-  { site := "2/n:66", targetAct := "1997-CIV", target := "resz:III", actPos := 339, provPos := 118 },
-  { site := "2/n:85", targetAct := "1997-CIV", target := "resz:II", actPos := 339, provPos := 118 },
-  { site := "2/n:85", targetAct := "1997-CIV", target := "resz:X", actPos := 339, provPos := 118 },
-  { site := "2/n:86", targetAct := "1997-CIV", target := "resz:VI", actPos := 339, provPos := 118 },
-]
+def refs_a_1997_CIV : Array Ref := #[]
 
-def refs_a_1997_CIV : Array Ref :=
-  refs_a_1997_CIV_c0
-
-def faults_a_1997_CIV_c0 : Array Ref :=
-#[
-  { site := "2/(2)", targetAct := "1997-CIV", target := "resz:VI", actPos := 339, provPos := 118 },
-  { site := "2/n:17", targetAct := "1997-CIV", target := "resz:IV", actPos := 339, provPos := 118 },
-  { site := "2/n:18", targetAct := "1997-CIV", target := "resz:V", actPos := 339, provPos := 118 },
-  { site := "2/n:39", targetAct := "1997-CIV", target := "2/i", actPos := 339, provPos := 118 },
-  { site := "2/n:50", targetAct := "1997-CIV", target := "2/i", actPos := 339, provPos := 118 },
-  { site := "2/n:51", targetAct := "1997-CIV", target := "resz:II", actPos := 339, provPos := 118 },
-  { site := "2/h", targetAct := "1997-CIV", target := "resz:III", actPos := 339, provPos := 118 },
-  { site := "2/n:56", targetAct := "1997-CIV", target := "2/i", actPos := 339, provPos := 118 },
-  { site := "2/n:66", targetAct := "1997-CIV", target := "resz:XI", actPos := 339, provPos := 118 },
-  { site := "2/n:66", targetAct := "1997-CIV", target := "resz:III", actPos := 339, provPos := 118 },
-  { site := "2/n:85", targetAct := "1997-CIV", target := "resz:II", actPos := 339, provPos := 118 },
-  { site := "2/n:85", targetAct := "1997-CIV", target := "resz:X", actPos := 339, provPos := 118 },
-  { site := "2/n:86", targetAct := "1997-CIV", target := "resz:VI", actPos := 339, provPos := 118 },
-]
-
-def faults_a_1997_CIV : Array Ref :=
-  faults_a_1997_CIV_c0
+def faults_a_1997_CIV : Array Ref := #[]
 theorem a_1997_CIV_refs :
     unresolvedAt lookup_a_1997_CIV refs_a_1997_CIV = faults_a_1997_CIV := by
   native_decide
@@ -9791,7 +9719,6 @@ def lookup_a_1998_VI (act : String) : Nat → Option String :=
 
 def refs_a_1998_VI_c0 : Array Ref :=
 #[
-  { site := "2/n:11", targetAct := "1998-VI", target := "fejezet:III", actPos := 354, provPos := 38 },
   { site := "3", targetAct := "1998-VI", target := "3/c", actPos := 354, provPos := 38 },
 ]
 
@@ -9800,7 +9727,6 @@ def refs_a_1998_VI : Array Ref :=
 
 def faults_a_1998_VI_c0 : Array Ref :=
 #[
-  { site := "2/n:11", targetAct := "1998-VI", target := "fejezet:III", actPos := 354, provPos := 38 },
   { site := "3", targetAct := "1998-VI", target := "3/c", actPos := 354, provPos := 38 },
 ]
 
@@ -9823,17 +9749,9 @@ theorem a_1998_VII_refs :
 
 def lookup_a_1998_VIII (act : String) : Nat → Option String :=
   match act with
-  | "1998-VIII" => HuLaw.Keys.p_1998_VIII
   | _ => fun _ => none
 
-def refs_a_1998_VIII_c0 : Array Ref :=
-#[
-  { site := "2/h", targetAct := "1998-VIII", target := "2/g", actPos := 356, provPos := 51 },
-  { site := "2/n:97", targetAct := "1998-VIII", target := "2/(3)", actPos := 356, provPos := 59 },
-]
-
-def refs_a_1998_VIII : Array Ref :=
-  refs_a_1998_VIII_c0
+def refs_a_1998_VIII : Array Ref := #[]
 
 def faults_a_1998_VIII : Array Ref := #[]
 theorem a_1998_VIII_refs :
