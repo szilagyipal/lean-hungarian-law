@@ -391,6 +391,48 @@ def golden() -> None:
     if not any(prov.quoted and prov.key == "5" for prov in provs):
         failed += 1
         print("FAIL treaty not quoted", [(prov.key, prov.quoted) for prov in provs])
+    # Invented promulgation lines. The printed articles are not provisions of the Act.
+    treaty_intros = [
+        "3. § A kitalált egyezmény hiteles magyar és angol nyelvű szövege a következő:\n"
+        "1. cikk\n"
+        "(1) Kitalált cikk szövege.\n"
+        "4. § A törvény a kihirdetését követő napon lép hatályba.\n",
+        "2. § A kitalált megállapodás hivatalos magyar nyelvű fordítása a következő:\n"
+        "1. cikk\n"
+        "Kitalált cikk szövege.\n",
+        "2. § A kitalált egyezmény angol nyelven hiteles szövege és annak hivatalos magyar nyelvű fordítása a következő:\n"
+        "1. cikk\n"
+        "Kitalált cikk szövege.\n",
+        "2. § Az 1. §-ban említett megállapodás szövege a következő:\n"
+        "1. cikk\n"
+        "Kitalált cikk szövege.\n",
+    ]
+    for text in treaty_intros:
+        provs = build_provisions(read_units(normalize(text), False), "2099-I", False)
+        keys = [prov.key for prov in provs]
+        if any(key.startswith("cikk:") for key in keys):
+            failed += 1
+            print("FAIL treaty announce buried", text.splitlines()[0], keys)
+        host = next(prov for prov in provs if prov.kind == "szakasz")
+        if not host.quoted:
+            failed += 1
+            print("FAIL treaty announce not quoted", text.splitlines()[0], host.key)
+    # The authentic text is only pointed at, in an annex. The section keeps its own paragraph.
+    pointed = build_provisions(
+        read_units(
+            normalize(
+                "3. § A kitalált egyezmény hiteles angol nyelvű szövegét az 1. melléklet tartalmazza.\n"
+                "(1) Kitalált saját rendelkezés.\n"
+            ),
+            False,
+        ),
+        "2099-I",
+        False,
+    )
+    pointed_keys = [prov.key for prov in pointed]
+    if "3/(1)" not in pointed_keys or any(prov.quoted and prov.key == "3" for prov in pointed):
+        failed += 1
+        print("FAIL annex pointer treated as treaty intro", pointed_keys)
     titled = build_provisions(
         read_units(
             normalize("## XI. Fejezet\n## A FIATALKORÚAKRA VONATKOZÓ RENDELKEZÉSEK\n105. § Szöveg.\n"),
@@ -706,7 +748,8 @@ def golden() -> None:
         f"{len(numbering_cases)} numbering cases, {len(chapter_cases)} chapter cases, "
         f"{len(heading_cases) + len(instrument_checks)} heading cases, "
         f"{len(decree_cases) + len(lists) + len(stops)} decree cases, "
-        f"{len(avt_cases) + 1} Avt cases, {len(expected_inline_tree)} inline point cases)"
+        f"{len(avt_cases) + 1} Avt cases, {len(expected_inline_tree)} inline point cases, "
+        f"{len(treaty_intros) + 1} treaty intro cases)"
     )
 
 

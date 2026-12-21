@@ -1064,7 +1064,7 @@ def lookup_a_2014_LII (act : String) : Nat → Option String :=
 
 def refs_a_2014_LII_c0 : Array Ref :=
 #[
-  { site := "4/(1)", targetAct := "2014-LII", target := "4/(2)", actPos := 1291, provPos := 51 },
+  { site := "4/(1)", targetAct := "2014-LII", target := "4/(2)", actPos := 1291, provPos := 39 },
   { site := "4/(2)", targetAct := "2014-LII", target := "2", actPos := 1291, provPos := 2 },
   { site := "4/(2)", targetAct := "2014-LII", target := "3", actPos := 1291, provPos := 3 },
   { site := "4/(3)", targetAct := "2014-LII", target := "2", actPos := 1291, provPos := 2 },
@@ -5593,7 +5593,6 @@ def lookup_a_2015_XX (act : String) : Nat → Option String :=
 
 def refs_a_2015_XX_c0 : Array Ref :=
 #[
-  { site := "3/(11)", targetAct := "2015-XX", target := "3/(3)", actPos := 1314, provPos := 11 },
   { site := "4/(1)", targetAct := "2015-XX", target := "4/(2)", actPos := 1314, provPos := 59 },
   { site := "4/(2)", targetAct := "2015-XX", target := "2", actPos := 1314, provPos := 2 },
   { site := "4/(2)", targetAct := "2015-XX", target := "3", actPos := 1314, provPos := 3 },
@@ -5616,9 +5615,6 @@ def lookup_a_2015_XXI (act : String) : Nat → Option String :=
 
 def refs_a_2015_XXI_c0 : Array Ref :=
 #[
-  { site := "3/(3)", targetAct := "2015-XXI", target := "3/(2)", actPos := 1315, provPos := 43 },
-  { site := "3/(1)/d", targetAct := "2015-XXI", target := "3/(1)/a", actPos := 1315, provPos := 52 },
-  { site := "3/(7)", targetAct := "2015-XXI", target := "3/(3)", actPos := 1315, provPos := 47 },
   { site := "4/(1)", targetAct := "2015-XXI", target := "4/(2)", actPos := 1315, provPos := 83 },
   { site := "4/(2)", targetAct := "2015-XXI", target := "2", actPos := 1315, provPos := 2 },
   { site := "4/(2)", targetAct := "2015-XXI", target := "3", actPos := 1315, provPos := 3 },

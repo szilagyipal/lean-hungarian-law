@@ -14,7 +14,6 @@ import HuLaw.Keys.K2007_CXXVII
 import HuLaw.Keys.KAT
 import HuLaw.Keys.K2017_XXXIV
 import HuLaw.Keys.K2017_XXXV
-import HuLaw.Keys.K1996_LVII
 import HuLaw.Keys.K2017_XXXVI
 import HuLaw.Keys.K2017_XXXVII
 import HuLaw.Keys.K2017_XXXVIII
@@ -538,16 +537,12 @@ theorem a_2017_XXXIV_refs :
 def lookup_a_2017_XXXV (act : String) : Nat → Option String :=
   match act with
   | "2017-XXXV" => HuLaw.Keys.p_2017_XXXV
-  | "1996-LVII" => HuLaw.Keys.p_1996_LVII
   | _ => fun _ => none
 
 def refs_a_2017_XXXV_c0 : Array Ref :=
 #[
   { site := "1", targetAct := "2017-XXXV", target := "melleklet:2", actPos := 1448, provPos := 19 },
   { site := "2", targetAct := "2017-XXXV", target := "melleklet:2", actPos := 1448, provPos := 19 },
-  { site := "3", targetAct := "2017-XXXV", target := "melleklet:2", actPos := 1448, provPos := 19 },
-  { site := "3/n:7", targetAct := "1996-LVII", target := "act", actPos := 276, provPos := 0 },
-  { site := "3/n:9", targetAct := "1996-LVII", target := "act", actPos := 276, provPos := 0 },
   { site := "4/(1)", targetAct := "2017-XXXV", target := "4/(2)", actPos := 1448, provPos := 16 },
   { site := "4/(2)", targetAct := "2017-XXXV", target := "2", actPos := 1448, provPos := 2 },
   { site := "4/(2)", targetAct := "2017-XXXV", target := "3", actPos := 1448, provPos := 3 },
@@ -564,7 +559,6 @@ def faults_a_2017_XXXV_c0 : Array Ref :=
 #[
   { site := "1", targetAct := "2017-XXXV", target := "melleklet:2", actPos := 1448, provPos := 19 },
   { site := "2", targetAct := "2017-XXXV", target := "melleklet:2", actPos := 1448, provPos := 19 },
-  { site := "3", targetAct := "2017-XXXV", target := "melleklet:2", actPos := 1448, provPos := 19 },
   { site := "4/(2)", targetAct := "2017-XXXV", target := "melleklet:2", actPos := 1448, provPos := 19 },
   { site := "4/(3)", targetAct := "2017-XXXV", target := "melleklet:2", actPos := 1448, provPos := 19 },
 ]
@@ -604,9 +598,7 @@ def lookup_a_2017_XXXVII (act : String) : Nat → Option String :=
 
 def refs_a_2017_XXXVII_c0 : Array Ref :=
 #[
-  { site := "cikk:4/n:4", targetAct := "2017-XXXVII", target := "cikk:4/b", actPos := 1450, provPos := 55 },
-  { site := "cikk:18/b", targetAct := "2017-XXXVII", target := "cikk:18/a", actPos := 1450, provPos := 120 },
-  { site := "4/(1)", targetAct := "2017-XXXVII", target := "4/(2)", actPos := 1450, provPos := 156 },
+  { site := "4/(1)", targetAct := "2017-XXXVII", target := "4/(2)", actPos := 1450, provPos := 39 },
   { site := "4/(2)", targetAct := "2017-XXXVII", target := "2", actPos := 1450, provPos := 2 },
   { site := "4/(2)", targetAct := "2017-XXXVII", target := "3", actPos := 1450, provPos := 3 },
   { site := "4/(3)", targetAct := "2017-XXXVII", target := "2", actPos := 1450, provPos := 2 },
@@ -628,7 +620,7 @@ def lookup_a_2017_XXXVIII (act : String) : Nat → Option String :=
 
 def refs_a_2017_XXXVIII_c0 : Array Ref :=
 #[
-  { site := "4/(1)", targetAct := "2017-XXXVIII", target := "4/(2)", actPos := 1451, provPos := 124 },
+  { site := "4/(1)", targetAct := "2017-XXXVIII", target := "4/(2)", actPos := 1451, provPos := 39 },
   { site := "4/(2)", targetAct := "2017-XXXVIII", target := "2", actPos := 1451, provPos := 2 },
   { site := "4/(2)", targetAct := "2017-XXXVIII", target := "3", actPos := 1451, provPos := 3 },
   { site := "4/(3)", targetAct := "2017-XXXVIII", target := "2", actPos := 1451, provPos := 2 },
@@ -965,8 +957,6 @@ def lookup_a_2017_LI (act : String) : Nat → Option String :=
 
 def refs_a_2017_LI_c0 : Array Ref :=
 #[
-  { site := "3/n:40", targetAct := "2017-LI", target := "3/i", actPos := 1454, provPos := 78 },
-  { site := "3/n:56", targetAct := "2017-LI", target := "fejezet:XI", actPos := 1454, provPos := 78 },
   { site := "9/(1)", targetAct := "2017-LI", target := "9/(2)", actPos := 1454, provPos := 75 },
   { site := "9/(2)", targetAct := "2017-LI", target := "2", actPos := 1454, provPos := 2 },
   { site := "9/(2)", targetAct := "2017-LI", target := "3", actPos := 1454, provPos := 3 },
@@ -981,14 +971,7 @@ def refs_a_2017_LI_c0 : Array Ref :=
 def refs_a_2017_LI : Array Ref :=
   refs_a_2017_LI_c0
 
-def faults_a_2017_LI_c0 : Array Ref :=
-#[
-  { site := "3/n:40", targetAct := "2017-LI", target := "3/i", actPos := 1454, provPos := 78 },
-  { site := "3/n:56", targetAct := "2017-LI", target := "fejezet:XI", actPos := 1454, provPos := 78 },
-]
-
-def faults_a_2017_LI : Array Ref :=
-  faults_a_2017_LI_c0
+def faults_a_2017_LI : Array Ref := #[]
 theorem a_2017_LI_refs :
     unresolvedAt lookup_a_2017_LI refs_a_2017_LI = faults_a_2017_LI := by
   native_decide

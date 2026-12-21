@@ -8,24 +8,6 @@ import HuLaw.Keys.K2007_IX
 import HuLaw.Keys.K2007_CLXV
 import HuLaw.Keys.K2008_XXIII
 import HuLaw.Keys.K2025_L
-import HuLaw.Keys.K2000_XLIX
-import HuLaw.Keys.K2000_L
-import HuLaw.Keys.K2000_LI
-import HuLaw.Keys.K2000_LII
-import HuLaw.Keys.K2000_LIII
-import HuLaw.Keys.K2000_LIV
-import HuLaw.Keys.K2000_LV
-import HuLaw.Keys.K2000_LVI
-import HuLaw.Keys.K2000_LVII
-import HuLaw.Keys.K2000_LVIII
-import HuLaw.Keys.K2000_LXI
-import HuLaw.Keys.K2000_LXVIII
-import HuLaw.Keys.K2014_II
-import HuLaw.Keys.K2000_LXXII
-import HuLaw.Keys.K2000_LXXIII
-import HuLaw.Keys.K2000_LXXIV
-import HuLaw.Keys.K2000_LXXV
-import HuLaw.Keys.K2000_LXXX
 import HuLaw.Keys.K2000_LXXXII
 import HuLaw.Keys.K2000_LXXXIV
 import HuLaw.Keys.K2000_C
@@ -708,286 +690,110 @@ theorem a_2000_XLVIII_refs :
 
 def lookup_a_2000_XLIX (act : String) : Nat → Option String :=
   match act with
-  | "2000-XLIX" => HuLaw.Keys.p_2000_XLIX
   | _ => fun _ => none
 
-def refs_a_2000_XLIX_c0 : Array Ref :=
-#[
-  { site := "2/n:77", targetAct := "2000-XLIX", target := "resz:I", actPos := 485, provPos := 59 },
-  { site := "cikk:7/n:2", targetAct := "2000-XLIX", target := "resz:II", actPos := 485, provPos := 59 },
-  { site := "cikk:10", targetAct := "2000-XLIX", target := "resz:I", actPos := 485, provPos := 59 },
-  { site := "cikk:10/n:2", targetAct := "2000-XLIX", target := "resz:III", actPos := 485, provPos := 59 },
-]
+def refs_a_2000_XLIX : Array Ref := #[]
 
-def refs_a_2000_XLIX : Array Ref :=
-  refs_a_2000_XLIX_c0
-
-def faults_a_2000_XLIX_c0 : Array Ref :=
-#[
-  { site := "2/n:77", targetAct := "2000-XLIX", target := "resz:I", actPos := 485, provPos := 59 },
-  { site := "cikk:7/n:2", targetAct := "2000-XLIX", target := "resz:II", actPos := 485, provPos := 59 },
-  { site := "cikk:10", targetAct := "2000-XLIX", target := "resz:I", actPos := 485, provPos := 59 },
-  { site := "cikk:10/n:2", targetAct := "2000-XLIX", target := "resz:III", actPos := 485, provPos := 59 },
-]
-
-def faults_a_2000_XLIX : Array Ref :=
-  faults_a_2000_XLIX_c0
+def faults_a_2000_XLIX : Array Ref := #[]
 theorem a_2000_XLIX_refs :
     unresolvedAt lookup_a_2000_XLIX refs_a_2000_XLIX = faults_a_2000_XLIX := by
   native_decide
 
 def lookup_a_2000_L (act : String) : Nat → Option String :=
   match act with
-  | "2000-L" => HuLaw.Keys.p_2000_L
   | _ => fun _ => none
 
-def refs_a_2000_L_c0 : Array Ref :=
-#[
-  { site := "2/n:78", targetAct := "2000-L", target := "resz:I", actPos := 486, provPos := 56 },
-  { site := "cikk:7/n:2", targetAct := "2000-L", target := "resz:II", actPos := 486, provPos := 56 },
-  { site := "cikk:9/n:3", targetAct := "2000-L", target := "resz:III", actPos := 486, provPos := 56 },
-]
+def refs_a_2000_L : Array Ref := #[]
 
-def refs_a_2000_L : Array Ref :=
-  refs_a_2000_L_c0
-
-def faults_a_2000_L_c0 : Array Ref :=
-#[
-  { site := "2/n:78", targetAct := "2000-L", target := "resz:I", actPos := 486, provPos := 56 },
-  { site := "cikk:7/n:2", targetAct := "2000-L", target := "resz:II", actPos := 486, provPos := 56 },
-  { site := "cikk:9/n:3", targetAct := "2000-L", target := "resz:III", actPos := 486, provPos := 56 },
-]
-
-def faults_a_2000_L : Array Ref :=
-  faults_a_2000_L_c0
+def faults_a_2000_L : Array Ref := #[]
 theorem a_2000_L_refs :
     unresolvedAt lookup_a_2000_L refs_a_2000_L = faults_a_2000_L := by
   native_decide
 
 def lookup_a_2000_LI (act : String) : Nat → Option String :=
   match act with
-  | "2000-LI" => HuLaw.Keys.p_2000_LI
   | _ => fun _ => none
 
-def refs_a_2000_LI_c0 : Array Ref :=
-#[
-  { site := "2/n:81", targetAct := "2000-LI", target := "resz:I", actPos := 487, provPos := 91 },
-  { site := "cikk:21", targetAct := "2000-LI", target := "resz:II", actPos := 487, provPos := 91 },
-  { site := "cikk:24", targetAct := "2000-LI", target := "resz:III", actPos := 487, provPos := 91 },
-  { site := "cikk:25/n:1", targetAct := "2000-LI", target := "resz:II", actPos := 487, provPos := 91 },
-  { site := "cikk:25/n:3", targetAct := "2000-LI", target := "resz:II", actPos := 487, provPos := 91 },
-  { site := "cikk:30/n:2", targetAct := "2000-LI", target := "cikk:30/b", actPos := 487, provPos := 91 },
-  { site := "cikk:30/n:3", targetAct := "2000-LI", target := "cikk:30/d", actPos := 487, provPos := 91 },
-  { site := "cikk:31/n:5", targetAct := "2000-LI", target := "resz:IV", actPos := 487, provPos := 91 },
-]
+def refs_a_2000_LI : Array Ref := #[]
 
-def refs_a_2000_LI : Array Ref :=
-  refs_a_2000_LI_c0
-
-def faults_a_2000_LI_c0 : Array Ref :=
-#[
-  { site := "2/n:81", targetAct := "2000-LI", target := "resz:I", actPos := 487, provPos := 91 },
-  { site := "cikk:21", targetAct := "2000-LI", target := "resz:II", actPos := 487, provPos := 91 },
-  { site := "cikk:24", targetAct := "2000-LI", target := "resz:III", actPos := 487, provPos := 91 },
-  { site := "cikk:25/n:1", targetAct := "2000-LI", target := "resz:II", actPos := 487, provPos := 91 },
-  { site := "cikk:25/n:3", targetAct := "2000-LI", target := "resz:II", actPos := 487, provPos := 91 },
-  { site := "cikk:30/n:2", targetAct := "2000-LI", target := "cikk:30/b", actPos := 487, provPos := 91 },
-  { site := "cikk:30/n:3", targetAct := "2000-LI", target := "cikk:30/d", actPos := 487, provPos := 91 },
-  { site := "cikk:31/n:5", targetAct := "2000-LI", target := "resz:IV", actPos := 487, provPos := 91 },
-]
-
-def faults_a_2000_LI : Array Ref :=
-  faults_a_2000_LI_c0
+def faults_a_2000_LI : Array Ref := #[]
 theorem a_2000_LI_refs :
     unresolvedAt lookup_a_2000_LI refs_a_2000_LI = faults_a_2000_LI := by
   native_decide
 
 def lookup_a_2000_LII (act : String) : Nat → Option String :=
   match act with
-  | "2000-LII" => HuLaw.Keys.p_2000_LII
   | _ => fun _ => none
 
-def refs_a_2000_LII_c0 : Array Ref :=
-#[
-  { site := "2/n:87", targetAct := "2000-LII", target := "resz:I", actPos := 488, provPos := 50 },
-  { site := "cikk:10", targetAct := "2000-LII", target := "resz:II", actPos := 488, provPos := 50 },
-  { site := "cikk:11", targetAct := "2000-LII", target := "resz:III", actPos := 488, provPos := 50 },
-  { site := "cikk:12/n:2", targetAct := "2000-LII", target := "cikk:12/b", actPos := 488, provPos := 50 },
-  { site := "cikk:12/n:3", targetAct := "2000-LII", target := "cikk:12/d", actPos := 488, provPos := 50 },
-  { site := "cikk:13/n:5", targetAct := "2000-LII", target := "resz:IV", actPos := 488, provPos := 50 },
-]
+def refs_a_2000_LII : Array Ref := #[]
 
-def refs_a_2000_LII : Array Ref :=
-  refs_a_2000_LII_c0
-
-def faults_a_2000_LII_c0 : Array Ref :=
-#[
-  { site := "2/n:87", targetAct := "2000-LII", target := "resz:I", actPos := 488, provPos := 50 },
-  { site := "cikk:10", targetAct := "2000-LII", target := "resz:II", actPos := 488, provPos := 50 },
-  { site := "cikk:11", targetAct := "2000-LII", target := "resz:III", actPos := 488, provPos := 50 },
-  { site := "cikk:12/n:2", targetAct := "2000-LII", target := "cikk:12/b", actPos := 488, provPos := 50 },
-  { site := "cikk:12/n:3", targetAct := "2000-LII", target := "cikk:12/d", actPos := 488, provPos := 50 },
-  { site := "cikk:13/n:5", targetAct := "2000-LII", target := "resz:IV", actPos := 488, provPos := 50 },
-]
-
-def faults_a_2000_LII : Array Ref :=
-  faults_a_2000_LII_c0
+def faults_a_2000_LII : Array Ref := #[]
 theorem a_2000_LII_refs :
     unresolvedAt lookup_a_2000_LII refs_a_2000_LII = faults_a_2000_LII := by
   native_decide
 
 def lookup_a_2000_LIII (act : String) : Nat → Option String :=
   match act with
-  | "2000-LIII" => HuLaw.Keys.p_2000_LIII
   | _ => fun _ => none
 
-def refs_a_2000_LIII_c0 : Array Ref :=
-#[
-  { site := "cikk:13/n:2", targetAct := "2000-LIII", target := "cikk:13/b", actPos := 489, provPos := 59 },
-  { site := "cikk:13/n:3", targetAct := "2000-LIII", target := "cikk:13/d", actPos := 489, provPos := 59 },
-]
+def refs_a_2000_LIII : Array Ref := #[]
 
-def refs_a_2000_LIII : Array Ref :=
-  refs_a_2000_LIII_c0
-
-def faults_a_2000_LIII_c0 : Array Ref :=
-#[
-  { site := "cikk:13/n:2", targetAct := "2000-LIII", target := "cikk:13/b", actPos := 489, provPos := 59 },
-  { site := "cikk:13/n:3", targetAct := "2000-LIII", target := "cikk:13/d", actPos := 489, provPos := 59 },
-]
-
-def faults_a_2000_LIII : Array Ref :=
-  faults_a_2000_LIII_c0
+def faults_a_2000_LIII : Array Ref := #[]
 theorem a_2000_LIII_refs :
     unresolvedAt lookup_a_2000_LIII refs_a_2000_LIII = faults_a_2000_LIII := by
   native_decide
 
 def lookup_a_2000_LIV (act : String) : Nat → Option String :=
   match act with
-  | "2000-LIV" => HuLaw.Keys.p_2000_LIV
   | _ => fun _ => none
 
-def refs_a_2000_LIV_c0 : Array Ref :=
-#[
-  { site := "cikk:20/n:2", targetAct := "2000-LIV", target := "cikk:20/b", actPos := 490, provPos := 73 },
-  { site := "cikk:20/n:3", targetAct := "2000-LIV", target := "cikk:20/d", actPos := 490, provPos := 73 },
-]
+def refs_a_2000_LIV : Array Ref := #[]
 
-def refs_a_2000_LIV : Array Ref :=
-  refs_a_2000_LIV_c0
-
-def faults_a_2000_LIV_c0 : Array Ref :=
-#[
-  { site := "cikk:20/n:2", targetAct := "2000-LIV", target := "cikk:20/b", actPos := 490, provPos := 73 },
-  { site := "cikk:20/n:3", targetAct := "2000-LIV", target := "cikk:20/d", actPos := 490, provPos := 73 },
-]
-
-def faults_a_2000_LIV : Array Ref :=
-  faults_a_2000_LIV_c0
+def faults_a_2000_LIV : Array Ref := #[]
 theorem a_2000_LIV_refs :
     unresolvedAt lookup_a_2000_LIV refs_a_2000_LIV = faults_a_2000_LIV := by
   native_decide
 
 def lookup_a_2000_LV (act : String) : Nat → Option String :=
   match act with
-  | "2000-LV" => HuLaw.Keys.p_2000_LV
   | _ => fun _ => none
 
-def refs_a_2000_LV_c0 : Array Ref :=
-#[
-  { site := "cikk:9/n:2", targetAct := "2000-LV", target := "cikk:9/b", actPos := 491, provPos := 43 },
-  { site := "cikk:9/n:3", targetAct := "2000-LV", target := "cikk:9/d", actPos := 491, provPos := 43 },
-]
+def refs_a_2000_LV : Array Ref := #[]
 
-def refs_a_2000_LV : Array Ref :=
-  refs_a_2000_LV_c0
-
-def faults_a_2000_LV_c0 : Array Ref :=
-#[
-  { site := "cikk:9/n:2", targetAct := "2000-LV", target := "cikk:9/b", actPos := 491, provPos := 43 },
-  { site := "cikk:9/n:3", targetAct := "2000-LV", target := "cikk:9/d", actPos := 491, provPos := 43 },
-]
-
-def faults_a_2000_LV : Array Ref :=
-  faults_a_2000_LV_c0
+def faults_a_2000_LV : Array Ref := #[]
 theorem a_2000_LV_refs :
     unresolvedAt lookup_a_2000_LV refs_a_2000_LV = faults_a_2000_LV := by
   native_decide
 
 def lookup_a_2000_LVI (act : String) : Nat → Option String :=
   match act with
-  | "2000-LVI" => HuLaw.Keys.p_2000_LVI
   | _ => fun _ => none
 
-def refs_a_2000_LVI_c0 : Array Ref :=
-#[
-  { site := "cikk:8/n:2", targetAct := "2000-LVI", target := "cikk:8/b", actPos := 492, provPos := 48 },
-  { site := "cikk:8/n:3", targetAct := "2000-LVI", target := "cikk:8/d", actPos := 492, provPos := 48 },
-]
+def refs_a_2000_LVI : Array Ref := #[]
 
-def refs_a_2000_LVI : Array Ref :=
-  refs_a_2000_LVI_c0
-
-def faults_a_2000_LVI_c0 : Array Ref :=
-#[
-  { site := "cikk:8/n:2", targetAct := "2000-LVI", target := "cikk:8/b", actPos := 492, provPos := 48 },
-  { site := "cikk:8/n:3", targetAct := "2000-LVI", target := "cikk:8/d", actPos := 492, provPos := 48 },
-]
-
-def faults_a_2000_LVI : Array Ref :=
-  faults_a_2000_LVI_c0
+def faults_a_2000_LVI : Array Ref := #[]
 theorem a_2000_LVI_refs :
     unresolvedAt lookup_a_2000_LVI refs_a_2000_LVI = faults_a_2000_LVI := by
   native_decide
 
 def lookup_a_2000_LVII (act : String) : Nat → Option String :=
   match act with
-  | "2000-LVII" => HuLaw.Keys.p_2000_LVII
   | _ => fun _ => none
 
-def refs_a_2000_LVII_c0 : Array Ref :=
-#[
-  { site := "cikk:7/n:2", targetAct := "2000-LVII", target := "cikk:7/b", actPos := 493, provPos := 40 },
-  { site := "cikk:7/n:3", targetAct := "2000-LVII", target := "cikk:7/d", actPos := 493, provPos := 40 },
-]
+def refs_a_2000_LVII : Array Ref := #[]
 
-def refs_a_2000_LVII : Array Ref :=
-  refs_a_2000_LVII_c0
-
-def faults_a_2000_LVII_c0 : Array Ref :=
-#[
-  { site := "cikk:7/n:2", targetAct := "2000-LVII", target := "cikk:7/b", actPos := 493, provPos := 40 },
-  { site := "cikk:7/n:3", targetAct := "2000-LVII", target := "cikk:7/d", actPos := 493, provPos := 40 },
-]
-
-def faults_a_2000_LVII : Array Ref :=
-  faults_a_2000_LVII_c0
+def faults_a_2000_LVII : Array Ref := #[]
 theorem a_2000_LVII_refs :
     unresolvedAt lookup_a_2000_LVII refs_a_2000_LVII = faults_a_2000_LVII := by
   native_decide
 
 def lookup_a_2000_LVIII (act : String) : Nat → Option String :=
   match act with
-  | "2000-LVIII" => HuLaw.Keys.p_2000_LVIII
   | _ => fun _ => none
 
-def refs_a_2000_LVIII_c0 : Array Ref :=
-#[
-  { site := "cikk:10/n:2", targetAct := "2000-LVIII", target := "cikk:10/b", actPos := 494, provPos := 65 },
-  { site := "cikk:10/n:3", targetAct := "2000-LVIII", target := "cikk:10/d", actPos := 494, provPos := 65 },
-]
+def refs_a_2000_LVIII : Array Ref := #[]
 
-def refs_a_2000_LVIII : Array Ref :=
-  refs_a_2000_LVIII_c0
-
-def faults_a_2000_LVIII_c0 : Array Ref :=
-#[
-  { site := "cikk:10/n:2", targetAct := "2000-LVIII", target := "cikk:10/b", actPos := 494, provPos := 65 },
-  { site := "cikk:10/n:3", targetAct := "2000-LVIII", target := "cikk:10/d", actPos := 494, provPos := 65 },
-]
-
-def faults_a_2000_LVIII : Array Ref :=
-  faults_a_2000_LVIII_c0
+def faults_a_2000_LVIII : Array Ref := #[]
 theorem a_2000_LVIII_refs :
     unresolvedAt lookup_a_2000_LVIII refs_a_2000_LVIII = faults_a_2000_LVIII := by
   native_decide
@@ -1016,30 +822,11 @@ theorem a_2000_LX_refs :
 
 def lookup_a_2000_LXI (act : String) : Nat → Option String :=
   match act with
-  | "2000-LXI" => HuLaw.Keys.p_2000_LXI
   | _ => fun _ => none
 
-def refs_a_2000_LXI_c0 : Array Ref :=
-#[
-  { site := "2/n:115", targetAct := "2000-LXI", target := "resz:I", actPos := 497, provPos := 48 },
-  { site := "cikk:3/n:3", targetAct := "2000-LXI", target := "resz:II", actPos := 497, provPos := 48 },
-  { site := "cikk:6/n:1", targetAct := "2000-LXI", target := "resz:I", actPos := 497, provPos := 48 },
-  { site := "cikk:15", targetAct := "2000-LXI", target := "resz:III", actPos := 497, provPos := 48 },
-]
+def refs_a_2000_LXI : Array Ref := #[]
 
-def refs_a_2000_LXI : Array Ref :=
-  refs_a_2000_LXI_c0
-
-def faults_a_2000_LXI_c0 : Array Ref :=
-#[
-  { site := "2/n:115", targetAct := "2000-LXI", target := "resz:I", actPos := 497, provPos := 48 },
-  { site := "cikk:3/n:3", targetAct := "2000-LXI", target := "resz:II", actPos := 497, provPos := 48 },
-  { site := "cikk:6/n:1", targetAct := "2000-LXI", target := "resz:I", actPos := 497, provPos := 48 },
-  { site := "cikk:15", targetAct := "2000-LXI", target := "resz:III", actPos := 497, provPos := 48 },
-]
-
-def faults_a_2000_LXI : Array Ref :=
-  faults_a_2000_LXI_c0
+def faults_a_2000_LXI : Array Ref := #[]
 theorem a_2000_LXI_refs :
     unresolvedAt lookup_a_2000_LXI refs_a_2000_LXI = faults_a_2000_LXI := by
   native_decide
@@ -1112,42 +899,20 @@ theorem a_2000_LXVII_refs :
 
 def lookup_a_2000_LXVIII (act : String) : Nat → Option String :=
   match act with
-  | "2000-LXVIII" => HuLaw.Keys.p_2000_LXVIII
   | _ => fun _ => none
 
-def refs_a_2000_LXVIII_c0 : Array Ref :=
-#[
-  { site := "cikk:2/n:2", targetAct := "2000-LXVIII", target := "cikk:2/(1)", actPos := 504, provPos := 56 },
-  { site := "cikk:3/n:1", targetAct := "2000-LXVIII", target := "cikk:3/(1)", actPos := 504, provPos := 56 },
-]
+def refs_a_2000_LXVIII : Array Ref := #[]
 
-def refs_a_2000_LXVIII : Array Ref :=
-  refs_a_2000_LXVIII_c0
-
-def faults_a_2000_LXVIII_c0 : Array Ref :=
-#[
-  { site := "cikk:2/n:2", targetAct := "2000-LXVIII", target := "cikk:2/(1)", actPos := 504, provPos := 56 },
-  { site := "cikk:3/n:1", targetAct := "2000-LXVIII", target := "cikk:3/(1)", actPos := 504, provPos := 56 },
-]
-
-def faults_a_2000_LXVIII : Array Ref :=
-  faults_a_2000_LXVIII_c0
+def faults_a_2000_LXVIII : Array Ref := #[]
 theorem a_2000_LXVIII_refs :
     unresolvedAt lookup_a_2000_LXVIII refs_a_2000_LXVIII = faults_a_2000_LXVIII := by
   native_decide
 
 def lookup_a_2000_LXIX (act : String) : Nat → Option String :=
   match act with
-  | "2014-II" => HuLaw.Keys.p_2014_II
   | _ => fun _ => none
 
-def refs_a_2000_LXIX_c0 : Array Ref :=
-#[
-  { site := "cikk:10/n:2", targetAct := "2014-II", target := "act", actPos := 1263, provPos := 0 },
-]
-
-def refs_a_2000_LXIX : Array Ref :=
-  refs_a_2000_LXIX_c0
+def refs_a_2000_LXIX : Array Ref := #[]
 
 def faults_a_2000_LXIX : Array Ref := #[]
 theorem a_2000_LXIX_refs :
@@ -1178,166 +943,55 @@ theorem a_2000_LXXI_refs :
 
 def lookup_a_2000_LXXII (act : String) : Nat → Option String :=
   match act with
-  | "2000-LXXII" => HuLaw.Keys.p_2000_LXXII
   | _ => fun _ => none
 
-def refs_a_2000_LXXII_c0 : Array Ref :=
-#[
-  { site := "2/n:148", targetAct := "2000-LXXII", target := "resz:I", actPos := 508, provPos := 61 },
-  { site := "cikk:3", targetAct := "2000-LXXII", target := "resz:II", actPos := 508, provPos := 61 },
-  { site := "cikk:7/n:2", targetAct := "2000-LXXII", target := "resz:III", actPos := 508, provPos := 61 },
-  { site := "cikk:14", targetAct := "2000-LXXII", target := "resz:IV", actPos := 508, provPos := 61 },
-  { site := "cikk:16", targetAct := "2000-LXXII", target := "resz:V", actPos := 508, provPos := 61 },
-]
+def refs_a_2000_LXXII : Array Ref := #[]
 
-def refs_a_2000_LXXII : Array Ref :=
-  refs_a_2000_LXXII_c0
-
-def faults_a_2000_LXXII_c0 : Array Ref :=
-#[
-  { site := "2/n:148", targetAct := "2000-LXXII", target := "resz:I", actPos := 508, provPos := 61 },
-  { site := "cikk:3", targetAct := "2000-LXXII", target := "resz:II", actPos := 508, provPos := 61 },
-  { site := "cikk:7/n:2", targetAct := "2000-LXXII", target := "resz:III", actPos := 508, provPos := 61 },
-  { site := "cikk:14", targetAct := "2000-LXXII", target := "resz:IV", actPos := 508, provPos := 61 },
-  { site := "cikk:16", targetAct := "2000-LXXII", target := "resz:V", actPos := 508, provPos := 61 },
-]
-
-def faults_a_2000_LXXII : Array Ref :=
-  faults_a_2000_LXXII_c0
+def faults_a_2000_LXXII : Array Ref := #[]
 theorem a_2000_LXXII_refs :
     unresolvedAt lookup_a_2000_LXXII refs_a_2000_LXXII = faults_a_2000_LXXII := by
   native_decide
 
 def lookup_a_2000_LXXIII (act : String) : Nat → Option String :=
   match act with
-  | "2000-LXXIII" => HuLaw.Keys.p_2000_LXXIII
   | _ => fun _ => none
 
-def refs_a_2000_LXXIII_c0 : Array Ref :=
-#[
-  { site := "2/n:151", targetAct := "2000-LXXIII", target := "resz:I", actPos := 509, provPos := 42 },
-  { site := "cikk:3", targetAct := "2000-LXXIII", target := "resz:II", actPos := 509, provPos := 42 },
-  { site := "cikk:5/n:3", targetAct := "2000-LXXIII", target := "resz:III", actPos := 509, provPos := 42 },
-  { site := "cikk:6/n:3", targetAct := "2000-LXXIII", target := "resz:IV", actPos := 509, provPos := 42 },
-  { site := "cikk:7", targetAct := "2000-LXXIII", target := "resz:V", actPos := 509, provPos := 42 },
-  { site := "cikk:8", targetAct := "2000-LXXIII", target := "resz:VI", actPos := 509, provPos := 42 },
-  { site := "cikk:9", targetAct := "2000-LXXIII", target := "resz:VII", actPos := 509, provPos := 42 },
-]
+def refs_a_2000_LXXIII : Array Ref := #[]
 
-def refs_a_2000_LXXIII : Array Ref :=
-  refs_a_2000_LXXIII_c0
-
-def faults_a_2000_LXXIII_c0 : Array Ref :=
-#[
-  { site := "2/n:151", targetAct := "2000-LXXIII", target := "resz:I", actPos := 509, provPos := 42 },
-  { site := "cikk:3", targetAct := "2000-LXXIII", target := "resz:II", actPos := 509, provPos := 42 },
-  { site := "cikk:5/n:3", targetAct := "2000-LXXIII", target := "resz:III", actPos := 509, provPos := 42 },
-  { site := "cikk:6/n:3", targetAct := "2000-LXXIII", target := "resz:IV", actPos := 509, provPos := 42 },
-  { site := "cikk:7", targetAct := "2000-LXXIII", target := "resz:V", actPos := 509, provPos := 42 },
-  { site := "cikk:8", targetAct := "2000-LXXIII", target := "resz:VI", actPos := 509, provPos := 42 },
-  { site := "cikk:9", targetAct := "2000-LXXIII", target := "resz:VII", actPos := 509, provPos := 42 },
-]
-
-def faults_a_2000_LXXIII : Array Ref :=
-  faults_a_2000_LXXIII_c0
+def faults_a_2000_LXXIII : Array Ref := #[]
 theorem a_2000_LXXIII_refs :
     unresolvedAt lookup_a_2000_LXXIII refs_a_2000_LXXIII = faults_a_2000_LXXIII := by
   native_decide
 
 def lookup_a_2000_LXXIV (act : String) : Nat → Option String :=
   match act with
-  | "2000-LXXIV" => HuLaw.Keys.p_2000_LXXIV
   | _ => fun _ => none
 
-def refs_a_2000_LXXIV_c0 : Array Ref :=
-#[
-  { site := "2/n:154", targetAct := "2000-LXXIV", target := "resz:I", actPos := 510, provPos := 38 },
-  { site := "cikk:3/n:2", targetAct := "2000-LXXIV", target := "resz:II", actPos := 510, provPos := 38 },
-  { site := "cikk:4", targetAct := "2000-LXXIV", target := "resz:III", actPos := 510, provPos := 38 },
-  { site := "cikk:8", targetAct := "2000-LXXIV", target := "resz:IV", actPos := 510, provPos := 38 },
-]
+def refs_a_2000_LXXIV : Array Ref := #[]
 
-def refs_a_2000_LXXIV : Array Ref :=
-  refs_a_2000_LXXIV_c0
-
-def faults_a_2000_LXXIV_c0 : Array Ref :=
-#[
-  { site := "2/n:154", targetAct := "2000-LXXIV", target := "resz:I", actPos := 510, provPos := 38 },
-  { site := "cikk:3/n:2", targetAct := "2000-LXXIV", target := "resz:II", actPos := 510, provPos := 38 },
-  { site := "cikk:4", targetAct := "2000-LXXIV", target := "resz:III", actPos := 510, provPos := 38 },
-  { site := "cikk:8", targetAct := "2000-LXXIV", target := "resz:IV", actPos := 510, provPos := 38 },
-]
-
-def faults_a_2000_LXXIV : Array Ref :=
-  faults_a_2000_LXXIV_c0
+def faults_a_2000_LXXIV : Array Ref := #[]
 theorem a_2000_LXXIV_refs :
     unresolvedAt lookup_a_2000_LXXIV refs_a_2000_LXXIV = faults_a_2000_LXXIV := by
   native_decide
 
 def lookup_a_2000_LXXV (act : String) : Nat → Option String :=
   match act with
-  | "2000-LXXV" => HuLaw.Keys.p_2000_LXXV
   | _ => fun _ => none
 
-def refs_a_2000_LXXV_c0 : Array Ref :=
-#[
-  { site := "2/n:155", targetAct := "2000-LXXV", target := "resz:I", actPos := 511, provPos := 59 },
-  { site := "cikk:3", targetAct := "2000-LXXV", target := "resz:II", actPos := 511, provPos := 59 },
-  { site := "cikk:7", targetAct := "2000-LXXV", target := "resz:III", actPos := 511, provPos := 59 },
-  { site := "cikk:15/n:1", targetAct := "2000-LXXV", target := "resz:III", actPos := 511, provPos := 59 },
-  { site := "cikk:15/n:2", targetAct := "2000-LXXV", target := "resz:IV", actPos := 511, provPos := 59 },
-  { site := "cikk:21", targetAct := "2000-LXXV", target := "resz:V", actPos := 511, provPos := 59 },
-]
+def refs_a_2000_LXXV : Array Ref := #[]
 
-def refs_a_2000_LXXV : Array Ref :=
-  refs_a_2000_LXXV_c0
-
-def faults_a_2000_LXXV_c0 : Array Ref :=
-#[
-  { site := "2/n:155", targetAct := "2000-LXXV", target := "resz:I", actPos := 511, provPos := 59 },
-  { site := "cikk:3", targetAct := "2000-LXXV", target := "resz:II", actPos := 511, provPos := 59 },
-  { site := "cikk:7", targetAct := "2000-LXXV", target := "resz:III", actPos := 511, provPos := 59 },
-  { site := "cikk:15/n:1", targetAct := "2000-LXXV", target := "resz:III", actPos := 511, provPos := 59 },
-  { site := "cikk:15/n:2", targetAct := "2000-LXXV", target := "resz:IV", actPos := 511, provPos := 59 },
-  { site := "cikk:21", targetAct := "2000-LXXV", target := "resz:V", actPos := 511, provPos := 59 },
-]
-
-def faults_a_2000_LXXV : Array Ref :=
-  faults_a_2000_LXXV_c0
+def faults_a_2000_LXXV : Array Ref := #[]
 theorem a_2000_LXXV_refs :
     unresolvedAt lookup_a_2000_LXXV refs_a_2000_LXXV = faults_a_2000_LXXV := by
   native_decide
 
 def lookup_a_2000_LXXX (act : String) : Nat → Option String :=
   match act with
-  | "2000-LXXX" => HuLaw.Keys.p_2000_LXXX
   | _ => fun _ => none
 
-def refs_a_2000_LXXX_c0 : Array Ref :=
-#[
-  { site := "2/n:167", targetAct := "2000-LXXX", target := "resz:I", actPos := 512, provPos := 109 },
-  { site := "cikk:2/a", targetAct := "2000-LXXX", target := "resz:II", actPos := 512, provPos := 109 },
-  { site := "cikk:2/a", targetAct := "2000-LXXX", target := "cikk:2/i", actPos := 512, provPos := 109 },
-  { site := "cikk:12/n:2", targetAct := "2000-LXXX", target := "resz:III", actPos := 512, provPos := 109 },
-  { site := "cikk:34", targetAct := "2000-LXXX", target := "resz:IV", actPos := 512, provPos := 109 },
-  { site := "cikk:35/b", targetAct := "2000-LXXX", target := "resz:V", actPos := 512, provPos := 109 },
-]
+def refs_a_2000_LXXX : Array Ref := #[]
 
-def refs_a_2000_LXXX : Array Ref :=
-  refs_a_2000_LXXX_c0
-
-def faults_a_2000_LXXX_c0 : Array Ref :=
-#[
-  { site := "2/n:167", targetAct := "2000-LXXX", target := "resz:I", actPos := 512, provPos := 109 },
-  { site := "cikk:2/a", targetAct := "2000-LXXX", target := "resz:II", actPos := 512, provPos := 109 },
-  { site := "cikk:2/a", targetAct := "2000-LXXX", target := "cikk:2/i", actPos := 512, provPos := 109 },
-  { site := "cikk:12/n:2", targetAct := "2000-LXXX", target := "resz:III", actPos := 512, provPos := 109 },
-  { site := "cikk:34", targetAct := "2000-LXXX", target := "resz:IV", actPos := 512, provPos := 109 },
-  { site := "cikk:35/b", targetAct := "2000-LXXX", target := "resz:V", actPos := 512, provPos := 109 },
-]
-
-def faults_a_2000_LXXX : Array Ref :=
-  faults_a_2000_LXXX_c0
+def faults_a_2000_LXXX : Array Ref := #[]
 theorem a_2000_LXXX_refs :
     unresolvedAt lookup_a_2000_LXXX refs_a_2000_LXXX = faults_a_2000_LXXX := by
   native_decide
@@ -5378,10 +5032,6 @@ def lookup_a_2000_CI (act : String) : Nat → Option String :=
 
 def refs_a_2000_CI_c0 : Array Ref :=
 #[
-  { site := "2", targetAct := "2000-CI", target := "fejezet:I", actPos := 517, provPos := 63 },
-  { site := "2/a", targetAct := "2000-CI", target := "2/b", actPos := 517, provPos := 5 },
-  { site := "2/e", targetAct := "2000-CI", target := "fejezet:II", actPos := 517, provPos := 63 },
-  { site := "2/f", targetAct := "2000-CI", target := "resz:2", actPos := 517, provPos := 63 },
   { site := "3/n:32", targetAct := "2000-CI", target := "fejezet:III", actPos := 517, provPos := 63 },
 ]
 
@@ -5390,9 +5040,6 @@ def refs_a_2000_CI : Array Ref :=
 
 def faults_a_2000_CI_c0 : Array Ref :=
 #[
-  { site := "2", targetAct := "2000-CI", target := "fejezet:I", actPos := 517, provPos := 63 },
-  { site := "2/e", targetAct := "2000-CI", target := "fejezet:II", actPos := 517, provPos := 63 },
-  { site := "2/f", targetAct := "2000-CI", target := "resz:2", actPos := 517, provPos := 63 },
   { site := "3/n:32", targetAct := "2000-CI", target := "fejezet:III", actPos := 517, provPos := 63 },
 ]
 

@@ -57,26 +57,20 @@ def p_2015_XLI_c0 (j : Nat) : Option String :=
   if j == 48 then some "6/n:33" else
   if j == 49 then some "6/n:34" else
   if j == 50 then some "7" else
-  if j == 51 then some "cikk:I" else
-  if j == 52 then some "cikk:II" else
-  if j == 53 then some "cikk:III" else
-  if j == 54 then some "8" else
-  if j == 55 then some "9" else
-  if j == 56 then some "9/(1)" else
-  if j == 57 then some "9/(2)" else
-  if j == 58 then some "9/(3)" else
-  if j == 59 then some "9/(4)" else
-  if j == 60 then some "9/(5)" else
-  if j == 61 then some "10" else
-  if j == 62 then some "10/(1)" else
-  if j == 63 then some "10/(2)" else
-  none
-
-def p_2015_XLI_c1 (j : Nat) : Option String :=
-  if j == 0 then some "10/(3)" else
+  if j == 51 then some "8" else
+  if j == 52 then some "9" else
+  if j == 53 then some "9/(1)" else
+  if j == 54 then some "9/(2)" else
+  if j == 55 then some "9/(3)" else
+  if j == 56 then some "9/(4)" else
+  if j == 57 then some "9/(5)" else
+  if j == 58 then some "10" else
+  if j == 59 then some "10/(1)" else
+  if j == 60 then some "10/(2)" else
+  if j == 61 then some "10/(3)" else
   none
 
 def p_2015_XLI (i : Nat) : Option String :=
-  if i < 64 then p_2015_XLI_c0 i else p_2015_XLI_c1 (i - 64)
+  p_2015_XLI_c0 i
 
 end HuLaw.Keys
