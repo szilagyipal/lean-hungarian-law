@@ -79,12 +79,6 @@ import HuLaw.Keys.K1993_III
 import HuLaw.Keys.K1994_XLII
 import HuLaw.Keys.K1993_XCIII
 import HuLaw.Keys.K2022_IV
-import HuLaw.Keys.K1996_IV
-import HuLaw.Keys.K1996_V
-import HuLaw.Keys.K1996_VII
-import HuLaw.Keys.K1996_IX
-import HuLaw.Keys.K1996_XIII
-import HuLaw.Keys.K1996_XVIII
 import HuLaw.Keys.K1996_XX
 import HuLaw.Keys.K2022_XXII
 import HuLaw.Keys.K1997_LXXXIII
@@ -5096,21 +5090,9 @@ theorem a_1996_III_refs :
 
 def lookup_a_1996_IV (act : String) : Nat → Option String :=
   match act with
-  | "1996-IV" => HuLaw.Keys.p_1996_IV
   | _ => fun _ => none
 
-def refs_a_1996_IV_c0 : Array Ref :=
-#[
-  { site := "2/(4)/b", targetAct := "1996-IV", target := "2/(1)", actPos := 256, provPos := 4 },
-  { site := "2/(4)/b", targetAct := "1996-IV", target := "2/(2)", actPos := 256, provPos := 5 },
-  { site := "2/(4)/b", targetAct := "1996-IV", target := "2/(3)", actPos := 256, provPos := 9 },
-  { site := "2/(7)", targetAct := "1996-IV", target := "2/(1)", actPos := 256, provPos := 4 },
-  { site := "2/(7)", targetAct := "1996-IV", target := "2/(2)", actPos := 256, provPos := 5 },
-  { site := "2/(7)", targetAct := "1996-IV", target := "2/(3)", actPos := 256, provPos := 9 },
-]
-
-def refs_a_1996_IV : Array Ref :=
-  refs_a_1996_IV_c0
+def refs_a_1996_IV : Array Ref := #[]
 
 def faults_a_1996_IV : Array Ref := #[]
 theorem a_1996_IV_refs :
@@ -5119,18 +5101,9 @@ theorem a_1996_IV_refs :
 
 def lookup_a_1996_V (act : String) : Nat → Option String :=
   match act with
-  | "1996-V" => HuLaw.Keys.p_1996_V
   | _ => fun _ => none
 
-def refs_a_1996_V_c0 : Array Ref :=
-#[
-  { site := "2/(3)", targetAct := "1996-V", target := "2/(1)", actPos := 257, provPos := 4 },
-  { site := "2/(3)", targetAct := "1996-V", target := "2/(2)", actPos := 257, provPos := 5 },
-  { site := "2/d", targetAct := "1996-V", target := "2/(6)", actPos := 257, provPos := 14 },
-]
-
-def refs_a_1996_V : Array Ref :=
-  refs_a_1996_V_c0
+def refs_a_1996_V : Array Ref := #[]
 
 def faults_a_1996_V : Array Ref := #[]
 theorem a_1996_V_refs :
@@ -5150,20 +5123,9 @@ theorem a_1996_VI_refs :
 
 def lookup_a_1996_VII (act : String) : Nat → Option String :=
   match act with
-  | "1996-VII" => HuLaw.Keys.p_1996_VII
   | _ => fun _ => none
 
-def refs_a_1996_VII_c0 : Array Ref :=
-#[
-  { site := "2/(3)/b", targetAct := "1996-VII", target := "2/(1)", actPos := 259, provPos := 4 },
-  { site := "2/(3)/b", targetAct := "1996-VII", target := "2/(2)", actPos := 259, provPos := 5 },
-  { site := "2/(6)", targetAct := "1996-VII", target := "2/(1)", actPos := 259, provPos := 4 },
-  { site := "2/(6)", targetAct := "1996-VII", target := "2/(2)", actPos := 259, provPos := 5 },
-  { site := "2/c", targetAct := "1996-VII", target := "2/(2)", actPos := 259, provPos := 5 },
-]
-
-def refs_a_1996_VII : Array Ref :=
-  refs_a_1996_VII_c0
+def refs_a_1996_VII : Array Ref := #[]
 
 def faults_a_1996_VII : Array Ref := #[]
 theorem a_1996_VII_refs :
@@ -5172,21 +5134,9 @@ theorem a_1996_VII_refs :
 
 def lookup_a_1996_IX (act : String) : Nat → Option String :=
   match act with
-  | "1996-IX" => HuLaw.Keys.p_1996_IX
   | _ => fun _ => none
 
-def refs_a_1996_IX_c0 : Array Ref :=
-#[
-  { site := "2/(4)", targetAct := "1996-IX", target := "2/(1)", actPos := 260, provPos := 4 },
-  { site := "2/(1)/b", targetAct := "1996-IX", target := "2/(1)/a", actPos := 260, provPos := 10 },
-  { site := "2/(2)/b", targetAct := "1996-IX", target := "2/(1)", actPos := 260, provPos := 4 },
-  { site := "2/(2)/b", targetAct := "1996-IX", target := "2/(3)", actPos := 260, provPos := 6 },
-  { site := "2/(6)", targetAct := "1996-IX", target := "2/(1)", actPos := 260, provPos := 4 },
-  { site := "2/(6)", targetAct := "1996-IX", target := "2/(3)", actPos := 260, provPos := 6 },
-]
-
-def refs_a_1996_IX : Array Ref :=
-  refs_a_1996_IX_c0
+def refs_a_1996_IX : Array Ref := #[]
 
 def faults_a_1996_IX : Array Ref := #[]
 theorem a_1996_IX_refs :
@@ -5195,47 +5145,20 @@ theorem a_1996_IX_refs :
 
 def lookup_a_1996_XIII (act : String) : Nat → Option String :=
   match act with
-  | "1996-XIII" => HuLaw.Keys.p_1996_XIII
   | _ => fun _ => none
 
-def refs_a_1996_XIII_c0 : Array Ref :=
-#[
-  { site := "2", targetAct := "1996-XIII", target := "fejezet:I", actPos := 261, provPos := 46 },
-  { site := "2", targetAct := "1996-XIII", target := "2/(3)", actPos := 261, provPos := 46 },
-  { site := "2/n:17", targetAct := "1996-XIII", target := "fejezet:II", actPos := 261, provPos := 46 },
-  { site := "2/n:32", targetAct := "1996-XIII", target := "fejezet:V", actPos := 261, provPos := 46 },
-]
+def refs_a_1996_XIII : Array Ref := #[]
 
-def refs_a_1996_XIII : Array Ref :=
-  refs_a_1996_XIII_c0
-
-def faults_a_1996_XIII_c0 : Array Ref :=
-#[
-  { site := "2", targetAct := "1996-XIII", target := "fejezet:I", actPos := 261, provPos := 46 },
-  { site := "2", targetAct := "1996-XIII", target := "2/(3)", actPos := 261, provPos := 46 },
-  { site := "2/n:17", targetAct := "1996-XIII", target := "fejezet:II", actPos := 261, provPos := 46 },
-  { site := "2/n:32", targetAct := "1996-XIII", target := "fejezet:V", actPos := 261, provPos := 46 },
-]
-
-def faults_a_1996_XIII : Array Ref :=
-  faults_a_1996_XIII_c0
+def faults_a_1996_XIII : Array Ref := #[]
 theorem a_1996_XIII_refs :
     unresolvedAt lookup_a_1996_XIII refs_a_1996_XIII = faults_a_1996_XIII := by
   native_decide
 
 def lookup_a_1996_XVIII (act : String) : Nat → Option String :=
   match act with
-  | "1996-XVIII" => HuLaw.Keys.p_1996_XVIII
   | _ => fun _ => none
 
-def refs_a_1996_XVIII_c0 : Array Ref :=
-#[
-  { site := "2/c", targetAct := "1996-XVIII", target := "2/b", actPos := 262, provPos := 5 },
-  { site := "2/n:9", targetAct := "1996-XVIII", target := "2/d", actPos := 262, provPos := 9 },
-]
-
-def refs_a_1996_XVIII : Array Ref :=
-  refs_a_1996_XVIII_c0
+def refs_a_1996_XVIII : Array Ref := #[]
 
 def faults_a_1996_XVIII : Array Ref := #[]
 theorem a_1996_XVIII_refs :
@@ -5916,25 +5839,6 @@ def lookup_a_1996_XXXIV (act : String) : Nat → Option String :=
 
 def refs_a_1996_XXXIV_c0 : Array Ref :=
 #[
-  { site := "2", targetAct := "1996-XXXIV", target := "fejezet:I", actPos := 266, provPos := 41 },
-  { site := "2/n:3", targetAct := "1996-XXXIV", target := "fejezet:II", actPos := 266, provPos := 41 },
-  { site := "2/n:4", targetAct := "1996-XXXIV", target := "fejezet:III", actPos := 266, provPos := 41 },
-  { site := "2/e", targetAct := "1996-XXXIV", target := "fejezet:IV", actPos := 266, provPos := 41 },
-  { site := "2/n:8", targetAct := "1996-XXXIV", target := "fejezet:V", actPos := 266, provPos := 41 },
-  { site := "2/n:10", targetAct := "1996-XXXIV", target := "fejezet:VI", actPos := 266, provPos := 41 },
-  { site := "2/n:13", targetAct := "1996-XXXIV", target := "fejezet:III", actPos := 266, provPos := 41 },
-  { site := "2/n:13", targetAct := "1996-XXXIV", target := "fejezet:IV", actPos := 266, provPos := 41 },
-  { site := "2/n:13", targetAct := "1996-XXXIV", target := "fejezet:VII", actPos := 266, provPos := 41 },
-  { site := "2/(3)/c", targetAct := "1996-XXXIV", target := "fejezet:VIII", actPos := 266, provPos := 41 },
-  { site := "2/n:15", targetAct := "1996-XXXIV", target := "fejezet:IX", actPos := 266, provPos := 41 },
-  { site := "2/n:16", targetAct := "1996-XXXIV", target := "fejezet:X", actPos := 266, provPos := 41 },
-  { site := "2/n:18", targetAct := "1996-XXXIV", target := "fejezet:XI", actPos := 266, provPos := 41 },
-  { site := "2/n:19", targetAct := "1996-XXXIV", target := "fejezet:XII", actPos := 266, provPos := 41 },
-  { site := "2/n:20", targetAct := "1996-XXXIV", target := "fejezet:IV", actPos := 266, provPos := 41 },
-  { site := "2/n:20", targetAct := "1996-XXXIV", target := "fejezet:XIII", actPos := 266, provPos := 41 },
-  { site := "2/f", targetAct := "1996-XXXIV", target := "fejezet:XIV", actPos := 266, provPos := 41 },
-  { site := "2/n:22", targetAct := "1996-XXXIV", target := "fejezet:XV", actPos := 266, provPos := 41 },
-  { site := "2/n:23", targetAct := "1996-XXXIV", target := "fejezet:XVI", actPos := 266, provPos := 41 },
   { site := "3/(1)", targetAct := "1996-XXXIV", target := "3/(2)", actPos := 266, provPos := 39 },
   { site := "3/(2)", targetAct := "1996-XXXIV", target := "2", actPos := 266, provPos := 2 },
   { site := "3/(3)", targetAct := "1996-XXXIV", target := "3/(2)", actPos := 266, provPos := 39 },
@@ -5943,31 +5847,7 @@ def refs_a_1996_XXXIV_c0 : Array Ref :=
 def refs_a_1996_XXXIV : Array Ref :=
   refs_a_1996_XXXIV_c0
 
-def faults_a_1996_XXXIV_c0 : Array Ref :=
-#[
-  { site := "2", targetAct := "1996-XXXIV", target := "fejezet:I", actPos := 266, provPos := 41 },
-  { site := "2/n:3", targetAct := "1996-XXXIV", target := "fejezet:II", actPos := 266, provPos := 41 },
-  { site := "2/n:4", targetAct := "1996-XXXIV", target := "fejezet:III", actPos := 266, provPos := 41 },
-  { site := "2/e", targetAct := "1996-XXXIV", target := "fejezet:IV", actPos := 266, provPos := 41 },
-  { site := "2/n:8", targetAct := "1996-XXXIV", target := "fejezet:V", actPos := 266, provPos := 41 },
-  { site := "2/n:10", targetAct := "1996-XXXIV", target := "fejezet:VI", actPos := 266, provPos := 41 },
-  { site := "2/n:13", targetAct := "1996-XXXIV", target := "fejezet:III", actPos := 266, provPos := 41 },
-  { site := "2/n:13", targetAct := "1996-XXXIV", target := "fejezet:IV", actPos := 266, provPos := 41 },
-  { site := "2/n:13", targetAct := "1996-XXXIV", target := "fejezet:VII", actPos := 266, provPos := 41 },
-  { site := "2/(3)/c", targetAct := "1996-XXXIV", target := "fejezet:VIII", actPos := 266, provPos := 41 },
-  { site := "2/n:15", targetAct := "1996-XXXIV", target := "fejezet:IX", actPos := 266, provPos := 41 },
-  { site := "2/n:16", targetAct := "1996-XXXIV", target := "fejezet:X", actPos := 266, provPos := 41 },
-  { site := "2/n:18", targetAct := "1996-XXXIV", target := "fejezet:XI", actPos := 266, provPos := 41 },
-  { site := "2/n:19", targetAct := "1996-XXXIV", target := "fejezet:XII", actPos := 266, provPos := 41 },
-  { site := "2/n:20", targetAct := "1996-XXXIV", target := "fejezet:IV", actPos := 266, provPos := 41 },
-  { site := "2/n:20", targetAct := "1996-XXXIV", target := "fejezet:XIII", actPos := 266, provPos := 41 },
-  { site := "2/f", targetAct := "1996-XXXIV", target := "fejezet:XIV", actPos := 266, provPos := 41 },
-  { site := "2/n:22", targetAct := "1996-XXXIV", target := "fejezet:XV", actPos := 266, provPos := 41 },
-  { site := "2/n:23", targetAct := "1996-XXXIV", target := "fejezet:XVI", actPos := 266, provPos := 41 },
-]
-
-def faults_a_1996_XXXIV : Array Ref :=
-  faults_a_1996_XXXIV_c0
+def faults_a_1996_XXXIV : Array Ref := #[]
 theorem a_1996_XXXIV_refs :
     unresolvedAt lookup_a_1996_XXXIV refs_a_1996_XXXIV = faults_a_1996_XXXIV := by
   native_decide
@@ -5979,12 +5859,6 @@ def lookup_a_1996_XXXVI (act : String) : Nat → Option String :=
 
 def refs_a_1996_XXXVI_c0 : Array Ref :=
 #[
-  { site := "2", targetAct := "1996-XXXVI", target := "fejezet:I", actPos := 267, provPos := 31 },
-  { site := "2/n:6", targetAct := "1996-XXXVI", target := "fejezet:II", actPos := 267, provPos := 31 },
-  { site := "2/(7)", targetAct := "1996-XXXVI", target := "fejezet:III", actPos := 267, provPos := 31 },
-  { site := "2/n:10", targetAct := "1996-XXXVI", target := "fejezet:V", actPos := 267, provPos := 31 },
-  { site := "2/n:15", targetAct := "1996-XXXVI", target := "fejezet:VIII", actPos := 267, provPos := 31 },
-  { site := "2/n:16", targetAct := "1996-XXXVI", target := "fejezet:IX", actPos := 267, provPos := 31 },
   { site := "3/(1)", targetAct := "1996-XXXVI", target := "3/(2)", actPos := 267, provPos := 29 },
   { site := "3/(2)", targetAct := "1996-XXXVI", target := "2", actPos := 267, provPos := 2 },
   { site := "3/(2)", targetAct := "1996-XXXVI", target := "3/(1)", actPos := 267, provPos := 28 },
@@ -5994,18 +5868,7 @@ def refs_a_1996_XXXVI_c0 : Array Ref :=
 def refs_a_1996_XXXVI : Array Ref :=
   refs_a_1996_XXXVI_c0
 
-def faults_a_1996_XXXVI_c0 : Array Ref :=
-#[
-  { site := "2", targetAct := "1996-XXXVI", target := "fejezet:I", actPos := 267, provPos := 31 },
-  { site := "2/n:6", targetAct := "1996-XXXVI", target := "fejezet:II", actPos := 267, provPos := 31 },
-  { site := "2/(7)", targetAct := "1996-XXXVI", target := "fejezet:III", actPos := 267, provPos := 31 },
-  { site := "2/n:10", targetAct := "1996-XXXVI", target := "fejezet:V", actPos := 267, provPos := 31 },
-  { site := "2/n:15", targetAct := "1996-XXXVI", target := "fejezet:VIII", actPos := 267, provPos := 31 },
-  { site := "2/n:16", targetAct := "1996-XXXVI", target := "fejezet:IX", actPos := 267, provPos := 31 },
-]
-
-def faults_a_1996_XXXVI : Array Ref :=
-  faults_a_1996_XXXVI_c0
+def faults_a_1996_XXXVI : Array Ref := #[]
 theorem a_1996_XXXVI_refs :
     unresolvedAt lookup_a_1996_XXXVI refs_a_1996_XXXVI = faults_a_1996_XXXVI := by
   native_decide
@@ -9183,7 +9046,6 @@ def lookup_a_1996_LXXIX (act : String) : Nat → Option String :=
 
 def refs_a_1996_LXXIX_c0 : Array Ref :=
 #[
-  { site := "2", targetAct := "1996-LXXIX", target := "136", actPos := 278, provPos := 15 },
   { site := "3/(1)", targetAct := "1996-LXXIX", target := "3/(2)", actPos := 278, provPos := 13 },
   { site := "3/(2)", targetAct := "1996-LXXIX", target := "2", actPos := 278, provPos := 2 },
   { site := "3/(3)", targetAct := "1996-LXXIX", target := "3/(2)", actPos := 278, provPos := 13 },
@@ -9192,13 +9054,7 @@ def refs_a_1996_LXXIX_c0 : Array Ref :=
 def refs_a_1996_LXXIX : Array Ref :=
   refs_a_1996_LXXIX_c0
 
-def faults_a_1996_LXXIX_c0 : Array Ref :=
-#[
-  { site := "2", targetAct := "1996-LXXIX", target := "136", actPos := 278, provPos := 15 },
-]
-
-def faults_a_1996_LXXIX : Array Ref :=
-  faults_a_1996_LXXIX_c0
+def faults_a_1996_LXXIX : Array Ref := #[]
 theorem a_1996_LXXIX_refs :
     unresolvedAt lookup_a_1996_LXXIX refs_a_1996_LXXIX = faults_a_1996_LXXIX := by
   native_decide

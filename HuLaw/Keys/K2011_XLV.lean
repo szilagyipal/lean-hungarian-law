@@ -28,10 +28,14 @@ def p_2011_XLV_c0 (j : Nat) : Option String :=
   if j == 19 then some "part:„FAKULTATÍV JEGYZŐKÖNYV/alcim:6 Cikk" else
   if j == 20 then some "7" else
   if j == 21 then some "7/(1)" else
-  if j == 22 then some "8" else
-  if j == 23 then some "9" else
-  if j == 24 then some "9/(1)" else
-  if j == 25 then some "9/(2)" else
+  if j == 22 then some "7/(2)" else
+  if j == 23 then some "7/(3)" else
+  if j == 24 then some "7/(4)" else
+  if j == 25 then some "7/(5)" else
+  if j == 26 then some "8" else
+  if j == 27 then some "9" else
+  if j == 28 then some "9/(1)" else
+  if j == 29 then some "9/(2)" else
   none
 
 def p_2011_XLV (i : Nat) : Option String :=

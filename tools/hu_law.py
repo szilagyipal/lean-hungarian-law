@@ -126,10 +126,20 @@ ELOZO_RE = re.compile(r"előző\s*§", re.IGNORECASE)
 KOV_RE = re.compile(r"következő\s*§", re.IGNORECASE)
 QUOTED_RE = re.compile(r"hiteles\s+\S+\s+nyelvű\s+szövege", re.IGNORECASE)
 # A section that prints a treaty, convention or protocol is not the Act's own structure.
+# The older patterns stay: one language word, "hivatalos fordítás", "egyezmény szövege".
+# Promulgation lines also name two languages, put the language first, or announce a
+# Hungarian translation, and they end with "a következő". An annex pointer
+# ("szövegét a melléklet tartalmazza") does not end that way and is not an intro.
 TREATY_INTRO_RE = re.compile(
     r"hiteles\s+\S+\s+nyelvű\s+szövege"
     r"|hivatalos\s+fordít\w*"
-    r"|(?:egyezmény|szerződés|jegyzőkönyv)\w*\s+szövege",
+    r"|(?:egyezmény|szerződés|jegyzőkönyv)\w*\s+szövege"
+    r"|(?:hiteles|hivatalos|eredeti|nyelvű|nyelven|"
+    r"megállapodás|egyezmény|szerződés|jegyzőkönyv|okmány)\w*"
+    r".{0,160}"
+    r"(?:szöveg|fordít)\w*"
+    r".{0,40}"
+    r"következő\s*:?\s*$",
     re.IGNORECASE,
 )
 # `## Melléklet a ... törvényhez`, `## 2. számú melléklet`: an annex printed inside a section file.

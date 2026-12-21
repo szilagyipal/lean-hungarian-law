@@ -37,7 +37,7 @@ Two public pipelines were the models:
 | Named Act is not in the snapshot | 6,355 |
 | References in section groups of a government decree (outside the Act snapshot) | 305 |
 | Structural label that matches more than one provision (set aside) | 35 |
-| Citations inside a quoted treaty text (set aside) | 1,904 |
+| Citations inside a quoted treaty text (set aside) | 3,461 |
 
 Lean checks the 245,701 references that are in scope (resolved, vacant, missing provision, missing Act). Each Act's theorem states the unresolved ones exactly. The build fails if that list disagrees with the index. The summary counts the references in directly named or coordinated decree sections under `outside`, and records 35 ambiguous labels and 1,904 quoted-treaty citations.
 
