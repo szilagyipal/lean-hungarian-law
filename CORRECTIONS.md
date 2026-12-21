@@ -163,6 +163,40 @@ all of `2024-LXXXIV`'s alcím citations now resolve. 156 other references keep
 their label and site, and their target path loses the false part. No reference
 became a miss, and the ambiguous, vacant and quoted counts are unchanged.
 
+## Quoted amendment lines `N. §,,`
+
+An amending section prints the replacement text of another Act after a double
+comma: `11. §,, (1) …`, `38. § ,,(1) …`, `133. §,, …`. `SEC_LINE_RE` matched
+those lines, so the parser opened a section of the amending Act under the
+amended section's number. The paragraphs and points that followed were filed
+under that false section. Where the amending Act already had a section of the
+same number, the quoted paragraphs were added to the real section whenever
+that key was still free.
+
+Act `1999-CX`, § 126, cites `11. §`. The Act has no section 11. The snapshot
+file of § 126 prints the replacement text of another Act's 11. § on the next
+line, starting `11. §,,`. On `main` the citation resolved to the false key
+`11`. It now misses, which is the provision list of this Act.
+[Pinned § 126](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/1999/1999-evi-cx-torveny/126-paragrafus.md)
+
+A line whose text after `§` starts with `,,` is no longer a section line. It
+stays in the amending section, and the quoted tail is not split into
+paragraphs or points of that section. A real `N. §` line is unchanged. The
+same line inside an annex does not end annex mode. `tools/generate.py golden`
+covers the three printed forms, a real section line, a host paragraph before
+the quote, a quoted paragraph that must not become a key, and the annex case.
+The tests use invented wording.
+
+On the pinned snapshot, 95 such lines occur in 11 Acts. 620 provision keys
+are removed and none are written. No remaining key changes. 187 resolved
+references had landed on a removed key. Other changed rows are the same
+citations read from the amending section rather than from the false section,
+including citations that now miss. Every newly resolved reference lands on a
+key that already existed on `main`. Against `main`: provisions fall from
+436,745 to 436,125, references kept rise from 247,741 to 248,003, resolved
+references fall from 216,974 to 216,954, and missing-provision rows rise from
+22,168 to 22,433.
+
 ## Read by hand, and what they were
 
 The samples below were read in the snapshot. Two of them were also read on the NJT page named. They are not counted as defects in the Acts.
