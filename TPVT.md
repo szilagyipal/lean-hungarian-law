@@ -116,6 +116,8 @@ The outcome `caughtByArticle101One` means only that the supplied Article 101(1) 
 
 ### Regulation 1/2003, Article 3(1)–(2)
 
+Regulation 1/2003 Article 2 is represented with two distinct burdens: the party or authority alleging an Article 101(1) infringement bears the infringement burden, while the undertaking or association invoking Article 101(3) bears the exemption burden.
+
 Article 3(1) is represented as a parallel-application rule: where national competition law is applied to coordination within Article 101(1) that may affect trade between Member States, Article 101 must also be applied.
 
 Article 3(2) is represented as a safeguard against national-law prohibition of coordination that may affect trade between Member States where one of three EU-law grounds applies: the coordination does not restrict competition within Article 101(1), it satisfies Article 101(3), or it is covered by a block-exemption regulation under Article 101(3). The module is limited to agreements, association decisions, and concerted practices. It does not model the reservation for stricter national rules on unilateral conduct, the merger-control carve-out, or national rules pursuing distinct objectives under Article 3(3).
