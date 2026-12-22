@@ -177,6 +177,37 @@ A block-exemption “hardcore restriction” classification is not automatically
 
 The module is a procedural/analytical representation of those tests, not a classifier of real agreements. The content, purposes, market context, sufficient-harm conclusion, counterfactual, appreciability and pro-competitive effects must all be assessed by a qualified reviewer.
 
+
+## Article 101(1) TFEU: effect on trade between Member States
+
+The separate jurisdictional assessment is in `HuLaw.Tpvt.EuropeanUnion.EffectOnTrade`, in [`HuLaw/Tpvt/EuropeanUnion/EffectOnTrade.lean`](HuLaw/Tpvt/EuropeanUnion/EffectOnTrade.lean).
+
+The module represents the following elements:
+- objective legal and factual factors, assessed in their economic and legal context;
+- possible cross-border economic activity involving at least two Member States;
+- a possible influence on the pattern of trade between Member States;
+- a sufficient degree of probability;
+- a possible hindrance to the integration of the single market; and
+- a non-insignificant effect.
+
+The potential influence can be direct or indirect, and actual or potential. The test therefore does not require proof that cross-border trade has already changed. The assessment is based on objective factors; subjective intention may be relevant evidence but is not a necessary element.
+
+Two separate geographic fields are deliberately recorded but not used as automatic exclusions:
+- the relevant market may be local, subnational, national, or multi-state; and
+- the agreement's own territorial reach may be limited to part or all of one Member State, or extend across multiple Member States.
+
+A national or subnational relevant market, or an agreement covering only one Member State, does not by itself answer whether trade between Member States may be affected. A local arrangement can still have a sufficiently probable indirect or potential impact on cross-border trade patterns. Conversely, a market label or broad territory does not by itself establish the effect-on-trade condition: the objective factors, probability, pattern-of-trade influence and appreciability still need assessment.
+
+The function `applyTradeEffectAssessment` carries the separately assessed output into the existing Article 101(1) scope record. It does not merge the effect-on-trade test with the relevant-market definition in Tpvt. §14.
+
+### Sources
+
+- [Commission Notice — Guidelines on the effect on trade concept (2004/C 101/07)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv:OJ.C_.2004.101.01.0081.01.ENG), in particular paragraphs 21–27 and 36–38. The Notice explains the objective-factors and direct/indirect, actual/potential influence tests and the independence of the trade-effect test from relevant geographic market definition.
+- [Super Bock, C-211/22, EU:C:2023:529](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0211), paragraphs 59–65. The Court restates the sufficient-probability, objective-factors, appreciability and single-market criteria; a national territory is not a categorical safe harbour.
+- [Ziegler v Commission, C-439/11 P, EU:C:2013:513](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62011CJ0439), paragraphs 92–93, on the objective test and assessment in economic/legal context.
+
+The Commission Notice is guidance describing the Commission's application of the concept and CJEU case law; it is not itself a substitute for the Court's interpretation. The module encodes reviewed legal/economic conclusions as inputs and does not infer a trade effect from company size, market labels or territorial reach alone.
+
 ## Deliberate limits and next extensions
 
 This pilot does not yet model:
@@ -184,7 +215,7 @@ This pilot does not yet model:
 - Section 11(2)'s illustrative conduct categories, Section 12's statutory cartel concept, or Section 11(3)'s consequences;
 - case-law tests, evidential standards, temporal changes to the Act, sanctions, or civil consequences.
 
-The next useful extensions are to incorporate relevant EU block-exemption instruments, model Article 102 TFEU separately, and add carefully sourced Hungarian case-law principles and effect-on-trade doctrine. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
+The next useful extensions are to incorporate relevant EU block-exemption instruments, model Article 102 TFEU separately, and add carefully sourced Hungarian case-law principles. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
 
 ## Sources
 

@@ -4,7 +4,7 @@ A Lean 4 library of Hungarian law with two deliberately separate layers: a gener
 
 The statute-book checker answers one question: does a citation name a provision that is in the snapshot? It does not answer what the provision requires, who it binds, or what it means. The Tpvt. pilot goes one step further by representing selected criteria as data and executable predicates, while leaving factual and legal assessments explicit.
 
-**Structure layer: Structure only.** Sections, numbering, hierarchy, and cross-references. **Legal-model layer: pilot only.** The current pilot covers selected parts of Tpvt. §§ 11(1), 13–17, and 20, plus selected TFEU Article 101 and Regulation 1/2003 rules and a CJEU case-law layer; it is not a full interpretation of those provisions or a decision engine for real cases. No statutory wording is stored.
+**Structure layer: Structure only.** Sections, numbering, hierarchy, and cross-references. **Legal-model layer: pilot only.** The current pilot covers selected parts of Tpvt. §§ 11(1), 13–17, and 20, plus selected TFEU Article 101 and Regulation 1/2003 rules and a CJEU case-law layer for object/effect and effect on trade; it is not a full interpretation of those provisions or a decision engine for real cases. No statutory wording is stored.
 
 The public source is <https://github.com/szilagyipal/lean-hungarian-law>.
 
@@ -88,6 +88,7 @@ The code in this repository (the parser, the Lean checker, the docs) is under th
 | `HuLaw/Tpvt/GroupExemptions.lean` | Sections 16, 16/A, and 20 group-exemption and burden-of-proof framework |
 | `HuLaw/Tpvt/EuropeanUnion.lean` | Selected Article 101 TFEU criteria and Regulation 1/2003 Articles 2–3 interface |
 | `HuLaw/Tpvt/EuropeanUnion/Article101CaseLaw.lean` | CJEU method for restrictions by object/by effect, context and counterfactual review |
+| `HuLaw/Tpvt/EuropeanUnion/EffectOnTrade.lean` | Objective-factors, probability, cross-border trade-pattern and appreciability test |
 | `TPVT.md` | Legal scope, assumptions, source version, and limits of the Tpvt. pilot |
 | `HuLaw/Index.lean` | The ordered Act identifiers, without importing the provision modules |
 | `HuLaw/Keys/` | One file per Act: the provision key at each index |
