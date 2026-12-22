@@ -520,6 +520,23 @@ The domestic price limb covers unfair purchase prices as well as unfair selling 
 
 The Commission's September 2026 Guidelines are Guidelines on **exclusionary** abuses. This excessive-pricing module therefore follows the CJEU exploitative-pricing case law rather than treating those Guidelines as a codification of the excessive-pricing test.
 
+
+## Shared Article 102 assessment/reporting protocol
+
+The shared reporting layer is `HuLaw.Tpvt.EuropeanUnion.Article102.SharedAssessment` in [`HuLaw/Tpvt/EuropeanUnion/Article102/SharedAssessment.lean`](HuLaw/Tpvt/EuropeanUnion/Article102/SharedAssessment.lean).
+
+It provides a common reporting vocabulary for the specialist modules on predatory pricing, refusal to supply, tying/pure bundling, conditional rebates, exclusive dealing, self-preferencing, and excessive pricing. Each adapter maps a specialist result into a common finding while preserving distinctions that matter legally:
+
+- failure of the strict *Bronner* criteria remains distinct from a general finding that no abuse is established;
+- mixed bundling remains outside the tying module;
+- a favourable or unfavourable AEC price-cost test result remains a specialist-test indication, not a final liability conclusion;
+- the rebuttal of an exclusive-dealing presumption is preserved; and
+- a negative result under one excessive-price comparison method is not treated as a universal conclusion about all possible methods.
+
+The common report records a pseudonymous case key, assessment date, legal version actually checked, specialist theory, relevant-market identifiers, sources reviewed, open questions, and the specialist finding. It flags missing minimum metadata and unresolved questions, and marks a complete record as **ready for human review**, never as a final legal decision.
+
+The report schema is deliberately a review record, not a client-file store. It should not contain personal or confidential client details. Specialist legal tests remain in their own modules; the shared layer only normalises the reporting of their outputs. It does not merge them into a single generic abuse formula or establish the truth of factual inputs.
+
 ## Deliberate limits and next extensions
 
 This pilot does not yet model:
@@ -527,7 +544,7 @@ This pilot does not yet model:
 - Section 11(2)'s illustrative conduct categories, Section 12's statutory cartel concept, or Section 11(3)'s consequences;
 - case-law tests, evidential standards, temporal changes to the Act, sanctions, or civil consequences.
 
-The next useful extensions are to add carefully sourced Hungarian case-law principles and connect the separate Article 102 conduct modules through a shared assessment protocol with common evidentiary and temporal assumptions. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
+The next useful extensions are to add carefully sourced Hungarian case-law principles and strengthen the evidence and temporal provenance recorded by the shared reporting layer. Specialist conduct tests should remain separate so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
 
 ## Sources
 
