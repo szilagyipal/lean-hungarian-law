@@ -91,6 +91,7 @@ The code in this repository (the parser, the Lean checker, the docs) is under th
 | `HuLaw/Tpvt/EuropeanUnion/EffectOnTrade.lean` | Objective-factors, probability, cross-border trade-pattern and appreciability test |
 | `HuLaw/Tpvt/EuropeanUnion/VerticalBlockExemption.lean` | Selected Regulation 2022/720 Article 2–4 vertical safe-harbour gates |
 | `HuLaw/Tpvt/EuropeanUnion/Article102Dominance.lean` | Tpvt. §§21–22 and TFEU Article 102: dominance, selected exclusionary abuse and justification |
+| `HuLaw/Tpvt/EuropeanUnion/Article102/PredatoryPricing.lean` | Tpvt. §21(h) and EU AKZO / 2026 Guidelines predatory-pricing tests |
 | `TPVT.md` | Legal scope, assumptions, source version, and limits of the Tpvt. pilot |
 | `HuLaw/Index.lean` | The ordered Act identifiers, without importing the provision modules |
 | `HuLaw/Keys/` | One file per Act: the provision key at each index |

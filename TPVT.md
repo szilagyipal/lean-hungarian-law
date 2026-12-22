@@ -289,6 +289,42 @@ The `assessSection21` function does not impose that EU trade-effect gate. A cond
 
 This is a research prototype. It does not determine market definition, dominance, abuse, objective necessity or efficiency from raw company data, and it does not cover all exploitative or exclusionary theories.
 
+
+## Predatory pricing: Tpvt. §21(h) and Article 102 TFEU
+
+The specific predatory-pricing pilot is `HuLaw.Tpvt.EuropeanUnion.Article102.PredatoryPricing` in [`HuLaw/Tpvt/EuropeanUnion/Article102/PredatoryPricing.lean`](HuLaw/Tpvt/EuropeanUnion/Article102/PredatoryPricing.lean).
+
+### EU price-cost test
+
+The module separates the three regions in the AKZO case law and the Commission's 2026 Article 102 Guidelines:
+
+1. **Below average variable cost (AVC):** the pricing is treated as predatory under the model. A separate elimination-plan finding is not required for this cost region.
+2. **At or above AVC but below average total cost (ATC):** the pricing is treated as predatory only if it forms part of a plan to eliminate or reduce competition.
+3. **At or above ATC:** the pricing is not predatory under this price-cost test.
+
+The input requires a completed price-cost analysis, review of the appropriate cost benchmarks and time horizon, data from the dominant undertaking or explained adjustments, and internally consistent comparisons. The code does not perform cost accounting or choose the correct cost allocation; those remain expert assessments. The Guidelines identify AVC and ATC as the court-established benchmarks and explain that average avoidable cost (AAC) or long-run average incremental cost (LRAIC) may be appropriate practical benchmarks in particular cases.
+
+The model does **not** require proof that the dominant undertaking could recoup its losses. The Commission's 2026 Guidelines state that recoupment is irrelevant to establishing predatory pricing. If the cost comparison or the plan finding required for the middle region remains unresolved, the result stays unresolved.
+
+A positive price-cost result remains subject to a separate objective-necessity or efficiency review under the Article 102 model.
+
+### Hungarian Tpvt. §21(h)
+
+The Hungarian predicate is deliberately separate from the EU cost-region formula. It requires the reviewer to establish all three statutory points:
+- the price is excessively low;
+- the price is not based on greater efficiency than competitors; and
+- the pricing is capable of excluding rivals from the market or hindering entry.
+
+These elements are not inferred from the EU AVC/ATC comparison. The §21(h) assessment also requires the dominant-position gate under §22.
+
+### Sources
+
+- [AKZO Chemie v Commission, C-62/86, EU:C:1991:286](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:61986CJ0062), paragraphs 70–72 — the below-AVC and between-AVC/ATC framework.
+- [Commission Guidelines 2026/C 4675](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202604675), paragraphs 108–119 — predatory-pricing definition, the three cost regions, no recoupment requirement, and practical cost benchmarks.
+- [Tpvt., official consolidated text](https://njt.jog.gov.hu/jogszabaly/1996-57-00-00) — §21(h), read with the dominance definition in §22.
+
+The tests are analytical models of these legal criteria, not automated conclusions about real pricing practices. All examples use synthetic facts and no company data.
+
 ## Deliberate limits and next extensions
 
 This pilot does not yet model:
@@ -296,7 +332,7 @@ This pilot does not yet model:
 - Section 11(2)'s illustrative conduct categories, Section 12's statutory cartel concept, or Section 11(3)'s consequences;
 - case-law tests, evidential standards, temporal changes to the Act, sanctions, or civil consequences.
 
-The next useful extensions are to formalise Article 5 excluded vertical restraints and severability, model specific Article 102 conduct theories (including pricing and refusal-to-deal tests) with their CJEU case law, and add carefully sourced Hungarian case-law principles. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
+The next useful extensions are to formalise Article 5 excluded vertical restraints and severability, model refusal-to-deal / access-to-input tests under Article 102 with the relevant CJEU case law, and add carefully sourced Hungarian case-law principles. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
 
 ## Sources
 
