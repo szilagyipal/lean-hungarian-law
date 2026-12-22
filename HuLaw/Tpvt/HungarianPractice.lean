@@ -140,7 +140,7 @@ def vj4HistoricalReference : HistoricalCableTvReturnReference where
   notAStatutoryThreshold := true
   notAGeneralSafeHarbour := true
 
-def mayUseVj4AsGeneralThirtyPercentOrFifteenPercentRule
+def mayUseVj4AsGeneralSafeHarbour
     (_reference : HistoricalCableTvReturnReference) : Bool := false
 
 /-! ## Kúria unity-complaint reference eligibility -/
@@ -198,17 +198,19 @@ theorem vj4_15_percent_reference_is_marked_non_general :
     vj4HistoricalReference.returnBasisPoints = 1500 ∧
     vj4HistoricalReference.notAStatutoryThreshold = true ∧
     vj4HistoricalReference.notAGeneralSafeHarbour = true ∧
-    mayUseVj4AsGeneralThirtyPercentOrFifteenPercentRule vj4HistoricalReference = false := by
+    mayUseVj4AsGeneralSafeHarbour vj4HistoricalReference = false := by
   decide
 
 theorem a_later_reference_decision_cannot_support_the_prior_unity_complaint :
     referenceCanSupportUnityComplaint jpe2026ReferenceEvidence = some false := by
   decide
 
-theorem unknown_publication_status_does_not_pass :
+theorem unknown_publication_status_remains_unresolved :
     referenceCanSupportUnityComplaint
-      { jpe2026ReferenceEvidence with
-        referencePublishedInOfficialCaseLawCollectionByThatDate := none } = some false := by
+      { referenceDecisionExistedWhenChallengedDecisionDelivered := some true
+        referencePublishedInOfficialCaseLawCollectionByThatDate := none
+        sameLegalQuestionAndComparableCase := some true
+        challengedDecisionDepartedFromReference := some true } = none := by
   decide
 
 theorem all_unity_complaint_conditions_must_be_met :
