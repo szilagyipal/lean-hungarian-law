@@ -187,6 +187,30 @@ def tpvtProceduralProvisionsApply
   optionAnd evidence.proceedingBeforeHungarianAuthorityOrCourt
     evidence.applyingArticle101Or102UnderRegulation1_2003
 
+/-! ## Regulation 1/2003, Article 2: burden of proof -/
+
+/-- The two Article 2 burdens represented by this Article 101-focused pilot. -/
+inductive Article2Issue where
+  | article101OneInfringement
+  | article101ThreeExemption
+  deriving DecidableEq, Repr
+
+/--
+Actors for the two distinct burdens under Regulation 1/2003, Article 2.
+The infringement burden belongs to the party or authority alleging it;
+the Article 101(3) burden belongs to the undertaking or association
+claiming the exemption.
+-/
+structure Article2BurdenEvidence where
+  partyOrAuthorityAllegingInfringement : String
+  undertakingOrAssociationClaimingArticle101Three : String
+  deriving DecidableEq, Repr
+
+def article2BurdenBearer
+    (evidence : Article2BurdenEvidence) : Article2Issue → String
+  | .article101OneInfringement => evidence.partyOrAuthorityAllegingInfringement
+  | .article101ThreeExemption => evidence.undertakingOrAssociationClaimingArticle101Three
+
 /-! ## Invented examples and proofs -/
 
 def syntheticArticle101Scope : Article101OneEvidence where
@@ -270,6 +294,17 @@ theorem article3_two_unresolved_safe_grounds_do_not_pass :
         coveredByArticle101ThreeBlockExemptionRegulation := none
         notRestrictiveWithinArticle101One := none
         fulfilsArticle101Three := none } = none := by
+  decide
+
+def syntheticArticle2Burden : Article2BurdenEvidence where
+  partyOrAuthorityAllegingInfringement := "synthetic-competition-authority"
+  undertakingOrAssociationClaimingArticle101Three := "synthetic-undertaking"
+
+theorem article2_assigns_each_burden_to_its_statutory_actor :
+    article2BurdenBearer syntheticArticle2Burden .article101OneInfringement =
+      "synthetic-competition-authority" ∧
+    article2BurdenBearer syntheticArticle2Burden .article101ThreeExemption =
+      "synthetic-undertaking" := by
   decide
 
 theorem tpvt_procedure_follows_article101_or_102_proceeding :
