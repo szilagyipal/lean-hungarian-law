@@ -108,30 +108,30 @@ def assessSelfPreferencing
             match evidence.marketRelationship with
             | none => .requiresFurtherAssessment
             | some _ =>
-              match evidence.departureFromCompetitionOnTheMerits with
-            | none => .requiresFurtherAssessment
-            | some false => .noDepartureFromCompetitionOnMeritsEstablished
-            | some true =>
-                match evidence.capableOfExclusionaryEffects with
+                match evidence.departureFromCompetitionOnTheMerits with
                 | none => .requiresFurtherAssessment
-                | some false => .noExclusionaryCapabilityEstablished
+                | some false => .noDepartureFromCompetitionOnMeritsEstablished
                 | some true =>
-                    if evidence.aecTestUsed then
-                      match evidence.aecTestSupportsNoExclusionaryCapability with
-                      | some true => .requiresFurtherAssessment
-                      | none => .requiresFurtherAssessment
-                      | some false =>
+                    match evidence.capableOfExclusionaryEffects with
+                    | none => .requiresFurtherAssessment
+                    | some false => .noExclusionaryCapabilityEstablished
+                    | some true =>
+                        if evidence.aecTestUsed then
+                          match evidence.aecTestSupportsNoExclusionaryCapability with
+                          | some true => .requiresFurtherAssessment
+                          | none => .requiresFurtherAssessment
+                          | some false =>
+                              match objectiveJustificationEstablished evidence.objectiveJustification with
+                              | some true => .objectivelyJustified
+                              | some false => .potentialSelfPreferencingAbuseIndicated
+                              | none => .requiresFurtherAssessment
+                        else if evidence.aecTestConsideredRelevant then
+                          .requiresFurtherAssessment
+                        else
                           match objectiveJustificationEstablished evidence.objectiveJustification with
                           | some true => .objectivelyJustified
                           | some false => .potentialSelfPreferencingAbuseIndicated
                           | none => .requiresFurtherAssessment
-                    else if evidence.aecTestConsideredRelevant then
-                      .requiresFurtherAssessment
-                    else
-                      match objectiveJustificationEstablished evidence.objectiveJustification with
-                      | some true => .objectivelyJustified
-                      | some false => .potentialSelfPreferencingAbuseIndicated
-                      | none => .requiresFurtherAssessment
       | _, _ => .requiresFurtherAssessment
 
 /-! ## Invented examples and checked CJEU/Guidelines principles -/
