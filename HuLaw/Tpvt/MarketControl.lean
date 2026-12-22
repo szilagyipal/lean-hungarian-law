@@ -46,7 +46,7 @@ structure ProductAlternative where
   demandEvidence : DemandSubstitutionEvidence
   demandSubstitutabilityEstablished : Option Bool
   supplySubstitutabilityEstablished : Option Bool
-  deriving DecidableEq, Repr
+  deriving DecidableEq, Repr, Inhabited
 
 /-- A candidate is a reasonable substitute if either demand or supply substitution is established. -/
 def candidateBelongsToProductMarket (candidate : ProductAlternative) : Option Bool :=
