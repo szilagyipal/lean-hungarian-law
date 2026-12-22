@@ -98,7 +98,8 @@ The code in this repository (the parser, the Lean checker, the docs) is under th
 | `HuLaw/Tpvt/EuropeanUnion/Article102/SelfPreferencing.lean` | Leveraging, preferential treatment and exclusionary-effects test under Article 102 |
 | `HuLaw/Tpvt/EuropeanUnion/Article102/ExcessivePricing.lean` | Exploitative pricing, United Brands cost-plus and comparator methods, and Tpvt. §21(a) |
 | `HuLaw/Tpvt/EuropeanUnion/Article102/SharedAssessment.lean` | Shared reporting vocabulary and case-review record across specialist Article 102 modules |
-| `HuLaw/Tpvt/HungarianPractice.lean` | Selected GVH and Kúria source register, excessive-price methodology and unity-complaint timing test |
+| `HuLaw/Tpvt/HungarianPractice.lean` | Selected GVH and Kúria/Legfelsőbb Bíróság source register and procedural/methodological tests |
+| `HuLaw/Tpvt/HungarianPractice/TakeOrPay.lean` | Narrow objective-justification model based on Legfelsőbb Bíróság Gfv.IX.30.280/2011/4 |
 | `TPVT.md` | Legal scope, assumptions, source version, and limits of the Tpvt. pilot |
 | `HuLaw/Index.lean` | The ordered Act identifiers, without importing the provision modules |
 | `HuLaw/Keys/` | One file per Act: the provision key at each index |
