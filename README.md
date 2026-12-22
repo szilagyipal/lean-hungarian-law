@@ -1,10 +1,10 @@
 # Hungarian statutes, as structure, in Lean
 
-A Lean 4 library of the **structure** of Hungarian Acts: every provision gets a definition, and every cross-reference the parser keeps is checked against the provision it names.
+A Lean 4 library of Hungarian law with two deliberately separate layers: a generated, structure-only map of the statute book, and a first, narrow pilot for formalising selected legal tests.
 
-The check answers one question. Does this citation name a provision that is in the snapshot? It does not answer what the provision requires, who it binds, or what it means.
+The statute-book checker answers one question: does a citation name a provision that is in the snapshot? It does not answer what the provision requires, who it binds, or what it means. The new Tpvt. pilot goes one step further by representing selected criteria as data and executable predicates, while leaving factual and legal assessments explicit.
 
-**Level claimed: Structure only.** Sections, numbering, and cross-references. A duty stored as text, with a label, would still be structure. This repository does not store that text.
+**Structure layer: Structure only.** Sections, numbering, hierarchy, and cross-references. **Legal-model layer: pilot only.** The current pilot covers selected parts of Tpvt. Sections 11(1), 13, and 17; it is not a full interpretation of those provisions or a decision engine for real cases. No statutory wording is stored.
 
 The public source is <https://github.com/szilagyipal/lean-hungarian-law>.
 
@@ -20,7 +20,7 @@ Two public pipelines were the models:
 
 - **[lean-canadian-law](https://github.com/richardsondx/lean-canadian-law)** is the one this repository adapts. It is built for a whole statute book: parse a consolidated source, emit one Lean value per instrument, and prove with `decide` that each cross-reference's index lands on the provision it names. `REPRODUCE.md` and `CORRECTIONS.md` there are the pattern for the same files here. The Canadian experience is the reason the unresolved list is not headlined as a list of defects: most of what a first parser called dead later pointed somewhere real.
 - **[hukum-id-lean](https://github.com/thoriqakbar0/hukum-id-lean)** is the model for the claim. It says, level by level, what it does not claim. This README does the same.
-- **[lean-us-law](https://github.com/lexifina/lean-us-law)** `Logic/README.md` ("Using the theory for another body of law") is the next kind of work: rules, outcomes, contradictions, gaps. That is meaning. It is not what these files do. Step 3 of the guide, an L4 encoding of one Act, is named below as a next step and is not started.
+- **[lean-us-law](https://github.com/lexifina/lean-us-law)** `Logic/README.md` ("Using the theory for another body of law") is the model for the next kind of work: rules, outcomes, contradictions, and gaps. This repository now has a first, deliberately narrow pilot for selected tests in Tpvt. Chapter IV. It is an initial step, not a complete encoding of an Act; see [`TPVT.md`](TPVT.md).
 
 ## What is in the snapshot
 
@@ -60,7 +60,8 @@ The shape that is modelled, where the snapshot marks it:
 |---|---|---|
 | **Source** | Identifiers and the edition row Lexifina recorded for each Act in commit `b98b5f0` (10 October 2026). Two NJT pages were read to check samples. | That the files are the authentic Magyar Közlöny text, or NJT's text on a later day. 64 Act README rows are dated after 10 October 2026; the bytes are still that commit. |
 | **Structure** | The provisions and references in the tables above, as Lean checks them. | Annex rows (also of an annex printed after the last § of a section file), every restarted chapter number, a `(1)` inside a file the snapshot left empty, paragraphs of a Fundamental Law closing point. See `CORRECTIONS.md`. |
-| **Decisions and arithmetic** | Nothing. | Any amount, deadline, threshold or yes/no answer. |
+| **Legal model** | A first pilot represents selected criteria in Tpvt. §§ 11(1), 13 and 17. | A complete interpretation of the Tpvt., all Chapter IV rules, case law, or a legal conclusion for a real agreement. |
+| **Facts and arithmetic** | The Tpvt. pilot checks supplied market-share figures against its encoded thresholds and combines supplied legal/factual findings. | It does not determine markets, control, market shares, restrictive purpose/effect, or efficiency evidence. It does not establish that inputs are true. |
 | **Obligations over time** | Nothing. | Parties, duties, breach, or what a person must do. |
 | **Force** | A vacant flag when the snapshot body is empty or is only a bracketed note. | That a provision is in force on a date after the edition row, or that a repeal note the snapshot dropped is still there. |
 
@@ -82,6 +83,8 @@ The code in this repository (the parser, the Lean checker, the docs) is under th
 |---|---|
 | `HuLaw/Basic.lean` | `Ref`, and the check that an index lands on the named provision |
 | `HuLaw/Smoke.lean` | Handwritten checks of hits, misses and stale Act positions |
+| `HuLaw/Tpvt.lean` | Initial executable model for selected Tpvt. agreement criteria, with synthetic proofs |
+| `TPVT.md` | Legal scope, assumptions, source version, and limits of the Tpvt. pilot |
 | `HuLaw/Index.lean` | The ordered Act identifiers, without importing the provision modules |
 | `HuLaw/Keys/` | One file per Act: the provision key at each index |
 | `HuLaw/Gen/` | Citations and `native_decide` proofs for each batch of Acts |
@@ -99,9 +102,11 @@ No defect in the live wording is reported from this pass. The unresolved file is
 
 The person to read them first is Pál Szilágyi, who this library is for. The Ministry of Justice is the body that can amend an Act, and it should be told only after a person has confirmed that a miss survives the statute as published and that someone would be treated differently because of it. This pass does not make that report.
 
-## Next step
+## First legal-model pilot
 
-Step 3 of the guide is meaning, in L4, of one Act or one part of one. The natural first piece is part of the Tpvt.: Chapter IV (restrictive agreements, 11. § and the following sections) or the merger thresholds in 24. §, written from the seat of the undertaking the Act addresses, with both readings recorded where the words allow two. That work is not in this repository.
+The first semantic pilot is [`HuLaw/Tpvt.lean`](HuLaw/Tpvt.lean). It represents the initial scope/restriction test in Tpvt. § 11(1), the low-significance rules in § 13, and the four cumulative conditions in § 17. Its inputs are explicit human assessments; synthetic examples demonstrate the encoded rules. It deliberately does not decide actual cases or claim to encode all of Chapter IV. See [`TPVT.md`](TPVT.md) for the legal mapping, version used, unmodelled provisions, and suggested next extensions.
+
+The next formalisation steps are to model the market-definition and control inputs in §§ 14–15, then the group-exemption framework in §§ 16 and 16/A, and eventually relevant case-law principles. These should be separate layers rather than hidden assumptions in the initial predicates.
 
 ## Build
 
