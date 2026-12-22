@@ -31,7 +31,7 @@ Categories used by the special rule in Section 13(3).
 They should be entered only when the facts support the relevant
 anti-competitive object, not merely because the conduct has some effect.
 -/
-inductive HardcorePurpose where
+inductive Section13ThreePurpose where
   | fixingPricesOrOtherTradingTerms
   | restrictingProductionOrDistribution
   | allocatingMarkets
@@ -90,7 +90,7 @@ structure AgreementFacts where
   partiesAreActualOrPotentialCompetitors : Bool
   marketShareEvidenceComplete : Bool
   marketShares : Array MarketShareObservation
-  hardcorePurposes : Array HardcorePurpose
+  section13ThreePurposes : Array Section13ThreePurpose
   cumulativeEffectsSubstantiallyRestrictCompetition : Bool
   section17 : Section17Evidence
   deriving DecidableEq, Repr
@@ -142,9 +142,9 @@ def marketShareCeilingsMet (facts : AgreementFacts) : Bool :=
       (shareObservationWithinCeiling facts.partiesAreActualOrPotentialCompetitors)
 
 /-- Section 13(3) blocks the low-significance rule for the specified competitor restrictions. -/
-def hardcoreCompetitorRestriction (facts : AgreementFacts) : Bool :=
+def section13ThreeCompetitorRestriction (facts : AgreementFacts) : Bool :=
   facts.partiesAreActualOrPotentialCompetitors &&
-    decide (facts.hardcorePurposes.size > 0)
+    decide (facts.section13ThreePurposes.size > 0)
 
 /--
 Whether the low-significance exclusion in Section 13 is available.
@@ -154,7 +154,7 @@ exclusion even where the individual market-share ceilings are met.
 -/
 def qualifiesForDeMinimis (facts : AgreementFacts) : Bool :=
   marketShareCeilingsMet facts &&
-    !hardcoreCompetitorRestriction facts &&
+    !section13ThreeCompetitorRestriction facts &&
     !facts.cumulativeEffectsSubstantiallyRestrictCompetition
 
 /-- The four Section 17 conditions are cumulative, not alternatives. -/
@@ -223,7 +223,7 @@ def syntheticLowShareAgreement : AgreementFacts where
       firstPartyGroupShareBasisPoints := 900,
       secondPartyGroupShareBasisPoints := 1100 }
   ]
-  hardcorePurposes := #[]
+  section13ThreePurposes := #[]
   cumulativeEffectsSubstantiallyRestrictCompetition := false
   section17 := {
     contributesToRecognisedEfficiency := false
@@ -242,7 +242,7 @@ def syntheticCompetitorPriceFixing : AgreementFacts :=
         firstPartyGroupShareBasisPoints := 0,
         secondPartyGroupShareBasisPoints := 0 }
     ]
-    hardcorePurposes := #[.fixingPricesOrOtherTradingTerms]
+    section13ThreePurposes := #[.fixingPricesOrOtherTradingTerms]
   }
 
 /-- Synthetic evidence that satisfies all four Section 17 conditions. -/
