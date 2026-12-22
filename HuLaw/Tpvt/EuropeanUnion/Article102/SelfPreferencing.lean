@@ -105,7 +105,10 @@ def assessSelfPreferencing
               !evidence.relevantContextReviewed then
             .requiresFurtherAssessment
           else
-            match evidence.departureFromCompetitionOnTheMerits with
+            match evidence.marketRelationship with
+            | none => .requiresFurtherAssessment
+            | some _ =>
+              match evidence.departureFromCompetitionOnTheMerits with
             | none => .requiresFurtherAssessment
             | some false => .noDepartureFromCompetitionOnMeritsEstablished
             | some true =>
@@ -113,7 +116,7 @@ def assessSelfPreferencing
                 | none => .requiresFurtherAssessment
                 | some false => .noExclusionaryCapabilityEstablished
                 | some true =>
-                    if evidence.aecTestConsideredRelevant && evidence.aecTestUsed then
+                    if evidence.aecTestUsed then
                       match evidence.aecTestSupportsNoExclusionaryCapability with
                       | some true => .requiresFurtherAssessment
                       | none => .requiresFurtherAssessment
@@ -122,6 +125,8 @@ def assessSelfPreferencing
                           | some true => .objectivelyJustified
                           | some false => .potentialSelfPreferencingAbuseIndicated
                           | none => .requiresFurtherAssessment
+                    else if evidence.aecTestConsideredRelevant then
+                      .requiresFurtherAssessment
                     else
                       match objectiveJustificationEstablished evidence.objectiveJustification with
                       | some true => .objectivelyJustified
@@ -220,6 +225,19 @@ theorem aec_test_when_relevant_must_be_accounted_for :
         aecTestUsed := true
         aecTestSupportsNoExclusionaryCapability := some true } =
         .requiresFurtherAssessment := by
+  decide
+
+theorem unknown_market_relationship_requires_further_assessment :
+    assessSelfPreferencing syntheticScope
+      { syntheticSelfPreferencing with marketRelationship := none } =
+        .requiresFurtherAssessment := by
+  decide
+
+theorem relevant_aec_test_cannot_be_skipped_without_explanation :
+    assessSelfPreferencing syntheticScope
+      { syntheticSelfPreferencing with
+        aecTestConsideredRelevant := true
+        aecTestUsed := false } = .requiresFurtherAssessment := by
   decide
 
 theorem no_dominance_required_in_leveraged_market :
