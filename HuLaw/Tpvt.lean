@@ -81,6 +81,8 @@ actual or potential competitors on at least one affected market.
 -/
 structure AgreementFacts where
   form : Option ArrangementForm
+  /-- False means one or more material factual/legal inputs remain unknown. -/
+  assessmentInputsResolved : Bool
   partiesAreNonIndependent : Bool
   betweenJointVentureAndJointController : Bool
   conductConcernsOnlyJointVentureMarkets : Bool
@@ -185,7 +187,9 @@ questions. It is not a complete assessment under the Tpvt., EU law, or
 competition law generally.
 -/
 def assessAgreement (facts : AgreementFacts) : AgreementAssessment :=
-  if !coveredBySection11 facts then
+  if !facts.assessmentInputsResolved then
+    .requiresFurtherAssessment
+  else if !coveredBySection11 facts then
     .outsideSection11Scope
   else if !restrictiveObjectOrEffect facts then
     .noRestrictiveObjectOrEffectIdentified
@@ -205,6 +209,7 @@ real undertaking, market, agreement, or GVH case.
 /-- A synthetic non-competitor agreement at the 15% boundary. -/
 def syntheticLowShareAgreement : AgreementFacts where
   form := some .agreementBetweenUndertakings
+  assessmentInputsResolved := true
   partiesAreNonIndependent := false
   betweenJointVentureAndJointController := false
   conductConcernsOnlyJointVentureMarkets := false
@@ -295,6 +300,12 @@ theorem joint_venture_controller_exclusion_is_market_limited :
       { syntheticLowShareAgreement with
         betweenJointVentureAndJointController := true
         conductConcernsOnlyJointVentureMarkets := false } = true := by
+  decide
+
+theorem unresolved_inputs_require_further_assessment :
+    assessAgreement
+      { syntheticLowShareAgreement with assessmentInputsResolved := false } =
+        .requiresFurtherAssessment := by
   decide
 
 theorem no_modeled_defence_is_not_an_infringement_finding :
