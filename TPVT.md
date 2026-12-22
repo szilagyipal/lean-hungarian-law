@@ -84,17 +84,32 @@ Section 15(1)'s two grounds are represented separately: membership in the same a
 
 The examples are synthetic company identifiers and invented evidence only. They are not descriptions of actual corporate groups.
 
+
+## Sections 16 and 16/A: group exemptions
+
+The module `HuLaw.Tpvt.Section16` is in [`HuLaw/Tpvt/GroupExemptions.lean`](HuLaw/Tpvt/GroupExemptions.lean).
+
+A group exemption first requires a government regulation that covers the agreement category. The regulation identifier and coverage conclusion are explicit inputs; this module does not interpret individual government decrees.
+
+Section 16/A is represented as two alternative routes that can remove the group-exemption benefit: failure of the Section 17 conditions on the agreement's own effects, or failure of those conditions from the agreement together with similar arrangements on the affected market. Either failure is sufficient. If the regulation's coverage or either effects assessment remains unresolved, the module returns `requiresFurtherAssessment`.
+
+This is separate from the individual exemption in Section 17. An agreement may be covered by a group-exemption regulation only while the Section 16/A conditions remain satisfied; the existence of the regulation alone is not treated as conclusive.
+
+## Section 20: burden of proof
+
+The `HuLaw.Tpvt.Section20` module records the party invoking the group or individual exemption as the bearer of the burden. It distinguishes a positive proof assessment, a negative proof assessment, and an unresolved evidentiary assessment. The underlying evidence and its legal sufficiency remain human-reviewed inputs; the Lean function only preserves the burden allocation and the supplied evidentiary conclusion.
+
+The synthetic examples use fictional regulation identifiers and undertaking labels. They are not descriptions of actual government exemptions or proceedings.
+
 ## Deliberate limits and next extensions
 
 This pilot does not yet model:
 
 - Section 11(2)'s illustrative conduct categories, Section 12's statutory cartel concept, or Section 11(3)'s consequences;
-- government group exemptions under Sections 16 and 16/A;
-- the evidential burden in Section 20;
 - the effect on trade between Member States or the separate application of Article 101 TFEU;
 - case-law tests, evidential standards, temporal changes to the Act, sanctions, or civil consequences.
 
-The next useful extensions are to represent Section 16 group exemptions and Section 16/A withdrawal, model the Section 20 burden of proof, and add carefully sourced Hungarian and EU case-law principles. The market-definition and control assessments in this pilot can later be strengthened with economic evidence formats and explicit graph-closure checks. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
+The next useful extensions are to connect the market and exemption layers more tightly, model the relevant market and control evidence in greater depth, and add carefully sourced Hungarian and EU case-law principles. The market-definition and control assessments in this pilot can later be strengthened with economic evidence formats and explicit graph-closure checks. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
 
 ## Sources
 
