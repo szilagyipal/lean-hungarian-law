@@ -54,6 +54,7 @@ not independent of the relevant party.
 structure MarketShareObservation where
   marketKey : String
   calendarYear : Nat
+  observationPeriodKey : String
   combinedPartyGroupShareBasisPoints : Nat
   firstPartyGroupShareBasisPoints : Nat
   secondPartyGroupShareBasisPoints : Nat
@@ -63,7 +64,7 @@ structure MarketShareObservation where
 structure Section17Evidence where
   contributesToRecognisedEfficiency : Bool
   fairShareForNonPartyBusinessPartners : Bool
-  restrictionsNoMoreThanNecessary : Bool
+  restrictionsNoMoreThanNecessaryForEconomicallyJustifiedObjectives : Bool
   doesNotEnableEliminationForSignificantPart : Bool
   deriving DecidableEq, Repr
 
@@ -163,7 +164,7 @@ def qualifiesForDeMinimis (facts : AgreementFacts) : Bool :=
 def qualifiesForSection17 (evidence : Section17Evidence) : Bool :=
   evidence.contributesToRecognisedEfficiency &&
     evidence.fairShareForNonPartyBusinessPartners &&
-    evidence.restrictionsNoMoreThanNecessary &&
+    evidence.restrictionsNoMoreThanNecessaryForEconomicallyJustifiedObjectives &&
     evidence.doesNotEnableEliminationForSignificantPart
 
 /--
@@ -219,11 +220,11 @@ def syntheticLowShareAgreement : AgreementFacts where
   partiesAreActualOrPotentialCompetitors := false
   marketShareEvidenceComplete := true
   marketShares := #[
-    { marketKey := "synthetic-market-A", calendarYear := 2026,
+    { marketKey := "synthetic-market-A", calendarYear := 2026, observationPeriodKey := "synthetic-period-A",
       combinedPartyGroupShareBasisPoints := 0,
       firstPartyGroupShareBasisPoints := 1500,
       secondPartyGroupShareBasisPoints := 1400 },
-    { marketKey := "synthetic-market-B", calendarYear := 2026,
+    { marketKey := "synthetic-market-B", calendarYear := 2026, observationPeriodKey := "synthetic-period-A",
       combinedPartyGroupShareBasisPoints := 0,
       firstPartyGroupShareBasisPoints := 900,
       secondPartyGroupShareBasisPoints := 1100 }
@@ -233,7 +234,7 @@ def syntheticLowShareAgreement : AgreementFacts where
   section17 := {
     contributesToRecognisedEfficiency := false
     fairShareForNonPartyBusinessPartners := false
-    restrictionsNoMoreThanNecessary := false
+    restrictionsNoMoreThanNecessaryForEconomicallyJustifiedObjectives := false
     doesNotEnableEliminationForSignificantPart := false
   }
 
@@ -242,7 +243,7 @@ def syntheticCompetitorPriceFixing : AgreementFacts :=
   { syntheticLowShareAgreement with
     partiesAreActualOrPotentialCompetitors := true
     marketShares := #[
-      { marketKey := "synthetic-market-A", calendarYear := 2026,
+      { marketKey := "synthetic-market-A", calendarYear := 2026, observationPeriodKey := "synthetic-period-A",
         combinedPartyGroupShareBasisPoints := 1000,
         firstPartyGroupShareBasisPoints := 0,
         secondPartyGroupShareBasisPoints := 0 }
@@ -254,15 +255,33 @@ def syntheticCompetitorPriceFixing : AgreementFacts :=
 def syntheticSection17Evidence : Section17Evidence where
   contributesToRecognisedEfficiency := true
   fairShareForNonPartyBusinessPartners := true
-  restrictionsNoMoreThanNecessary := true
+  restrictionsNoMoreThanNecessaryForEconomicallyJustifiedObjectives := true
   doesNotEnableEliminationForSignificantPart := true
 
 theorem nonCompetitor_at_15_percent_ceiling_is_low_significance :
     qualifiesForDeMinimis syntheticLowShareAgreement = true := by
   decide
 
+theorem competitor_market_share_at_10_percent_meets_share_ceiling :
+    marketShareCeilingsMet syntheticCompetitorPriceFixing = true := by
+  decide
+
 theorem competitor_price_fixing_does_not_use_de_minimis :
     qualifiesForDeMinimis syntheticCompetitorPriceFixing = false := by
+  decide
+
+theorem restrictive_object_is_an_independent_section11_route :
+    restrictiveObjectOrEffect
+      { syntheticLowShareAgreement with
+        aimsToPreventRestrictOrDistortCompetition := true
+        mayPreventRestrictOrDistortCompetition := false } = true := by
+  decide
+
+theorem actual_effect_is_an_independent_section11_route :
+    restrictiveObjectOrEffect
+      { syntheticLowShareAgreement with
+        mayPreventRestrictOrDistortCompetition := false
+        doesPreventRestrictOrDistortCompetition := true } = true := by
   decide
 
 theorem cumulative_effects_defeat_low_significance :
@@ -312,7 +331,7 @@ theorem no_modeled_defence_is_not_an_infringement_finding :
     assessAgreement
       { syntheticLowShareAgreement with
         marketShares := #[
-          { marketKey := "synthetic-market-A", calendarYear := 2026,
+          { marketKey := "synthetic-market-A", calendarYear := 2026, observationPeriodKey := "synthetic-period-A",
             combinedPartyGroupShareBasisPoints := 0,
             firstPartyGroupShareBasisPoints := 1700,
             secondPartyGroupShareBasisPoints := 1400 }
