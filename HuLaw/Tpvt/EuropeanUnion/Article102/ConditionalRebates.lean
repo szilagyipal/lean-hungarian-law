@@ -102,8 +102,6 @@ def aecPriceCostIndicatesExclusion
     none
   else
     match relevantUnitsCorrect mechanism evidence.relevantUnits with
-    | none => none
-    | some false => none
     | some true =>
         match evidence.effectivePriceRegion with
         | none => none
@@ -111,6 +109,7 @@ def aecPriceCostIndicatesExclusion
         | some .atOrAboveAACBelowLRAIC =>
             evidence.planToEliminateOrReduceCompetition
         | some .atOrAboveLRAIC => some false
+    | some false | none => none
 
 /-- Factors identified in paragraph 142 of the 2026 Guidelines. -/
 structure ConditionalRebateFactors where
@@ -181,7 +180,7 @@ def assessNonExclusiveConditionalRebate
             else
               match evidence.factors.overallExclusionaryCapabilityConclusion with
               | none => .requiresFurtherAssessment
-              | some false => .aecPriceCostIndicatesExclusion
+              | some false => .requiresFurtherAssessment
               | some true =>
                   match objectiveJustificationEstablished evidence.objectiveJustification with
                   | some true => .objectivelyJustified
@@ -391,6 +390,23 @@ theorem above_lraic_does_not_indicate_aec_exclusion :
     aecPriceCostIndicatesExclusion .singleProduct .incremental
       { syntheticIncrementalPriceCost with
         effectivePriceRegion := some .atOrAboveLRAIC } = some false := by
+  decide
+
+theorem invalid_relevant_unit_method_is_not_a_negative_price_cost_result :
+    aecPriceCostIndicatesExclusion .singleProduct .incremental
+      { syntheticIncrementalPriceCost with
+        relevantUnits := {
+          syntheticIncrementalPriceCost.relevantUnits with
+          incrementalUnitsAboveThresholdIdentified := some false
+        } } = none := by
+  decide
+
+theorem contradictory_positive_price_test_and_negative_overall_conclusion_require_review :
+    assessNonExclusiveConditionalRebate
+      { syntheticNonExclusiveRebate with
+        factors := { syntheticFactors with
+          overallExclusionaryCapabilityConclusion := some false } } =
+        .requiresFurtherAssessment := by
   decide
 
 theorem price_cost_test_requires_reliable_monetary_quantification :
