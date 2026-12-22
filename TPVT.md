@@ -486,6 +486,40 @@ Objective necessity and efficiencies are assessed separately after the two core 
 
 This module deliberately does not assess any actual ranking, recommendation, auction, search, marketplace or platform practice. All market relationships and evidence remain human-reviewed inputs; the Lean module combines the encoded conclusions only.
 
+
+## Exploitative / excessive pricing under Tpvt. §21(a) and Article 102(a)
+
+The separate exploitative-pricing model is `HuLaw.Tpvt.EuropeanUnion.Article102.ExcessivePricing` in [`HuLaw/Tpvt/EuropeanUnion/Article102/ExcessivePricing.lean`](HuLaw/Tpvt/EuropeanUnion/Article102/ExcessivePricing.lean).
+
+This is distinct from the predatory-pricing model above. Predatory pricing concerns low prices used by a dominant undertaking to exclude rivals; exploitative pricing concerns unfairly high purchase/selling prices or fees charged by a dominant undertaking.
+
+### EU Article 102(a): United Brands and alternative methods
+
+The model supports several methods. The *United Brands* cost-plus approach has two stages:
+1. determine whether the difference between production costs and the price charged is excessive; and
+2. only if it is excessive, determine whether the price is unfair in itself or unfair compared with competing products.
+
+The Court has recognised that this is not the only permissible method. The module therefore also permits a comparison with competing products, a geographical comparison, or another reviewed economic-value method.
+
+### Geographical comparisons: AKKA/LAA
+
+A geographical benchmark must use reference markets selected on objective, appropriate and verifiable criteria, and make comparisons on a consistent basis. Relevant differences between the markets must be adjusted for. The difference must be significant and persistent to be indicative of abuse. A limited number of reference Member States may suffice if the selection criteria are sound; there is no fixed minimum number. If there are indications that particular user segments are affected differently, segment-specific comparisons may be appropriate.
+
+The module keeps these methodological prerequisites separate from the final unfairness conclusion. It also permits the dominant undertaking's objective factors—such as costs, quality, investment, or remuneration arrangements—to be assessed separately when determining whether the price is unfair.
+
+### Hungarian Tpvt. §21(a)
+
+The domestic price limb covers unfair purchase prices as well as unfair selling prices. The pilot records the direction of the transaction but leaves the unfairness conclusion to a reviewer. It does not impose the EU cost-plus method as a mandatory statutory test. Other aspects of §21(a), including unreasonable advantages and forcing acceptance of disadvantageous conditions, are not yet formalised by this price-specific module.
+
+### Sources
+
+- [United Brands, C-27/76, EU:C:1978:22](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61976CJ0027), paragraphs 248–253 — price in relation to economic value; cost-plus is one possible method; two-stage excess/unfairness inquiry.
+- [AKKA/LAA, C-177/16, EU:C:2017:689](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62016CJ0177), paragraphs 35–42 and 49–55 — alternative methods, objective/verifiable comparator selection, consistent comparisons, significant and persistent price differences, and segment-specific comparisons.
+- [Tpvt., official consolidated text](https://njt.jog.gov.hu/jogszabaly/1996-57-00-00), §21(a), read with the dominance definition in §22.
+- [TFEU, Article 102(a)](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_102/oj/eng) — unfair purchase or selling prices and other unfair trading conditions.
+
+The Commission's September 2026 Guidelines are Guidelines on **exclusionary** abuses. This excessive-pricing module therefore follows the CJEU exploitative-pricing case law rather than treating those Guidelines as a codification of the excessive-pricing test.
+
 ## Deliberate limits and next extensions
 
 This pilot does not yet model:
