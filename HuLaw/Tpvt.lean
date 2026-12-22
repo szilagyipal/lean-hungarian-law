@@ -266,6 +266,12 @@ theorem competitor_market_share_at_10_percent_meets_share_ceiling :
     marketShareCeilingsMet syntheticCompetitorPriceFixing = true := by
   decide
 
+theorem section13_three_categories_do_not_disqualify_non_competitor_agreements :
+    qualifiesForDeMinimis
+      { syntheticLowShareAgreement with
+        section13ThreePurposes := #[.fixingPricesOrOtherTradingTerms] } = true := by
+  decide
+
 theorem competitor_price_fixing_does_not_use_de_minimis :
     qualifiesForDeMinimis syntheticCompetitorPriceFixing = false := by
   decide
