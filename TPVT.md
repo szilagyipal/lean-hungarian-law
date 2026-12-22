@@ -62,19 +62,39 @@ A material input that has not been resolved must not be entered as a negative fi
 
 All examples in the Lean file use invented market identifiers and invented market-share data. They are regression examples, not descriptions of actual businesses or cases.
 
+## Section 14: relevant market
+
+The module `HuLaw.Tpvt.Section14` is in [`HuLaw/Tpvt/MarketControl.lean`](HuLaw/Tpvt/MarketControl.lean).
+
+A proposed product scope records the focal product and candidate alternatives. For each alternative, the reviewer records demand-side substitutability and supply-side substitutability separately. The demand evidence has separate fields for intended use, price, quality, and performance/contract conditions—the dimensions that the statute directs the assessor to consider. The code does not assign weights to these factors or turn raw economic observations into a legal conclusion.
+
+A candidate product is included in the proposed product scope when either demand or supply substitutability is established. It is excluded only when both routes are affirmatively rejected. If one route remains unknown while the other is rejected, the candidate remains unresolved. The product scope is not returned unless the candidate search is marked complete and each candidate has a resolved conclusion.
+
+The geographic assessment records two alternative indicators: whether business partners outside the proposed area cannot obtain the product on comparable terms, or whether sellers outside the proposed area cannot sell it on comparable terms. The proposed market is returned only when both the product scope and the geographic boundary are resolved. An unsupported candidate geography is not treated as proof of the correct alternative boundary.
+
+## Section 15: independence and control
+
+The module `HuLaw.Tpvt.Section15` is in the same Lean file.
+
+The direct-control evidence records the four routes in Section 23(2), which Section 15(2) incorporates: majority voting rights, rights to appoint or remove a majority of management, contractual decisive influence, and actual ability to exercise decisive influence. Any one established route is sufficient in this model; unresolved routes are not silently treated as absent.
+
+The group-membership data records the categories in Section 15(2): entities controlled by the focal undertaking under Section 23(2) or (3), entities controlling the first-category entities, entities controlled by the second-category entities, and entities jointly controlled by at least two undertakings within those categories or by the focal undertaking. Each member is annotated with the relevant statutory basis. The reviewer must supply a complete group closure. This is intentional: the Lean module does not infer a corporate control network from shareholding percentages alone, and it does not purport to decide whether contractual or factual decisive influence exists.
+
+Section 15(1)'s two grounds are represented separately: membership in the same assessed undertaking group, and control by the same undertaking(s). The Section 15(3) categories are then applied as express overrides: the specified temporary acquisitions under Section 25, and directly state/municipally controlled undertakings whose market conduct is determined autonomously. If the exception status is unknown, the overall independence conclusion remains unknown.
+
+The examples are synthetic company identifiers and invented evidence only. They are not descriptions of actual corporate groups.
+
 ## Deliberate limits and next extensions
 
 This pilot does not yet model:
 
 - Section 11(2)'s illustrative conduct categories, Section 12's statutory cartel concept, or Section 11(3)'s consequences;
-- the substantive market-definition exercise under Section 14;
-- the statutory tests for independence and control under Section 15;
 - government group exemptions under Sections 16 and 16/A;
 - the evidential burden in Section 20;
 - the effect on trade between Member States or the separate application of Article 101 TFEU;
 - case-law tests, evidential standards, temporal changes to the Act, sanctions, or civil consequences.
 
-The next useful extensions are to formalise the inputs for Sections 14 and 15, to represent Section 16 group exemptions, and to add carefully sourced case-law principles. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
+The next useful extensions are to represent Section 16 group exemptions and Section 16/A withdrawal, model the Section 20 burden of proof, and add carefully sourced Hungarian and EU case-law principles. The market-definition and control assessments in this pilot can later be strengthened with economic evidence formats and explicit graph-closure checks. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
 
 ## Sources
 
