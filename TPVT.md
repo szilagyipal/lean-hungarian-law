@@ -134,6 +134,49 @@ A separate predicate records the link in Tpvt. §1(2): when a Hungarian authorit
 
 All inputs concerning effect on trade, object/effect restrictions, exemption conditions, and national proceedings are reviewer-supplied legal/economic conclusions. The Lean model combines those inputs; it does not infer them from market data or evidence.
 
+
+## Article 101 TFEU: restriction by object and by effect in CJEU case law
+
+The separate case-law module is `HuLaw.Tpvt.EuropeanUnion.Article101CaseLaw` in [`HuLaw/Tpvt/EuropeanUnion/Article101CaseLaw.lean`](HuLaw/Tpvt/EuropeanUnion/Article101CaseLaw.lean).
+
+### Restriction by object
+
+The module requires review of:
+- the content of the agreement's provisions;
+- its objectives;
+- its economic and legal context;
+- the nature of the affected goods or services; and
+- the actual functioning and structure of the relevant market(s).
+
+Only after those dimensions have been reviewed does the module accept a human conclusion on whether the coordination reveals a sufficient degree of harm to competition. It deliberately does not maintain a list of agreement labels that automatically count as restrictions by object. The concept is interpreted restrictively.
+
+Party intention is recorded as optional evidence but is not a necessary condition. If parties rely on pro-competitive effects, the module requires that those effects be reviewed; a human finding that demonstrated, relevant, agreement-specific effects create reasonable doubt prevents a positive by-object conclusion in this model. This does not create a general balancing rule under Article 101(1); Article 101(3) remains a separate legal test.
+
+### Restriction by effect
+
+The effects route remains separate. It requires review of the real market context, the competitive conditions that would exist without the agreement (the counterfactual), and the relevant competitive parameters. The reviewer must then conclude separately whether an actual or potential restriction exists and whether it is appreciable. A missing counterfactual or unreviewed parameter does not become a negative finding.
+
+### The two routes
+
+The CJEU has confirmed that the same conduct may be treated as both restrictive by object and by effect. If a restrictive object is established, it is not necessary to prove effects to establish the Article 101(1) restriction. Conversely, if the by-object test is not established, the effects route must be considered before concluding that no restriction has been established. The module therefore permits:
+- by-object established;
+- by-effect established;
+- both established;
+- neither established; or
+- further assessment required.
+
+A block-exemption “hardcore restriction” classification is not automatically equivalent to a restriction by object. The module records the former as separate metadata and does not use it as an automatic object-test input.
+
+### Case-law sources
+
+- [Cartes Bancaires v Commission, C-67/13 P, EU:C:2014:2204](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62013CJ0067), especially paragraphs 49–58 and 70 — sufficient degree of harm; restrictive interpretation; content, objectives and context.
+- [Budapest Bank, C-228/18, EU:C:2020:265](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0228), especially paragraphs 33–38 and 51–59 — object/effect distinction, contextual review, possibility that one conduct has both object and effect.
+- [Generics (UK), C-307/18, EU:C:2020:52](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0307), paragraphs 103–107 and 116–118 — relevant, agreement-specific pro-competitive context; effects and counterfactual assessment.
+- [Visma Enterprise, C-306/20, EU:C:2021:935](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62020CJ0306), paragraphs 53–62 and 70–75 — restrictive interpretation; sufficient harm; actual/potential appreciable effects assessed against the no-agreement counterfactual.
+- [Super Bock, C-211/22, EU:C:2023:529](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0211), paragraphs 31–43 — even minimum resale-price provisions require the sufficient-harm assessment; “hardcore” status for block-exemption purposes is not conceptually interchangeable with restriction by object.
+
+The module is a procedural/analytical representation of those tests, not a classifier of real agreements. The content, purposes, market context, sufficient-harm conclusion, counterfactual, appreciability and pro-competitive effects must all be assessed by a qualified reviewer.
+
 ## Deliberate limits and next extensions
 
 This pilot does not yet model:
@@ -141,7 +184,7 @@ This pilot does not yet model:
 - Section 11(2)'s illustrative conduct categories, Section 12's statutory cartel concept, or Section 11(3)'s consequences;
 - case-law tests, evidential standards, temporal changes to the Act, sanctions, or civil consequences.
 
-The next useful extensions are to connect the Article 101 and Tpvt. assessments more tightly, incorporate relevant EU block-exemption instruments, model Article 102 TFEU separately, and add carefully sourced Hungarian and EU case-law principles. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
+The next useful extensions are to incorporate relevant EU block-exemption instruments, model Article 102 TFEU separately, and add carefully sourced Hungarian case-law principles and effect-on-trade doctrine. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
 
 ## Sources
 
