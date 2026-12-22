@@ -48,7 +48,7 @@ inductive Article102Finding where
 
 /-- Normalise the predatory-pricing module without changing its test. -/
 def fromPredatoryPricing
-    (outcome : PredatoryPricing.Article102PredationOutcome) : Article102Finding :=
+    (outcome : HuLaw.Tpvt.EuropeanUnion.Article102.PredatoryPricing.Article102PredationOutcome) : Article102Finding :=
   match outcome with
   | .noDominanceEstablished => .noDominanceEstablished
   | .outsideArticle102GeographicOrTradeScope => .outsideArticle102Scope
@@ -63,7 +63,7 @@ kept distinct from a general finding that no abuse is established:
 other access-restriction categories may use the general framework.
 -/
 def fromRefusalToSupply
-    (outcome : RefusalToSupply.Article102RefusalOutcome) : Article102Finding :=
+    (outcome : HuLaw.Tpvt.EuropeanUnion.Article102.RefusalToSupply.Article102RefusalOutcome) : Article102Finding :=
   match outcome with
   | .noDominanceEstablished => .noDominanceEstablished
   | .outsideArticle102GeographicOrTradeScope => .outsideArticle102Scope
@@ -77,7 +77,7 @@ def fromRefusalToSupply
 
 /-- Normalise tying and pure-bundling outcomes; mixed bundling remains out of model scope. -/
 def fromTyingBundling
-    (outcome : TyingBundling.Article102TyingOutcome) : Article102Finding :=
+    (outcome : HuLaw.Tpvt.EuropeanUnion.Article102.TyingBundling.Article102TyingOutcome) : Article102Finding :=
   match outcome with
   | .noDominanceInTyingMarket => .noDominanceEstablished
   | .outsideArticle102GeographicOrTradeScope => .outsideArticle102Scope
@@ -95,7 +95,7 @@ unfavourable AEC price-cost result remains separately labelled as a
 specialist-test indication, not a final liability conclusion.
 -/
 def fromConditionalRebate
-    (outcome : ConditionalRebates.ConditionalRebateOutcome) : Article102Finding :=
+    (outcome : HuLaw.Tpvt.EuropeanUnion.Article102.ConditionalRebates.ConditionalRebateOutcome) : Article102Finding :=
   match outcome with
   | .noDominanceEstablished => .noDominanceEstablished
   | .aecPriceCostIndicatesExclusion => .specialistTestIndicatesExclusion
@@ -107,7 +107,7 @@ def fromConditionalRebate
 
 /-- Normalise exclusivity-rebate outcomes, preserving the rebuttable presumption. -/
 def fromExclusiveDealing
-    (outcome : ConditionalRebates.ExclusiveDealingOutcome) : Article102Finding :=
+    (outcome : HuLaw.Tpvt.EuropeanUnion.Article102.ConditionalRebates.ExclusiveDealingOutcome) : Article102Finding :=
   match outcome with
   | .noDominanceEstablished => .noDominanceEstablished
   | .noExclusiveDealingEstablished => .specialistConditionsNotEstablished
@@ -118,7 +118,7 @@ def fromExclusiveDealing
 
 /-- Normalise self-preferencing outcomes. -/
 def fromSelfPreferencing
-    (outcome : SelfPreferencing.SelfPreferencingOutcome) : Article102Finding :=
+    (outcome : HuLaw.Tpvt.EuropeanUnion.Article102.SelfPreferencing.SelfPreferencingOutcome) : Article102Finding :=
   match outcome with
   | .noDominanceInLeveragingMarket => .noDominanceEstablished
   | .outsideArticle102GeographicOrTradeScope => .outsideArticle102Scope
@@ -130,7 +130,7 @@ def fromSelfPreferencing
 
 /-- Normalise excessive-pricing outcomes without treating a method-specific negative as a universal conclusion. -/
 def fromExcessivePricing
-    (outcome : ExcessivePricing.Article102ExcessivePriceOutcome) : Article102Finding :=
+    (outcome : HuLaw.Tpvt.EuropeanUnion.Article102.ExcessivePricing.Article102ExcessivePriceOutcome) : Article102Finding :=
   match outcome with
   | .noDominanceEstablished => .noDominanceEstablished
   | .outsideArticle102GeographicOrTradeScope => .outsideArticle102Scope
