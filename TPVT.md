@@ -232,6 +232,63 @@ EUR-Lex currently records Commission Regulation (EU) 2022/720 as in force, conso
 
 The module's market-share tests reflect Articles 3 and 8; the Article 4 hardcore screen is an explicit human-reviewed input. The code does not reproduce the full regulation or decide the applicability of any real distribution agreement.
 
+
+## Tpvt. §§21–22 and TFEU Article 102: dominance and unilateral conduct
+
+The first unilateral-conduct pilot is `HuLaw.Tpvt.EuropeanUnion.Article102` in [`HuLaw/Tpvt/EuropeanUnion/Article102Dominance.lean`](HuLaw/Tpvt/EuropeanUnion/Article102Dominance.lean).
+
+### Dominance under §22 and Article 102
+
+The model records:
+- whether the relevant market has been defined;
+- whether the factors relevant to the specific market and theory of harm have been reviewed;
+- market shares and their duration as contextual evidence, without imposing a numerical safe harbour or automatic dominance threshold;
+- entry and expansion barriers;
+- financial strength and resources;
+- countervailing buyer power;
+- market structure and the conduct of participants;
+- vertical integration, networks and ecosystems;
+- demand- or supply-side dependence;
+- the ultimate human-reviewed dominance conclusion, whether single or collective; and
+- whether dominance is on the supplier side, buyer side, or both.
+
+This reflects §22(1)–(4): dominance may arise where customers cannot reasonably substitute away from the undertaking, where buyers cannot reasonably sell to alternative customers, or where the undertaking can act to a substantial extent independently of competitors, suppliers, buyers and other trading partners. The listed §22(3) factors are relevant considerations, not cumulative legal conditions; the model therefore uses an explicit reviewer attestation that the factors relevant to the particular case have been considered.
+
+A market share is not used as a legal threshold in the Lean code. The Commission's 2026 Guidelines likewise explain that dominance depends on multiple factors, including entry/expansion barriers and countervailing buyer power; very high shares may be important evidence, but share alone does not determine the result. A lower share does not mechanically exclude dominance.
+
+### Abuse under §21: selected exclusionary route
+
+Section 21 contains a non-exhaustive list that includes both exploitative and exclusionary examples. The module records the §21 conduct categories, but its executable abuse test is limited to the selected **exclusionary** route. It requires separate reviewer conclusions that the conduct:
+1. departs from competition on the merits; and
+2. is capable of distorting effective competition.
+
+The review also requires the relevant circumstances and the consumer-harm mechanism to be considered. Subjective intention is optional evidence and is not required as an element. A listed conduct category alone is never treated as proof of abuse.
+
+The current Commission Guidelines on exclusionary abuses were adopted on **3 September 2026**. They cover dominance, competition on the merits, exclusionary effects, specific conduct types and objective justifications. They supersede the Commission's withdrawn 2009 enforcement-priorities Guidance. The Guidelines focus on exclusionary abuse; this pilot does not pretend to formalise the separate exploitative-abuse case law or every kind of §21 conduct. If a case is characterised as exploitative or mixed, the exclusionary-only classifier returns `outsidePilotScope`, not a finding of legality.
+
+### Objective necessity and efficiencies
+
+Two justification routes remain separate:
+- objective necessity, requiring the conduct to be objectively necessary and proportionate to a legitimate aim; and
+- an efficiency justification, requiring verifiable efficiencies, a causal link to the conduct, consumer benefits, indispensability, and that effective competition is not eliminated.
+
+The model also records whether the dominant undertaking has discharged the burden for the justification it invokes. If a justification is unresolved, the output remains unresolved. A positive potential-abuse output is deliberately not labelled a final infringement finding.
+
+### Separate EU and Hungarian scope
+
+The `assessArticle102` function applies the additional TFEU scope questions: whether the dominant position is within the internal market or a substantial part of it, and whether the conduct may affect trade between Member States.
+
+The `assessSection21` function does not impose that EU trade-effect gate. A conduct assessment may therefore require separate treatment under Hungarian §21 even where the EU Article 102 trade condition is not established.
+
+### Sources
+
+- [Tpvt., official consolidated text](https://njt.jog.gov.hu/jogszabaly/1996-57-00-00) — §§21–22; consolidated state used by this project: 27 September 2026.
+- [TFEU, Article 102](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_102/oj/eng) — abuse of a dominant position within the internal market or a substantial part, insofar as it may affect trade between Member States.
+- [European Commission, Application of Article 102 TFEU](https://competition-policy.ec.europa.eu/antitrust-and-cartels/legislation/application-article-102-tfeu_en) — confirmation that the Commission adopted its first Guidelines on exclusionary abuses on 3 September 2026 and withdrew the 2009 Guidance.
+- [Commission Guidelines 2026/C 4675](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202604675) — dominance (including market shares, barriers, buyer power and ecosystems), special responsibility, exclusionary effects and objective justifications.
+
+This is a research prototype. It does not determine market definition, dominance, abuse, objective necessity or efficiency from raw company data, and it does not cover all exploitative or exclusionary theories.
+
 ## Deliberate limits and next extensions
 
 This pilot does not yet model:
@@ -239,7 +296,7 @@ This pilot does not yet model:
 - Section 11(2)'s illustrative conduct categories, Section 12's statutory cartel concept, or Section 11(3)'s consequences;
 - case-law tests, evidential standards, temporal changes to the Act, sanctions, or civil consequences.
 
-The next useful extensions are to model Article 102 TFEU separately, formalise Article 5 excluded vertical restraints and severability, and add carefully sourced Hungarian case-law principles. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
+The next useful extensions are to formalise Article 5 excluded vertical restraints and severability, model specific Article 102 conduct theories (including pricing and refusal-to-deal tests) with their CJEU case law, and add carefully sourced Hungarian case-law principles. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
 
 ## Sources
 

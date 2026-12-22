@@ -7,3 +7,4 @@ import HuLaw.Tpvt.EuropeanUnion
 import HuLaw.Tpvt.EuropeanUnion.Article101CaseLaw
 import HuLaw.Tpvt.EuropeanUnion.EffectOnTrade
 import HuLaw.Tpvt.EuropeanUnion.VerticalBlockExemption
+import HuLaw.Tpvt.EuropeanUnion.Article102Dominance
