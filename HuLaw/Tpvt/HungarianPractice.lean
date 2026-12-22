@@ -16,12 +16,14 @@ namespace HuLaw.Tpvt.HungarianPractice
 inductive AuthorityForum where
   | gvhCompetitionCouncil
   | kuriaUnityCouncil
+  | legfelsobbBirossag
   deriving DecidableEq, Repr
 
 inductive PracticeSubject where
   | excessivePriceMethodology
   | cableTelevisionCostAndReturnBenchmark
   | judicialUnityComplaintReference
+  | takeOrPayContractualTermAbuse
   deriving DecidableEq, Repr
 
 /--
@@ -82,8 +84,22 @@ def jpe_II_60_018_2026_12 : AuthorityRecord where
   officialSourceUrl :=
     "https://kuria-birosag.hu/hu/jogegysegi-panasz/jpeii60018202612-szamu-hatarozat"
 
+/-- Legfelsőbb Bíróság Gfv.IX.30.280/2011/4: take-or-pay clause in a distribution contract. -/
+def gfv_IX_30_280_2011_4 : AuthorityRecord where
+  citation := "Legfelsőbb Bíróság Gfv.IX.30.280/2011/4"
+  forum := .legfelsobbBirossag
+  year := 2011
+  legalBasis := "Tpvt. 21. §; civil contract-performance dispute"
+  subject := .takeOrPayContractualTermAbuse
+  proposition :=
+    "Neither dominance nor the take-or-pay label alone established abuse. The court examined the combined limits on unilateral volume changes and termination, and whether objective economic reasons justified the arrangement; on the facts, mutual amendments and benefits to both parties supported the conclusion that no abuse was established."
+  scopeLimit :=
+    "A 2011 contract-performance judgment of the Legfelsőbb Bíróság (the predecessor institution to today's Kúria), not a universal rule that take-or-pay clauses are lawful. The finding depended on the particular contract, including 18 amendments before suit and the parties' mutual commercial interests."
+  officialSourceUrl :=
+    "https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?azonosito=AHK4T__9431672&birosagName=K%C3%BAria&ugyszam=Gfv.30280%2F2011%2F4"
+
 def selectedAuthorities : Array AuthorityRecord :=
-  #[vj85_2006_39, vj4_2006_31, jpe_II_60_018_2026_12]
+  #[vj85_2006_39, vj4_2006_31, jpe_II_60_018_2026_12, gfv_IX_30_280_2011_4]
 
 /-! ## Excessive-price method and evidence safeguards -/
 
@@ -219,6 +235,11 @@ theorem all_unity_complaint_conditions_must_be_met :
         referencePublishedInOfficialCaseLawCollectionByThatDate := some true
         sameLegalQuestionAndComparableCase := some true
         challengedDecisionDepartedFromReference := some true } = some true := by
+  decide
+
+theorem register_distinguishes_predecessor_court_from_current_kuria :
+    gfv_IX_30_280_2011_4.forum = .legfelsobbBirossag ∧
+    gfv_IX_30_280_2011_4.citation = "Legfelsőbb Bíróság Gfv.IX.30.280/2011/4" := by
   decide
 
 theorem register_keeps_legal_regimes_and_forums_explicit :
