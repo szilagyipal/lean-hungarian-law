@@ -569,6 +569,20 @@ The Kúria held that a decision relied on as a reference for an alleged departur
 
 The GVH items are administrative decisions, not Kúria judgments. The Kúria item is a procedural unity-complaint decision and does not resolve the substantive meaning of Tpvt. §21. These source types and scope limits remain explicit in the Lean register.
 
+
+### Legfelsőbb Bíróság Gfv.IX.30.280/2011/4 — take-or-pay contractual restrictions
+
+The official judgment is available in the court's anonymised decision repository:
+[Legfelsőbb Bíróság Gfv.IX.30.280/2011/4](https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?azonosito=AHK4T__9431672&birosagName=K%C3%BAria&ugyszam=Gfv.30280%2F2011%2F4).
+
+The dispute arose from a contract for programme distribution containing a take-or-pay provision. The dominant position of the supplier and the presence of the take-or-pay clause were not, by themselves, sufficient to establish abuse. The court examined the combined contractual restrictions—particularly the limits on unilateral variation of the service volume and the absence of a termination right—and whether those restrictions had an objective economic justification.
+
+The judgment notes that the contract had been amended 18 times by mutual agreement before suit, and that the arrangement served the interests of both parties. On those facts, the Legfelsőbb Bíróság did not find an abuse of dominance.
+
+The decision is from 2011, when the court was the **Legfelsőbb Bíróság**, the predecessor institution to today's Kúria. It is not labelled as a 2026 Kúria decision. Nor does it establish that take-or-pay clauses are generally lawful: the outcome depended on the combined wording, contractual context, amendments and objective economic rationale in that dispute.
+
+The small model is in [`HuLaw/Tpvt/HungarianPractice/TakeOrPay.lean`](HuLaw/Tpvt/HungarianPractice/TakeOrPay.lean). It records dominance, the take-or-pay clause, restrictions on unilateral volume variation and termination, and a separate reviewer conclusion about objective economic justification. The 18 mutual amendments and the fact that both parties' interests were served are recorded as context, not as automatic defences. A potential-abuse indication requires the full combination of reviewed conditions; dominance and the clause label alone do not suffice.
+
 ## Deliberate limits and next extensions
 
 This pilot does not yet model:
