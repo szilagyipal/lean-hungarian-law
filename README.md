@@ -4,7 +4,7 @@ A Lean 4 library of Hungarian law with two deliberately separate layers: a gener
 
 The statute-book checker answers one question: does a citation name a provision that is in the snapshot? It does not answer what the provision requires, who it binds, or what it means. The Tpvt. pilot goes one step further by representing selected criteria as data and executable predicates, while leaving factual and legal assessments explicit.
 
-**Structure layer: Structure only.** Sections, numbering, hierarchy, and cross-references. **Legal-model layer: pilot only.** The current pilot covers selected parts of Tpvt. §§ 11(1), 13, 14, 15, and 17; it is not a full interpretation of those provisions or a decision engine for real cases. No statutory wording is stored.
+**Structure layer: Structure only.** Sections, numbering, hierarchy, and cross-references. **Legal-model layer: pilot only.** The current pilot covers selected parts of Tpvt. §§ 11(1), 13–17, and 20; it is not a full interpretation of those provisions or a decision engine for real cases. No statutory wording is stored.
 
 The public source is <https://github.com/szilagyipal/lean-hungarian-law>.
 
@@ -85,6 +85,7 @@ The code in this repository (the parser, the Lean checker, the docs) is under th
 | `HuLaw/Smoke.lean` | Handwritten checks of hits, misses and stale Act positions |
 | `HuLaw/Tpvt.lean` | Initial executable model for selected Tpvt. agreement criteria, with synthetic proofs |
 | `HuLaw/Tpvt/MarketControl.lean` | Selected Section 14 market-definition and Section 15 independence/control criteria |
+| `HuLaw/Tpvt/GroupExemptions.lean` | Sections 16, 16/A, and 20 group-exemption and burden-of-proof framework |
 | `TPVT.md` | Legal scope, assumptions, source version, and limits of the Tpvt. pilot |
 | `HuLaw/Index.lean` | The ordered Act identifiers, without importing the provision modules |
 | `HuLaw/Keys/` | One file per Act: the provision key at each index |
@@ -105,7 +106,7 @@ The person to read them first is Pál Szilágyi, who this library is for. The Mi
 
 ## First legal-model pilot
 
-The first legal-model modules are [`HuLaw/Tpvt.lean`](HuLaw/Tpvt.lean) and [`HuLaw/Tpvt/MarketControl.lean`](HuLaw/Tpvt/MarketControl.lean). They represent selected criteria in Tpvt. §§ 11(1), 13, 14, 15, and 17. Market substitution, geographic constraints, control, and undertaking-group membership remain explicit reviewer assessments; Lean checks only the combinations encoded by those inputs. Synthetic examples demonstrate the rules. The modules do not decide actual cases or claim to encode all of Chapter IV. See [`TPVT.md`](TPVT.md) for the legal mapping, version used, unmodelled provisions, and suggested next extensions.
+The first legal-model modules are [`HuLaw/Tpvt.lean`](HuLaw/Tpvt.lean) and [`HuLaw/Tpvt/MarketControl.lean`](HuLaw/Tpvt/MarketControl.lean). They represent selected criteria in Tpvt. §§ 11(1), 13–17, and 20. Market substitution, geographic constraints, control, and undertaking-group membership remain explicit reviewer assessments; Lean checks only the combinations encoded by those inputs. Synthetic examples demonstrate the rules. The modules do not decide actual cases or claim to encode all of Chapter IV. See [`TPVT.md`](TPVT.md) for the legal mapping, version used, unmodelled provisions, and suggested next extensions.
 
 The next formalisation steps are to model the group-exemption framework in §§ 16 and 16/A, the burden of proof in § 20, and eventually relevant Hungarian and EU case-law principles. These should be separate layers rather than hidden assumptions in the initial predicates.
 
