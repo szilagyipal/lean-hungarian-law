@@ -208,6 +208,30 @@ The function `applyTradeEffectAssessment` carries the separately assessed output
 
 The Commission Notice is guidance describing the Commission's application of the concept and CJEU case law; it is not itself a substitute for the Court's interpretation. The module encodes reviewed legal/economic conclusions as inputs and does not infer a trade effect from company size, market labels or territorial reach alone.
 
+
+## EU Vertical Block Exemption Regulation (EU) 2022/720
+
+The limited safe-harbour pilot is `HuLaw.Tpvt.EuropeanUnion.VerticalBlockExemption` in [`HuLaw/Tpvt/EuropeanUnion/VerticalBlockExemption.lean`](HuLaw/Tpvt/EuropeanUnion/VerticalBlockExemption.lean).
+
+It represents three gates:
+1. a reviewer conclusion that the agreement is within the modelled scope of Article 2;
+2. the Article 3 market-share ceilings: supplier and buyer shares must each be no more than 30% on their respective relevant markets; and
+3. a completed Article 4 review finding no hardcore restriction.
+
+Shares are stored as basis points (3,000 = 30%). The input must attest that the Article 8 calculation method is applied, including the preceding-calendar-year and connected-undertaking rules. For a multi-party agreement where an undertaking buys from one party and resells to another, the model also requires that undertaking to meet the 30% ceiling in both roles.
+
+A positive result means only that the three modelled safe-harbour gates are satisfied. Article 2(2)–(7) scope exceptions are supplied as a reviewed input rather than individually formalised. The complete Article 4 catalogue is likewise a reviewed aggregate classification. Article 5 excluded restraints and their severability, Article 6 withdrawal, and the remaining regulatory details are not yet encoded.
+
+**Failure to qualify for the VBER safe harbour does not mean the agreement infringes Article 101.** It means only that this block exemption cannot be relied on under the modelled conditions. The agreement may still require an individual assessment under Article 101(1) and Article 101(3). Likewise, a hardcore block-exemption restriction is not automatically a CJEU restriction by object; see the separate `Article101CaseLaw` model.
+
+### Current regulation and sources
+
+EUR-Lex currently records Commission Regulation (EU) 2022/720 as in force, consolidated to 11 February 2024, amended by Regulation (EU) 2024/323, with an expiry date of 31 May 2034:
+- [Regulation (EU) 2022/720 — current consolidated text](https://eur-lex.europa.eu/eli/reg/2022/720/2024-02-11).
+- [Commission summary: Vertical Block Exemption Regulation](https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=celex:02022R0720-20240211).
+
+The module's market-share tests reflect Articles 3 and 8; the Article 4 hardcore screen is an explicit human-reviewed input. The code does not reproduce the full regulation or decide the applicability of any real distribution agreement.
+
 ## Deliberate limits and next extensions
 
 This pilot does not yet model:
@@ -215,7 +239,7 @@ This pilot does not yet model:
 - Section 11(2)'s illustrative conduct categories, Section 12's statutory cartel concept, or Section 11(3)'s consequences;
 - case-law tests, evidential standards, temporal changes to the Act, sanctions, or civil consequences.
 
-The next useful extensions are to incorporate relevant EU block-exemption instruments, model Article 102 TFEU separately, and add carefully sourced Hungarian case-law principles. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
+The next useful extensions are to model Article 102 TFEU separately, formalise Article 5 excluded vertical restraints and severability, and add carefully sourced Hungarian case-law principles. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
 
 ## Sources
 
