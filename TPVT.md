@@ -325,6 +325,52 @@ These elements are not inferred from the EU AVC/ATC comparison. The §21(h) asse
 
 The tests are analytical models of these legal criteria, not automated conclusions about real pricing practices. All examples use synthetic facts and no company data.
 
+
+## Refusal to deal, refusal to supply and access restrictions
+
+The separate model is `HuLaw.Tpvt.EuropeanUnion.Article102.RefusalToSupply` in [`HuLaw/Tpvt/EuropeanUnion/Article102/RefusalToSupply.lean`](HuLaw/Tpvt/EuropeanUnion/Article102/RefusalToSupply.lean).
+
+### Strict Bronner route: first-time refusal of an own-use input
+
+The strict *Bronner* framework is limited to a particular scenario: the dominant undertaking controls an input it established or developed solely for its own use (or acquired through a competitive procedure on equivalent terms); an actual or potential downstream competitor requests access; and the dominant undertaking expressly refuses.
+
+The model then requires all of the following:
+- the input cannot realistically and viably be duplicated;
+- no equivalent source is available;
+- access is necessary for the requester to enter or remain viable on the downstream market;
+- the refusal is capable of eliminating all effective competition on the part of the requesting undertaking; and
+- the refusal is not objectively justified.
+
+For an intellectual-property input, the 2026 Guidelines add a further development condition: the refusal must limit technical development by preventing the requester from producing a new product for which there is potential consumer demand. Merely seeking to copy products already offered by the IP owner is not enough.
+
+The code records the three components of indispensability separately. A real or potential substitute defeats indispensability even if it is less advantageous to the requester. The test preserves unknown evidence rather than treating an unproven alternative as absent.
+
+### Other access restrictions: general framework, not automatic Bronner
+
+The Commission's 2026 Guidelines expressly distinguish the strict own-use refusal scenario from other access restrictions. Examples assessed under the general exclusionary-conduct framework include:
+- disrupting supply to existing customers that compete downstream;
+- refusing or restricting access to an input developed to enable third-party use;
+- failing to comply with a legal, regulatory or contractual supply/access obligation; and
+- unfair or unreasonable access terms, non-transparent terms, or delaying negotiations and access.
+
+For these scenarios, the model uses the general test already encoded in `Article102Dominance`: departure from competition on the merits and capability of exclusionary effects, with separate objective-justification review. It does **not** import the Bronner indispensability requirement. This reflects *Slovak Telekom*, which distinguishes an outright refusal of own-use infrastructure from unfair conditions on access already granted, and the 2026 Guidelines' separate section on access restrictions.
+
+The type of conduct is a reviewed classification input. It must not be selected simply to obtain a preferred outcome.
+
+### Hungarian Tpvt. §21(c)
+
+The domestic rule is modelled separately. It requires a business relationship appropriate to the nature of the transaction, a refusal or termination by a dominant undertaking, and the absence of an objective justification. It does not import the EU Bronner indispensability criteria as an automatic element of the Hungarian statutory test. The result remains a modelled indication, not a final infringement decision.
+
+### Sources
+
+- [Commission Guidelines 2026/C 4675](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202604675), paragraphs 179–189 — general access restrictions, strict refusal-to-supply scenario, indispensability, elimination of effective competition, and IP/new-product condition.
+- [Bronner, C-7/97, EU:C:1998:569](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61997CJ0007), paragraph 41 — strict conditions for compelling access to infrastructure developed for the dominant undertaking's own needs.
+- [Slovak Telekom, C-165/19 P, EU:C:2021:239](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62019CJ0165), paragraphs 44–51 — Bronner does not apply to unfair access terms where access has already been granted.
+- [Lietuvos geležinkeliai, C-42/21 P, EU:C:2023:12](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0042), paragraphs 73–79 — removal of infrastructure and conduct not equivalent to a simple refusal to grant access.
+- [Tpvt., official consolidated text](https://njt.jog.gov.hu/jogszabaly/1996-57-00-00), §21(c), with §22 dominance.
+
+The module is limited to these refusal/access distinctions. It does not decide the facts of any actual refusal, determine the availability of substitute inputs, or resolve all possible objective justifications.
+
 ## Deliberate limits and next extensions
 
 This pilot does not yet model:
@@ -332,7 +378,7 @@ This pilot does not yet model:
 - Section 11(2)'s illustrative conduct categories, Section 12's statutory cartel concept, or Section 11(3)'s consequences;
 - case-law tests, evidential standards, temporal changes to the Act, sanctions, or civil consequences.
 
-The next useful extensions are to formalise Article 5 excluded vertical restraints and severability, model refusal-to-deal / access-to-input tests under Article 102 with the relevant CJEU case law, and add carefully sourced Hungarian case-law principles. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
+The next useful extensions are to formalise Article 5 excluded vertical restraints and severability, model additional Article 102 theories such as tying, rebates and self-preferencing, and add carefully sourced Hungarian case-law principles. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
 
 ## Sources
 
