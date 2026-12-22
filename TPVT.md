@@ -537,6 +537,38 @@ The common report records a pseudonymous case key, assessment date, legal versio
 
 The report schema is deliberately a review record, not a client-file store. It should not contain personal or confidential client details. Specialist legal tests remain in their own modules; the shared layer only normalises the reporting of their outputs. It does not merge them into a single generic abuse formula or establish the truth of factual inputs.
 
+
+## Selected Hungarian competition-law practice
+
+A small source register and two narrow procedural/methodological models are in `HuLaw.Tpvt.HungarianPractice`, in [`HuLaw/Tpvt/HungarianPractice.lean`](HuLaw/Tpvt/HungarianPractice.lean).
+
+### GVH Vj-85/2006/39 — excessive-price methodology
+
+The Competition Council discussed three alternative methods for excessive-price analysis: cost-plus/reasonable return, geographic comparison, and comparison over time. The case is particularly useful as an evidentiary caution: the proceeding was terminated because the available material did not permit a reliable conclusion and further evidence was not expected. The decision is therefore recorded as neither a finding of infringement nor a finding that the prices were lawful.
+
+The Lean record lists the three methods and proves that the decision's disposition remains merits-neutral. It does not convert an evidentiary gap into a substantive rule.
+
+### GVH Vj-4/2006/31 — cable television return benchmark
+
+In its historical cable-TV assessment, the Competition Council discussed a 15% return-on-investment reference and expressly distinguished proceedings begun before and after 1 November 2005, when the relevant statutory framework had changed. The model stores the 15% figure as a period- and sector-specific historical reference only. It is explicitly marked as neither a statutory threshold nor a general safe harbour for other markets or later cases.
+
+This is important when using historical GVH pricing decisions: their accounting assumptions, statutory version and market setting must be carried with the cited proposition.
+
+### Kúria Jpe.II.60.018/2026/12 — timing of reference decisions in a unity complaint
+
+The underlying dispute concerned a complainant's request for the GVH to commence an investigation into alleged dominance abuse under Tpvt. §21. The GVH declined to commence proceedings under §43/H(7)(b), considering a §21 violation not reasonably probable. The Kúria's 26 October 2026 unity-council decision concerned the **procedural** requirements for a unity complaint, not the merits of the alleged abuse.
+
+The Kúria held that a decision relied on as a reference for an alleged departure must already have been made and published in the official case-law collection when the challenged decision was delivered. In this case, the proposed reference decision was later in time and could not support the unity complaint. The Lean test records the temporal existence, official publication, comparability of legal issue and alleged departure as separate conditions.
+
+### Sources
+
+- [GVH Vj-85/2006/39](https://www.gvh.hu/pfile/file?inline=true&path=%2Fdontesek%2Fversenyhivatali_dontesek%2Fversenyhivatali_dontesek%2Fdontesek_2006%2Fprint_Vj085-2006_h.pdf) — excessive-price methods and evidentiary limits.
+- [GVH Vj-4/2006/31](https://www.gvh.hu/dontesek/versenyhivatali_dontesek/archiv/dontesek_2006/4326_hu_vj-4200631) — historical cable-TV cost/return analysis.
+- [Kúria Jpe.II.60.018/2026/12](https://kuria-birosag.hu/hu/jogegysegi-panasz/jpeii60018202612-szamu-hatarozat) — procedural temporal eligibility of a reference decision in a unity complaint.
+- [Kúria, Jogegységi panasz eljárásban hozott döntések](https://kuria-birosag.hu/hu/jogegysegi-panasz) — official catalogue of unity-complaint decisions.
+
+The GVH items are administrative decisions, not Kúria judgments. The Kúria item is a procedural unity-complaint decision and does not resolve the substantive meaning of Tpvt. §21. These source types and scope limits remain explicit in the Lean register.
+
 ## Deliberate limits and next extensions
 
 This pilot does not yet model:
