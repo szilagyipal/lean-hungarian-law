@@ -101,15 +101,47 @@ The `HuLaw.Tpvt.Section20` module records the party invoking the group or indivi
 
 The synthetic examples use fictional regulation identifiers and undertaking labels. They are not descriptions of actual government exemptions or proceedings.
 
+
+## EU competition law: Article 101 TFEU and Regulation 1/2003
+
+The module `HuLaw.Tpvt.EuropeanUnion` is in [`HuLaw/Tpvt/EuropeanUnion.lean`](HuLaw/Tpvt/EuropeanUnion.lean).
+
+### Article 101(1) and (3) TFEU
+
+The Article 101(1) gateway is kept separate from the Hungarian Section 11 test. It records the coordination form (agreement, association decision, or concerted practice), whether trade between Member States may be affected, and whether a restrictive object or effect is established. The cross-border-trade input is independent of the relevant-market definition under Tpvt. §14; a market confined to one Member State does not, by itself, resolve the effect-on-trade question.
+
+Article 101(3) is modelled with its own four cumulative conditions: production/distribution or technical/economic progress; a fair share of benefits for consumers; indispensability of restrictions; and no elimination of competition for a substantial part of the products. These are deliberately **not** reused from Tpvt. §17. The Hungarian provision has its own wording and scope (including different formulations of the efficiency and benefit-recipient criteria), so the two tests must be assessed separately.
+
+The outcome `caughtByArticle101One` means only that the supplied Article 101(1) gateway is met and the supplied Article 101(3) conditions are not all established. It does not itself decide Article 101(2) nullity, damages, procedure, or sanctions. Article 102 TFEU is not modelled.
+
+### Regulation 1/2003, Article 3(1)–(2)
+
+Regulation 1/2003 Article 2 is represented with two distinct burdens: the party or authority alleging an Article 101(1) infringement bears the infringement burden, while the undertaking or association invoking Article 101(3) bears the exemption burden.
+
+Article 3(1) is represented as a parallel-application rule: where national competition law is applied to coordination within Article 101(1) that may affect trade between Member States, Article 101 must also be applied.
+
+Article 3(2) is represented as a safeguard against national-law prohibition of coordination that may affect trade between Member States where one of three EU-law grounds applies: the coordination does not restrict competition within Article 101(1), it satisfies Article 101(3), or it is covered by a block-exemption regulation under Article 101(3). The module is limited to agreements, association decisions, and concerted practices. It does not model the reservation for stricter national rules on unilateral conduct, the merger-control carve-out, or national rules pursuing distinct objectives under Article 3(3).
+
+### Tpvt. §1(2): Hungarian procedural rules
+
+A separate predicate records the link in Tpvt. §1(2): when a Hungarian authority or court applies Article 101 or 102 under Regulation 1/2003, the procedural rules of the Tpvt. apply. The model captures only this procedural gateway; it does not implement Article 102 substantive doctrine.
+
+### Sources and versions
+
+- [TFEU, Article 101 (consolidated text)](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_101/oj/eng).
+- [Council Regulation (EC) No 1/2003](https://eur-lex.europa.eu/eli/reg/2003/1/oj), current consolidated version shown by EUR-Lex as 1 July 2009, including Articles 2 and 3.
+- [Tpvt., official consolidated text](https://njt.jog.gov.hu/jogszabaly/1996-57-00-00), consolidated state displayed as 27 September 2026.
+
+All inputs concerning effect on trade, object/effect restrictions, exemption conditions, and national proceedings are reviewer-supplied legal/economic conclusions. The Lean model combines those inputs; it does not infer them from market data or evidence.
+
 ## Deliberate limits and next extensions
 
 This pilot does not yet model:
 
 - Section 11(2)'s illustrative conduct categories, Section 12's statutory cartel concept, or Section 11(3)'s consequences;
-- the effect on trade between Member States or the separate application of Article 101 TFEU;
 - case-law tests, evidential standards, temporal changes to the Act, sanctions, or civil consequences.
 
-The next useful extensions are to connect the market and exemption layers more tightly, model the relevant market and control evidence in greater depth, and add carefully sourced Hungarian and EU case-law principles. The market-definition and control assessments in this pilot can later be strengthened with economic evidence formats and explicit graph-closure checks. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
+The next useful extensions are to connect the Article 101 and Tpvt. assessments more tightly, incorporate relevant EU block-exemption instruments, model Article 102 TFEU separately, and add carefully sourced Hungarian and EU case-law principles. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
 
 ## Sources
 
