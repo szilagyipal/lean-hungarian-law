@@ -41,7 +41,7 @@ inductive Section13ThreePurpose where
   deriving DecidableEq, Repr
 
 /--
-One market-share observation for an affected market and calendar year.
+One market-share observation for an affected market, calendar year, and assessed period.
 
 Shares are expressed in basis points: 100 basis points = 1 percentage
 point. Thus 10% is 1,000 basis points and 15% is 1,500 basis points.
