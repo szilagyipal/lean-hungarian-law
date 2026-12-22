@@ -371,6 +371,39 @@ The domestic rule is modelled separately. It requires a business relationship ap
 
 The module is limited to these refusal/access distinctions. It does not decide the facts of any actual refusal, determine the availability of substitute inputs, or resolve all possible objective justifications.
 
+
+## Tying and bundling: Tpvt. §21(f) and Article 102 TFEU
+
+The separate model is `HuLaw.Tpvt.EuropeanUnion.Article102.TyingBundling` in [`HuLaw/Tpvt/EuropeanUnion/Article102/TyingBundling.lean`](HuLaw/Tpvt/EuropeanUnion/Article102/TyingBundling.lean).
+
+### EU tying and pure bundling
+
+The 2026 Commission Guidelines use four cumulative conditions for tying and pure bundling:
+1. the tying and tied items are separate products;
+2. the undertaking is dominant in the tying-product market;
+3. customers are not offered a meaningful choice to obtain the tying product without the tied product (coercion); and
+4. the conduct is capable of producing exclusionary effects in the tied-product market.
+
+The separate-products inquiry is recorded as a reviewer conclusion based on demand. An appreciable number of customers must be willing to purchase the tied product separately. Separate relevant markets can be an indication, but they are not decisive; technical integration or a natural/customary commercial link does not automatically make the products one product.
+
+Dominance is assessed in the tying-product market. Dominance in the tied-product market is recorded as contextual information but is not a required element of the four-condition test. The potential exclusionary effect is separately assessed in the tied market. Objective necessity and efficiencies are then considered as a separate justification.
+
+### Pure versus mixed bundling
+
+The model applies the four-condition test to technical tying, contractual tying and pure bundling. It expressly does **not** apply the test to mixed bundling. In mixed bundling, the products remain available separately but a package price is lower; the 2026 Guidelines treat this under the distinct conditional-rebates framework. The module therefore reports mixed bundling as outside this pilot rather than incorrectly applying the tying test.
+
+### Hungarian Tpvt. §21(f)
+
+The domestic predicate is kept separate. It records whether a transaction is conditioned on the supply or acceptance of another good, or on an additional obligation, and whether that good/obligation is not normally related to the subject matter of the contract. The domestic statutory test is not reverse-engineered from the EU four-condition test and does not assume that the detailed Article 102 coercion analysis is interchangeable with the wording of §21(f).
+
+### Sources
+
+- [Commission Guidelines 2026/C 4675](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202604675), paragraphs 162–174 — definitions of tying and bundling; separate-product demand; the four conditions; tying-product dominance; pure versus mixed bundling.
+- [TFEU, Article 102(d)](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_102/oj/eng) — supplementary obligations without connection to the subject matter of the contract.
+- [Tpvt., official consolidated text](https://njt.jog.gov.hu/jogszabaly/1996-57-00-00), §21(f), read with §22 dominance.
+
+The module is limited to these entry criteria. It does not formalise the separate conditional-rebates framework for mixed bundling, quantify foreclosure, or decide any real tying or bundling arrangement.
+
 ## Deliberate limits and next extensions
 
 This pilot does not yet model:
@@ -378,7 +411,7 @@ This pilot does not yet model:
 - Section 11(2)'s illustrative conduct categories, Section 12's statutory cartel concept, or Section 11(3)'s consequences;
 - case-law tests, evidential standards, temporal changes to the Act, sanctions, or civil consequences.
 
-The next useful extensions are to formalise Article 5 excluded vertical restraints and severability, model additional Article 102 theories such as tying, rebates and self-preferencing, and add carefully sourced Hungarian case-law principles. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
+The next useful extensions are to formalise Article 5 excluded vertical restraints and severability, model conditional rebates and self-preferencing under Article 102, and add carefully sourced Hungarian case-law principles. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
 
 ## Sources
 
