@@ -84,6 +84,7 @@ The code in this repository (the parser, the Lean checker, the docs) is under th
 | `HuLaw/Basic.lean` | `Ref`, and the check that an index lands on the named provision |
 | `HuLaw/Smoke.lean` | Handwritten checks of hits, misses and stale Act positions |
 | `HuLaw/Tpvt.lean` | Initial executable model for selected Tpvt. agreement criteria, with synthetic proofs |
+| `HuLaw/Tpvt/MarketControl.lean` | Selected Section 14 market-definition and Section 15 independence/control criteria |
 | `TPVT.md` | Legal scope, assumptions, source version, and limits of the Tpvt. pilot |
 | `HuLaw/Index.lean` | The ordered Act identifiers, without importing the provision modules |
 | `HuLaw/Keys/` | One file per Act: the provision key at each index |
