@@ -404,6 +404,52 @@ The domestic predicate is kept separate. It records whether a transaction is con
 
 The module is limited to these entry criteria. It does not formalise the separate conditional-rebates framework for mixed bundling, quantify foreclosure, or decide any real tying or bundling arrangement.
 
+
+## Conditional rebates and exclusive dealing under Article 102 TFEU
+
+The model is `HuLaw.Tpvt.EuropeanUnion.Article102.ConditionalRebates` in [`HuLaw/Tpvt/EuropeanUnion/Article102/ConditionalRebates.lean`](HuLaw/Tpvt/EuropeanUnion/Article102/ConditionalRebates.lean).
+
+### Conditional rebates that are not exclusivity rebates
+
+The 2026 Guidelines distinguish single-product conditional rebates from multi-product or bundled rebates. They assess the latter under the same general framework, with the necessary adaptations. Exclusivity rebates are excluded from this section and handled separately below.
+
+The model records relevant factors such as market power, the duration and coverage of the scheme, the share of customer demand that is non-contestable, strategic importance of targeted customers, scheme design/transparency, and the reference period. These are factors to review, not cumulative legal conditions in every case.
+
+### Incremental versus retroactive relevant units
+
+The price-cost test is based on effective prices and costs for the relevant units:
+- **Incremental rebates:** relevant units are the units above the threshold that qualify for the rebate.
+- **Retroactive rebates:** relevant units are contestable demand—units the customer is realistically willing and able to switch and which a hypothetical equally efficient competitor could realistically compete for and win. The effective price reflects the rebate the customer would lose by switching those units, allocated across contestable units.
+
+For multi-product rebates, the test must allocate the entire rebate to each product in the bundle and compare each product's effective price with the dominant undertaking's cost of including that product. This checks whether an equally efficient competitor could offer the product on a stand-alone basis.
+
+### Cost-region interpretation
+
+Where a monetary or reliably quantifiable inducement permits a price-cost test:
+- an effective price below average avoidable cost (AAC) indicates that an equally efficient competitor cannot effectively compete;
+- an effective price below long-run average incremental cost (LRAIC) but at or above AAC has that implication only where the scheme forms part of a plan to eliminate or reduce competition; and
+- an effective price at or above LRAIC is not considered to distort effective competition under this price-cost test.
+
+The test is not mandatory in every case. Non-monetary incentives that cannot reliably be quantified, and cases where an equally efficient competitor test is not appropriate, are assessed under the general principles and contextual factors. A price-cost result is not itself a complete infringement finding; market power, coverage, duration, contestability and objective justifications remain relevant.
+
+### Exclusivity rebates and exclusive dealing
+
+The model keeps exclusivity rebates outside the non-exclusivity conditional-rebate pathway. Exclusive dealing can be:
+- **de jure:** an express obligation/condition or incentive requiring all or most requirements to be purchased from (or supplied to) the dominant undertaking; or
+- **de facto:** a scheme that in practice creates an all/most-requirements arrangement. For predictability, the 2026 Guidelines generally require evidence of intent to require or incentivise that result before a volume-threshold arrangement is classified as de facto exclusive dealing.
+
+Once exclusive dealing is established, the Guidelines apply a rebuttable presumption that it distorts effective competition. Coverage, duration, the incentives, customer demand, strategic importance and other factors may be relevant to rebuttal. The model separately records whether the presumption is rebutted and whether an objective justification is established.
+
+### Sources
+
+- [Commission Guidelines 2026/C 4675](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202604675), paragraphs 136–150 — non-exclusivity conditional rebates, relevant factors, AEC price-cost test, incremental and retroactive relevant units, and multi-product allocation.
+- [Commission Guidelines 2026/C 4675](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202604675), paragraphs 151–161 — de jure/de facto exclusive dealing, intent for de facto exclusivity, presumption and rebuttal.
+- [Intel v Commission, C-413/14 P, EU:C:2017:632](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62014CJ0413), paragraphs 137–140 — assessment of all relevant circumstances and effects where the dominant undertaking submits evidence contesting capability to restrict competition.
+- [Commission v Intel, C-240/22 P, EU:C:2024:915](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0240), paragraphs 270–278 — assessment of contestable demand and the effective price on those units.
+- [Unilever Italia, C-680/20, EU:C:2023:33](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62020CJ0680), paragraphs 57–58 — price-cost analysis in the context of rebate schemes.
+
+The model distinguishes an AEC price-cost indication from the wider legal assessment. It does not calculate effective prices from real data, infer contestable demand, or determine the facts of any actual rebate scheme.
+
 ## Deliberate limits and next extensions
 
 This pilot does not yet model:
@@ -411,7 +457,7 @@ This pilot does not yet model:
 - Section 11(2)'s illustrative conduct categories, Section 12's statutory cartel concept, or Section 11(3)'s consequences;
 - case-law tests, evidential standards, temporal changes to the Act, sanctions, or civil consequences.
 
-The next useful extensions are to formalise Article 5 excluded vertical restraints and severability, model conditional rebates and self-preferencing under Article 102, and add carefully sourced Hungarian case-law principles. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
+The next useful extensions are to model self-preferencing under Article 102, add Hungarian case-law principles, and connect the separate Article 102 conduct modules through a shared assessment protocol. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
 
 ## Sources
 
