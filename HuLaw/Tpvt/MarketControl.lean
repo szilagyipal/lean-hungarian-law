@@ -229,10 +229,10 @@ def directControlConclusion (evidence : DirectControlEvidence) : Option Bool :=
 /-- The reason a company is included in the assessed undertaking group under Section 15(2). -/
 inductive GroupMembershipBasis where
   | focalUndertaking
-  | directlyControlledByFocalUndertaking
-  | directlyControlsFocalUndertaking
-  | controlledByControllerOfFocalUndertaking
-  | jointlyControlledWithinFocalGroup
+  | controlledByFocalUnderSection23TwoOrThree
+  | controlsAnUndertakingInFirstCategory
+  | controlledByAnUndertakingInSecondCategory
+  | jointlyControlledByAtLeastTwoMembersOfFirstThreeCategoriesOrFocal
   deriving DecidableEq, Repr
 
 /--
@@ -325,8 +325,8 @@ def syntheticGroupA : UndertakingGroupEvidence where
   focalUndertakingKey := "synthetic-A"
   members := #[
     { undertakingKey := "synthetic-A", basis := .focalUndertaking },
-    { undertakingKey := "synthetic-B", basis := .directlyControlledByFocalUndertaking },
-    { undertakingKey := "synthetic-C", basis := .jointlyControlledWithinFocalGroup }
+    { undertakingKey := "synthetic-B", basis := .controlledByFocalUnderSection23TwoOrThree },
+    { undertakingKey := "synthetic-C", basis := .jointlyControlledByAtLeastTwoMembersOfFirstThreeCategoriesOrFocal }
   ]
   closureComplete := true
 
@@ -334,8 +334,8 @@ def syntheticGroupB : UndertakingGroupEvidence where
   focalUndertakingKey := "synthetic-B"
   members := #[
     { undertakingKey := "synthetic-B", basis := .focalUndertaking },
-    { undertakingKey := "synthetic-A", basis := .directlyControlsFocalUndertaking },
-    { undertakingKey := "synthetic-C", basis := .jointlyControlledWithinFocalGroup }
+    { undertakingKey := "synthetic-A", basis := .controlsAnUndertakingInFirstCategory },
+    { undertakingKey := "synthetic-C", basis := .jointlyControlledByAtLeastTwoMembersOfFirstThreeCategoriesOrFocal }
   ]
   closureComplete := true
 
