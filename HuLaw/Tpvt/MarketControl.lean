@@ -46,7 +46,7 @@ structure ProductAlternative where
   demandEvidence : DemandSubstitutionEvidence
   demandSubstitutabilityEstablished : Option Bool
   supplySubstitutabilityEstablished : Option Bool
-  deriving DecidableEq, Repr, Inhabited
+  deriving DecidableEq, Repr
 
 /-- A candidate is a reasonable substitute if either demand or supply substitution is established. -/
 def candidateBelongsToProductMarket (candidate : ProductAlternative) : Option Bool :=
@@ -135,21 +135,30 @@ def syntheticDemandEvidence : DemandSubstitutionEvidence where
   qualityComparable := some true
   performanceTermsComparable := some true
 
+def syntheticDemandAlternative : ProductAlternative where
+  productKey := "synthetic-product-B"
+  demandEvidence := syntheticDemandEvidence
+  demandSubstitutabilityEstablished := some true
+  supplySubstitutabilityEstablished := some false
+
+def syntheticSupplyAlternative : ProductAlternative where
+  productKey := "synthetic-product-C"
+  demandEvidence := syntheticDemandEvidence
+  demandSubstitutabilityEstablished := some false
+  supplySubstitutabilityEstablished := some true
+
+def syntheticExcludedAlternative : ProductAlternative where
+  productKey := "synthetic-product-D"
+  demandEvidence := syntheticDemandEvidence
+  demandSubstitutabilityEstablished := some false
+  supplySubstitutabilityEstablished := some false
+
 def syntheticProductScope : ProductScopeEvidence where
   focalProductKey := "synthetic-product-A"
   alternatives := #[
-    { productKey := "synthetic-product-B"
-      demandEvidence := syntheticDemandEvidence
-      demandSubstitutabilityEstablished := some true
-      supplySubstitutabilityEstablished := some false },
-    { productKey := "synthetic-product-C"
-      demandEvidence := syntheticDemandEvidence
-      demandSubstitutabilityEstablished := some false
-      supplySubstitutabilityEstablished := some true },
-    { productKey := "synthetic-product-D"
-      demandEvidence := syntheticDemandEvidence
-      demandSubstitutabilityEstablished := some false
-      supplySubstitutabilityEstablished := some false }
+    syntheticDemandAlternative,
+    syntheticSupplyAlternative,
+    syntheticExcludedAlternative
   ]
   candidateSearchComplete := true
 
@@ -159,12 +168,12 @@ def syntheticGeography : GeographicBoundaryEvidence where
   sellersOutsideCannotSellOnComparableTerms := some false
 
 theorem demand_or_supply_substitution_includes_candidate :
-    candidateBelongsToProductMarket syntheticProductScope.alternatives[0]! = some true ∧
-    candidateBelongsToProductMarket syntheticProductScope.alternatives[1]! = some true := by
+    candidateBelongsToProductMarket syntheticDemandAlternative = some true ∧
+    candidateBelongsToProductMarket syntheticSupplyAlternative = some true := by
   decide
 
 theorem candidate_excluded_only_when_both_routes_are_rejected :
-    candidateBelongsToProductMarket syntheticProductScope.alternatives[2]! = some false := by
+    candidateBelongsToProductMarket syntheticExcludedAlternative = some false := by
   decide
 
 theorem product_search_must_be_complete :
