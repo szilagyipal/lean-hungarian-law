@@ -450,6 +450,42 @@ Once exclusive dealing is established, the Guidelines apply a rebuttable presump
 
 The model distinguishes an AEC price-cost indication from the wider legal assessment. It does not calculate effective prices from real data, infer contestable demand, or determine the facts of any actual rebate scheme.
 
+
+## Self-preferencing under Article 102 TFEU
+
+The self-preferencing model is `HuLaw.Tpvt.EuropeanUnion.Article102.SelfPreferencing` in [`HuLaw/Tpvt/EuropeanUnion/Article102/SelfPreferencing.lean`](HuLaw/Tpvt/EuropeanUnion/Article102/SelfPreferencing.lean).
+
+### No general prohibition
+
+The 2026 Commission Guidelines expressly state that there is no general rule that self-preferencing is problematic, even when the undertaking is dominant. The model therefore has no automatic presumption from the fact that an undertaking favours its own products.
+
+The relevant scenario is **leveraging**: dominance in one market (the leveraging market) is used to favour the undertaking's own product in another market (the leveraged market) by means that depart from competition on the merits. Leveraging can strengthen the undertaking in the leveraged market or protect the dominant position in the leveraging market. The markets may be vertically related or part of a conglomerate/ecosystem relationship.
+
+### Forms and relevant context
+
+The module records typical forms such as preferential positioning/display, steering user choice, manipulation of ranking/selection/auction processes, or a combination of practices over time. It also records contextual factors from paragraph 196:
+- whether the leveraging market is an important source of business for competitors in the leveraged market;
+- whether competitors can effectively replace that source through other means (the threshold is not the strict Bronner indispensability test);
+- whether the difference in treatment is unjustified, including whether it conflicts with the business rationale or an expectation of neutrality/openness; and
+- whether the preferential treatment can influence user behaviour regardless of the intrinsic qualities of the favoured product.
+
+These factors are recorded for the reviewer but are not treated as individually mandatory or mechanically cumulative. The two general legal elements remain separate and explicit: departure from competition on the merits, and capability of exclusionary effects in the specific context.
+
+Dominance is assessed in the leveraging market. Dominance in the leveraged market is not a condition of the self-preferencing test, although it may be relevant to the overall effects assessment.
+
+### AEC test and objective justification
+
+An as-efficient-competitor test is not mandatory in every self-preferencing case. The *Google Shopping* judgment confirms that the test is not automatically relevant where the market circumstances make it unsuitable, for example where competition depends on access to traffic or another platform-controlled route. Where the reviewer considers an AEC test relevant and uses it, a result indicating no exclusionary capability must be reconciled with the overall conclusion rather than ignored.
+
+Objective necessity and efficiencies are assessed separately after the two core self-preferencing elements are established. Subjective intention may be contextual evidence but is not a required element.
+
+### Sources
+
+- [Commission Guidelines 2026/C 4675](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202604675), paragraphs 190–196 — no general prohibition, leveraging, forms of self-preferencing, departure from merits, capability of exclusionary effects, and contextual factors.
+- [Google and Alphabet v Commission (Google Shopping), C-48/22 P, EU:C:2024:726](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0048), paragraphs 163–167 — competition on the merits, exclusionary effects, and obstacles to entry; paragraphs 263–269 — the as-efficient-competitor test is not mandatory in every Article 102 case and may be irrelevant in specific market circumstances.
+
+This module deliberately does not assess any actual ranking, recommendation, auction, search, marketplace or platform practice. All market relationships and evidence remain human-reviewed inputs; the Lean module combines the encoded conclusions only.
+
 ## Deliberate limits and next extensions
 
 This pilot does not yet model:
@@ -457,7 +493,7 @@ This pilot does not yet model:
 - Section 11(2)'s illustrative conduct categories, Section 12's statutory cartel concept, or Section 11(3)'s consequences;
 - case-law tests, evidential standards, temporal changes to the Act, sanctions, or civil consequences.
 
-The next useful extensions are to model self-preferencing under Article 102, add Hungarian case-law principles, and connect the separate Article 102 conduct modules through a shared assessment protocol. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
+The next useful extensions are to add carefully sourced Hungarian case-law principles and connect the separate Article 102 conduct modules through a shared assessment protocol with common evidentiary and temporal assumptions. Each should remain a separate layer so that a market-definition assumption or a legal interpretation is never hidden inside a Boolean.
 
 ## Sources
 
