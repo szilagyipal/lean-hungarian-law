@@ -540,7 +540,7 @@ The report schema is deliberately a review record, not a client-file store. It s
 
 ## Selected Hungarian competition-law practice
 
-A small source register and two narrow procedural/methodological models are in `HuLaw.Tpvt.HungarianPractice`, in [`HuLaw/Tpvt/HungarianPractice.lean`](HuLaw/Tpvt/HungarianPractice.lean).
+A small source register and narrow procedural/methodological models are in `HuLaw.Tpvt.HungarianPractice`, in [`HuLaw/Tpvt/HungarianPractice.lean`](HuLaw/Tpvt/HungarianPractice.lean). Every record now identifies the issuing forum, formal decision type, and procedural posture as separate fields. This prevents a GVH administrative decision, a predecessor-court civil judgment, and a Kúria unity-complaint decision from being cited as interchangeable authorities.
 
 ### GVH Vj-85/2006/39 — excessive-price methodology
 
@@ -567,7 +567,7 @@ The Kúria held that a decision relied on as a reference for an alleged departur
 - [Kúria Jpe.II.60.018/2026/12](https://kuria-birosag.hu/hu/jogegysegi-panasz/jpeii60018202612-szamu-hatarozat) — procedural temporal eligibility of a reference decision in a unity complaint.
 - [Kúria, Jogegységi panasz eljárásban hozott döntések](https://kuria-birosag.hu/hu/jogegysegi-panasz) — official catalogue of unity-complaint decisions.
 
-The GVH items are administrative decisions, not Kúria judgments. The Kúria item is a procedural unity-complaint decision and does not resolve the substantive meaning of Tpvt. §21. These source types and scope limits remain explicit in the Lean register.
+The GVH items are administrative decisions, not judicial judgments. The 2011 Gfv. matter was decided by the Legfelsőbb Bíróság, the predecessor institution to today's Kúria, in a civil contract-performance dispute. The 2026 Kúria item is a procedural unity-complaint decision and does not resolve the substantive meaning of Tpvt. §21. The register keeps decision type, forum, procedural posture and proposition-scope limits explicit.
 
 
 ### Legfelsőbb Bíróság Gfv.IX.30.280/2011/4 — take-or-pay contractual restrictions

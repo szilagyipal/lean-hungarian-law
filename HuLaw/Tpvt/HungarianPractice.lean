@@ -26,6 +26,21 @@ inductive PracticeSubject where
   | takeOrPayContractualTermAbuse
   deriving DecidableEq, Repr
 
+/-- Distinguishes the formal character of the source decision. -/
+inductive DecisionType where
+  | gvhAdministrativeDecision
+  | ordinaryJudicialJudgment
+  | judicialUnityComplaintDecision
+  deriving DecidableEq, Repr
+
+/-- Procedural posture in which the recorded proposition arose. -/
+inductive DecisionPosture where
+  | investigationEvidenceDisposition
+  | sectorSpecificAdministrativeAssessment
+  | civilContractPerformanceDispute
+  | unityComplaintProcedure
+  deriving DecidableEq, Repr
+
 /--
 A concise record of a public source. `scopeLimit` is part of the record
 so that a narrow proposition is not silently generalized beyond the
@@ -34,6 +49,8 @@ decision's subject matter or procedural posture.
 structure AuthorityRecord where
   citation : String
   forum : AuthorityForum
+  decisionType : DecisionType
+  decisionPosture : DecisionPosture
   year : Nat
   legalBasis : String
   subject : PracticeSubject
@@ -46,6 +63,8 @@ structure AuthorityRecord where
 def vj85_2006_39 : AuthorityRecord where
   citation := "GVH Vj-85/2006/39"
   forum := .gvhCompetitionCouncil
+  decisionType := .gvhAdministrativeDecision
+  decisionPosture := .investigationEvidenceDisposition
   year := 2006
   legalBasis := "Tpvt. 21. § a)"
   subject := .excessivePriceMethodology
@@ -60,6 +79,8 @@ def vj85_2006_39 : AuthorityRecord where
 def vj4_2006_31 : AuthorityRecord where
   citation := "GVH Vj-4/2006/31"
   forum := .gvhCompetitionCouncil
+  decisionType := .gvhAdministrativeDecision
+  decisionPosture := .sectorSpecificAdministrativeAssessment
   year := 2006
   legalBasis := "Tpvt. 21. § a); transitional application of the 2005 amendment"
   subject := .cableTelevisionCostAndReturnBenchmark
@@ -74,6 +95,8 @@ def vj4_2006_31 : AuthorityRecord where
 def jpe_II_60_018_2026_12 : AuthorityRecord where
   citation := "Kúria Jpe.II.60.018/2026/12"
   forum := .kuriaUnityCouncil
+  decisionType := .judicialUnityComplaintDecision
+  decisionPosture := .unityComplaintProcedure
   year := 2026
   legalBasis := "Bszi. 41/B. § (2); procedural context included Tpvt. 43/H. §"
   subject := .judicialUnityComplaintReference
@@ -88,6 +111,8 @@ def jpe_II_60_018_2026_12 : AuthorityRecord where
 def gfv_IX_30_280_2011_4 : AuthorityRecord where
   citation := "Legfelsőbb Bíróság Gfv.IX.30.280/2011/4"
   forum := .legfelsobbBirossag
+  decisionType := .ordinaryJudicialJudgment
+  decisionPosture := .civilContractPerformanceDispute
   year := 2011
   legalBasis := "Tpvt. 21. §; civil contract-performance dispute"
   subject := .takeOrPayContractualTermAbuse
@@ -235,6 +260,13 @@ theorem all_unity_complaint_conditions_must_be_met :
         referencePublishedInOfficialCaseLawCollectionByThatDate := some true
         sameLegalQuestionAndComparableCase := some true
         challengedDecisionDepartedFromReference := some true } = some true := by
+  decide
+
+theorem register_distinguishes_administrative_merits_from_judicial_procedure :
+    vj85_2006_39.decisionType = .gvhAdministrativeDecision ∧
+    vj4_2006_31.decisionPosture = .sectorSpecificAdministrativeAssessment ∧
+    jpe_II_60_018_2026_12.decisionType = .judicialUnityComplaintDecision ∧
+    gfv_IX_30_280_2011_4.decisionPosture = .civilContractPerformanceDispute := by
   decide
 
 theorem register_distinguishes_predecessor_court_from_current_kuria :
