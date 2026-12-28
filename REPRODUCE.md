@@ -61,7 +61,7 @@ sh tools/build-sequential.sh
 
 `python3 tools/generate.py emit --only 2013-V,AT` rebuilds a subset. The committed files are the full run.
 
-`sh tools/build-sequential.sh` is the check. It builds `HuLaw.Basic`, `HuLaw.Smoke`, every Act in `HuLaw/Keys`, then every file in `HuLaw/Gen`, one Lean process at a time, and finishes with `lake build`. The root `lake build` is Basic and Smoke only. Importing every Act into one process does not fit. Each Act is a function of the provision index, each theorem names only the Acts that theorem cites, and the theorem is `native_decide` (the compiler runs the comparison). Kernel `decide` is the handwritten check in `HuLaw/Smoke.lean`.
+`sh tools/build-sequential.sh` is the check. It builds `HuLaw.Basic`, `HuLaw.Smoke`, every Act in `HuLaw/Keys`, then every file in `HuLaw/Gen`, one Lean process at a time, and finishes with `lake build`. The root `lake build` is Basic, Smoke and the handwritten competition-law modules (`HuLaw.Tpvt` and those under it), which `HuLaw.lean` imports. `generate.py emit` keeps those imports. The GitHub Actions check runs only this root build, so it does not check the citations; the script does. Importing every Act into one process does not fit. Each Act is a function of the provision index, each theorem names only the Acts that theorem cites, and the theorem is `native_decide` (the compiler runs the comparison). Kernel `decide` is the handwritten check in `HuLaw/Smoke.lean`.
 
 The shards share `HuLaw.Index.actKeys`. In addition to the per-Act unresolved lists, each shard proves that the stored Act positions agree with this catalog, including the sentinel for Acts outside the snapshot. A stale position on a resolved reference fails this check even when lookup by Act name still succeeds.
 

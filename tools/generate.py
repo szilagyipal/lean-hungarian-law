@@ -57,6 +57,21 @@ def act_sort_key(act: Act) -> tuple:
     return (act.year, roman, act.key)
 
 
+ROOT_IMPORTS = ("import HuLaw.Basic", "import HuLaw.Smoke")
+
+
+def root_module_text(existing: str) -> str:
+    """`HuLaw.lean` with the core imports, and every line it already has.
+
+    The handwritten modules (`HuLaw.Tpvt` and the ones under it) are imported
+    here. Writing the two core imports alone dropped them, and `lake build` and
+    CI then passed without checking them.
+    """
+    lines = existing.splitlines()
+    missing = [line for line in ROOT_IMPORTS if line not in lines]
+    return "\n".join([*missing, *lines]) + "\n"
+
+
 def golden() -> None:
     abbrev = {"Ptk": "2013-V", "Pp": "2016-CXXX", "Btk": "2012-C", "Módtv6": "2025-XCII"}
     cases = [
@@ -816,6 +831,17 @@ def golden() -> None:
     if len(local_refs) != 1 or local_refs[0].target_act == "2017-CLIII":
         failed += 1
         print("FAIL local declaration did not suppress the official short name")
+    # Regenerating keeps the handwritten imports of the root module.
+    core = "import HuLaw.Basic\nimport HuLaw.Smoke\n"
+    for existing, expected in (
+        ("", core),
+        (core, core),
+        (core + "import HuLaw.Kitalalt\n", core + "import HuLaw.Kitalalt\n"),
+        ("import HuLaw.Kitalalt\n", core + "import HuLaw.Kitalalt\n"),
+    ):
+        if root_module_text(existing) != expected:
+            failed += 1
+            print("FAIL root module", repr(existing), repr(root_module_text(existing)))
     if failed:
         raise SystemExit(f"{failed} golden cases failed")
     print(
@@ -1161,10 +1187,9 @@ def write_lean(acts: list[Act], rows: list[dict]) -> None:
     # The root module does not import every shard. Importing them together
     # makes one Lean process load the whole statute book. `tools/build-sequential.sh`
     # builds each shard on its own, which is what checks the references.
-    (ROOT / "HuLaw.lean").write_text(
-        "import HuLaw.Basic\nimport HuLaw.Smoke\n",
-        encoding="utf-8",
-    )
+    root_module = ROOT / "HuLaw.lean"
+    existing = root_module.read_text(encoding="utf-8") if root_module.is_file() else ""
+    root_module.write_text(root_module_text(existing), encoding="utf-8")
     print(f"wrote {len(acts)} key modules and {len(shard_names)} shards")
 
 
