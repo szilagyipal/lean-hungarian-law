@@ -6,23 +6,23 @@
     "note": "Lexifina's record of NJT consolidated text. This repository does not copy the prose."
   },
   "acts": 2048,
-  "provisions": 438603,
-  "references": 247945,
+  "provisions": 428084,
+  "references": 246233,
   "byStatus": {
-    "miss_prov": 21494,
-    "hit": 205136,
+    "miss_prov": 20083,
+    "hit": 203278,
     "miss_act": 6355,
-    "quoted": 1904,
+    "quoted": 3461,
     "hit_vacant": 12716,
     "outside": 305,
     "ambiguous": 35
   },
-  "resolved": 217852,
+  "resolved": 215994,
   "resolvedVacant": 12716,
-  "unresolvedProvision": 21494,
+  "unresolvedProvision": 20083,
   "unresolvedAct": 6355,
   "ambiguous": 35,
-  "quoted": 1904,
+  "quoted": 3461,
   "abbreviations": 290,
-  "inLean": 245701
+  "inLean": 242432
 }
