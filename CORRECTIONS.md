@@ -228,6 +228,16 @@ The samples below were read in the snapshot. Two of them were also read on the N
 
 Nobody is being told of a defect in the live text on the strength of this pass. The unresolved file is still large (see the README). A miss there is a failure of this model to find a provision, which includes parser misses that were not in the sample. It is not, by itself, a report that the statute book is wrong.
 
+## Treaty announcements the first patterns missed
+
+A promulgating section prints the treaty and says so in one line. The first patterns recognised `hiteles magyar nyelvű szövege`, `hivatalos fordítás` and `egyezmény szövege`. The snapshot also writes two languages (`hiteles magyar és angol nyelvű szövege`), puts the language first (`angol nyelven hiteles szövege`), and announces a translation with words between `hivatalos` and `fordítása` (`hivatalos magyar nyelvű fordítása`). Those lines did not match, so each `N. cikk` of the treaty became a provision of the Act, and a citation of a missing section could land on the treaty article of the same number.
+
+Act `2011-XLVIII`, site `4`, cites `(2) bekezdésében`. Section 4 of that Act has no paragraph `(2)`. On `main` the citation resolved to `cikk:4/(2)`, a paragraph of the promulgated protocol. That key is gone. The citation now misses `4/(2)`. [Pinned § 4](https://github.com/lexifina/hungary-law/blob/b98b5f0ff1ffe560ff4118562596db1bd5062677/torvenyek/2011/2011-evi-xlviii-torveny/4-paragrafus.md)
+
+The announcement must end with `a következő`. A line that only points at an annex (`hiteles angol nyelvű szövegét az 1. melléklet tartalmazza`) is not an introduction, and the section keeps its own paragraphs. Nor is the oath in `2015-XLII`, 319/D. § (2): `szerződéses` (contractual) describes the post, not a treaty, although the line also ends with `szövege a következő`. The other 624 sections the new wording matches, in 588 Acts, were listed. Those with no treaty word in the announcement, no article in the text, or no promulgation in the Act's title were read, and none was the Act's own text.
+
+Against `main` after the collapsed-range change, on the pinned snapshot: 192 Acts change. 16,312 keys are removed: 16,293 treaty-article keys, and 19 part or alcím labels that belonged to the treaty. 5,793 keys are written: paragraphs and points of the promulgating section that the treaty text had been split away from, now stored on that quoted section. References kept fall from 247,945 to 246,233. No reference newly resolves. Of the rows that changed: 2,262 stood on a treaty-article site and leave the list (1,345 hits, 902 misses, 15 already quoted); 549 citations of the promulgating section are new and quoted; 510 hits and 512 misses become quoted, because the citation sits in the promulgating section; 2 hits become misses, the citations that had landed on a treaty article (`2011-XLVIII` site `4`, and `2005-XCVIII` site `3`, raw `b) pontjával`); 1 miss remains on a treaty article whose file continues the treaty with no new announcement. The vacant hits of `2009-XXIII`, 12. § (2), stay on the repealed sections 4 to 10. Quoted citations rise from 1,904 to 3,460. Resolved references fall from 217,852 to 215,995, and missing-provision rows fall from 21,494 to 20,083. Vacant hits stay 12,716.
+
 ## Known limits that still add misses
 
 - A paragraph cited as `(1)` of a section whose snapshot body is empty. Some of those files are repeal notes that the snapshot did not keep. The section key exists (`hit_vacant` when the citation names the section). A citation of `(1)` inside an empty file is `miss_prov`.
@@ -236,7 +246,7 @@ Nobody is being told of a defect in the live text on the strength of this pass. 
 - Chapters of an Act absent from the snapshot, including chapters XVII and XVIII of `1978-IV` cited by Tpvt. § 34/A(a).
 - A záró pont of the Fundamental Law is one node. `(2)` of closing point 19 is not a separate provision, so `(2)–(5) bekezdés` inside that point does not resolve.
 - `1991-XXXIV`, 37. §, prints definitions 2.1 and 2.2 as `##` headings. They end the section, and the repealed definition numbers `23.` and `31.` after them are read as headings: part labels before the bare-number change, alcím 23 and 31 since. Both readings are wrong.
-- A quoted treaty printed as the body of a section (`hiteles … nyelvű szövege`, `hivatalos fordítás`, or `egyezmény szövege`) has its citations set aside (`quoted` in the summary), on the same idea as lean-canadian-law's quoted-text class. Its internal Cím and Czikk lines are not provisions of the Act.
+- A quoted treaty printed as the body of a section has its citations set aside (`quoted` in the summary), on the same idea as lean-canadian-law's quoted-text class. Its internal Cím and Czikk lines are not provisions of the Act. A treaty continued in the following section file, with no new announcement, can still be read as articles of that file. A treaty printed inside an annex after the last § ends annex mode at the first `N. cikk` line, so those articles can still become keys.
 
 ## What would change the counts
 

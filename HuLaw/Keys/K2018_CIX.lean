@@ -12,9 +12,9 @@ def p_2018_CIX_c0 (j : Nat) : Option String :=
   if j == 3 then some "3" else
   if j == 4 then some "3/n:1" else
   if j == 5 then some "3/n:2" else
-  if j == 6 then some "cikk:3" else
-  if j == 7 then some "cikk:4" else
-  if j == 8 then some "cikk:5" else
+  if j == 6 then some "3/n:3" else
+  if j == 7 then some "3/n:4" else
+  if j == 8 then some "3/n:5" else
   if j == 9 then some "4" else
   if j == 10 then some "4/(1)" else
   if j == 11 then some "4/(2)" else

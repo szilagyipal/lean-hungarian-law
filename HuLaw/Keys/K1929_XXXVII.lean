@@ -10,10 +10,7 @@ def p_1929_XXXVII_c0 (j : Nat) : Option String :=
   if j == 1 then some "preambulum" else
   if j == 2 then some "1" else
   if j == 3 then some "2" else
-  if j == 4 then some "cikk:I" else
-  if j == 5 then some "cikk:II" else
-  if j == 6 then some "cikk:III" else
-  if j == 7 then some "3" else
+  if j == 4 then some "3" else
   none
 
 def p_1929_XXXVII (i : Nat) : Option String :=
