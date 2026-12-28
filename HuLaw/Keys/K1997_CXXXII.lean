@@ -157,19 +157,25 @@ def p_1997_CXXXII_c2 (j : Nat) : Option String :=
   if j == 14 then some "31" else
   if j == 15 then some "31/(1)" else
   if j == 16 then some "31/(2)" else
-  if j == 17 then some "fejezet:IV ### 32-37. §" else
-  if j == 18 then some "fejezet:V Záró és átmeneti rendelkezések" else
-  if j == 19 then some "38" else
-  if j == 20 then some "38/(1)" else
-  if j == 21 then some "38/(2)" else
-  if j == 22 then some "38/(5)" else
-  if j == 23 then some "38/(6)" else
-  if j == 24 then some "38/(7)" else
-  if j == 25 then some "38/A" else
-  if j == 26 then some "38/B" else
-  if j == 27 then some "38/B/(1)" else
-  if j == 28 then some "38/B/(2)" else
-  if j == 29 then some "38/B/(3)" else
+  if j == 17 then some "fejezet:IV" else
+  if j == 18 then some "32" else
+  if j == 19 then some "33" else
+  if j == 20 then some "34" else
+  if j == 21 then some "35" else
+  if j == 22 then some "36" else
+  if j == 23 then some "37" else
+  if j == 24 then some "fejezet:V Záró és átmeneti rendelkezések" else
+  if j == 25 then some "38" else
+  if j == 26 then some "38/(1)" else
+  if j == 27 then some "38/(2)" else
+  if j == 28 then some "38/(5)" else
+  if j == 29 then some "38/(6)" else
+  if j == 30 then some "38/(7)" else
+  if j == 31 then some "38/A" else
+  if j == 32 then some "38/B" else
+  if j == 33 then some "38/B/(1)" else
+  if j == 34 then some "38/B/(2)" else
+  if j == 35 then some "38/B/(3)" else
   none
 
 def p_1997_CXXXII (i : Nat) : Option String :=

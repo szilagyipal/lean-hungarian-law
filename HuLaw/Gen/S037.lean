@@ -3748,18 +3748,18 @@ def lookup_a_2017_CLXVIII (act : String) : Nat → Option String :=
 
 def refs_a_2017_CLXVIII_c0 : Array Ref :=
 #[
-  { site := "preambulum", targetAct := "2017-CLXVIII", target := "fejezet:I", actPos := 1501, provPos := 18 },
+  { site := "preambulum", targetAct := "2017-CLXVIII", target := "fejezet:I", actPos := 1501, provPos := 22 },
   { site := "preambulum", targetAct := "2005-LII", target := "act", actPos := 694, provPos := 0 },
   { site := "preambulum", targetAct := "2005-LII", target := "act", actPos := 694, provPos := 0 },
-  { site := "9/(1)", targetAct := "2017-CLXVIII", target := "9/(2)", actPos := 1501, provPos := 13 },
-  { site := "9/(1)", targetAct := "2017-CLXVIII", target := "9/(3)", actPos := 1501, provPos := 14 },
-  { site := "9/(1)", targetAct := "2017-CLXVIII", target := "9/(5)", actPos := 1501, provPos := 16 },
-  { site := "9/(2)", targetAct := "2017-CLXVIII", target := "6/(1)", actPos := 1501, provPos := 5 },
-  { site := "9/(3)", targetAct := "2017-CLXVIII", target := "6/(2)", actPos := 1501, provPos := 6 },
-  { site := "9/(3)", targetAct := "2017-CLXVIII", target := "6/(3)", actPos := 1501, provPos := 18 },
-  { site := "9/(3)", targetAct := "2017-CLXVIII", target := "6/(4)", actPos := 1501, provPos := 18 },
-  { site := "9/(3)", targetAct := "2017-CLXVIII", target := "6/(5)", actPos := 1501, provPos := 18 },
-  { site := "9/(5)", targetAct := "2017-CLXVIII", target := "7", actPos := 1501, provPos := 7 },
+  { site := "9/(1)", targetAct := "2017-CLXVIII", target := "9/(2)", actPos := 1501, provPos := 17 },
+  { site := "9/(1)", targetAct := "2017-CLXVIII", target := "9/(3)", actPos := 1501, provPos := 18 },
+  { site := "9/(1)", targetAct := "2017-CLXVIII", target := "9/(5)", actPos := 1501, provPos := 20 },
+  { site := "9/(2)", targetAct := "2017-CLXVIII", target := "6/(1)", actPos := 1501, provPos := 9 },
+  { site := "9/(3)", targetAct := "2017-CLXVIII", target := "6/(2)", actPos := 1501, provPos := 10 },
+  { site := "9/(3)", targetAct := "2017-CLXVIII", target := "6/(3)", actPos := 1501, provPos := 22 },
+  { site := "9/(3)", targetAct := "2017-CLXVIII", target := "6/(4)", actPos := 1501, provPos := 22 },
+  { site := "9/(3)", targetAct := "2017-CLXVIII", target := "6/(5)", actPos := 1501, provPos := 22 },
+  { site := "9/(5)", targetAct := "2017-CLXVIII", target := "7", actPos := 1501, provPos := 11 },
 ]
 
 def refs_a_2017_CLXVIII : Array Ref :=
@@ -3767,10 +3767,10 @@ def refs_a_2017_CLXVIII : Array Ref :=
 
 def faults_a_2017_CLXVIII_c0 : Array Ref :=
 #[
-  { site := "preambulum", targetAct := "2017-CLXVIII", target := "fejezet:I", actPos := 1501, provPos := 18 },
-  { site := "9/(3)", targetAct := "2017-CLXVIII", target := "6/(3)", actPos := 1501, provPos := 18 },
-  { site := "9/(3)", targetAct := "2017-CLXVIII", target := "6/(4)", actPos := 1501, provPos := 18 },
-  { site := "9/(3)", targetAct := "2017-CLXVIII", target := "6/(5)", actPos := 1501, provPos := 18 },
+  { site := "preambulum", targetAct := "2017-CLXVIII", target := "fejezet:I", actPos := 1501, provPos := 22 },
+  { site := "9/(3)", targetAct := "2017-CLXVIII", target := "6/(3)", actPos := 1501, provPos := 22 },
+  { site := "9/(3)", targetAct := "2017-CLXVIII", target := "6/(4)", actPos := 1501, provPos := 22 },
+  { site := "9/(3)", targetAct := "2017-CLXVIII", target := "6/(5)", actPos := 1501, provPos := 22 },
 ]
 
 def faults_a_2017_CLXVIII : Array Ref :=
@@ -3870,13 +3870,13 @@ def lookup_a_2017_CLXXVI (act : String) : Nat → Option String :=
 
 def refs_a_2017_CLXXVI_c0 : Array Ref :=
 #[
-  { site := "4/(1)", targetAct := "2017-CLXXVI", target := "4/(2)", actPos := 1507, provPos := 22 },
+  { site := "4/(1)", targetAct := "2017-CLXXVI", target := "4/(2)", actPos := 1507, provPos := 17 },
   { site := "4/(2)", targetAct := "2017-CLXXVI", target := "2", actPos := 1507, provPos := 2 },
   { site := "4/(2)", targetAct := "2017-CLXXVI", target := "3", actPos := 1507, provPos := 3 },
-  { site := "4/(2)", targetAct := "2017-CLXXVI", target := "6", actPos := 1507, provPos := 25 },
+  { site := "4/(2)", targetAct := "2017-CLXXVI", target := "6", actPos := 1507, provPos := 20 },
   { site := "4/(3)", targetAct := "2017-CLXXVI", target := "2", actPos := 1507, provPos := 2 },
   { site := "4/(3)", targetAct := "2017-CLXXVI", target := "3", actPos := 1507, provPos := 3 },
-  { site := "4/(3)", targetAct := "2017-CLXXVI", target := "6", actPos := 1507, provPos := 25 },
+  { site := "4/(3)", targetAct := "2017-CLXXVI", target := "6", actPos := 1507, provPos := 20 },
 ]
 
 def refs_a_2017_CLXXVI : Array Ref :=
@@ -4392,22 +4392,15 @@ def lookup_a_2018_VI (act : String) : Nat → Option String :=
 
 def refs_a_2018_VI_c0 : Array Ref :=
 #[
-  { site := "13", targetAct := "2018-VI", target := "1", actPos := 1513, provPos := 21 },
-  { site := "13", targetAct := "2018-VI", target := "2", actPos := 1513, provPos := 21 },
+  { site := "13", targetAct := "2018-VI", target := "1", actPos := 1513, provPos := 2 },
+  { site := "13", targetAct := "2018-VI", target := "2", actPos := 1513, provPos := 3 },
   { site := "13", targetAct := "AT", target := "cikk:46/(6)", actPos := 1010, provPos := 637 },
 ]
 
 def refs_a_2018_VI : Array Ref :=
   refs_a_2018_VI_c0
 
-def faults_a_2018_VI_c0 : Array Ref :=
-#[
-  { site := "13", targetAct := "2018-VI", target := "1", actPos := 1513, provPos := 21 },
-  { site := "13", targetAct := "2018-VI", target := "2", actPos := 1513, provPos := 21 },
-]
-
-def faults_a_2018_VI : Array Ref :=
-  faults_a_2018_VI_c0
+def faults_a_2018_VI : Array Ref := #[]
 theorem a_2018_VI_refs :
     unresolvedAt lookup_a_2018_VI refs_a_2018_VI = faults_a_2018_VI := by
   native_decide
@@ -4473,7 +4466,7 @@ def lookup_a_2018_X (act : String) : Nat → Option String :=
 
 def refs_a_2018_X_c0 : Array Ref :=
 #[
-  { site := "4/(1)", targetAct := "2018-X", target := "4/(2)", actPos := 1517, provPos := 16 },
+  { site := "4/(1)", targetAct := "2018-X", target := "4/(2)", actPos := 1517, provPos := 12 },
   { site := "4/(2)", targetAct := "2018-X", target := "2", actPos := 1517, provPos := 2 },
   { site := "4/(2)", targetAct := "2018-X", target := "3", actPos := 1517, provPos := 3 },
   { site := "4/(3)", targetAct := "2018-X", target := "2", actPos := 1517, provPos := 2 },

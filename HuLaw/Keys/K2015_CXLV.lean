@@ -157,11 +157,15 @@ def p_2015_CXLV_c2 (j : Nat) : Option String :=
   if j == 14 then some "24" else
   if j == 15 then some "24/(1)" else
   if j == 16 then some "24/(2)" else
-  if j == 17 then some "30" else
-  if j == 18 then some "part:### 25-29. §" else
-  if j == 19 then some "melleklet:1" else
-  if j == 20 then some "melleklet:2" else
-  if j == 21 then some "melleklet:3" else
+  if j == 17 then some "25" else
+  if j == 18 then some "26" else
+  if j == 19 then some "27" else
+  if j == 20 then some "28" else
+  if j == 21 then some "29" else
+  if j == 22 then some "30" else
+  if j == 23 then some "melleklet:1" else
+  if j == 24 then some "melleklet:2" else
+  if j == 25 then some "melleklet:3" else
   none
 
 def p_2015_CXLV (i : Nat) : Option String :=

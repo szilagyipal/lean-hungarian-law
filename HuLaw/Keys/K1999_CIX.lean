@@ -123,40 +123,46 @@ def p_1999_CIX_c1 (j : Nat) : Option String :=
   if j == 47 then some "19/(1)" else
   if j == 48 then some "19/(2)" else
   if j == 49 then some "19/(3)" else
-  if j == 50 then some "44/C" else
-  if j == 51 then some "44/C/(1)" else
-  if j == 52 then some "44/C/(2)" else
-  if j == 53 then some "44/C/(3)" else
-  if j == 54 then some "44/C/(4)" else
-  if j == 55 then some "20" else
-  if j == 56 then some "20/(1)" else
-  if j == 57 then some "20/(2)" else
-  if j == 58 then some "21" else
-  if j == 59 then some "21/(1)" else
-  if j == 60 then some "21/(1)/q" else
-  if j == 61 then some "21/(2)" else
-  if j == 62 then some "22" else
-  if j == 63 then some "23" else
+  if j == 50 then some "19/(4)" else
+  if j == 51 then some "19/(5)" else
+  if j == 52 then some "19/(6)" else
+  if j == 53 then some "19/(7)" else
+  if j == 54 then some "19/(8)" else
+  if j == 55 then some "19/(9)" else
+  if j == 56 then some "19/(3)/a" else
+  if j == 57 then some "19/(3)/b" else
+  if j == 58 then some "19/(10)" else
+  if j == 59 then some "19/(11)" else
+  if j == 60 then some "19/(12)" else
+  if j == 61 then some "20" else
+  if j == 62 then some "20/(1)" else
+  if j == 63 then some "20/(2)" else
   none
 
 def p_1999_CIX_c2 (j : Nat) : Option String :=
-  if j == 0 then some "24" else
-  if j == 1 then some "24/(1)" else
-  if j == 2 then some "24/(2)" else
-  if j == 3 then some "24/(3)" else
-  if j == 4 then some "24/(4)" else
-  if j == 5 then some "24/(5)" else
-  if j == 6 then some "24/(6)" else
-  if j == 7 then some "24/(7)" else
-  if j == 8 then some "24/(8)" else
-  if j == 9 then some "24/(9)" else
-  if j == 10 then some "24/(10)" else
-  if j == 11 then some "24/(11)" else
-  if j == 12 then some "24/(12)" else
-  if j == 13 then some "melleklet:1" else
-  if j == 14 then some "melleklet:2" else
-  if j == 15 then some "melleklet:3" else
-  if j == 16 then some "melleklet:4" else
+  if j == 0 then some "21" else
+  if j == 1 then some "21/(1)" else
+  if j == 2 then some "21/(1)/q" else
+  if j == 3 then some "21/(2)" else
+  if j == 4 then some "22" else
+  if j == 5 then some "23" else
+  if j == 6 then some "24" else
+  if j == 7 then some "24/(1)" else
+  if j == 8 then some "24/(2)" else
+  if j == 9 then some "24/(3)" else
+  if j == 10 then some "24/(4)" else
+  if j == 11 then some "24/(5)" else
+  if j == 12 then some "24/(6)" else
+  if j == 13 then some "24/(7)" else
+  if j == 14 then some "24/(8)" else
+  if j == 15 then some "24/(9)" else
+  if j == 16 then some "24/(10)" else
+  if j == 17 then some "24/(11)" else
+  if j == 18 then some "24/(12)" else
+  if j == 19 then some "melleklet:1" else
+  if j == 20 then some "melleklet:2" else
+  if j == 21 then some "melleklet:3" else
+  if j == 22 then some "melleklet:4" else
   none
 
 def p_1999_CIX (i : Nat) : Option String :=

@@ -2447,7 +2447,7 @@ def refs_a_2022_XXI_c0 : Array Ref :=
 #[
   { site := "1/(1)/n:2", targetAct := "2011-CXII", target := "3", actPos := 1054, provPos := 23 },
   { site := "1/(1)/n:5", targetAct := "2021-CXL", target := "11", actPos := 1805, provPos := 174 },
-  { site := "1/(1)/n:7", targetAct := "2013-V", target := "8:1/(1)/n:2", actPos := 1179, provPos := 6362 },
+  { site := "1/(1)/n:7", targetAct := "2013-V", target := "8:1/(1)/n:2", actPos := 1179, provPos := 6371 },
   { site := "1/(1)/n:8", targetAct := "2021-XCIII", target := "15/(1)", actPos := 1779, provPos := 188 },
   { site := "1/(1)/n:11", targetAct := "2018-CXIV", target := "3/(2)", actPos := 1586, provPos := 13 },
   { site := "1/(1)/n:18", targetAct := "2021-CXL", target := "70/(2)", actPos := 1805, provPos := 642 },

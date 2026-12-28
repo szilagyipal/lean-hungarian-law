@@ -302,10 +302,15 @@ def p_2004_XLV_c4 (j : Nat) : Option String :=
   if j == 25 then some "60" else
   if j == 26 then some "60/(1)" else
   if j == 27 then some "60/(2)" else
-  if j == 28 then some "resz:3 ZÁRÓ ÉS MÓDOSULÓ RENDELKEZÉSEK/part:### 61-66. §" else
-  if j == 29 then some "67" else
-  if j == 30 then some "68" else
-  if j == 31 then some "69" else
+  if j == 28 then some "61" else
+  if j == 29 then some "62" else
+  if j == 30 then some "63" else
+  if j == 31 then some "64" else
+  if j == 32 then some "65" else
+  if j == 33 then some "66" else
+  if j == 34 then some "67" else
+  if j == 35 then some "68" else
+  if j == 36 then some "69" else
   none
 
 def p_2004_XLV (i : Nat) : Option String :=

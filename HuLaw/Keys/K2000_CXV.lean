@@ -42,10 +42,11 @@ def p_2000_CXV_c0 (j : Nat) : Option String :=
   if j == 33 then some "3/b" else
   if j == 34 then some "3/c" else
   if j == 35 then some "4" else
-  if j == 36 then some "part:5-6. §" else
-  if j == 37 then some "7" else
-  if j == 38 then some "7/(1)" else
-  if j == 39 then some "7/(2)" else
+  if j == 36 then some "5" else
+  if j == 37 then some "6" else
+  if j == 38 then some "7" else
+  if j == 39 then some "7/(1)" else
+  if j == 40 then some "7/(2)" else
   none
 
 def p_2000_CXV (i : Nat) : Option String :=

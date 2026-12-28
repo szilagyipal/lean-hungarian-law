@@ -21,7 +21,8 @@ def p_2016_IX_c0 (j : Nat) : Option String :=
   if j == 12 then some "4" else
   if j == 13 then some "5" else
   if j == 14 then some "6" else
-  if j == 15 then some "part:7-8. §" else
+  if j == 15 then some "7" else
+  if j == 16 then some "8" else
   none
 
 def p_2016_IX (i : Nat) : Option String :=

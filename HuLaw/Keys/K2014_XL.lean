@@ -383,9 +383,11 @@ def p_2014_XL_c5 (j : Nat) : Option String :=
   if j == 39 then some "48" else
   if j == 40 then some "48/(1)" else
   if j == 41 then some "48/(2)" else
-  if j == 42 then some "52" else
-  if j == 43 then some "part:### 49-51. §" else
-  if j == 44 then some "melleklet:1" else
+  if j == 42 then some "49" else
+  if j == 43 then some "50" else
+  if j == 44 then some "51" else
+  if j == 45 then some "52" else
+  if j == 46 then some "melleklet:1" else
   none
 
 def p_2014_XL (i : Nat) : Option String :=

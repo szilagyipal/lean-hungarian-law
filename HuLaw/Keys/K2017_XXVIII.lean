@@ -690,9 +690,15 @@ def p_2017_XXVIII_c10 (j : Nat) : Option String :=
   if j == 11 then some "127/(2)/f" else
   if j == 12 then some "127/(2)/g" else
   if j == 13 then some "127/(2)/h" else
-  if j == 14 then some "fejezet:XII ZÁRÓ RENDELKEZÉSEK/alcim:47 Hatályon kívül helyező rendelkezések" else
-  if j == 15 then some "134" else
-  if j == 16 then some "part:### 128-133. §" else
+  if j == 14 then some "fejezet:XII ZÁRÓ RENDELKEZÉSEK/alcim:46 Módosító rendelkezések" else
+  if j == 15 then some "128" else
+  if j == 16 then some "129" else
+  if j == 17 then some "130" else
+  if j == 18 then some "131" else
+  if j == 19 then some "132" else
+  if j == 20 then some "133" else
+  if j == 21 then some "fejezet:XII ZÁRÓ RENDELKEZÉSEK/alcim:47 Hatályon kívül helyező rendelkezések" else
+  if j == 22 then some "134" else
   none
 
 def p_2017_XXVIII (i : Nat) : Option String :=

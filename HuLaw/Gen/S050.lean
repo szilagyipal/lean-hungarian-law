@@ -1509,8 +1509,8 @@ def lookup_a_2026_XXXIV (act : String) : Nat → Option String :=
 def refs_a_2026_XXXIV_c0 : Array Ref :=
 #[
   { site := "preambulum", targetAct := "AT", target := "cikk:42/(7)", actPos := 1010, provPos := 610 },
-  { site := "3/b", targetAct := "2013-V", target := "8:2", actPos := 1179, provPos := 6373 },
-  { site := "3/c", targetAct := "2013-V", target := "8:2", actPos := 1179, provPos := 6373 },
+  { site := "3/b", targetAct := "2013-V", target := "8:2", actPos := 1179, provPos := 6382 },
+  { site := "3/c", targetAct := "2013-V", target := "8:2", actPos := 1179, provPos := 6382 },
   { site := "4/(2)", targetAct := "2013-CXXXIX", target := "4/(1)", actPos := 1217, provPos := 15 },
   { site := "4/(2)", targetAct := "2013-CXXXIX", target := "4/(2)", actPos := 1217, provPos := 16 },
   { site := "4/(2)", targetAct := "2013-CXXXIX", target := "4/(3)", actPos := 1217, provPos := 17 },

@@ -1836,62 +1836,51 @@ def p_2007_LXXV_c27 (j : Nat) : Option String :=
   if j == 18 then some "213/b" else
   if j == 19 then some "213/(4)" else
   if j == 20 then some "214" else
-  if j == 21 then some "155/A" else
-  if j == 22 then some "155/A/(1)" else
-  if j == 23 then some "155/A/(2)" else
-  if j == 24 then some "215" else
-  if j == 25 then some "155/B" else
-  if j == 26 then some "155/B/(1)" else
-  if j == 27 then some "155/B/(2)" else
-  if j == 28 then some "155/B/(3)" else
-  if j == 29 then some "155/B/(4)" else
-  if j == 30 then some "216" else
-  if j == 31 then some "217" else
-  if j == 32 then some "218" else
-  if j == 33 then some "219" else
-  if j == 34 then some "219/(1)" else
-  if j == 35 then some "219/(2)" else
-  if j == 36 then some "220" else
-  if j == 37 then some "220/(1)" else
-  if j == 38 then some "220/(2)" else
-  if j == 39 then some "220/(3)" else
-  if j == 40 then some "221" else
-  if j == 41 then some "221/(1)" else
-  if j == 42 then some "221/(2)" else
-  if j == 43 then some "221/(3)" else
-  if j == 44 then some "222" else
-  if j == 45 then some "223" else
-  if j == 46 then some "224" else
-  if j == 47 then some "224/(1)" else
-  if j == 48 then some "224/(2)" else
-  if j == 49 then some "224/(3)" else
-  if j == 50 then some "225" else
-  if j == 51 then some "226" else
-  if j == 52 then some "227" else
-  if j == 53 then some "227/(1)" else
-  if j == 54 then some "227/(1)/a" else
-  if j == 55 then some "227/(1)/b" else
-  if j == 56 then some "227/(1)/c" else
-  if j == 57 then some "227/(1)/d" else
-  if j == 58 then some "227/(1)/e" else
-  if j == 59 then some "227/(2)" else
-  if j == 60 then some "227/(2)/a" else
-  if j == 61 then some "227/(2)/b" else
-  if j == 62 then some "227/(2)/c" else
-  if j == 63 then some "227/(2)/d" else
-  none
-
-def p_2007_LXXV_c28 (j : Nat) : Option String :=
-  if j == 0 then some "227/(2)/e" else
-  if j == 1 then some "228" else
-  if j == 2 then some "228/(1)" else
-  if j == 3 then some "228/(2)" else
-  if j == 4 then some "228/(3)" else
-  if j == 5 then some "melleklet:1" else
-  if j == 6 then some "melleklet:2" else
+  if j == 21 then some "215" else
+  if j == 22 then some "216" else
+  if j == 23 then some "217" else
+  if j == 24 then some "218" else
+  if j == 25 then some "219" else
+  if j == 26 then some "219/(1)" else
+  if j == 27 then some "219/(2)" else
+  if j == 28 then some "220" else
+  if j == 29 then some "220/(1)" else
+  if j == 30 then some "220/(2)" else
+  if j == 31 then some "220/(3)" else
+  if j == 32 then some "221" else
+  if j == 33 then some "221/(1)" else
+  if j == 34 then some "221/(2)" else
+  if j == 35 then some "221/(3)" else
+  if j == 36 then some "222" else
+  if j == 37 then some "223" else
+  if j == 38 then some "224" else
+  if j == 39 then some "224/(1)" else
+  if j == 40 then some "224/(2)" else
+  if j == 41 then some "224/(3)" else
+  if j == 42 then some "225" else
+  if j == 43 then some "226" else
+  if j == 44 then some "227" else
+  if j == 45 then some "227/(1)" else
+  if j == 46 then some "227/(1)/a" else
+  if j == 47 then some "227/(1)/b" else
+  if j == 48 then some "227/(1)/c" else
+  if j == 49 then some "227/(1)/d" else
+  if j == 50 then some "227/(1)/e" else
+  if j == 51 then some "227/(2)" else
+  if j == 52 then some "227/(2)/a" else
+  if j == 53 then some "227/(2)/b" else
+  if j == 54 then some "227/(2)/c" else
+  if j == 55 then some "227/(2)/d" else
+  if j == 56 then some "227/(2)/e" else
+  if j == 57 then some "228" else
+  if j == 58 then some "228/(1)" else
+  if j == 59 then some "228/(2)" else
+  if j == 60 then some "228/(3)" else
+  if j == 61 then some "melleklet:1" else
+  if j == 62 then some "melleklet:2" else
   none
 
 def p_2007_LXXV (i : Nat) : Option String :=
-  if i < 896 then if i < 448 then if i < 192 then if i < 64 then p_2007_LXXV_c0 i else if i < 128 then p_2007_LXXV_c1 (i - 64) else p_2007_LXXV_c2 (i - 128) else if i < 320 then if i < 256 then p_2007_LXXV_c3 (i - 192) else p_2007_LXXV_c4 (i - 256) else if i < 384 then p_2007_LXXV_c5 (i - 320) else p_2007_LXXV_c6 (i - 384) else if i < 640 then if i < 512 then p_2007_LXXV_c7 (i - 448) else if i < 576 then p_2007_LXXV_c8 (i - 512) else p_2007_LXXV_c9 (i - 576) else if i < 768 then if i < 704 then p_2007_LXXV_c10 (i - 640) else p_2007_LXXV_c11 (i - 704) else if i < 832 then p_2007_LXXV_c12 (i - 768) else p_2007_LXXV_c13 (i - 832) else if i < 1344 then if i < 1088 then if i < 960 then p_2007_LXXV_c14 (i - 896) else if i < 1024 then p_2007_LXXV_c15 (i - 960) else p_2007_LXXV_c16 (i - 1024) else if i < 1216 then if i < 1152 then p_2007_LXXV_c17 (i - 1088) else p_2007_LXXV_c18 (i - 1152) else if i < 1280 then p_2007_LXXV_c19 (i - 1216) else p_2007_LXXV_c20 (i - 1280) else if i < 1600 then if i < 1472 then if i < 1408 then p_2007_LXXV_c21 (i - 1344) else p_2007_LXXV_c22 (i - 1408) else if i < 1536 then p_2007_LXXV_c23 (i - 1472) else p_2007_LXXV_c24 (i - 1536) else if i < 1728 then if i < 1664 then p_2007_LXXV_c25 (i - 1600) else p_2007_LXXV_c26 (i - 1664) else if i < 1792 then p_2007_LXXV_c27 (i - 1728) else p_2007_LXXV_c28 (i - 1792)
+  if i < 896 then if i < 448 then if i < 192 then if i < 64 then p_2007_LXXV_c0 i else if i < 128 then p_2007_LXXV_c1 (i - 64) else p_2007_LXXV_c2 (i - 128) else if i < 320 then if i < 256 then p_2007_LXXV_c3 (i - 192) else p_2007_LXXV_c4 (i - 256) else if i < 384 then p_2007_LXXV_c5 (i - 320) else p_2007_LXXV_c6 (i - 384) else if i < 640 then if i < 512 then p_2007_LXXV_c7 (i - 448) else if i < 576 then p_2007_LXXV_c8 (i - 512) else p_2007_LXXV_c9 (i - 576) else if i < 768 then if i < 704 then p_2007_LXXV_c10 (i - 640) else p_2007_LXXV_c11 (i - 704) else if i < 832 then p_2007_LXXV_c12 (i - 768) else p_2007_LXXV_c13 (i - 832) else if i < 1344 then if i < 1088 then if i < 960 then p_2007_LXXV_c14 (i - 896) else if i < 1024 then p_2007_LXXV_c15 (i - 960) else p_2007_LXXV_c16 (i - 1024) else if i < 1216 then if i < 1152 then p_2007_LXXV_c17 (i - 1088) else p_2007_LXXV_c18 (i - 1152) else if i < 1280 then p_2007_LXXV_c19 (i - 1216) else p_2007_LXXV_c20 (i - 1280) else if i < 1536 then if i < 1408 then p_2007_LXXV_c21 (i - 1344) else if i < 1472 then p_2007_LXXV_c22 (i - 1408) else p_2007_LXXV_c23 (i - 1472) else if i < 1664 then if i < 1600 then p_2007_LXXV_c24 (i - 1536) else p_2007_LXXV_c25 (i - 1600) else if i < 1728 then p_2007_LXXV_c26 (i - 1664) else p_2007_LXXV_c27 (i - 1728)
 
 end HuLaw.Keys

@@ -36,24 +36,27 @@ def p_1999_CXVII_c0 (j : Nat) : Option String :=
   if j == 27 then some "3/(1)/b" else
   if j == 28 then some "3/(1)/c" else
   if j == 29 then some "3/(2)" else
-  if j == 30 then some "part:4-7. §" else
-  if j == 31 then some "8" else
-  if j == 32 then some "9" else
-  if j == 33 then some "10" else
-  if j == 34 then some "11" else
-  if j == 35 then some "12" else
-  if j == 36 then some "13" else
-  if j == 37 then some "13/a" else
-  if j == 38 then some "13/b" else
-  if j == 39 then some "13/c" else
-  if j == 40 then some "14" else
-  if j == 41 then some "14/a" else
-  if j == 42 then some "14/b" else
-  if j == 43 then some "15" else
-  if j == 44 then some "16" else
-  if j == 45 then some "16/(1)" else
-  if j == 46 then some "16/(2)" else
-  if j == 47 then some "16/(3)" else
+  if j == 30 then some "4" else
+  if j == 31 then some "5" else
+  if j == 32 then some "6" else
+  if j == 33 then some "7" else
+  if j == 34 then some "8" else
+  if j == 35 then some "9" else
+  if j == 36 then some "10" else
+  if j == 37 then some "11" else
+  if j == 38 then some "12" else
+  if j == 39 then some "13" else
+  if j == 40 then some "13/a" else
+  if j == 41 then some "13/b" else
+  if j == 42 then some "13/c" else
+  if j == 43 then some "14" else
+  if j == 44 then some "14/a" else
+  if j == 45 then some "14/b" else
+  if j == 46 then some "15" else
+  if j == 47 then some "16" else
+  if j == 48 then some "16/(1)" else
+  if j == 49 then some "16/(2)" else
+  if j == 50 then some "16/(3)" else
   none
 
 def p_1999_CXVII (i : Nat) : Option String :=

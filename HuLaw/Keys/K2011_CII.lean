@@ -151,7 +151,20 @@ def p_2011_CII_c2 (j : Nat) : Option String :=
   if j == 8 then some "15/(2)" else
   if j == 9 then some "15/(3)" else
   if j == 10 then some "16" else
-  if j == 11 then some "part:### 17-30. §" else
+  if j == 11 then some "17" else
+  if j == 12 then some "18" else
+  if j == 13 then some "19" else
+  if j == 14 then some "20" else
+  if j == 15 then some "21" else
+  if j == 16 then some "22" else
+  if j == 17 then some "23" else
+  if j == 18 then some "24" else
+  if j == 19 then some "25" else
+  if j == 20 then some "26" else
+  if j == 21 then some "27" else
+  if j == 22 then some "28" else
+  if j == 23 then some "29" else
+  if j == 24 then some "30" else
   none
 
 def p_2011_CII (i : Nat) : Option String :=

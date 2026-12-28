@@ -28,10 +28,11 @@ from tools.hu_law import (  # noqa: E402
     classify_heading,
     classify_ref,
     explode_ranges,
+    file_sort_key,
     load_corpus,
     normalize,
     parse_roman,
-    quoted_amendment_section_line,
+    quoted_amendment_lines,
     read_units,
     structural_hits,
     ACT_TITLE_CAP,
@@ -370,6 +371,56 @@ def golden() -> None:
         ("bare alcím parents", [bare_parents[key] for key in ("2", "3", "5")], [bare_alcim, bare_alcim, third]),
         ("bare alcím citation", bare_resolved, [("hit", bare_alcim)]),
     ]
+    # A collapsed range of repealed sections is each of those sections, with no
+    # text: `### 84–89. §`, `88–89. §`, `### 6:573–6:578. §`. A line with words
+    # after the `§`, or a run that goes down, is not one.
+    def range_labels(text: str) -> list[tuple[str, str, list[str], list[str]]]:
+        return [(u["kind"], u["label"], u["headings"], u["lines"]) for u in read_units(normalize(text), False)]
+
+    range_act = build_provisions(
+        read_units(
+            normalize(
+                "## I. Fejezet\n"
+                "## KITALÁLT RENDELKEZÉSEK\n"
+                "## 1. Kitalált alcím\n"
+                "1. § Kitalált szöveg.\n"
+                "### 2–3. §\n"
+                "4. § Ez a törvény – a 3. § kivételével – a kihirdetését követő napon lép hatályba.\n"
+            ),
+            False,
+        ),
+        "2099-III",
+        False,
+    )
+    range_host = Act(
+        key="2099-III", title="", year=2099, roman="III", edition_date="", edition_njt="",
+        amended_by="", njt_url="", path="", provs=range_act,
+    )
+    cite_act(range_host, {})
+    range_alcim = "fejezet:I KITALÁLT RENDELKEZÉSEK/alcim:1 Kitalált alcím"
+    instrument_checks += [
+        ("markdown range", range_labels("## 26.\n\n### 84–89. §\n"),
+         [("section", "84", ["26."], [])] + [("section", str(n), [], []) for n in range(85, 90)]),
+        ("plain range", [label for _, label, _, _ in range_labels("88–89. §\n")], ["88", "89"]),
+        ("book range", [label for _, label, _, _ in range_labels("### 6:573–6:578. §\n")],
+         [f"6:{n}" for n in range(573, 579)]),
+        ("words after the range", [kind for kind, _, _, _ in range_labels("### 84–89. § [Kitalált cím]\n")], ["headings"]),
+        ("range going down", [kind for kind, _, _, _ in range_labels("89–84. §\n")], ["headings"]),
+        ("range sections", [(p.key, p.parent, p.vacant) for p in range_act if p.kind == "szakasz"], [
+            ("1", range_alcim, False), ("2", range_alcim, True), ("3", range_alcim, True), ("4", range_alcim, False),
+        ]),
+        ("range citation", [
+            classify_ref(ref, {range_host.key: range_host}, {}) for ref in range_host.refs if ref.target == "3"
+        ], [("hit_vacant", "3")]),
+        ("range file order", sorted(
+            ["90-paragrafus.md", "84-89-paragrafus.md", "83-paragrafus.md"],
+            key=lambda name: file_sort_key(Path(name), False),
+        ), ["83-paragrafus.md", "84-89-paragrafus.md", "90-paragrafus.md"]),
+        ("book file order", sorted(
+            ["7-1-paragrafus.md", "6-579-paragrafus.md", "6-573-6-578-paragrafus.md", "6-572-paragrafus.md"],
+            key=lambda name: file_sort_key(Path(name), True),
+        ), ["6-572-paragrafus.md", "6-573-6-578-paragrafus.md", "6-579-paragrafus.md", "7-1-paragrafus.md"]),
+    ]
     for label, got, expected in instrument_checks:
         if got != expected:
             failed += 1
@@ -392,6 +443,72 @@ def golden() -> None:
     if not any(prov.quoted and prov.key == "5" for prov in provs):
         failed += 1
         print("FAIL treaty not quoted", [(prov.key, prov.quoted) for prov in provs])
+    # Invented promulgation lines. The printed articles are not provisions of the Act.
+    treaty_intros = [
+        "3. § A kitalált egyezmény hiteles magyar és angol nyelvű szövege a következő:\n"
+        "1. cikk\n"
+        "(1) Kitalált cikk szövege.\n"
+        "4. § A törvény a kihirdetését követő napon lép hatályba.\n",
+        "2. § A kitalált megállapodás hivatalos magyar nyelvű fordítása a következő:\n"
+        "1. cikk\n"
+        "Kitalált cikk szövege.\n",
+        "2. § A kitalált egyezmény angol nyelven hiteles szövege és annak hivatalos magyar nyelvű fordítása a következő:\n"
+        "1. cikk\n"
+        "Kitalált cikk szövege.\n",
+        "2. § Az 1. §-ban említett megállapodás szövege a következő:\n"
+        "1. cikk\n"
+        "Kitalált cikk szövege.\n",
+    ]
+    for text in treaty_intros:
+        provs = build_provisions(read_units(normalize(text), False), "2099-I", False)
+        keys = [prov.key for prov in provs]
+        if any(key.startswith("cikk:") for key in keys):
+            failed += 1
+            print("FAIL treaty announce buried", text.splitlines()[0], keys)
+        host = next(prov for prov in provs if prov.kind == "szakasz")
+        if not host.quoted:
+            failed += 1
+            print("FAIL treaty announce not quoted", text.splitlines()[0], host.key)
+    # The authentic text is only pointed at, in an annex. The section keeps its own paragraph.
+    pointed = build_provisions(
+        read_units(
+            normalize(
+                "3. § A kitalált egyezmény hiteles angol nyelvű szövegét az 1. melléklet tartalmazza.\n"
+                "(1) Kitalált saját rendelkezés.\n"
+            ),
+            False,
+        ),
+        "2099-I",
+        False,
+    )
+    pointed_keys = [prov.key for prov in pointed]
+    if "3/(1)" not in pointed_keys or any(prov.quoted and prov.key == "3" for prov in pointed):
+        failed += 1
+        print("FAIL annex pointer treated as treaty intro", pointed_keys)
+    # An oath of someone in a contractual post is not a treaty. The section stays
+    # the Act's own text, and a citation in its later paragraph is resolved.
+    oath = build_provisions(
+        read_units(
+            normalize(
+                "3. § (1) Kitalált rendelkezés.\n"
+                "(2) A szerződéses kitalált tag fogadalmat tesz, amelynek szövege a következő:\n"
+                "Kitalált fogadalom.\n"
+                "(3) Az (1) bekezdés szerinti kitalált iratot át kell adni.\n"
+            ),
+            False,
+        ),
+        "2099-I",
+        False,
+    )
+    oath_act = Act(
+        key="2099-I", title="", year=2099, roman="I", edition_date="", edition_njt="",
+        amended_by="", njt_url="", path="", provs=oath,
+    )
+    cite_act(oath_act, {})
+    oath_refs = [(ref.site, classify_ref(ref, {oath_act.key: oath_act}, {})) for ref in oath_act.refs]
+    if any(prov.quoted for prov in oath) or oath_refs != [("3/(3)", ("hit", "3/(1)"))]:
+        failed += 1
+        print("FAIL oath treated as treaty intro", [prov.key for prov in oath if prov.quoted], oath_refs)
     titled = build_provisions(
         read_units(
             normalize("## XI. Fejezet\n## A FIATALKORÚAKRA VONATKOZÓ RENDELKEZÉSEK\n105. § Szöveg.\n"),
@@ -417,28 +534,40 @@ def golden() -> None:
     if [prov.key for prov in annexed] != ["act", "9"]:
         failed += 1
         print("FAIL annex rows became provisions", [prov.key for prov in annexed])
-    # Quoted replacement text `N. §,, …` is not a section of the amending Act.
+    # Replacement text of another Act is not a section of the amending Act. The
+    # four printed forms, each with the amending section's own line after it.
     quoted_amendment_cases = [
-        "4. §,, (1) Kitalált pótszöveg.",
-        "4. § ,,(1) Kitalált pótszöveg.",
-        "4. §,, Kitalált pótszöveg.",
-        "12/A. § ,,A kitalált pótszöveg.",
+        (["4. §,, (1) Kitalált pótszöveg.", "(2) Kitalált pótszöveg.''"], [True, True]),
+        (["4. § ,,Kitalált pótszöveg.''"], [True]),
+        ([",,", "4/A. § (1) Kitalált pótszöveg.", "", "(2) Kitalált pótszöveg.''"], [True] * 4),
+        (["4. § „Kitalált „idézett” pótszöveg.", "4/A. § Kitalált pótszöveg.”"], [True, True]),
+        (["„", "12/A. § Kitalált pótszöveg.”"], [True, True]),
+        # No closing mark: to the end of the file.
+        (["4. §,, (1) Kitalált pótszöveg.", "(2) Kitalált pótszöveg.", "(3) Kitalált."], [True, True, True]),
+        # Real section lines: no mark after `§`, a comma, a quoted term further on.
+        (["4. § Kitalált szöveg.", "4. § (1) Kitalált szöveg.", "4. §, (1) Kitalált szöveg."], [False] * 3),
+        (["4. § A „kitalált” szöveg."], [False]),
     ]
-    for line in quoted_amendment_cases:
-        if not quoted_amendment_section_line(line):
+    for lines, expected in quoted_amendment_cases:
+        got = quoted_amendment_lines(["1. § A kitalált törvény módosul:", *lines])
+        closed = expected[-1] and "Kitalált." not in lines[-1]
+        after = quoted_amendment_lines(["1. § A kitalált törvény módosul:", *lines, "(2) A saját bekezdés."])
+        if got != [False, *expected] or (closed and after[-1]):
             failed += 1
-            print("FAIL quoted amendment line", line)
-    for line in ("4. § Kitalált szöveg.", "4. § (1) Kitalált szöveg.", "4. §, (1) Kitalált szöveg."):
-        if quoted_amendment_section_line(line):
-            failed += 1
-            print("FAIL real section read as quoted amendment", line)
+            print("FAIL quoted amendment lines", lines, got, after)
+    # The first section line of a file is its own section, whatever follows the `§`.
+    if quoted_amendment_lines(["4. § „Kitalált” szöveg.", "(2) Kitalált."]) != [False, False]:
+        failed += 1
+        print("FAIL own section read as quoted amendment")
     amending_quote = build_provisions(
         read_units(
             normalize(
                 "1. § A kitalált törvény 4. §-a helyébe a következő rendelkezés lép:\n"
                 "(1) A saját első bekezdés.\n"
-                "4. §,, (1) Kitalált pótszöveg.\n"
-                "(2) A kitalált második bekezdés.\n"
+                "4. §,, (1) Kitalált pótszöveg a 2. § szerint.\n"
+                "(2) A kitalált második bekezdés az (1) bekezdés szerint.\n"
+                "4/A. § A kitalált pótszöveg második szakasza.''\n"
+                "(3) A saját harmadik bekezdés az (1) bekezdés és a 2. § szerint.\n"
                 "2. § Ez a szakasz a saját 2. §.\n"
                 "3. § A 4. § (2) bekezdése szerint.\n"
             ),
@@ -448,9 +577,10 @@ def golden() -> None:
         False,
     )
     amending_keys = [prov.key for prov in amending_quote]
-    # The host keeps its own `(1)`. The quoted `(2)` is not a paragraph of § 1,
-    # and `4` is not a section of this Act.
-    if amending_keys != ["act", "1", "1/(1)", "2", "3"]:
+    # The host keeps its own `(1)`, and its own `(3)` after the closing mark. The
+    # quoted `(2)` is not a paragraph of § 1, and `4` and `4/A` are not sections
+    # of this Act.
+    if amending_keys != ["act", "1", "1/(1)", "1/(3)", "2", "3"]:
         failed += 1
         print("FAIL quoted amendment became a section", amending_keys)
     quote_act = Act(
@@ -465,13 +595,24 @@ def golden() -> None:
     if quote_resolved != [("miss_prov", "4/(2)")]:
         failed += 1
         print("FAIL quoted amendment citation", quote_resolved)
+    # A citation in the quoted wording is the amended Act's: `2. §` there is not
+    # this Act's 2. §. The same citation in the host's own (3) is.
+    quote_statuses = sorted(
+        (ref.site, ref.target, classify_ref(ref, {quote_act.key: quote_act}, {})[0])
+        for ref in quote_act.refs if ref.site in {"1", "1/(1)", "1/(3)"} and ref.target in {"2", "1/(1)"}
+    )
+    if quote_statuses != [
+        ("1", "1/(1)", "quoted"), ("1", "2", "quoted"), ("1/(3)", "1/(1)", "hit"), ("1/(3)", "2", "hit"),
+    ]:
+        failed += 1
+        print("FAIL quoted amendment set aside", quote_statuses)
     # The same line inside an annex must not end annex mode or open a section.
     annex_quote = build_provisions(
         read_units(
             normalize(
                 "9. § Kitalált szöveg.\n"
                 "## Melléklet a kitalált törvényhez\n"
-                "4. §,, (1) Kitalált mellékletszöveg.\n"
+                "4. §,, (1) Kitalált mellékletszöveg.''\n"
                 "5. § Kitalált saját szakasz a melléklet után.\n"
             ),
             False,
@@ -773,7 +914,8 @@ def golden() -> None:
         f"{len(heading_cases) + len(instrument_checks)} heading cases, "
         f"{len(decree_cases) + len(lists) + len(stops)} decree cases, "
         f"{len(avt_cases) + 1} Avt cases, {len(expected_inline_tree)} inline point cases, "
-        f"{len(quoted_amendment_cases) + 6} quoted amendment cases)"
+        f"{len(treaty_intros) + 2} treaty intro cases, "
+        f"{len(quoted_amendment_cases) + 5} quoted amendment cases)"
     )
 
 

@@ -126,10 +126,22 @@ ELOZO_RE = re.compile(r"előző\s*§", re.IGNORECASE)
 KOV_RE = re.compile(r"következő\s*§", re.IGNORECASE)
 QUOTED_RE = re.compile(r"hiteles\s+\S+\s+nyelvű\s+szövege", re.IGNORECASE)
 # A section that prints a treaty, convention or protocol is not the Act's own structure.
+# The older patterns stay: one language word, "hivatalos fordítás", "egyezmény szövege".
+# Promulgation lines also name two languages, put the language first, or announce a
+# Hungarian translation, and they end with "a következő". An annex pointer
+# ("szövegét a melléklet tartalmazza") does not end that way and is not an intro.
+# `szerződéses` (contractual) is not the instrument: `2015-XLII`, 319/D. § (2),
+# prints the oath of a contractual service member after the same ending.
 TREATY_INTRO_RE = re.compile(
     r"hiteles\s+\S+\s+nyelvű\s+szövege"
     r"|hivatalos\s+fordít\w*"
-    r"|(?:egyezmény|szerződés|jegyzőkönyv)\w*\s+szövege",
+    r"|(?:egyezmény|szerződés|jegyzőkönyv)\w*\s+szövege"
+    r"|(?:hiteles|hivatalos|eredeti|nyelvű|nyelven|"
+    r"megállapodás|egyezmény|szerződés(?!es)|jegyzőkönyv|okmány)\w*"
+    r".{0,160}"
+    r"(?:szöveg|fordít)\w*"
+    r".{0,40}"
+    r"következő\s*:?\s*$",
     re.IGNORECASE,
 )
 # `## Melléklet a ... törvényhez`, `## 2. számú melléklet`: an annex printed inside a section file.
@@ -157,6 +169,30 @@ KIND_NAME = {
 SEC_LINE_RE = re.compile(
     r"^(?:#{1,6}\s*)?(?:(?P<book>\d+)\s*:\s*)?(?P<num>\d+)(?:\s*/\s*(?P<suf>[A-Z]))?\s*\.\s*§(?P<rest>.*)$"
 )
+# NJT prints a run of repealed sections as one line, `### 84–89. §` or
+# `88–89. §`, alone in its file. RANGE_SECTIONS caps the run; the longest in
+# the snapshot is 290 (`1875-XXXVII`, `1–290. §`).
+RANGE_LINE_RE = re.compile(
+    r"^(?:#{1,6}\s*)?(?:(?P<book>\d+)\s*:\s*)?(?P<first>\d+)\s*-\s*"
+    r"(?:(?P<book2>\d+)\s*:\s*)?(?P<last>\d+)\s*\.\s*§\s*$"
+)
+RANGE_SECTIONS = 500
+# A section numbered by book, `### 6:229. §`: only the Ptk in the snapshot.
+BOOK_SECTION_RE = re.compile(r"^(?:#{1,6}\s*)?\d+\s*:\s*\d+(?:\s*/\s*[A-Z])?\s*\.\s*§", re.M)
+
+
+def range_line_labels(line: str) -> list[str]:
+    """The section labels of a collapsed range line, or [] if it is not one."""
+    match = RANGE_LINE_RE.match(line)
+    if not match or match.group("book") != match.group("book2"):
+        return []
+    first, last = int(match.group("first")), int(match.group("last"))
+    if last <= first or last - first + 1 > RANGE_SECTIONS:
+        return []
+    book = int(match.group("book")) if match.group("book") else 0
+    return [format_sec(book, number, "") for number in range(first, last + 1)]
+
+
 CIKK_LINE_RE = re.compile(
     r"^(?:#{1,6}\s*)?(?:(?P<paren>[A-Z])\)|(?P<roman>[IVXLCDM]+)\.|(?P<arab>\d+)\.)\s*cikk\b\s*(?P<rest>.*)$"
 )
@@ -228,6 +264,9 @@ class Prov:
     quoted: bool
     text: str
     label: str = ""
+    # Replacement text of another Act that this section prints. Its citations
+    # are that Act's own, so they are set aside as quoted.
+    replacement: str = ""
 
 
 @dataclass
@@ -709,7 +748,13 @@ def classify_heading(body: str) -> tuple[str, str, str]:
     return ("name", text, "")
 
 
-def file_sort_key(path: Path) -> tuple:
+def file_sort_key(path: Path, book_numbered: bool = True) -> tuple:
+    """Reading order of an Act's files.
+
+    `6-229-paragrafus.md` is Ptk 6:229 in an Act numbered by book. In any other
+    Act, `84-89-paragrafus.md` holds the collapsed range 84–89 and sorts as 84.
+    Read as book 84, it came after every other section of the Act.
+    """
     name = path.name
     if name in {"preambulum.md", "nemzeti-hitvallas.md"}:
         return (0, 0, 0, "")
@@ -717,11 +762,17 @@ def file_sort_key(path: Path) -> tuple:
         return (9, 0, 0, "")
     if name.startswith("melleklet"):
         return (8, 0, 0, name)
+    match = re.match(r"(\d+)-(\d+)-\d+-\d+-paragrafus\.md$", name)
+    if match:
+        # A range numbered by book: `6-573-6-578-paragrafus.md` is 6:573–6:578.
+        return (1, int(match.group(1)), int(match.group(2)), "")
     match = re.match(r"(\d+)-(\d+)-([a-z]+)-paragrafus\.md$", name)
     if match:
         return (1, int(match.group(1)), int(match.group(2)), match.group(3))
     match = re.match(r"(\d+)-(\d+)-paragrafus\.md$", name)
     if match:
+        if not book_numbered:
+            return (1, 0, int(match.group(1)), "")
         return (1, int(match.group(1)), int(match.group(2)), "")
     match = re.match(r"(\d+)-([a-z]+)-paragrafus\.md$", name)
     if match:
@@ -766,19 +817,54 @@ def _treaty_intro(text: str) -> bool:
     return bool(TREATY_INTRO_RE.search(text) or QUOTED_RE.search(text))
 
 
-def quoted_amendment_section_line(stripped: str) -> bool:
-    """A line `N. §,, …` is replacement text of another Act, not a section of this one.
+# An amending section prints the new wording of another Act's section in quotes:
+# `11. §,, (1) … ''`, `69. § „(1) … ”`, or with the opening mark alone on the
+# line before `2/A. § …`. Each opening mark has its own closing mark.
+AMENDMENT_QUOTE_END = {
+    ",,": re.compile(r"''[\s.;,)”]*$"),
+    "„": re.compile(r"[”“\"][\s.;,)]*$"),
+}
+AMENDMENT_QUOTE_OPEN_RE = re.compile(r"\s*(?P<mark>,,|„)")
+AMENDMENT_MARK_LINE_RE = re.compile(r"„?(?P<mark>,,|„)$")
 
-    NJT prints the new wording of an amended section after a double comma:
-    `11. §,, (1) …`, `38. § ,,(1) …`, `133. §,, …`. `SEC_LINE_RE` matches
-    those lines, so the parser opened a section of the amending Act under the
-    amended Act's number. A citation of that number then landed on the quoted
-    text. A real section line has no double comma after the section sign.
+
+def quoted_amendment_lines(lines: list[str]) -> list[bool]:
+    """Which lines of a section file are the quoted wording of another Act.
+
+    `SEC_LINE_RE` matches `11. §,, (1) …`, so the parser opened a section of the
+    amending Act under the amended Act's number, and filed the amending
+    section's own later paragraphs under it. The quoted wording runs to the line
+    that ends with the closing mark, or to the end of the file if there is none.
+    A further `N. §` line or a heading before that mark is part of it. After it
+    the amending section goes on: `(3) Az X. törvény 6. §-a helyébe …`.
+
+    The first section line of a file is the file's own section and never opens
+    a quote.
     """
-    match = SEC_LINE_RE.match(stripped)
-    if not match:
-        return False
-    return bool(re.match(r"\s*,,", match.group("rest") or ""))
+    quoted = [False] * len(lines)
+    end: re.Pattern | None = None
+    seen_section = False
+    previous = -1
+    for index, line in enumerate(lines):
+        stripped = line.strip()
+        if end is None and stripped:
+            section = SEC_LINE_RE.match(stripped)
+            if section and seen_section:
+                opening = AMENDMENT_QUOTE_OPEN_RE.match(section.group("rest") or "")
+                if not opening and previous >= 0:
+                    opening = AMENDMENT_MARK_LINE_RE.match(lines[previous].strip())
+                    if opening:
+                        quoted[previous] = True
+                if opening:
+                    end = AMENDMENT_QUOTE_END[opening.group("mark")]
+            seen_section = seen_section or bool(section)
+            previous = index
+        if end is not None:
+            quoted[index] = True
+            if end.search(stripped):
+                end = None
+                previous = index
+    return quoted
 
 
 def read_units(text: str, zaro: bool) -> list[dict]:
@@ -800,19 +886,17 @@ def read_units(text: str, zaro: bool) -> list[dict]:
             current = None
         bury = False
 
-    for line in normalize(text).splitlines():
+    lines = normalize(text).splitlines()
+    for line, in_quote in zip(lines, quoted_amendment_lines(lines)):
         stripped = line.strip()
-        quoted_amendment = bool(stripped) and quoted_amendment_section_line(stripped)
         if annex:
-            # A quoted `N. §,,` line is annex text, not the next section of the Act.
-            if quoted_amendment or not (stripped and (SEC_LINE_RE.match(stripped) or CIKK_LINE_RE.match(stripped))):
+            if in_quote or not (stripped and (SEC_LINE_RE.match(stripped) or CIKK_LINE_RE.match(stripped))):
                 continue
             annex = False
-        if quoted_amendment:
-            if current is not None:
-                current["lines"].append(line)
-            elif stripped:
-                pending.append(stripped)
+        if in_quote:
+            host = current if current is not None else units[-1] if units else None
+            if host is not None:
+                host["lines" if bury else "replacement"].append(line)
             continue
         if bury and current is not None and not (stripped and SEC_LINE_RE.match(stripped)):
             current["lines"].append(stripped if stripped else line)
@@ -826,6 +910,19 @@ def read_units(text: str, zaro: bool) -> list[dict]:
                 annex = True
                 continue
             pending.append(heading.group("body").strip())
+            continue
+        # A collapsed range of repealed sections is each of those sections, with
+        # no text. Kept as a line, it became a pending heading and then a part
+        # label, which cleared the Fejezet and alcím above the sections after it.
+        labels = range_line_labels(stripped)
+        if labels:
+            close()
+            for label in labels:
+                units.append(
+                    {"headings": pending, "kind": "section", "label": label, "title": "", "lines": [], "quoted": False,
+                     "replacement": []}
+                )
+                pending = []
             continue
         sec = SEC_LINE_RE.match(stripped)
         if sec:
@@ -843,6 +940,7 @@ def read_units(text: str, zaro: bool) -> list[dict]:
                 "title": title_text,
                 "lines": [rest] if rest.strip() else [],
                 "quoted": False,
+                "replacement": [],
             }
             blob = f"{title_text} {rest}".strip()
             if _treaty_intro(blob):
@@ -867,6 +965,7 @@ def read_units(text: str, zaro: bool) -> list[dict]:
                 "title": "",
                 "lines": [rest] if rest else [],
                 "quoted": False,
+                "replacement": [],
             }
             if _treaty_intro(rest):
                 current["quoted"] = True
@@ -882,6 +981,7 @@ def read_units(text: str, zaro: bool) -> list[dict]:
                 "title": "",
                 "lines": [],
                 "quoted": False,
+                "replacement": [],
             }
             pending = []
             continue
@@ -907,6 +1007,7 @@ def read_units(text: str, zaro: bool) -> list[dict]:
                 "title": "",
                 "lines": [],
                 "quoted": False,
+                "replacement": [],
             }
         )
     return units
@@ -1012,8 +1113,6 @@ def numbered_point_paragraphs(lines: list[str]) -> set[str]:
     first_article: dict[str, int] = {}
     for line in lines:
         stripped = line.strip()
-        if quoted_amendment_section_line(stripped):
-            break
         paragraph = BEK_LINE_RE.match(stripped)
         if paragraph:
             paragraphs[paragraph.group(1).lower()] += 1
@@ -1036,9 +1135,6 @@ def body_provs(sec: str, lines: list[str], quoted: bool) -> tuple[list[Prov], st
     pont = ""
     numbered_parent = sec
     unique_paragraphs = numbered_point_paragraphs(lines) if not quoted and parse_sec_label(sec) is not None else set()
-    # After `N. §,,` the rest of the unit is replacement text of another Act.
-    # Its paragraphs and points are not provisions of this section.
-    amend_quote = False
 
     def close_child() -> None:
         nonlocal current
@@ -1048,12 +1144,6 @@ def body_provs(sec: str, lines: list[str], quoted: bool) -> tuple[list[Prov], st
 
     for line in lines:
         stripped = line.strip()
-        if stripped and quoted_amendment_section_line(stripped):
-            close_child()
-            amend_quote = True
-        if amend_quote:
-            intro.append(line)
-            continue
         if not stripped:
             if current is not None:
                 current[3].append("")
@@ -1180,7 +1270,12 @@ def build_provisions(units: list[dict], act_key: str, reorder_articles: bool) ->
                 text = (unit["title"] + "\n" + text).strip()
             vacant = operative_text(intro) == "" and all(child.vacant for child in children)
             parent = next((item.key for item in reversed(provs) if item.kind in {"alcim", "fejezet", "cim", "resz", "konyv", "part"}), "act")
-            provs.append(Prov(key=sec, kind="szakasz", parent=parent, vacant=vacant, quoted=quoted, text=text, label=sec))
+            provs.append(
+                Prov(
+                    key=sec, kind="szakasz", parent=parent, vacant=vacant, quoted=quoted, text=text, label=sec,
+                    replacement="\n".join(unit.get("replacement", [])).strip(),
+                )
+            )
             provs.extend(children)
         elif unit["kind"] == "cikk":
             sec = cikk_key(unit["label"])
@@ -1562,7 +1657,7 @@ def cite_act(act: Act, abbrev: dict[str, str]) -> None:
     for prov in act.provs:
         if prov.kind in {"act", "konyv", "resz", "part", "cim", "fejezet", "alcim"}:
             continue
-        if not prov.text.strip():
+        if not prov.text.strip() and not prov.replacement:
             continue
         found = cite_text(
             prov.text,
@@ -1576,6 +1671,8 @@ def cite_act(act: Act, abbrev: dict[str, str]) -> None:
             inherited=inherited_act(prov.key, text_of, parent_of, abbrev, act.key),
             section_fallbacks=fallbacks,
         )
+        if prov.replacement:
+            found += cite_text(prov.replacement, act.key, prov.key, site_section(prov), abbrev, True, False)
         for ref in found:
             if ref.target.startswith("rel:"):
                 step = -1 if ref.target.startswith("rel:-1:") else 1
@@ -1691,7 +1788,9 @@ def load_act(directory: Path, abbrev_out: dict[str, list[str]]) -> Act | None:
         if path.name not in {"README.md", "preambulum.md", "nemzeti-hitvallas.md"}
         and not path.name.startswith("melleklet")
     ]
-    files.sort(key=file_sort_key)
+    texts = {path: path.read_text(encoding="utf-8") for path in files}
+    book_numbered = any(BOOK_SECTION_RE.search(text) for text in texts.values())
+    files.sort(key=lambda path: file_sort_key(path, book_numbered))
     units: list[dict] = []
     abbrev: dict[str, str] = {}
     hitvallas = directory / "nemzeti-hitvallas.md"
@@ -1717,7 +1816,7 @@ def load_act(directory: Path, abbrev_out: dict[str, list[str]]) -> Act | None:
             }
         )
     for path in files:
-        text = path.read_text(encoding="utf-8")
+        text = texts[path]
         for name, target in extract_abbrevs(text, key).items():
             abbrev.setdefault(name, target)
         is_zaro = path.name == "zaro-rendelkezesek.md"

@@ -39,35 +39,23 @@ def p_2012_XV_c0 (j : Nat) : Option String :=
   if j == 30 then some "3/n:15" else
   if j == 31 then some "3/n:16" else
   if j == 32 then some "3/n:17" else
-  if j == 33 then some "cikk:18" else
-  if j == 34 then some "cikk:18/n:1" else
-  if j == 35 then some "cikk:18/b" else
-  if j == 36 then some "cikk:18/n:2" else
-  if j == 37 then some "cikk:18/n:3" else
-  if j == 38 then some "cikk:18/n:19" else
-  if j == 39 then some "cikk:18/n:20" else
-  if j == 40 then some "cikk:18/n:21" else
-  if j == 41 then some "cikk:18/n:22" else
-  if j == 42 then some "cikk:18/a" else
-  if j == 43 then some "cikk:18/n:23" else
-  if j == 44 then some "cikk:18/n:4" else
-  if j == 45 then some "cikk:18/n:5" else
-  if j == 46 then some "cikk:18/n:6" else
-  if j == 47 then some "cikk:18/n:24" else
-  if j == 48 then some "cikk:18/n:25" else
-  if j == 49 then some "cikk:18/c" else
-  if j == 50 then some "cikk:18/n:26" else
-  if j == 51 then some "cikk:18/n:27" else
-  if j == 52 then some "cikk:18/n:28" else
-  if j == 53 then some "cikk:18/n:29" else
-  if j == 54 then some "cikk:18/n:7" else
-  if j == 55 then some "cikk:18/n:8" else
-  if j == 56 then some "cikk:18/n:9" else
-  if j == 57 then some "4" else
-  if j == 58 then some "4/(1)" else
-  if j == 59 then some "4/(2)" else
-  if j == 60 then some "4/(3)" else
-  if j == 61 then some "4/(4)" else
+  if j == 33 then some "3/n:18" else
+  if j == 34 then some "3/n:19" else
+  if j == 35 then some "3/n:20" else
+  if j == 36 then some "3/n:21" else
+  if j == 37 then some "3/n:22" else
+  if j == 38 then some "3/n:23" else
+  if j == 39 then some "3/n:24" else
+  if j == 40 then some "3/n:25" else
+  if j == 41 then some "3/n:26" else
+  if j == 42 then some "3/n:27" else
+  if j == 43 then some "3/n:28" else
+  if j == 44 then some "3/n:29" else
+  if j == 45 then some "4" else
+  if j == 46 then some "4/(1)" else
+  if j == 47 then some "4/(2)" else
+  if j == 48 then some "4/(3)" else
+  if j == 49 then some "4/(4)" else
   none
 
 def p_2012_XV (i : Nat) : Option String :=

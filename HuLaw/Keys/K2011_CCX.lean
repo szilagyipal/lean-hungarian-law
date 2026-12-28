@@ -39,9 +39,10 @@ def p_2011_CCX_c0 (j : Nat) : Option String :=
   if j == 30 then some "7" else
   if j == 31 then some "alcim:3 Záró rendelkezések" else
   if j == 32 then some "8" else
-  if j == 33 then some "part:9-10. §" else
-  if j == 34 then some "melleklet:1" else
-  if j == 35 then some "melleklet:2" else
+  if j == 33 then some "9" else
+  if j == 34 then some "10" else
+  if j == 35 then some "melleklet:1" else
+  if j == 36 then some "melleklet:2" else
   none
 
 def p_2011_CCX (i : Nat) : Option String :=

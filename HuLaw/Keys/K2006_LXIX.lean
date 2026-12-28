@@ -322,7 +322,11 @@ def p_2006_LXIX_c4 (j : Nat) : Option String :=
   if j == 45 then some "54/(2)" else
   if j == 46 then some "resz:3 ZÁRÓ, MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/fejezet:XI" else
   if j == 47 then some "55" else
-  if j == 48 then some "resz:3 ZÁRÓ, MÓDOSÍTÓ ÉS HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK/part:56-60. §" else
+  if j == 48 then some "56" else
+  if j == 49 then some "57" else
+  if j == 50 then some "58" else
+  if j == 51 then some "59" else
+  if j == 52 then some "60" else
   none
 
 def p_2006_LXIX (i : Nat) : Option String :=

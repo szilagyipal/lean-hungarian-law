@@ -432,7 +432,8 @@ def p_2017_CLXXXV_c6 (j : Nat) : Option String :=
   if j == 21 then some "97" else
   if j == 22 then some "97/(1)" else
   if j == 23 then some "97/(2)" else
-  if j == 24 then some "resz:6 ZÁRÓ RENDELKEZÉSEK/part:### 98-99. §" else
+  if j == 24 then some "98" else
+  if j == 25 then some "99" else
   none
 
 def p_2017_CLXXXV (i : Nat) : Option String :=

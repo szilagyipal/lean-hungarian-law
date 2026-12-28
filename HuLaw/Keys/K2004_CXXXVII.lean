@@ -73,34 +73,35 @@ def p_2004_CXXXVII_c0 (j : Nat) : Option String :=
   none
 
 def p_2004_CXXXVII_c1 (j : Nat) : Option String :=
-  if j == 0 then some "part:15-16. §" else
-  if j == 1 then some "part:15-16. §/fejezet:IV Záró rendelkezések" else
-  if j == 2 then some "17" else
-  if j == 3 then some "17/(1)" else
-  if j == 4 then some "17/(2)" else
-  if j == 5 then some "18" else
-  if j == 6 then some "18/a" else
-  if j == 7 then some "18/b" else
-  if j == 8 then some "18/c" else
-  if j == 9 then some "18/d" else
-  if j == 10 then some "18/e" else
-  if j == 11 then some "18/f" else
-  if j == 12 then some "19" else
-  if j == 13 then some "19/(1)" else
-  if j == 14 then some "19/(2)" else
-  if j == 15 then some "19/(3)" else
-  if j == 16 then some "19/(4)" else
-  if j == 17 then some "19/(5)" else
-  if j == 18 then some "19/(6)" else
-  if j == 19 then some "19/(7)" else
-  if j == 20 then some "20" else
-  if j == 21 then some "20/(1)" else
-  if j == 22 then some "20/(2)" else
-  if j == 23 then some "20/(3)" else
-  if j == 24 then some "21" else
-  if j == 25 then some "22" else
-  if j == 26 then some "melleklet:1" else
-  if j == 27 then some "melleklet:2" else
+  if j == 0 then some "15" else
+  if j == 1 then some "16" else
+  if j == 2 then some "fejezet:IV Záró rendelkezések" else
+  if j == 3 then some "17" else
+  if j == 4 then some "17/(1)" else
+  if j == 5 then some "17/(2)" else
+  if j == 6 then some "18" else
+  if j == 7 then some "18/a" else
+  if j == 8 then some "18/b" else
+  if j == 9 then some "18/c" else
+  if j == 10 then some "18/d" else
+  if j == 11 then some "18/e" else
+  if j == 12 then some "18/f" else
+  if j == 13 then some "19" else
+  if j == 14 then some "19/(1)" else
+  if j == 15 then some "19/(2)" else
+  if j == 16 then some "19/(3)" else
+  if j == 17 then some "19/(4)" else
+  if j == 18 then some "19/(5)" else
+  if j == 19 then some "19/(6)" else
+  if j == 20 then some "19/(7)" else
+  if j == 21 then some "20" else
+  if j == 22 then some "20/(1)" else
+  if j == 23 then some "20/(2)" else
+  if j == 24 then some "20/(3)" else
+  if j == 25 then some "21" else
+  if j == 26 then some "22" else
+  if j == 27 then some "melleklet:1" else
+  if j == 28 then some "melleklet:2" else
   none
 
 def p_2004_CXXXVII (i : Nat) : Option String :=

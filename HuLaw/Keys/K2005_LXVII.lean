@@ -32,13 +32,14 @@ def p_2005_LXVII_c0 (j : Nat) : Option String :=
   if j == 23 then some "5/(3)/l" else
   if j == 24 then some "6" else
   if j == 25 then some "7" else
-  if j == 26 then some "part:8-9. §" else
-  if j == 27 then some "10" else
-  if j == 28 then some "10/(1)" else
-  if j == 29 then some "10/(2)" else
-  if j == 30 then some "10/(3)" else
-  if j == 31 then some "10/(4)" else
-  if j == 32 then some "11" else
+  if j == 26 then some "8" else
+  if j == 27 then some "9" else
+  if j == 28 then some "10" else
+  if j == 29 then some "10/(1)" else
+  if j == 30 then some "10/(2)" else
+  if j == 31 then some "10/(3)" else
+  if j == 32 then some "10/(4)" else
+  if j == 33 then some "11" else
   none
 
 def p_2005_LXVII (i : Nat) : Option String :=
