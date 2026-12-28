@@ -3283,7 +3283,7 @@ def refs_a_2020_C_c2 : Array Ref :=
   { site := "6/(1)", targetAct := "2020-C", target := "8/(3)", actPos := 1701, provPos := 110 },
   { site := "6/(1)", targetAct := "2020-C", target := "melleklet:1", actPos := 1701, provPos := 346 },
   { site := "6/(2)", targetAct := "2020-C", target := "6/(1)", actPos := 1701, provPos := 77 },
-  { site := "6/(2)/b", targetAct := "2003-LXXXIV", target := "melleklet:2", actPos := 618, provPos := 414 },
+  { site := "6/(2)/b", targetAct := "2003-LXXXIV", target := "melleklet:2", actPos := 618, provPos := 410 },
   { site := "6/(2)/b", targetAct := "2020-C", target := "melleklet:1", actPos := 1701, provPos := 346 },
   { site := "6/(2)/b", targetAct := "2003-LXXXIV", target := "act", actPos := 618, provPos := 0 },
   { site := "6/(3)", targetAct := "2012-I", target := "act", actPos := 1102, provPos := 0 },

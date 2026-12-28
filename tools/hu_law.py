@@ -264,6 +264,9 @@ class Prov:
     quoted: bool
     text: str
     label: str = ""
+    # Replacement text of another Act that this section prints. Its citations
+    # are that Act's own, so they are set aside as quoted.
+    replacement: str = ""
 
 
 @dataclass
@@ -814,6 +817,56 @@ def _treaty_intro(text: str) -> bool:
     return bool(TREATY_INTRO_RE.search(text) or QUOTED_RE.search(text))
 
 
+# An amending section prints the new wording of another Act's section in quotes:
+# `11. §,, (1) … ''`, `69. § „(1) … ”`, or with the opening mark alone on the
+# line before `2/A. § …`. Each opening mark has its own closing mark.
+AMENDMENT_QUOTE_END = {
+    ",,": re.compile(r"''[\s.;,)”]*$"),
+    "„": re.compile(r"[”“\"][\s.;,)]*$"),
+}
+AMENDMENT_QUOTE_OPEN_RE = re.compile(r"\s*(?P<mark>,,|„)")
+AMENDMENT_MARK_LINE_RE = re.compile(r"„?(?P<mark>,,|„)$")
+
+
+def quoted_amendment_lines(lines: list[str]) -> list[bool]:
+    """Which lines of a section file are the quoted wording of another Act.
+
+    `SEC_LINE_RE` matches `11. §,, (1) …`, so the parser opened a section of the
+    amending Act under the amended Act's number, and filed the amending
+    section's own later paragraphs under it. The quoted wording runs to the line
+    that ends with the closing mark, or to the end of the file if there is none.
+    A further `N. §` line or a heading before that mark is part of it. After it
+    the amending section goes on: `(3) Az X. törvény 6. §-a helyébe …`.
+
+    The first section line of a file is the file's own section and never opens
+    a quote.
+    """
+    quoted = [False] * len(lines)
+    end: re.Pattern | None = None
+    seen_section = False
+    previous = -1
+    for index, line in enumerate(lines):
+        stripped = line.strip()
+        if end is None and stripped:
+            section = SEC_LINE_RE.match(stripped)
+            if section and seen_section:
+                opening = AMENDMENT_QUOTE_OPEN_RE.match(section.group("rest") or "")
+                if not opening and previous >= 0:
+                    opening = AMENDMENT_MARK_LINE_RE.match(lines[previous].strip())
+                    if opening:
+                        quoted[previous] = True
+                if opening:
+                    end = AMENDMENT_QUOTE_END[opening.group("mark")]
+            seen_section = seen_section or bool(section)
+            previous = index
+        if end is not None:
+            quoted[index] = True
+            if end.search(stripped):
+                end = None
+                previous = index
+    return quoted
+
+
 def read_units(text: str, zaro: bool) -> list[dict]:
     pending: list[str] = []
     current: dict | None = None
@@ -833,12 +886,18 @@ def read_units(text: str, zaro: bool) -> list[dict]:
             current = None
         bury = False
 
-    for line in normalize(text).splitlines():
+    lines = normalize(text).splitlines()
+    for line, in_quote in zip(lines, quoted_amendment_lines(lines)):
         stripped = line.strip()
         if annex:
-            if not (stripped and (SEC_LINE_RE.match(stripped) or CIKK_LINE_RE.match(stripped))):
+            if in_quote or not (stripped and (SEC_LINE_RE.match(stripped) or CIKK_LINE_RE.match(stripped))):
                 continue
             annex = False
+        if in_quote:
+            host = current if current is not None else units[-1] if units else None
+            if host is not None:
+                host["lines" if bury else "replacement"].append(line)
+            continue
         if bury and current is not None and not (stripped and SEC_LINE_RE.match(stripped)):
             current["lines"].append(stripped if stripped else line)
             continue
@@ -860,7 +919,8 @@ def read_units(text: str, zaro: bool) -> list[dict]:
             close()
             for label in labels:
                 units.append(
-                    {"headings": pending, "kind": "section", "label": label, "title": "", "lines": [], "quoted": False}
+                    {"headings": pending, "kind": "section", "label": label, "title": "", "lines": [], "quoted": False,
+                     "replacement": []}
                 )
                 pending = []
             continue
@@ -880,6 +940,7 @@ def read_units(text: str, zaro: bool) -> list[dict]:
                 "title": title_text,
                 "lines": [rest] if rest.strip() else [],
                 "quoted": False,
+                "replacement": [],
             }
             blob = f"{title_text} {rest}".strip()
             if _treaty_intro(blob):
@@ -904,6 +965,7 @@ def read_units(text: str, zaro: bool) -> list[dict]:
                 "title": "",
                 "lines": [rest] if rest else [],
                 "quoted": False,
+                "replacement": [],
             }
             if _treaty_intro(rest):
                 current["quoted"] = True
@@ -919,6 +981,7 @@ def read_units(text: str, zaro: bool) -> list[dict]:
                 "title": "",
                 "lines": [],
                 "quoted": False,
+                "replacement": [],
             }
             pending = []
             continue
@@ -944,6 +1007,7 @@ def read_units(text: str, zaro: bool) -> list[dict]:
                 "title": "",
                 "lines": [],
                 "quoted": False,
+                "replacement": [],
             }
         )
     return units
@@ -1206,7 +1270,12 @@ def build_provisions(units: list[dict], act_key: str, reorder_articles: bool) ->
                 text = (unit["title"] + "\n" + text).strip()
             vacant = operative_text(intro) == "" and all(child.vacant for child in children)
             parent = next((item.key for item in reversed(provs) if item.kind in {"alcim", "fejezet", "cim", "resz", "konyv", "part"}), "act")
-            provs.append(Prov(key=sec, kind="szakasz", parent=parent, vacant=vacant, quoted=quoted, text=text, label=sec))
+            provs.append(
+                Prov(
+                    key=sec, kind="szakasz", parent=parent, vacant=vacant, quoted=quoted, text=text, label=sec,
+                    replacement="\n".join(unit.get("replacement", [])).strip(),
+                )
+            )
             provs.extend(children)
         elif unit["kind"] == "cikk":
             sec = cikk_key(unit["label"])
@@ -1588,7 +1657,7 @@ def cite_act(act: Act, abbrev: dict[str, str]) -> None:
     for prov in act.provs:
         if prov.kind in {"act", "konyv", "resz", "part", "cim", "fejezet", "alcim"}:
             continue
-        if not prov.text.strip():
+        if not prov.text.strip() and not prov.replacement:
             continue
         found = cite_text(
             prov.text,
@@ -1602,6 +1671,8 @@ def cite_act(act: Act, abbrev: dict[str, str]) -> None:
             inherited=inherited_act(prov.key, text_of, parent_of, abbrev, act.key),
             section_fallbacks=fallbacks,
         )
+        if prov.replacement:
+            found += cite_text(prov.replacement, act.key, prov.key, site_section(prov), abbrev, True, False)
         for ref in found:
             if ref.target.startswith("rel:"):
                 step = -1 if ref.target.startswith("rel:-1:") else 1

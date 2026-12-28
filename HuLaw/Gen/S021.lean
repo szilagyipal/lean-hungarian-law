@@ -513,7 +513,7 @@ def refs_a_2007_CLXIX_c0 : Array Ref :=
   { site := "5", targetAct := "2007-CLXIX", target := "alcim:2", actPos := 848, provPos := 588 },
   { site := "6/(1)", targetAct := "1995-XXXIX", target := "23/(2)", actPos := 2048, provPos := 0 },
   { site := "6/(2)", targetAct := "2007-CLXIX", target := "23/(2)", actPos := 848, provPos := 140 },
-  { site := "6/(3)", targetAct := "2007-CVI", target := "60/(4)", actPos := 821, provPos := 689 },
+  { site := "6/(3)", targetAct := "2007-CVI", target := "60/(4)", actPos := 821, provPos := 688 },
   { site := "7/(3)", targetAct := "2007-CLXIX", target := "resz:1 A MAGYAR KÖZTÁRSASÁG 2008. ÉVI KÖZPONTI KÖLTSÉGVETÉSE/fejezet:5 ÁLLAMI KEZESSÉG- ÉS GARANCIAVÁLLALÁS, VISZONTGARANCIA-VÁLLALÁS ÉS KEZESI", actPos := 848, provPos := 223 },
   { site := "7/(4)", targetAct := "2007-CLXIX", target := "28/(4)", actPos := 848, provPos := 166 },
   { site := "7/(5)", targetAct := "2007-CLXIX", target := "33/(2)", actPos := 848, provPos := 221 },

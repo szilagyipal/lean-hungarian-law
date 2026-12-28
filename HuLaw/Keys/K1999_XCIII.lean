@@ -121,33 +121,30 @@ def p_1999_XCIII_c1 (j : Nat) : Option String :=
   if j == 45 then some "19" else
   if j == 46 then some "20" else
   if j == 47 then some "21" else
-  if j == 48 then some "12/A" else
-  if j == 49 then some "12/A/(1)" else
-  if j == 50 then some "12/A/(2)" else
-  if j == 51 then some "22" else
-  if j == 52 then some "23" else
-  if j == 53 then some "24" else
-  if j == 54 then some "25" else
-  if j == 55 then some "25/(1)" else
-  if j == 56 then some "25/(1)/a" else
-  if j == 57 then some "25/(1)/b" else
-  if j == 58 then some "25/(2)" else
-  if j == 59 then some "26" else
-  if j == 60 then some "melleklet:1" else
-  if j == 61 then some "melleklet:10" else
-  if j == 62 then some "melleklet:11" else
-  if j == 63 then some "melleklet:12" else
+  if j == 48 then some "22" else
+  if j == 49 then some "23" else
+  if j == 50 then some "24" else
+  if j == 51 then some "25" else
+  if j == 52 then some "25/(1)" else
+  if j == 53 then some "25/(1)/a" else
+  if j == 54 then some "25/(1)/b" else
+  if j == 55 then some "25/(2)" else
+  if j == 56 then some "26" else
+  if j == 57 then some "melleklet:1" else
+  if j == 58 then some "melleklet:10" else
+  if j == 59 then some "melleklet:11" else
+  if j == 60 then some "melleklet:12" else
+  if j == 61 then some "melleklet:2" else
+  if j == 62 then some "melleklet:3" else
+  if j == 63 then some "melleklet:4" else
   none
 
 def p_1999_XCIII_c2 (j : Nat) : Option String :=
-  if j == 0 then some "melleklet:2" else
-  if j == 1 then some "melleklet:3" else
-  if j == 2 then some "melleklet:4" else
-  if j == 3 then some "melleklet:5" else
-  if j == 4 then some "melleklet:6" else
-  if j == 5 then some "melleklet:7" else
-  if j == 6 then some "melleklet:8" else
-  if j == 7 then some "melleklet:9" else
+  if j == 0 then some "melleklet:5" else
+  if j == 1 then some "melleklet:6" else
+  if j == 2 then some "melleklet:7" else
+  if j == 3 then some "melleklet:8" else
+  if j == 4 then some "melleklet:9" else
   none
 
 def p_1999_XCIII (i : Nat) : Option String :=

@@ -1598,8 +1598,8 @@ def lookup_a_1992_LXXXVI (act : String) : Nat → Option String :=
 
 def refs_a_1992_LXXXVI_c0 : Array Ref :=
 #[
-  { site := "preambulum", targetAct := "1997-CXLVI", target := "42/j", actPos := 348, provPos := 655 },
-  { site := "1", targetAct := "1997-CXLVI", target := "melleklet:1", actPos := 348, provPos := 635 },
+  { site := "preambulum", targetAct := "1997-CXLVI", target := "42/j", actPos := 348, provPos := 625 },
+  { site := "1", targetAct := "1997-CXLVI", target := "melleklet:1", actPos := 348, provPos := 605 },
   { site := "1", targetAct := "1997-CXLVI", target := "act", actPos := 348, provPos := 0 },
 ]
 
@@ -1608,7 +1608,7 @@ def refs_a_1992_LXXXVI : Array Ref :=
 
 def faults_a_1992_LXXXVI_c0 : Array Ref :=
 #[
-  { site := "preambulum", targetAct := "1997-CXLVI", target := "42/j", actPos := 348, provPos := 655 },
+  { site := "preambulum", targetAct := "1997-CXLVI", target := "42/j", actPos := 348, provPos := 625 },
 ]
 
 def faults_a_1992_LXXXVI : Array Ref :=
@@ -7746,7 +7746,7 @@ def refs_a_1994_XL_c0 : Array Ref :=
   { site := "19/B/(1)", targetAct := "2012-I", target := "act", actPos := 1102, provPos := 0 },
   { site := "19/B/(2)", targetAct := "1994-XL", target := "21/(2)", actPos := 199, provPos := 175 },
   { site := "20/(2)", targetAct := "2011-CXCV", target := "40/(4)", actPos := 1092, provPos := 629 },
-  { site := "23/(2)", targetAct := "2007-CVI", target := "69/(1)", actPos := 821, provPos := 727 },
+  { site := "23/(2)", targetAct := "2007-CVI", target := "69/(1)", actPos := 821, provPos := 726 },
   { site := "24/(1)", targetAct := "1994-XL", target := "20/(6)", actPos := 199, provPos := 163 },
   { site := "24/(4)", targetAct := "1994-XL", target := "21/(2)", actPos := 199, provPos := 175 },
   { site := "24/(4)", targetAct := "1994-XL", target := "21/(3)", actPos := 199, provPos := 176 },

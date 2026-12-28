@@ -6267,7 +6267,7 @@ def refs_a_1996_XL_c0 : Array Ref :=
   { site := "3/(4)", targetAct := "1996-XL", target := "melleklet:4", actPos := 270, provPos := 114 },
   { site := "3/(5)", targetAct := "1992-LXXXIV", target := "3/(5)", actPos := 166, provPos := 22 },
   { site := "3/(7)/a", targetAct := "1992-LXXXIV", target := "10/(1)/b", actPos := 166, provPos := 160 },
-  { site := "4/(2)", targetAct := "1997-CXLVI", target := "3/(3)", actPos := 348, provPos := 655 },
+  { site := "4/(2)", targetAct := "1997-CXLVI", target := "3/(3)", actPos := 348, provPos := 625 },
   { site := "4/(3)/a", targetAct := "1992-LXXXIV", target := "10/(1)/a", actPos := 166, provPos := 160 },
   { site := "4/(3)/b", targetAct := "1996-XL", target := "3/(7)", actPos := 270, provPos := 19 },
   { site := "4/(4)", targetAct := "1996-XL", target := "3/(1)", actPos := 270, provPos := 10 },
@@ -6364,7 +6364,7 @@ def refs_a_1996_XL : Array Ref :=
 def faults_a_1996_XL_c0 : Array Ref :=
 #[
   { site := "3/(7)/a", targetAct := "1992-LXXXIV", target := "10/(1)/b", actPos := 166, provPos := 160 },
-  { site := "4/(2)", targetAct := "1997-CXLVI", target := "3/(3)", actPos := 348, provPos := 655 },
+  { site := "4/(2)", targetAct := "1997-CXLVI", target := "3/(3)", actPos := 348, provPos := 625 },
   { site := "4/(3)/a", targetAct := "1992-LXXXIV", target := "10/(1)/a", actPos := 166, provPos := 160 },
   { site := "7/(2)", targetAct := "1993-III", target := "53/(3)", actPos := 168, provPos := 2396 },
   { site := "7/(2)", targetAct := "1993-III", target := "8/(8)/b", actPos := 168, provPos := 2396 },
@@ -11394,7 +11394,7 @@ def refs_a_1996_LXXXI_c33 : Array Ref :=
   { site := "29/D/(3)", targetAct := "1996-LXXXI", target := "21/(10)", actPos := 279, provPos := 741 },
   { site := "29/D/(3)", targetAct := "1996-LXXXI", target := "21/(11)", actPos := 279, provPos := 742 },
   { site := "29/D/(3)", targetAct := "1996-LXXXI", target := "29/(5)/d", actPos := 279, provPos := 1283 },
-  { site := "29/D/(3)", targetAct := "1999-CXXV", target := "93", actPos := 453, provPos := 610 },
+  { site := "29/D/(3)", targetAct := "1999-CXXV", target := "93", actPos := 453, provPos := 609 },
   { site := "29/D/(4)", targetAct := "1996-LXXXI", target := "29/D/(3)", actPos := 279, provPos := 1475 },
 ]
 
@@ -11404,7 +11404,7 @@ def refs_a_1996_LXXXI_c34 : Array Ref :=
   { site := "29/D/(5)", targetAct := "1996-LXXXI", target := "21/(10)", actPos := 279, provPos := 741 },
   { site := "29/D/(5)", targetAct := "1996-LXXXI", target := "21/(11)", actPos := 279, provPos := 742 },
   { site := "29/D/(5)", targetAct := "1996-LXXXI", target := "29/(5)/d", actPos := 279, provPos := 1283 },
-  { site := "29/D/(5)", targetAct := "1999-CXXV", target := "93", actPos := 453, provPos := 610 },
+  { site := "29/D/(5)", targetAct := "1999-CXXV", target := "93", actPos := 453, provPos := 609 },
   { site := "29/D/(10)", targetAct := "1996-LXXXI", target := "8/(1)/i", actPos := 279, provPos := 1677 },
   { site := "29/D/(10)", targetAct := "1996-LXXXI", target := "8/(1)/t", actPos := 279, provPos := 1677 },
   { site := "29/D/(10)", targetAct := "1996-LXXXI", target := "16/(1)/d", actPos := 279, provPos := 1677 },
@@ -11416,7 +11416,7 @@ def refs_a_1996_LXXXI_c34 : Array Ref :=
   { site := "29/E/(1)", targetAct := "1996-LXXXI", target := "21/(10)", actPos := 279, provPos := 741 },
   { site := "29/E/(1)", targetAct := "1996-LXXXI", target := "21/(11)", actPos := 279, provPos := 742 },
   { site := "29/E/(1)", targetAct := "1996-LXXXI", target := "29/(5)/d", actPos := 279, provPos := 1283 },
-  { site := "29/E/(1)", targetAct := "1999-CXXV", target := "93", actPos := 453, provPos := 610 },
+  { site := "29/E/(1)", targetAct := "1999-CXXV", target := "93", actPos := 453, provPos := 609 },
   { site := "29/E/(1)", targetAct := "1996-LXXXI", target := "29/E", actPos := 279, provPos := 1489 },
   { site := "29/E/(2)", targetAct := "1996-LXXXI", target := "29/E/(3)", actPos := 279, provPos := 1492 },
   { site := "29/E/(3)", targetAct := "1996-LXXXI", target := "29/E/(2)", actPos := 279, provPos := 1491 },
