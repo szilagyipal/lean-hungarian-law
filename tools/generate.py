@@ -484,6 +484,30 @@ def golden() -> None:
     if "3/(1)" not in pointed_keys or any(prov.quoted and prov.key == "3" for prov in pointed):
         failed += 1
         print("FAIL annex pointer treated as treaty intro", pointed_keys)
+    # An oath of someone in a contractual post is not a treaty. The section stays
+    # the Act's own text, and a citation in its later paragraph is resolved.
+    oath = build_provisions(
+        read_units(
+            normalize(
+                "3. § (1) Kitalált rendelkezés.\n"
+                "(2) A szerződéses kitalált tag fogadalmat tesz, amelynek szövege a következő:\n"
+                "Kitalált fogadalom.\n"
+                "(3) Az (1) bekezdés szerinti kitalált iratot át kell adni.\n"
+            ),
+            False,
+        ),
+        "2099-I",
+        False,
+    )
+    oath_act = Act(
+        key="2099-I", title="", year=2099, roman="I", edition_date="", edition_njt="",
+        amended_by="", njt_url="", path="", provs=oath,
+    )
+    cite_act(oath_act, {})
+    oath_refs = [(ref.site, classify_ref(ref, {oath_act.key: oath_act}, {})) for ref in oath_act.refs]
+    if any(prov.quoted for prov in oath) or oath_refs != [("3/(3)", ("hit", "3/(1)"))]:
+        failed += 1
+        print("FAIL oath treated as treaty intro", [prov.key for prov in oath if prov.quoted], oath_refs)
     titled = build_provisions(
         read_units(
             normalize("## XI. Fejezet\n## A FIATALKORÚAKRA VONATKOZÓ RENDELKEZÉSEK\n105. § Szöveg.\n"),
@@ -800,7 +824,7 @@ def golden() -> None:
         f"{len(heading_cases) + len(instrument_checks)} heading cases, "
         f"{len(decree_cases) + len(lists) + len(stops)} decree cases, "
         f"{len(avt_cases) + 1} Avt cases, {len(expected_inline_tree)} inline point cases, "
-        f"{len(treaty_intros) + 1} treaty intro cases)"
+        f"{len(treaty_intros) + 2} treaty intro cases)"
     )
 
 

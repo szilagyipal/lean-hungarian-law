@@ -130,12 +130,14 @@ QUOTED_RE = re.compile(r"hiteles\s+\S+\s+nyelvű\s+szövege", re.IGNORECASE)
 # Promulgation lines also name two languages, put the language first, or announce a
 # Hungarian translation, and they end with "a következő". An annex pointer
 # ("szövegét a melléklet tartalmazza") does not end that way and is not an intro.
+# `szerződéses` (contractual) is not the instrument: `2015-XLII`, 319/D. § (2),
+# prints the oath of a contractual service member after the same ending.
 TREATY_INTRO_RE = re.compile(
     r"hiteles\s+\S+\s+nyelvű\s+szövege"
     r"|hivatalos\s+fordít\w*"
     r"|(?:egyezmény|szerződés|jegyzőkönyv)\w*\s+szövege"
     r"|(?:hiteles|hivatalos|eredeti|nyelvű|nyelven|"
-    r"megállapodás|egyezmény|szerződés|jegyzőkönyv|okmány)\w*"
+    r"megállapodás|egyezmény|szerződés(?!es)|jegyzőkönyv|okmány)\w*"
     r".{0,160}"
     r"(?:szöveg|fordít)\w*"
     r".{0,40}"

@@ -31,15 +31,15 @@ Two public pipelines were the models:
 | Acts, including the Fundamental Law | 2,048 |
 | Provisions (sections, articles, paragraphs, points, chapters, annexes as one node) | 428,084 |
 | References the parser kept | 246,233 |
-| Resolved to a provision | 215,994 |
+| Resolved to a provision | 215,995 |
 | of which the provision is vacant or only a repeal placeholder | 12,716 |
 | Named provision is not in that Act | 20,083 |
 | Named Act is not in the snapshot | 6,355 |
 | References in section groups of a government decree (outside the Act snapshot) | 305 |
 | Structural label that matches more than one provision (set aside) | 35 |
-| Citations inside a quoted treaty text (set aside) | 3,461 |
+| Citations inside a quoted treaty text (set aside) | 3,460 |
 
-Lean checks the 242,432 references that are in scope (resolved, vacant, missing provision, missing Act). Each Act's theorem states the unresolved ones exactly. The build fails if that list disagrees with the index. The summary counts the references in directly named or coordinated decree sections under `outside`, and records 35 ambiguous labels and 3,461 quoted-treaty citations.
+Lean checks the 242,433 references that are in scope (resolved, vacant, missing provision, missing Act). Each Act's theorem states the unresolved ones exactly. The build fails if that list disagrees with the index. The summary counts the references in directly named or coordinated decree sections under `outside`, and records 35 ambiguous labels and 3,460 quoted-treaty citations.
 
 Each shard also checks every stored Act position against the ordered Act identifiers in `HuLaw/Index.lean`. A reference to an absent Act must use the catalog size as its position and name an Act outside the catalog. This check covers references to missing provisions too. It tests agreement with the generated catalog. The choice of Acts and their order still come from the generator.
 
